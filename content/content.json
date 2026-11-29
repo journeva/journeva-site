@@ -1,5 +1,5 @@
 {
-  "contentVersion" : 47,
+  "contentVersion" : 48,
   "generatedAt" : "2026-11-29",
   "glossary" : {
     "english" : [
@@ -5419,7 +5419,8 @@
       },
       {
         "forms" : [
-          "room"
+          "room",
+          "rooms"
         ],
         "note" : "A part of a house with walls and a door, as in \"a room of her own\"; also free space, as in \"no room left\".",
         "pos" : "noun",
@@ -33963,6 +33964,363 @@
         "note" : "tinned purée = purée from a tin (US: canned).",
         "pos" : "adjective",
         "translation" : "from a tin, canned"
+      },
+      {
+        "forms" : [
+          "1839"
+        ],
+        "note" : "A year, said \"eighteen thirty-nine\".",
+        "pos" : "number",
+        "translation" : "1839"
+      },
+      {
+        "forms" : [
+          "johann"
+        ],
+        "note" : "A German first name; here Johann Hinrich Wichern.",
+        "pos" : "noun",
+        "translation" : "Johann (a man's first name)"
+      },
+      {
+        "forms" : [
+          "hinrich"
+        ],
+        "note" : "A northern German first name; Johann Hinrich are Wichern's two first names.",
+        "pos" : "noun",
+        "translation" : "Hinrich (a man's first name)"
+      },
+      {
+        "forms" : [
+          "wichern"
+        ],
+        "note" : "Johann Hinrich Wichern ran the Rauhes Haus in Hamburg and hung up the first Advent wreath.",
+        "pos" : "noun",
+        "translation" : "Wichern (a family name)"
+      },
+      {
+        "forms" : [
+          "rauhes"
+        ],
+        "note" : "German, in an old spelling; Rauhes Haus is the name of the home and stays in German.",
+        "pos" : "other",
+        "translation" : "Rauhes (part of the name Rauhes Haus)"
+      },
+      {
+        "forms" : [
+          "haus"
+        ],
+        "note" : "Part of the name Rauhes Haus, the children's home in Hamburg.",
+        "pos" : "noun",
+        "translation" : "Haus (German for house)"
+      },
+      {
+        "forms" : [
+          "hamburg",
+          "hamburg's"
+        ],
+        "note" : "A big port city; Hamburg's = belonging to Hamburg.",
+        "pos" : "noun",
+        "translation" : "Hamburg (a city in northern Germany)"
+      },
+      {
+        "forms" : [
+          "christmas"
+        ],
+        "note" : "Always with a capital letter; a Christmas market is a market in the weeks before it.",
+        "pos" : "noun",
+        "translation" : "the holiday on 25 December"
+      },
+      {
+        "forms" : [
+          "eve"
+        ],
+        "note" : "Christmas Eve = 24 December, the day before Christmas Day.",
+        "pos" : "noun",
+        "translation" : "the day or evening before a holiday"
+      },
+      {
+        "forms" : [
+          "advent"
+        ],
+        "note" : "Always with a capital letter; the first Sunday of Advent starts this time.",
+        "pos" : "noun",
+        "translation" : "the four weeks before Christmas"
+      },
+      {
+        "forms" : [
+          "wreath",
+          "wreaths"
+        ],
+        "note" : "Said \"reeth\", the w is silent; an Advent wreath carries candles for the weeks before Christmas.",
+        "pos" : "noun",
+        "translation" : "a ring of leaves, branches or candles"
+      },
+      {
+        "forms" : [
+          "candle",
+          "candles"
+        ],
+        "note" : "You light a candle, and it burns.",
+        "pos" : "noun",
+        "translation" : "a stick of wax that you light for its flame"
+      },
+      {
+        "forms" : [
+          "warehouses"
+        ],
+        "note" : "Plural of warehouse: ware = goods, house = building.",
+        "pos" : "noun",
+        "translation" : "big buildings where goods are stored"
+      },
+      {
+        "forms" : [
+          "speicherstadt",
+          "speicherstadt's"
+        ],
+        "note" : "German for \"warehouse city\"; Speicherstadt's = belonging to it.",
+        "pos" : "noun",
+        "translation" : "Speicherstadt (Hamburg's old warehouse district)"
+      },
+      {
+        "forms" : [
+          "franzbrötchen"
+        ],
+        "note" : "A German word that English keeps; the plural is also Franzbrötchen.",
+        "pos" : "noun",
+        "translation" : "a flat cinnamon pastry from Hamburg"
+      },
+      {
+        "forms" : [
+          "ferry"
+        ],
+        "note" : "You take a ferry, like you take a bus.",
+        "pos" : "noun",
+        "translation" : "a boat that carries people across water"
+      },
+      {
+        "forms" : [
+          "venice"
+        ],
+        "note" : "A city famous for its canals and bridges.",
+        "pos" : "noun",
+        "translation" : "Venice (a city in Italy)"
+      },
+      {
+        "forms" : [
+          "landungsbrücken"
+        ],
+        "note" : "German for \"landing bridges\": the place where the harbour ferries stop.",
+        "pos" : "noun",
+        "translation" : "Landungsbrücken (the landing piers in Hamburg's harbour)"
+      },
+      {
+        "forms" : [
+          "wagon"
+        ],
+        "note" : "A wagon wheel is big, made of wood in old times.",
+        "pos" : "noun",
+        "translation" : "a cart with four wheels, pulled by horses"
+      },
+      {
+        "forms" : [
+          "red-brick"
+        ],
+        "note" : "Written with a hyphen before a noun: red-brick warehouses.",
+        "pos" : "adjective",
+        "translation" : "built of red bricks"
+      },
+      {
+        "forms" : [
+          "hop"
+        ],
+        "note" : "\"Hop on the ferry\" is a relaxed way to say get on it.",
+        "pos" : "verb",
+        "translation" : "to jump; (hop on) to get on quickly"
+      },
+      {
+        "forms" : [
+          "shrank"
+        ],
+        "note" : "Past of shrink: shrink, shrank, shrunk.",
+        "pos" : "verb",
+        "translation" : "became smaller"
+      },
+      {
+        "forms" : [
+          "canals"
+        ],
+        "note" : "Plural of canal; boats can travel on them.",
+        "pos" : "noun",
+        "translation" : "man-made waterways"
+      },
+      {
+        "forms" : [
+          "harbour"
+        ],
+        "note" : "British spelling; American English writes harbor.",
+        "pos" : "noun",
+        "translation" : "a safe place by the sea for ships"
+      },
+      {
+        "forms" : [
+          "skip"
+        ],
+        "note" : "\"Skip the tour\" = don't bother with it.",
+        "pos" : "verb",
+        "translation" : "to leave out, not do"
+      },
+      {
+        "forms" : [
+          "tour"
+        ],
+        "note" : "A harbour tour shows visitors the harbour from a boat.",
+        "pos" : "noun",
+        "translation" : "a trip that shows you around a place"
+      },
+      {
+        "forms" : [
+          "2,000"
+        ],
+        "note" : "Said \"two thousand\"; English writes a comma between thousands.",
+        "pos" : "number",
+        "translation" : "2,000"
+      },
+      {
+        "forms" : [
+          "alcohol-free"
+        ],
+        "note" : "Noun + -free means without it: alcohol-free, sugar-free.",
+        "pos" : "adjective",
+        "translation" : "with no alcohol in it"
+      },
+      {
+        "forms" : [
+          "punch"
+        ],
+        "note" : "At winter markets it is served hot, with or without alcohol.",
+        "pos" : "noun",
+        "translation" : "a sweet hot or cold drink, often with fruit and spices"
+      },
+      {
+        "forms" : [
+          "market"
+        ],
+        "note" : "At a Christmas market you can buy food, drinks and presents.",
+        "pos" : "noun",
+        "translation" : "a place with stalls where people sell things"
+      },
+      {
+        "forms" : [
+          "mug",
+          "mugs"
+        ],
+        "note" : "You drink hot drinks from a mug, usually without a saucer.",
+        "pos" : "noun",
+        "translation" : "a big cup with a handle"
+      },
+      {
+        "forms" : [
+          "13th"
+        ],
+        "note" : "Said \"thirteenth\": the 13th of November.",
+        "pos" : "number",
+        "translation" : "13th, thirteenth"
+      },
+      {
+        "forms" : [
+          "26th"
+        ],
+        "note" : "Said \"twenty-sixth\": the 26th of December.",
+        "pos" : "number",
+        "translation" : "26th, twenty-sixth"
+      },
+      {
+        "forms" : [
+          "souvenir"
+        ],
+        "note" : "From French; you take a souvenir home from a trip.",
+        "pos" : "noun",
+        "translation" : "a thing you keep to remember a place"
+      },
+      {
+        "forms" : [
+          "what'll"
+        ],
+        "note" : "Short for \"what will\": \"What'll it be?\" = what would you like?",
+        "pos" : "other",
+        "translation" : "what will"
+      },
+      {
+        "forms" : [
+          "reusable"
+        ],
+        "note" : "re- = again, use, -able = can be.",
+        "pos" : "adjective",
+        "translation" : "that can be used again"
+      },
+      {
+        "forms" : [
+          "crockery"
+        ],
+        "note" : "A British word with no plural: some crockery.",
+        "pos" : "noun",
+        "translation" : "plates, cups, mugs and bowls"
+      },
+      {
+        "forms" : [
+          "hang"
+        ],
+        "note" : "\"Hang on to it\" = keep it, don't give it back.",
+        "pos" : "verb",
+        "translation" : "to fix from above; (hang on to) to keep"
+      },
+      {
+        "forms" : [
+          "huts"
+        ],
+        "note" : "Plural of hut; at a market, sellers stand in them.",
+        "pos" : "noun",
+        "translation" : "small simple wooden buildings"
+      },
+      {
+        "forms" : [
+          "rathausplatz"
+        ],
+        "note" : "German: Rathaus = city hall, Platz = square.",
+        "pos" : "noun",
+        "translation" : "Rathausplatz (City Hall Square in Vienna)"
+      },
+      {
+        "forms" : [
+          "1975"
+        ],
+        "note" : "A year, said \"nineteen seventy-five\".",
+        "pos" : "number",
+        "translation" : "1975"
+      },
+      {
+        "forms" : [
+          "ökoevent"
+        ],
+        "note" : "Öko is short for German \"ökologisch\" (ecological); ÖkoEvent PLUS is the highest award.",
+        "pos" : "noun",
+        "translation" : "ÖkoEvent (Vienna's label for green events)"
+      },
+      {
+        "forms" : [
+          "award"
+        ],
+        "note" : "You win or get an award for doing something well.",
+        "pos" : "noun",
+        "translation" : "a prize or honour"
+      },
+      {
+        "forms" : [
+          "boat"
+        ],
+        "note" : "A boat tour = a trip on the water to see a place.",
+        "pos" : "noun",
+        "translation" : "a small ship"
       }
     ],
     "french" : [
@@ -38687,7 +39045,8 @@
       },
       {
         "forms" : [
-          "récupérer"
+          "récupérer",
+          "récupérez"
         ],
         "note" : "Infinitive of récupérer.",
         "pos" : "verb",
@@ -39953,7 +40312,8 @@
           "arrive",
           "arrivent",
           "arriver",
-          "arrivés"
+          "arrivés",
+          "n'arriverais"
         ],
         "note" : "Forms of arriver across tenses.",
         "pos" : "verb",
@@ -39971,7 +40331,8 @@
       {
         "forms" : [
           "arrête",
-          "arrêter"
+          "arrêter",
+          "n'arrêtaient"
         ],
         "note" : "Infinitive of arrêter.",
         "pos" : "verb",
@@ -41541,7 +41902,8 @@
           "garde",
           "gardent",
           "garder",
-          "garderait"
+          "garderait",
+          "gardez-la"
         ],
         "note" : "Forms of garder.",
         "pos" : "verb",
@@ -43921,7 +44283,8 @@
       },
       {
         "forms" : [
-          "sûr"
+          "sûr",
+          "sûre"
         ],
         "note" : "Certain.",
         "pos" : "adjective",
@@ -44657,6 +45020,7 @@
       },
       {
         "forms" : [
+          "demandaient",
           "demandait"
         ],
         "note" : "Demander, imperfect tense.",
@@ -49168,6 +49532,7 @@
       },
       {
         "forms" : [
+          "prendrais",
           "prendre"
         ],
         "note" : "Infinitive.",
@@ -50992,6 +51357,7 @@
       {
         "forms" : [
           "alluma",
+          "allument",
           "allumé"
         ],
         "note" : "Past tense forms of \"allumer.\"",
@@ -54045,6 +54411,7 @@
       {
         "forms" : [
           "rapporter",
+          "rapportez",
           "rapporté"
         ],
         "note" : "Infinitive and past participle; « le titre a rapporté 600 000 euros » = the title brought in 600,000 euros.",
@@ -54396,7 +54763,8 @@
       },
       {
         "forms" : [
-          "réuni"
+          "réuni",
+          "réunies"
         ],
         "note" : "Past participle of \"réunir.\"",
         "pos" : "adjective",
@@ -57053,6 +57421,7 @@
           "sert",
           "servez",
           "servez-la",
+          "servi",
           "servie",
           "servir"
         ],
@@ -60784,6 +61153,7 @@
       {
         "forms" : [
           "sépara",
+          "séparer",
           "séparé"
         ],
         "note" : "Passé simple et participe passé.",
@@ -61642,6 +62012,7 @@
       },
       {
         "forms" : [
+          "vôtre",
           "vôtres"
         ],
         "note" : "« Les vôtres » = yours (plural); takes the article and a circumflex, unlike « votre ».",
@@ -65997,6 +66368,7 @@
       {
         "forms" : [
           "classé",
+          "classée",
           "classés"
         ],
         "note" : "Past participle of classer (to put in a category), agreeing with « le thon »: « classé En danger » = listed as Endangered.",
@@ -77206,7 +77578,8 @@
       },
       {
         "forms" : [
-          "réchauffe"
+          "réchauffe",
+          "réchauffer"
         ],
         "note" : "From se réchauffer, reflexive when the thing warms by itself: « l'Arctique se réchauffe » = the Arctic is warming.",
         "pos" : "verb",
@@ -79880,6 +80253,413 @@
         "note" : "« Laisse-la refroidir, puis coupe » = let it cool, then cut.",
         "pos" : "verb",
         "translation" : "to cool, to cool down"
+      },
+      {
+        "forms" : [
+          "1839"
+        ],
+        "note" : "Read « mille huit cent trente-neuf ».",
+        "pos" : "number",
+        "translation" : "1839"
+      },
+      {
+        "forms" : [
+          "hambourg"
+        ],
+        "note" : "The French spelling of the German port city; « à Hambourg » = in Hamburg.",
+        "pos" : "noun",
+        "translation" : "Hamburg"
+      },
+      {
+        "forms" : [
+          "johann"
+        ],
+        "note" : "Johann Hinrich Wichern (born in Hamburg) invented the first Advent wreath.",
+        "pos" : "noun",
+        "translation" : "Johann (a first name)"
+      },
+      {
+        "forms" : [
+          "hinrich"
+        ],
+        "note" : "A northern German form of Heinrich; part of Wichern's name.",
+        "pos" : "noun",
+        "translation" : "Hinrich (a first name)"
+      },
+      {
+        "forms" : [
+          "wichern"
+        ],
+        "note" : "Johann Hinrich Wichern founded the Rauhes Haus.",
+        "pos" : "noun",
+        "translation" : "Wichern (a surname)"
+      },
+      {
+        "forms" : [
+          "haus",
+          "rauhes"
+        ],
+        "note" : "A German name in an old spelling, so French keeps it as it is: « le Rauhes Haus ».",
+        "pos" : "noun",
+        "translation" : "Rauhes Haus (the name of a children's home in Hamburg)"
+      },
+      {
+        "forms" : [
+          "s'occuper"
+        ],
+        "note" : "S'occuper de quelqu'un = to look after someone: « personne pour s'occuper d'eux » = nobody to look after them.",
+        "pos" : "verb",
+        "translation" : "to take care (of)"
+      },
+      {
+        "forms" : [
+          "noël"
+        ],
+        "note" : "Used without an article as a date: « c'est quand, Noël ? »; « la veille de Noël » = Christmas Eve.",
+        "pos" : "noun",
+        "translation" : "Christmas"
+      },
+      {
+        "forms" : [
+          "accroche"
+        ],
+        "note" : "Present of accrocher, il/elle form: il accroche une roue = he hangs up a wheel.",
+        "pos" : "verb",
+        "translation" : "hangs up"
+      },
+      {
+        "forms" : [
+          "accroché"
+        ],
+        "note" : "Past participle of accrocher: il a accroché = he hung up.",
+        "pos" : "verb",
+        "translation" : "hung up"
+      },
+      {
+        "forms" : [
+          "bougie",
+          "bougies"
+        ],
+        "gender" : "feminine",
+        "note" : "« Une bougie de plus » = one more candle.",
+        "pos" : "noun",
+        "translation" : "candle(s)"
+      },
+      {
+        "forms" : [
+          "avent",
+          "l'avent"
+        ],
+        "gender" : "masculine",
+        "note" : "The weeks before Christmas: « le premier dimanche de l'Avent », « la couronne de l'Avent » (Advent wreath).",
+        "pos" : "noun",
+        "translation" : "Advent"
+      },
+      {
+        "forms" : [
+          "speicherstadt"
+        ],
+        "gender" : "feminine",
+        "note" : "German for « warehouse city »; French says « la Speicherstadt ».",
+        "pos" : "noun",
+        "translation" : "Speicherstadt (Hamburg's old warehouse district)"
+      },
+      {
+        "forms" : [
+          "entrepôts"
+        ],
+        "gender" : "masculine",
+        "note" : "Singular un entrepôt; the circumflex stays in the plural.",
+        "pos" : "noun",
+        "translation" : "warehouses"
+      },
+      {
+        "forms" : [
+          "franzbrötchen"
+        ],
+        "gender" : "masculine",
+        "note" : "A German word kept in French: « un Franzbrötchen ».",
+        "pos" : "noun",
+        "translation" : "Franzbrötchen (a flat cinnamon pastry from Hamburg)"
+      },
+      {
+        "forms" : [
+          "viennoiserie"
+        ],
+        "gender" : "feminine",
+        "note" : "The French family name for croissants, pains au chocolat and similar pastries.",
+        "pos" : "noun",
+        "translation" : "sweet breakfast pastry"
+      },
+      {
+        "forms" : [
+          "plate"
+        ],
+        "note" : "Feminine of plat: une viennoiserie plate.",
+        "pos" : "adjective",
+        "translation" : "flat"
+      },
+      {
+        "forms" : [
+          "ferry"
+        ],
+        "gender" : "masculine",
+        "note" : "Borrowed from English: « le ferry 62 » = ferry line 62.",
+        "pos" : "noun",
+        "translation" : "ferry"
+      },
+      {
+        "forms" : [
+          "ticket"
+        ],
+        "gender" : "masculine",
+        "note" : "Used for buses, trains and boats: « un ticket de transport ».",
+        "pos" : "noun",
+        "translation" : "ticket"
+      },
+      {
+        "forms" : [
+          "transport"
+        ],
+        "gender" : "masculine",
+        "note" : "« Un ticket de transport » = a local public transport ticket.",
+        "pos" : "noun",
+        "translation" : "transport"
+      },
+      {
+        "forms" : [
+          "ponts"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of un pont.",
+        "pos" : "noun",
+        "translation" : "bridges"
+      },
+      {
+        "forms" : [
+          "qu'amsterdam"
+        ],
+        "note" : "Que shortens to qu' before a vowel: plus de ponts qu'Amsterdam = more bridges than Amsterdam.",
+        "pos" : "other",
+        "translation" : "than Amsterdam"
+      },
+      {
+        "forms" : [
+          "venise"
+        ],
+        "note" : "The French name of the Italian city.",
+        "pos" : "noun",
+        "translation" : "Venice"
+      },
+      {
+        "forms" : [
+          "landungsbrücken"
+        ],
+        "note" : "A German plural, so French says « aux Landungsbrücken ».",
+        "pos" : "noun",
+        "translation" : "Landungsbrücken (Hamburg's harbour landing stages)"
+      },
+      {
+        "forms" : [
+          "rétréci"
+        ],
+        "note" : "Past participle of rétrécir: la couronne a rétréci = the wreath shrank.",
+        "pos" : "verb",
+        "translation" : "shrunk"
+      },
+      {
+        "forms" : [
+          "canaux"
+        ],
+        "gender" : "masculine",
+        "note" : "Irregular plural of un canal.",
+        "pos" : "noun",
+        "translation" : "canals"
+      },
+      {
+        "forms" : [
+          "pic"
+        ],
+        "note" : "« Ça tombe à pic » = that's just what was needed.",
+        "pos" : "other",
+        "translation" : "(tomber à pic) at just the right moment"
+      },
+      {
+        "forms" : [
+          "l'excursion"
+        ],
+        "gender" : "feminine",
+        "note" : "Une excursion = a short trip; « laisse tomber l'excursion » = skip the tour.",
+        "pos" : "noun",
+        "translation" : "the trip, the tour"
+      },
+      {
+        "forms" : [
+          "2 000"
+        ],
+        "note" : "Read « deux mille »; French separates thousands with a space, and mille takes no -s.",
+        "pos" : "number",
+        "translation" : "2,000"
+      },
+      {
+        "forms" : [
+          "punch"
+        ],
+        "gender" : "masculine",
+        "note" : "At a Christmas market: « un punch sans alcool » = an alcohol-free punch.",
+        "pos" : "noun",
+        "translation" : "punch (a hot fruit drink)"
+      },
+      {
+        "forms" : [
+          "joyeux"
+        ],
+        "note" : "As in « joyeux Noël » = merry Christmas.",
+        "pos" : "adjective",
+        "translation" : "merry, happy"
+      },
+      {
+        "forms" : [
+          "excusez-moi"
+        ],
+        "note" : "The polite vous form, to start a question.",
+        "pos" : "verb",
+        "translation" : "excuse me"
+      },
+      {
+        "forms" : [
+          "souvenir"
+        ],
+        "gender" : "masculine",
+        "note" : "« En souvenir de » = as a reminder of; « pour me souvenir de » = to remember.",
+        "pos" : "noun",
+        "translation" : "souvenir, memory; (se souvenir) to remember"
+      },
+      {
+        "forms" : [
+          "réutilise"
+        ],
+        "note" : "Réutiliser = to use again: on réutilise = we reuse.",
+        "pos" : "verb",
+        "translation" : "reuses"
+      },
+      {
+        "forms" : [
+          "l'emporte"
+        ],
+        "note" : "Le/la + emporter (to take with you): je l'emporte chez moi = I'm taking it home.",
+        "pos" : "verb",
+        "translation" : "take it away"
+      },
+      {
+        "forms" : [
+          "paie"
+        ],
+        "note" : "Present of payer: je paie = I pay (also written je paye).",
+        "pos" : "verb",
+        "translation" : "pay"
+      },
+      {
+        "forms" : [
+          "vaisselle"
+        ],
+        "gender" : "feminine",
+        "note" : "Everything you eat and drink from; « faire la vaisselle » = to wash up.",
+        "pos" : "noun",
+        "translation" : "crockery, dishes"
+      },
+      {
+        "forms" : [
+          "réutilisable"
+        ],
+        "note" : "Ré- (again) + utilisable (usable).",
+        "pos" : "adjective",
+        "translation" : "reusable"
+      },
+      {
+        "forms" : [
+          "m'en"
+        ],
+        "note" : "Me + en, as in « m'en séparer » = to part with it.",
+        "pos" : "pronoun",
+        "translation" : "myself from it"
+      },
+      {
+        "forms" : [
+          "repart"
+        ],
+        "note" : "Repartir: la tasse repart avec vous = the mug goes home with you.",
+        "pos" : "verb",
+        "translation" : "leaves again, goes away with"
+      },
+      {
+        "forms" : [
+          "chalets"
+        ],
+        "gender" : "masculine",
+        "note" : "The little wooden huts of a Christmas market are « des chalets ».",
+        "pos" : "noun",
+        "translation" : "wooden huts, market stalls"
+      },
+      {
+        "forms" : [
+          "rathausplatz"
+        ],
+        "gender" : "feminine",
+        "note" : "A German name: « sur la Rathausplatz ».",
+        "pos" : "noun",
+        "translation" : "Rathausplatz (the City Hall square in Vienna)"
+      },
+      {
+        "forms" : [
+          "1975"
+        ],
+        "note" : "Read « mille neuf cent soixante-quinze ».",
+        "pos" : "number",
+        "translation" : "1975"
+      },
+      {
+        "forms" : [
+          "ökoevent"
+        ],
+        "gender" : "masculine",
+        "note" : "« Un ÖkoEvent PLUS » is the city's highest award for sustainable events.",
+        "pos" : "noun",
+        "translation" : "ÖkoEvent (Vienna's label for green events)"
+      },
+      {
+        "forms" : [
+          "durables"
+        ],
+        "note" : "Plural of durable.",
+        "pos" : "adjective",
+        "translation" : "sustainable, lasting"
+      },
+      {
+        "forms" : [
+          "rapetissé"
+        ],
+        "note" : "Past participle of rapetisser, from petit: « la couronne a rapetissé » = the wreath got smaller.",
+        "pos" : "verb",
+        "translation" : "got smaller, shrank"
+      },
+      {
+        "forms" : [
+          "balade"
+        ],
+        "gender" : "feminine",
+        "note" : "An everyday word for an outing just for fun: « une balade en bateau » = a boat trip.",
+        "pos" : "noun",
+        "translation" : "stroll, little trip"
+      },
+      {
+        "forms" : [
+          "label"
+        ],
+        "gender" : "masculine",
+        "note" : "An official mark of quality: « avoir le label » = to be certified.",
+        "pos" : "noun",
+        "translation" : "label, certification"
       }
     ],
     "german" : [
@@ -80928,6 +81708,7 @@
       {
         "forms" : [
           "eigene",
+          "eigenes",
           "eigentliche"
         ],
         "note" : "\"Eigene\" = own, \"eigentliche\" = actual/real.",
@@ -85836,6 +86617,7 @@
       {
         "forms" : [
           "behalt",
+          "behalte",
           "behalten"
         ],
         "note" : "Infinitive of behalten.",
@@ -85886,7 +86668,7 @@
         "forms" : [
           "bekommen"
         ],
-        "note" : "Infinitive of bekommen.",
+        "note" : "Infinitive of bekommen. Separable: … wieder = wiederbekommen, to get back; „bekommen Sie das Geld wieder“ = you get the money back.",
         "pos" : "verb",
         "translation" : "to get, receive"
       },
@@ -92682,7 +93464,8 @@
       },
       {
         "forms" : [
-          "flache"
+          "flache",
+          "flaches"
         ],
         "note" : "Declined form of flach.",
         "pos" : "adjective",
@@ -93627,7 +94410,7 @@
         "forms" : [
           "hängt"
         ],
-        "note" : "Hängen, er/sie/es form — \"hängt davon ab\" = depends on. Separable: … ab = abhängen, to depend on.",
+        "note" : "Hängen, er/sie/es form — \"hängt davon ab\" = depends on. Separable: … ab = abhängen, to depend on; … auf = aufhängen, to hang up; „er hängt ein Rad auf“ = he hangs up a wheel.",
         "pos" : "verb",
         "separable" : [
           {
@@ -96107,7 +96890,8 @@
       },
       {
         "forms" : [
-          "verwenden"
+          "verwenden",
+          "verwendet"
         ],
         "note" : "Infinitive.",
         "pos" : "verb",
@@ -102678,7 +103462,8 @@
       {
         "forms" : [
           "hoch",
-          "hohe"
+          "hohe",
+          "höchste"
         ],
         "note" : "\"Hoch über Brasilien\" = high above Brazil. At the end of a clause, „hoch“ is usually the detached half of a separable verb (hochgehen …): the meaning is on the verb's card.",
         "pos" : "adjective",
@@ -128079,6 +128864,592 @@
         "note" : "Dose (tin) + Püree: das Dosenpüree = tinned purée.",
         "pos" : "noun",
         "translation" : "purée from a tin"
+      },
+      {
+        "forms" : [
+          "1975"
+        ],
+        "note" : "Said „neunzehnhundertfünfundsiebzig“; „seit 1975“ = since 1975.",
+        "pos" : "number",
+        "translation" : "1975"
+      },
+      {
+        "forms" : [
+          "abgemacht"
+        ],
+        "note" : "From abmachen (to agree on something): „Abgemacht!“ = deal!",
+        "pos" : "interjection",
+        "translation" : "deal, agreed"
+      },
+      {
+        "forms" : [
+          "advent"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Advent, the weeks before Christmas; „Schönen Advent!“ is a common December goodbye.",
+        "pos" : "noun",
+        "translation" : "Advent"
+      },
+      {
+        "forms" : [
+          "adventsonntag"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Adventsonntag in Austria (Germany says Adventssonntag, with an extra s); „am ersten Adventsonntag“.",
+        "pos" : "noun",
+        "translation" : "Sunday in Advent"
+      },
+      {
+        "forms" : [
+          "andenken"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Andenken, from an etwas denken (to think of something); „als Andenken an …“ = as a keepsake of ….",
+        "pos" : "noun",
+        "translation" : "souvenir, keepsake"
+      },
+      {
+        "forms" : [
+          "aufwärmen"
+        ],
+        "note" : "„Sich aufwärmen“ = to warm yourself up; „zum Aufwärmen“ = to warm up with.",
+        "pos" : "verb",
+        "translation" : "to warm up"
+      },
+      {
+        "forms" : [
+          "ausgegeben"
+        ],
+        "note" : "Past participle of ausgeben, here to hand out or serve (elsewhere also to spend money): „wird ausgegeben“ = is served.",
+        "pos" : "verb",
+        "translation" : "handed out, served"
+      },
+      {
+        "forms" : [
+          "christkindlmarkt"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Christkindlmarkt, the usual Austrian and Bavarian word; elsewhere Weihnachtsmarkt. The Christkind is the Christ child.",
+        "pos" : "noun",
+        "translation" : "Christmas market"
+      },
+      {
+        "forms" : [
+          "darf's"
+        ],
+        "note" : "Short for „darf es“: „Was darf's sein?“ = what can I get you?",
+        "pos" : "verb",
+        "translation" : "may it"
+      },
+      {
+        "forms" : [
+          "erstmals"
+        ],
+        "note" : "A shorter way to say „zum ersten Mal“.",
+        "pos" : "adverb",
+        "translation" : "for the first time"
+      },
+      {
+        "forms" : [
+          "gott"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Gott; in Austria „Grüß Gott!“ is simply the polite hello.",
+        "pos" : "noun",
+        "translation" : "God"
+      },
+      {
+        "forms" : [
+          "grüß"
+        ],
+        "note" : "From grüßen: „Grüß Gott!“ is the everyday polite hello in Austria and southern Germany, religious or not.",
+        "pos" : "interjection",
+        "translation" : "greet"
+      },
+      {
+        "forms" : [
+          "heim"
+        ],
+        "note" : "„Heim“ = towards home, much used in Austria: „mit Ihnen heim“ = home with you.",
+        "pos" : "adverb",
+        "translation" : "home"
+      },
+      {
+        "forms" : [
+          "heuer"
+        ],
+        "note" : "Austrian and southern German for „dieses Jahr“.",
+        "pos" : "adverb",
+        "translation" : "this year"
+      },
+      {
+        "forms" : [
+          "häferl",
+          "häferln"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Häferl, the Austrian word for a mug (Germany: Tasse or Becher); neuter, so the pronoun is es. Häferln is the dative plural.",
+        "pos" : "noun",
+        "translation" : "mug"
+      },
+      {
+        "forms" : [
+          "hütte",
+          "hütten"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Hütte, plural Hütten; at a Christmas market the wooden stalls are called Hütten.",
+        "pos" : "noun",
+        "translation" : "hut, wooden stall"
+      },
+      {
+        "forms" : [
+          "immerhin"
+        ],
+        "note" : "Points to a good reason: „Es ist immerhin mein erster …“ = it is my first …, after all.",
+        "pos" : "adverb",
+        "translation" : "after all"
+      },
+      {
+        "forms" : [
+          "kriegen",
+          "kriegt"
+        ],
+        "note" : "The spoken word for bekommen. With „retour“: sein Pfand retour kriegen = to get your deposit back.",
+        "pos" : "verb",
+        "translation" : "to get"
+      },
+      {
+        "forms" : [
+          "markt"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Markt; „am Markt“ = at the market (Austrian; Germany says auf dem Markt).",
+        "pos" : "noun",
+        "translation" : "market"
+      },
+      {
+        "forms" : [
+          "mehrweggeschirr"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Mehrweggeschirr: Mehrweg (used many times) + Geschirr (plates and cups).",
+        "pos" : "noun",
+        "translation" : "reusable crockery"
+      },
+      {
+        "forms" : [
+          "nachhaltig",
+          "nachhaltige"
+        ],
+        "note" : "„Nachhaltige Veranstaltungen“ = sustainable events.",
+        "pos" : "adjective",
+        "translation" : "sustainable"
+      },
+      {
+        "forms" : [
+          "pfand"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Pfand: money you pay on top and get back when you return the mug or bottle.",
+        "pos" : "noun",
+        "translation" : "deposit"
+      },
+      {
+        "forms" : [
+          "plus"
+        ],
+        "note" : "Here part of a name: ÖkoEvent PLUS.",
+        "pos" : "other",
+        "translation" : "plus"
+      },
+      {
+        "forms" : [
+          "punsch"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Punsch, a hot, spiced fruit drink of the winter markets; „ohne Alkohol“ or „alkoholfrei“ = without alcohol.",
+        "pos" : "noun",
+        "translation" : "punch (a hot drink)"
+      },
+      {
+        "forms" : [
+          "rathausplatz"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Rathausplatz: Rathaus (city hall) + Platz (square); in Vienna the home of a big Christmas market.",
+        "pos" : "noun",
+        "translation" : "City Hall Square"
+      },
+      {
+        "forms" : [
+          "trennen"
+        ],
+        "note" : "„Sich von etwas trennen“ = to part with something: „Ich kann mich davon nicht trennen.“",
+        "pos" : "verb",
+        "translation" : "to part, to separate"
+      },
+      {
+        "forms" : [
+          "wiener"
+        ],
+        "note" : "From Wien; city adjectives end in -er, keep a capital and never change: der Wiener Christkindlmarkt.",
+        "pos" : "adjective",
+        "translation" : "Viennese, of Vienna"
+      },
+      {
+        "forms" : [
+          "retour"
+        ],
+        "note" : "Austrian for zurück, from French: „Ich kriege mein Pfand retour.“",
+        "pos" : "adverb",
+        "translation" : "back"
+      },
+      {
+        "forms" : [
+          "zurückbringe",
+          "zurückbringen",
+          "zurückbringt"
+        ],
+        "note" : "Separable: zurück + bringen. In a main clause it splits („Ich bringe es zurück“); after wenn or wer it stays in one piece: „wenn Sie es zurückbringen“.",
+        "pos" : "verb",
+        "translation" : "to bring back, to return"
+      },
+      {
+        "forms" : [
+          "veranstaltungen"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Veranstaltung, plural Veranstaltungen.",
+        "pos" : "noun",
+        "translation" : "events"
+      },
+      {
+        "forms" : [
+          "ökoevent"
+        ],
+        "gender" : "neuter",
+        "note" : "Das ÖkoEvent: the City of Vienna's label for environmentally friendly events.",
+        "pos" : "noun",
+        "translation" : "eco event"
+      },
+      {
+        "forms" : [
+          "1839"
+        ],
+        "note" : "Said „achtzehnhundertneununddreißig“: German says years in hundreds, and the units come before the tens.",
+        "pos" : "number",
+        "translation" : "1839"
+      },
+      {
+        "forms" : [
+          "2000"
+        ],
+        "note" : "Said „zweitausend“; „mehr als 2000“ = more than 2,000.",
+        "pos" : "number",
+        "translation" : "2,000"
+      },
+      {
+        "forms" : [
+          "adventskranz"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Adventskranz, from Advent + Kranz (wreath): a ring with four candles for the weeks before Christmas.",
+        "pos" : "noun",
+        "translation" : "Advent wreath"
+      },
+      {
+        "forms" : [
+          "angezündet"
+        ],
+        "note" : "Partizip II of anzünden (to light), with -ge- after the particle an-; „ist angezündet worden“ = was lit.",
+        "pos" : "verb",
+        "translation" : "lit"
+      },
+      {
+        "forms" : [
+          "aufgehängt"
+        ],
+        "note" : "Partizip II of aufhängen (to hang up), with -ge- after the particle auf-: „er hat … aufgehängt“.",
+        "pos" : "verb",
+        "translation" : "hung up"
+      },
+      {
+        "forms" : [
+          "backsteinspeicher",
+          "backsteinspeichern"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Backsteinspeicher, from Backstein (brick) + Speicher (warehouse); „Backsteinspeichern“ is the dative plural.",
+        "pos" : "noun",
+        "translation" : "brick warehouses"
+      },
+      {
+        "forms" : [
+          "brücken"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Brücke: „mehr Brücken als“ = more bridges than.",
+        "pos" : "noun",
+        "translation" : "bridges"
+      },
+      {
+        "forms" : [
+          "franzbrötchen"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Franzbrötchen: a sweet, pressed-flat pastry with cinnamon; -chen makes a noun small and neuter.",
+        "pos" : "noun",
+        "translation" : "Franzbrötchen (a flat cinnamon pastry from Hamburg)"
+      },
+      {
+        "forms" : [
+          "fähre"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Fähre: „die Fähre 62“ = ferry number 62.",
+        "pos" : "noun",
+        "translation" : "ferry"
+      },
+      {
+        "forms" : [
+          "geleitet"
+        ],
+        "note" : "Partizip II of leiten: „er hat das Haus geleitet“ = he ran the house.",
+        "pos" : "verb",
+        "translation" : "ran, led"
+      },
+      {
+        "forms" : [
+          "hafenwind"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Hafenwind, from Hafen (harbour) + Wind; „im Hafenwind“ = in the wind at the harbour.",
+        "pos" : "noun",
+        "translation" : "harbour wind"
+      },
+      {
+        "forms" : [
+          "hamburg"
+        ],
+        "gender" : "neuter",
+        "note" : "A big port city in northern Germany; like other town names it is neuter.",
+        "pos" : "noun",
+        "translation" : "Hamburg"
+      },
+      {
+        "forms" : [
+          "hamburgs"
+        ],
+        "gender" : "neuter",
+        "note" : "Possessive of Hamburg: German adds -s with no apostrophe.",
+        "pos" : "noun",
+        "translation" : "Hamburg's"
+      },
+      {
+        "forms" : [
+          "heiligabend"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Heiligabend, 24 December, literally „holy evening“; it is used without an article in „bis Heiligabend“.",
+        "pos" : "noun",
+        "translation" : "Christmas Eve"
+      },
+      {
+        "forms" : [
+          "hinrich"
+        ],
+        "gender" : "masculine",
+        "note" : "Johann Hinrich Wichern; Hinrich is a northern German form of Heinrich.",
+        "pos" : "noun",
+        "translation" : "Hinrich (part of a man's name)"
+      },
+      {
+        "forms" : [
+          "holzrad"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Holzrad, from Holz (wood) + Rad (wheel).",
+        "pos" : "noun",
+        "translation" : "wooden wheel"
+      },
+      {
+        "forms" : [
+          "johann"
+        ],
+        "gender" : "masculine",
+        "note" : "Johann Hinrich Wichern (1808–1881) founded the Rauhes Haus in Hamburg.",
+        "pos" : "noun",
+        "translation" : "Johann (a man's first name)"
+      },
+      {
+        "forms" : [
+          "kanälen"
+        ],
+        "gender" : "masculine",
+        "note" : "Dative plural of der Kanal: „zwischen Kanälen“ = between canals.",
+        "pos" : "noun",
+        "translation" : "canals"
+      },
+      {
+        "forms" : [
+          "kerze",
+          "kerzen"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Kerze, plural die Kerzen: „eine Kerze mehr“ = one more candle.",
+        "pos" : "noun",
+        "translation" : "candle, candles"
+      },
+      {
+        "forms" : [
+          "kranz"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Kranz, a ring of branches; short here for der Adventskranz.",
+        "pos" : "noun",
+        "translation" : "wreath"
+      },
+      {
+        "forms" : [
+          "landungsbrücken"
+        ],
+        "gender" : "feminine",
+        "note" : "A place at the harbour where ferries stop, literally „landing bridges“: „an den Landungsbrücken“.",
+        "pos" : "noun",
+        "translation" : "Landungsbrücken (the landing piers in Hamburg)"
+      },
+      {
+        "forms" : [
+          "rauhe",
+          "rauhen"
+        ],
+        "note" : "Old spelling of raue/rauen, kept in the name: „das Rauhe Haus“, „im Rauhen Haus“, a children's home in Hamburg.",
+        "pos" : "adjective",
+        "translation" : "„rough“, part of the name Rauhes Haus"
+      },
+      {
+        "forms" : [
+          "rundfahrt"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Rundfahrt, from rund (round) + Fahrt (ride): a sightseeing tour.",
+        "pos" : "noun",
+        "translation" : "round trip, tour"
+      },
+      {
+        "forms" : [
+          "spar"
+        ],
+        "note" : "Du-imperative of sparen: „spar dir die Rundfahrt“ = don't bother with the tour.",
+        "pos" : "verb",
+        "translation" : "save (yourself), skip"
+      },
+      {
+        "forms" : [
+          "speicher"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Speicher, plural die Speicher (same form): an old storehouse at the harbour.",
+        "pos" : "noun",
+        "translation" : "warehouses, warehouse"
+      },
+      {
+        "forms" : [
+          "speicherstadt"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Speicherstadt, literally „warehouse town“: red-brick warehouses on canals.",
+        "pos" : "noun",
+        "translation" : "Speicherstadt (Hamburg's warehouse district)"
+      },
+      {
+        "forms" : [
+          "spring"
+        ],
+        "note" : "Du-imperative of springen: „spring auf die Fähre“ = hop on the ferry.",
+        "pos" : "verb",
+        "translation" : "jump, hop"
+      },
+      {
+        "forms" : [
+          "venedig"
+        ],
+        "gender" : "neuter",
+        "note" : "The Italian city of canals; like other town names it is neuter.",
+        "pos" : "noun",
+        "translation" : "Venice"
+      },
+      {
+        "forms" : [
+          "wagenrad"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Wagenrad, from Wagen (cart) + Rad (wheel).",
+        "pos" : "noun",
+        "translation" : "wagon wheel"
+      },
+      {
+        "forms" : [
+          "weihnachten"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Weihnachten, usually used without an article: „Wann ist Weihnachten?“",
+        "pos" : "noun",
+        "translation" : "Christmas"
+      },
+      {
+        "forms" : [
+          "welterbe"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Welterbe, from Welt (world) + Erbe (heritage): a place on the UNESCO list.",
+        "pos" : "noun",
+        "translation" : "World Heritage (site)"
+      },
+      {
+        "forms" : [
+          "wichern"
+        ],
+        "gender" : "masculine",
+        "note" : "Johann Hinrich Wichern made the first Advent wreath in 1839.",
+        "pos" : "noun",
+        "translation" : "Wichern (a surname)"
+      },
+      {
+        "forms" : [
+          "wohnzimmer"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Wohnzimmer, from wohnen (to live) + Zimmer (room).",
+        "pos" : "noun",
+        "translation" : "living room"
+      },
+      {
+        "forms" : [
+          "zimtgebäck"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Zimtgebäck, from Zimt (cinnamon) + Gebäck (baked goods).",
+        "pos" : "noun",
+        "translation" : "cinnamon pastry"
+      },
+      {
+        "forms" : [
+          "zählenlernen"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Zählenlernen: two verbs made into one noun; „beim Zählenlernen“ = with learning to count.",
+        "pos" : "noun",
+        "translation" : "learning to count"
+      },
+      {
+        "forms" : [
+          "zünden"
+        ],
+        "note" : "Separable: … an = anzünden, to light; „viele zünden eine Kerze an“ = many light a candle.",
+        "pos" : "verb",
+        "translation" : "light (with „an“)"
       }
     ],
     "italian" : [
@@ -130136,6 +131507,7 @@
           "chiede",
           "chiedesse",
           "chiedeva",
+          "chiedevano",
           "chiedimi",
           "chiedo",
           "chiesta",
@@ -130798,6 +132170,7 @@
           "continuare",
           "continuato",
           "continuava",
+          "continuavano",
           "continuavi"
         ],
         "note" : "From continuare.",
@@ -137755,7 +139128,8 @@
         "forms" : [
           "scalda",
           "scaldalo",
-          "scaldato"
+          "scaldato",
+          "scaldo"
         ],
         "note" : "From scaldare, to warm or heat; scaldato is the past participle, also used like an adjective: tofu scaldato nell'acqua = tofu warmed in water.",
         "pos" : "verb",
@@ -143762,6 +145136,7 @@
       {
         "forms" : [
           "riuscire",
+          "riuscissi",
           "riuscita",
           "riuscito"
         ],
@@ -148210,6 +149585,7 @@
       {
         "forms" : [
           "tenerli",
+          "tenga",
           "tenuta",
           "terrebbe",
           "terrà",
@@ -148746,6 +150122,7 @@
       },
       {
         "forms" : [
+          "carri",
           "carro"
         ],
         "gender" : "masculine",
@@ -153630,6 +155007,7 @@
       },
       {
         "forms" : [
+          "riprende",
           "riprendere"
         ],
         "note" : "Ri- + prendere: to take something again, here to go and bring the boxes back.",
@@ -158441,7 +159819,8 @@
       },
       {
         "forms" : [
-          "ridare"
+          "ridare",
+          "ridiamo"
         ],
         "note" : "Ri- + dare: ridare spazio = to give space back.",
         "pos" : "verb",
@@ -160057,6 +161436,7 @@
       {
         "forms" : [
           "accende",
+          "accendeva",
           "accendono"
         ],
         "note" : "From accendere, to light: accende un fuoco = she lights a fire; the past participle is acceso.",
@@ -166149,7 +167529,8 @@
       },
       {
         "forms" : [
-          "paga"
+          "paga",
+          "pago"
         ],
         "note" : "Present of pagare; with Lei it means you pay: non paga niente in più = you don't pay anything extra.",
         "pos" : "verb",
@@ -168904,6 +170285,435 @@
         "note" : "Tagliare (to cut) + la (it, la torta): «prima di tagliarla» = before cutting it.",
         "pos" : "verb",
         "translation" : "to cut it"
+      },
+      {
+        "forms" : [
+          "1839"
+        ],
+        "note" : "Milleottocentotrentanove; with nel it means in that year: nel 1839.",
+        "pos" : "number",
+        "translation" : "1839"
+      },
+      {
+        "forms" : [
+          "2.000"
+        ],
+        "note" : "Duemila; Italian marks thousands with a point: più di 2.000 = more than 2,000.",
+        "pos" : "number",
+        "translation" : "2,000"
+      },
+      {
+        "forms" : [
+          "amburgo"
+        ],
+        "gender" : "feminine",
+        "note" : "The Italian name of the German city; it takes ad before the vowel: ad Amburgo = in Hamburg.",
+        "pos" : "noun",
+        "translation" : "Hamburg"
+      },
+      {
+        "forms" : [
+          "johann"
+        ],
+        "gender" : "masculine",
+        "note" : "A German first name.",
+        "pos" : "noun",
+        "translation" : "Johann"
+      },
+      {
+        "forms" : [
+          "hinrich"
+        ],
+        "gender" : "masculine",
+        "note" : "A German first name, Wichern's second one.",
+        "pos" : "noun",
+        "translation" : "Hinrich"
+      },
+      {
+        "forms" : [
+          "wichern"
+        ],
+        "gender" : "masculine",
+        "note" : "Johann Hinrich Wichern, the man who made the first Advent wreath.",
+        "pos" : "noun",
+        "translation" : "Wichern"
+      },
+      {
+        "forms" : [
+          "rauhes"
+        ],
+        "gender" : "feminine",
+        "note" : "Part of the German name Rauhes Haus, the home Wichern ran in Hamburg; Italian keeps it as it is.",
+        "pos" : "noun",
+        "translation" : "Rauhes (in: Rauhes Haus)"
+      },
+      {
+        "forms" : [
+          "haus"
+        ],
+        "gender" : "feminine",
+        "note" : "German for house, kept in the name Rauhes Haus; in Italian it is la Rauhes Haus, like la casa.",
+        "pos" : "noun",
+        "translation" : "Haus (German: house)"
+      },
+      {
+        "forms" : [
+          "badare",
+          "badasse"
+        ],
+        "note" : "Badare a qualcuno = to look after someone; badasse is the imperfect subjunctive: senza nessuno che badasse a loro.",
+        "pos" : "verb",
+        "translation" : "to look after"
+      },
+      {
+        "forms" : [
+          "dirige",
+          "dirigeva"
+        ],
+        "note" : "From dirigere = to run, to manage: dirige la casa = he runs the home; dirigeva = used to run, was running.",
+        "pos" : "verb",
+        "translation" : "runs, directs"
+      },
+      {
+        "forms" : [
+          "natale"
+        ],
+        "gender" : "masculine",
+        "note" : "Natale needs no article here: quando arriva Natale? = when is Christmas coming?",
+        "pos" : "noun",
+        "translation" : "Christmas"
+      },
+      {
+        "forms" : [
+          "avvento",
+          "d'avvento",
+          "dell'avvento"
+        ],
+        "gender" : "masculine",
+        "note" : "Avvento is the four weeks before Christmas; d'Avvento and dell'Avvento = of Advent.",
+        "pos" : "noun",
+        "translation" : "Advent"
+      },
+      {
+        "forms" : [
+          "vigilia"
+        ],
+        "gender" : "feminine",
+        "note" : "La vigilia di Natale is Christmas Eve, 24 December; people often just say la Vigilia.",
+        "pos" : "noun",
+        "translation" : "eve"
+      },
+      {
+        "forms" : [
+          "corona"
+        ],
+        "gender" : "feminine",
+        "note" : "Una corona is a crown and also a wreath: la corona dell'Avvento = the Advent wreath.",
+        "pos" : "noun",
+        "translation" : "wreath; crown"
+      },
+      {
+        "forms" : [
+          "candela",
+          "candele"
+        ],
+        "gender" : "feminine",
+        "note" : "Una candela, due candele: accendere una candela = to light a candle.",
+        "pos" : "noun",
+        "translation" : "candle(s)"
+      },
+      {
+        "forms" : [
+          "appende"
+        ],
+        "note" : "From appendere; the past participle is irregular: appeso.",
+        "pos" : "verb",
+        "translation" : "hangs up"
+      },
+      {
+        "forms" : [
+          "magazzini"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il magazzino, a warehouse or storeroom.",
+        "pos" : "noun",
+        "translation" : "warehouses"
+      },
+      {
+        "forms" : [
+          "mattoni"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il mattone: di mattoni rossi = made of red brick.",
+        "pos" : "noun",
+        "translation" : "bricks"
+      },
+      {
+        "forms" : [
+          "canali"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il canale: here a canal, a man-made waterway.",
+        "pos" : "noun",
+        "translation" : "canals"
+      },
+      {
+        "forms" : [
+          "speicherstadt"
+        ],
+        "gender" : "feminine",
+        "note" : "A German name meaning warehouse city; in Italian it is feminine: nella Speicherstadt.",
+        "pos" : "noun",
+        "translation" : "Speicherstadt (Hamburg's warehouse district)"
+      },
+      {
+        "forms" : [
+          "franzbrötchen"
+        ],
+        "gender" : "masculine",
+        "note" : "A flat cinnamon pastry from Hamburg; the German name stays: un Franzbrötchen.",
+        "pos" : "noun",
+        "translation" : "Franzbrötchen (Hamburg cinnamon pastry)"
+      },
+      {
+        "forms" : [
+          "schiacciato"
+        ],
+        "note" : "From schiacciare = to squash, to press flat: un dolce schiacciato = a flat pastry.",
+        "pos" : "adjective",
+        "translation" : "flat, squashed"
+      },
+      {
+        "forms" : [
+          "tipico"
+        ],
+        "note" : "Tipico di = typical of a place: tipico di Amburgo = a Hamburg speciality.",
+        "pos" : "adjective",
+        "translation" : "typical"
+      },
+      {
+        "forms" : [
+          "traghetto"
+        ],
+        "gender" : "masculine",
+        "note" : "Il traghetto is a boat that carries people across the water: il traghetto 62 = ferry line 62.",
+        "pos" : "noun",
+        "translation" : "ferry"
+      },
+      {
+        "forms" : [
+          "landungsbrücken"
+        ],
+        "note" : "The German name of Hamburg's harbour landing stages, where the ferries leave.",
+        "pos" : "noun",
+        "translation" : "Landungsbrücken (Hamburg's landing stages)"
+      },
+      {
+        "forms" : [
+          "venezia"
+        ],
+        "gender" : "feminine",
+        "note" : "The Italian name of Venice.",
+        "pos" : "noun",
+        "translation" : "Venice"
+      },
+      {
+        "forms" : [
+          "rimpicciolita"
+        ],
+        "note" : "From rimpicciolirsi (piccolo = small): si è rimpicciolita = it got smaller; the -a agrees with la corona.",
+        "pos" : "verb",
+        "translation" : "shrunk, got smaller"
+      },
+      {
+        "forms" : [
+          "salotto"
+        ],
+        "gender" : "masculine",
+        "note" : "Il salotto is the living room: in salotto = in the living room.",
+        "pos" : "noun",
+        "translation" : "living room"
+      },
+      {
+        "forms" : [
+          "moli"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il molo: sui moli = out on the piers.",
+        "pos" : "noun",
+        "translation" : "piers, jetties"
+      },
+      {
+        "forms" : [
+          "turistico"
+        ],
+        "note" : "Un giro turistico = a sightseeing tour.",
+        "pos" : "adjective",
+        "translation" : "tourist (adjective)"
+      },
+      {
+        "forms" : [
+          "punch"
+        ],
+        "gender" : "masculine",
+        "note" : "Il punch is a warm drink, here served at the Christmas market; the word does not change in the plural.",
+        "pos" : "noun",
+        "translation" : "punch (hot drink)"
+      },
+      {
+        "forms" : [
+          "analcolico"
+        ],
+        "note" : "An- (without) + alcolico: un punch analcolico = a punch without alcohol.",
+        "pos" : "adjective",
+        "translation" : "alcohol-free"
+      },
+      {
+        "forms" : [
+          "mercatino"
+        ],
+        "gender" : "masculine",
+        "note" : "Diminutive of mercato: il mercatino di Natale = the Christmas market.",
+        "pos" : "noun",
+        "translation" : "(Christmas) market"
+      },
+      {
+        "forms" : [
+          "cauzione"
+        ],
+        "gender" : "feminine",
+        "note" : "La cauzione is extra money you get back when you return something, here the mug.",
+        "pos" : "noun",
+        "translation" : "deposit"
+      },
+      {
+        "forms" : [
+          "riporta",
+          "riporti",
+          "riporto"
+        ],
+        "note" : "From riportare = to bring back: se la riporta = if you bring it back; riporti is the polite imperative.",
+        "pos" : "verb",
+        "translation" : "bring(s) back"
+      },
+      {
+        "forms" : [
+          "gliela"
+        ],
+        "note" : "Le (to you) + la (it) become gliela: non gliela ridiamo = we don't give it back to you.",
+        "pos" : "pronoun",
+        "translation" : "it to you (polite)"
+      },
+      {
+        "forms" : [
+          "ricordo"
+        ],
+        "gender" : "masculine",
+        "note" : "Un ricordo is a souvenir or a memory; mi ricordo (from ricordarsi) also means I remember.",
+        "pos" : "noun",
+        "translation" : "souvenir, memory; I remember"
+      },
+      {
+        "forms" : [
+          "separarmene"
+        ],
+        "note" : "Separarsi da = to part with; ne = from it, mi = myself: non riesco a separarmene = I can't part with it.",
+        "pos" : "verb",
+        "translation" : "to part with it"
+      },
+      {
+        "forms" : [
+          "stoviglie"
+        ],
+        "gender" : "feminine",
+        "note" : "Le stoviglie are cups, plates and the like; normally used in the plural.",
+        "pos" : "noun",
+        "translation" : "crockery, dishes"
+      },
+      {
+        "forms" : [
+          "riutilizzabili"
+        ],
+        "note" : "Ri- (again) + utilizzabile (usable): stoviglie riutilizzabili = reusable crockery.",
+        "pos" : "adjective",
+        "translation" : "reusable"
+      },
+      {
+        "forms" : [
+          "affare"
+        ],
+        "gender" : "masculine",
+        "note" : "Affare fatto! = deal!",
+        "pos" : "noun",
+        "translation" : "deal; business"
+      },
+      {
+        "forms" : [
+          "casette"
+        ],
+        "gender" : "feminine",
+        "note" : "Diminutive of casa: le casette are the wooden huts of a Christmas market.",
+        "pos" : "noun",
+        "translation" : "little huts, stalls"
+      },
+      {
+        "forms" : [
+          "rathausplatz"
+        ],
+        "gender" : "feminine",
+        "note" : "The German name of the square in front of Vienna's city hall; Italian says in Rathausplatz.",
+        "pos" : "noun",
+        "translation" : "Rathausplatz (City Hall Square in Vienna)"
+      },
+      {
+        "forms" : [
+          "1975"
+        ],
+        "note" : "Millenovecentosettantacinque; nel 1975 = in 1975.",
+        "pos" : "number",
+        "translation" : "1975"
+      },
+      {
+        "forms" : [
+          "ökoevent"
+        ],
+        "gender" : "masculine",
+        "note" : "Part of the name ÖkoEvent PLUS, the City of Vienna's award for sustainable events.",
+        "pos" : "noun",
+        "translation" : "ÖkoEvent (eco-event label)"
+      },
+      {
+        "forms" : [
+          "plus"
+        ],
+        "note" : "In ÖkoEvent PLUS it marks the highest level of the award.",
+        "pos" : "other",
+        "translation" : "PLUS (part of the award name)"
+      },
+      {
+        "forms" : [
+          "massimo"
+        ],
+        "note" : "Il massimo riconoscimento = the highest award.",
+        "pos" : "adjective",
+        "translation" : "highest, top"
+      },
+      {
+        "forms" : [
+          "riconoscimento"
+        ],
+        "gender" : "masculine",
+        "note" : "Un riconoscimento is an official sign of praise, an award.",
+        "pos" : "noun",
+        "translation" : "award, recognition"
+      },
+      {
+        "forms" : [
+          "sostenibili"
+        ],
+        "note" : "Eventi sostenibili = events that take care of the environment.",
+        "pos" : "adjective",
+        "translation" : "sustainable"
       }
     ],
     "spanish" : [
@@ -170240,6 +172050,7 @@
       },
       {
         "forms" : [
+          "devolvemos",
           "devolver",
           "devolviste",
           "devolvió",
@@ -171492,7 +173303,8 @@
           "llega",
           "llegado",
           "llegan",
-          "llegaron"
+          "llegaron",
+          "llegaría"
         ],
         "note" : "Forms of llegar across tenses.",
         "pos" : "verb",
@@ -183669,6 +185481,7 @@
           "ardido",
           "ardiendo",
           "ardió",
+          "ardía",
           "ardían"
         ],
         "note" : "Infinitive and imperfect.",
@@ -184646,7 +186459,10 @@
       },
       {
         "forms" : [
-          "encendió"
+          "encendió",
+          "encendía",
+          "enciende",
+          "encienden"
         ],
         "note" : "Past tense of \"encender.\"",
         "pos" : "verb",
@@ -188822,6 +190638,7 @@
       },
       {
         "forms" : [
+          "colgó",
           "cuelga"
         ],
         "note" : "Present of colgar.",
@@ -198486,6 +200303,7 @@
       },
       {
         "forms" : [
+          "preguntaban",
           "preguntan",
           "preguntar",
           "pregúntale"
@@ -201982,6 +203800,7 @@
       },
       {
         "forms" : [
+          "sentar",
           "sienta"
         ],
         "note" : "Present of sentar (not sentir): abril les sienta bien al viento = April suits the wind.",
@@ -211015,6 +212834,494 @@
         "note" : "«Déjala enfriar» = let it cool.",
         "pos" : "verb",
         "translation" : "to cool, to cool down"
+      },
+      {
+        "forms" : [
+          "1839"
+        ],
+        "note" : "Read «mil ochocientos treinta y nueve»: «en diciembre de 1839» = in December 1839.",
+        "pos" : "number",
+        "translation" : "1839"
+      },
+      {
+        "forms" : [
+          "hamburgo"
+        ],
+        "note" : "The German port city; Spanish adds an o: «en Hamburgo».",
+        "pos" : "other",
+        "translation" : "Hamburg"
+      },
+      {
+        "forms" : [
+          "johann"
+        ],
+        "note" : "German first name of Johann Hinrich Wichern.",
+        "pos" : "other",
+        "translation" : "Johann (a first name)"
+      },
+      {
+        "forms" : [
+          "hinrich"
+        ],
+        "note" : "Second first name of Johann Hinrich Wichern.",
+        "pos" : "other",
+        "translation" : "Hinrich (a first name)"
+      },
+      {
+        "forms" : [
+          "wichern"
+        ],
+        "note" : "Johann Hinrich Wichern, who ran the Rauhes Haus in Hamburg.",
+        "pos" : "other",
+        "translation" : "Wichern (a surname)"
+      },
+      {
+        "forms" : [
+          "rauhes"
+        ],
+        "note" : "German name of the home, in an old spelling; it isn't translated: «el Rauhes Haus».",
+        "pos" : "other",
+        "translation" : "Rauhes (part of the name Rauhes Haus)"
+      },
+      {
+        "forms" : [
+          "haus"
+        ],
+        "note" : "Part of the German name «Rauhes Haus».",
+        "pos" : "other",
+        "translation" : "Haus (German for house)"
+      },
+      {
+        "forms" : [
+          "cuidarlos"
+        ],
+        "note" : "Cuidar (to look after) + los (them): «sin nadie para cuidarlos» = with nobody to look after them.",
+        "pos" : "verb",
+        "translation" : "to look after them"
+      },
+      {
+        "forms" : [
+          "cuidara"
+        ],
+        "note" : "Imperfect subjunctive of cuidar: «sin nadie que los cuidara» = with nobody to look after them.",
+        "pos" : "verb",
+        "translation" : "might look after"
+      },
+      {
+        "forms" : [
+          "navidad"
+        ],
+        "gender" : "feminine",
+        "note" : "Usually with a capital: «la Navidad»; «¿cuándo es Navidad?» = when is Christmas?",
+        "pos" : "noun",
+        "translation" : "Christmas"
+      },
+      {
+        "forms" : [
+          "nochebuena"
+        ],
+        "gender" : "feminine",
+        "note" : "Literally «good night»: the evening of 24 December.",
+        "pos" : "noun",
+        "translation" : "Christmas Eve"
+      },
+      {
+        "forms" : [
+          "adviento"
+        ],
+        "gender" : "masculine",
+        "note" : "«El primer domingo de Adviento» = the first Sunday of Advent.",
+        "pos" : "noun",
+        "translation" : "Advent"
+      },
+      {
+        "forms" : [
+          "corona"
+        ],
+        "gender" : "feminine",
+        "note" : "«La corona de Adviento» = the Advent wreath; it is also a king's crown.",
+        "pos" : "noun",
+        "translation" : "wreath, crown"
+      },
+      {
+        "forms" : [
+          "velas"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of vela, here a candle: «una rueda de madera con velas». Vela can also be a sail.",
+        "pos" : "noun",
+        "translation" : "candles"
+      },
+      {
+        "forms" : [
+          "speicherstadt"
+        ],
+        "note" : "German name, literally «warehouse city»; with the article in Spanish: «la Speicherstadt».",
+        "pos" : "other",
+        "translation" : "Speicherstadt (Hamburg's warehouse district)"
+      },
+      {
+        "forms" : [
+          "almacenes"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of almacén, a building where goods are stored; the accent disappears in the plural.",
+        "pos" : "noun",
+        "translation" : "warehouses"
+      },
+      {
+        "forms" : [
+          "franzbrötchen"
+        ],
+        "gender" : "masculine",
+        "note" : "German name, used as it is: «un Franzbrötchen».",
+        "pos" : "noun",
+        "translation" : "Franzbrötchen (a Hamburg cinnamon pastry)"
+      },
+      {
+        "forms" : [
+          "bollo"
+        ],
+        "gender" : "masculine",
+        "note" : "«Un bollo de canela» = a cinnamon pastry.",
+        "pos" : "noun",
+        "translation" : "sweet bun, pastry"
+      },
+      {
+        "forms" : [
+          "plano"
+        ],
+        "note" : "«Un bollo de canela plano» = a flat cinnamon pastry.",
+        "pos" : "adjective",
+        "translation" : "flat"
+      },
+      {
+        "forms" : [
+          "típico"
+        ],
+        "note" : "«Típico de Hamburgo» = typical of Hamburg.",
+        "pos" : "adjective",
+        "translation" : "typical, traditional"
+      },
+      {
+        "forms" : [
+          "ferry"
+        ],
+        "gender" : "masculine",
+        "note" : "The English word, common in Spanish: «el ferry 62».",
+        "pos" : "noun",
+        "translation" : "ferry"
+      },
+      {
+        "forms" : [
+          "transporte"
+        ],
+        "gender" : "masculine",
+        "note" : "«Un billete de transporte» = a public transport ticket.",
+        "pos" : "noun",
+        "translation" : "transport"
+      },
+      {
+        "forms" : [
+          "venecia"
+        ],
+        "note" : "The Italian city of canals; Spanish spells it Venecia.",
+        "pos" : "other",
+        "translation" : "Venice"
+      },
+      {
+        "forms" : [
+          "landungsbrücken"
+        ],
+        "note" : "German name of the piers on the harbour where the ferries leave.",
+        "pos" : "other",
+        "translation" : "Landungsbrücken (Hamburg's landing piers)"
+      },
+      {
+        "forms" : [
+          "súbete"
+        ],
+        "note" : "Tú imperative of subirse (sube + te): «súbete al ferry» = hop on the ferry.",
+        "pos" : "verb",
+        "translation" : "hop on, get on"
+      },
+      {
+        "forms" : [
+          "caber",
+          "cupiera"
+        ],
+        "note" : "«Para caber en los salones» = to fit into living rooms.",
+        "pos" : "verb",
+        "translation" : "to fit"
+      },
+      {
+        "forms" : [
+          "salones"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of salón; the accent disappears in the plural.",
+        "pos" : "noun",
+        "translation" : "living rooms"
+      },
+      {
+        "forms" : [
+          "canales"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of canal.",
+        "pos" : "noun",
+        "translation" : "canals"
+      },
+      {
+        "forms" : [
+          "ahórrate"
+        ],
+        "note" : "Tú imperative of ahorrarse (ahorra + te): «ahórrate el paseo turístico» = skip the tour.",
+        "pos" : "verb",
+        "translation" : "save yourself, skip"
+      },
+      {
+        "forms" : [
+          "turístico"
+        ],
+        "note" : "«Un paseo turístico» = a sightseeing trip.",
+        "pos" : "adjective",
+        "translation" : "tourist (adjective)"
+      },
+      {
+        "forms" : [
+          "2000"
+        ],
+        "note" : "Read «dos mil»: «más de 2000 puentes» = more than 2,000 bridges.",
+        "pos" : "number",
+        "translation" : "2000"
+      },
+      {
+        "forms" : [
+          "hola"
+        ],
+        "note" : "The everyday greeting.",
+        "pos" : "interjection",
+        "translation" : "hello"
+      },
+      {
+        "forms" : [
+          "ponche"
+        ],
+        "gender" : "masculine",
+        "note" : "«Un ponche sin alcohol» = an alcohol-free punch.",
+        "pos" : "noun",
+        "translation" : "punch (a hot drink)"
+      },
+      {
+        "forms" : [
+          "mercado"
+        ],
+        "gender" : "masculine",
+        "note" : "«El mercado navideño» = the Christmas market.",
+        "pos" : "noun",
+        "translation" : "market"
+      },
+      {
+        "forms" : [
+          "navideño"
+        ],
+        "note" : "From Navidad: «el mercado navideño» = the Christmas market.",
+        "pos" : "adjective",
+        "translation" : "Christmas (adjective)"
+      },
+      {
+        "forms" : [
+          "recupera"
+        ],
+        "note" : "Present of recuperar: «recupera el dinero» = you get the money back (with usted).",
+        "pos" : "verb",
+        "translation" : "gets back"
+      },
+      {
+        "forms" : [
+          "quedamos",
+          "quedarme",
+          "quedo",
+          "quedármela",
+          "quédesela"
+        ],
+        "note" : "Forms of quedarse + a thing = to keep it: «me la quedo» = I'll keep it; «quédesela» = keep it (usted).",
+        "pos" : "verb",
+        "translation" : "to keep (quedarse with something)"
+      },
+      {
+        "forms" : [
+          "desea"
+        ],
+        "note" : "Present of desear: «¿Qué desea?» = what would you like?",
+        "pos" : "verb",
+        "translation" : "would like, wishes"
+      },
+      {
+        "forms" : [
+          "recuerdo"
+        ],
+        "gender" : "masculine",
+        "note" : "«Como recuerdo de mi primer Adviento» = to remember my first Advent by.",
+        "pos" : "noun",
+        "translation" : "memory, keepsake; I remember"
+      },
+      {
+        "forms" : [
+          "gusta"
+        ],
+        "note" : "«Me gusta mucho» = I like it a lot; the thing you like is the subject.",
+        "pos" : "verb",
+        "translation" : "is pleasing (I like)"
+      },
+      {
+        "forms" : [
+          "acordarme"
+        ],
+        "note" : "Acordarse de + a thing, here with me: «para acordarme del día de hoy» = to remember today.",
+        "pos" : "verb",
+        "translation" : "to remember"
+      },
+      {
+        "forms" : [
+          "marchando"
+        ],
+        "note" : "Said at bars and stalls when an order is on its way.",
+        "pos" : "interjection",
+        "translation" : "coming up!"
+      },
+      {
+        "forms" : [
+          "pago"
+        ],
+        "note" : "Yo form of pagar: «¿pago un extra?» = do I pay extra?",
+        "pos" : "verb",
+        "translation" : "I pay"
+      },
+      {
+        "forms" : [
+          "vajilla"
+        ],
+        "gender" : "feminine",
+        "note" : "Plates, cups and so on, as one word: «vajilla reutilizable».",
+        "pos" : "noun",
+        "translation" : "crockery, tableware"
+      },
+      {
+        "forms" : [
+          "reutilizable"
+        ],
+        "note" : "Re + utilizar (to use) + -able; the same for masculine and feminine.",
+        "pos" : "adjective",
+        "translation" : "reusable"
+      },
+      {
+        "forms" : [
+          "tráiganos"
+        ],
+        "note" : "Usted imperative of traer (traiga) with nos (us) attached.",
+        "pos" : "verb",
+        "translation" : "bring us"
+      },
+      {
+        "forms" : [
+          "separarme"
+        ],
+        "note" : "Separarse de + a thing = to part with it.",
+        "pos" : "verb",
+        "translation" : "to part (with), to separate myself"
+      },
+      {
+        "forms" : [
+          "nosotros"
+        ],
+        "note" : "Usually left out; said here to stress «we, for our part».",
+        "pos" : "pronoun",
+        "translation" : "we"
+      },
+      {
+        "forms" : [
+          "trato"
+        ],
+        "gender" : "masculine",
+        "note" : "«¡Trato hecho!» = it's a deal!",
+        "pos" : "noun",
+        "translation" : "deal"
+      },
+      {
+        "forms" : [
+          "casetas"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of caseta, the little huts of a market.",
+        "pos" : "noun",
+        "translation" : "stalls, wooden huts"
+      },
+      {
+        "forms" : [
+          "rathausplatz"
+        ],
+        "note" : "German name, used as it is: «en la Rathausplatz» (la, because it is a square, la plaza).",
+        "pos" : "other",
+        "translation" : "Rathausplatz (City Hall Square in Vienna)"
+      },
+      {
+        "forms" : [
+          "1975"
+        ],
+        "note" : "Read «mil novecientos setenta y cinco».",
+        "pos" : "number",
+        "translation" : "1975"
+      },
+      {
+        "forms" : [
+          "estrena"
+        ],
+        "note" : "Estrenar = to use or show something for the first time.",
+        "pos" : "verb",
+        "translation" : "has for the first time, debuts"
+      },
+      {
+        "forms" : [
+          "ökoevent"
+        ],
+        "note" : "Austrian name of the award, used as it is: «ÖkoEvent PLUS».",
+        "pos" : "other",
+        "translation" : "ÖkoEvent (Vienna's green event label)"
+      },
+      {
+        "forms" : [
+          "plus"
+        ],
+        "note" : "Part of the award's name, «ÖkoEvent PLUS».",
+        "pos" : "other",
+        "translation" : "plus"
+      },
+      {
+        "forms" : [
+          "eventos"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of evento.",
+        "pos" : "noun",
+        "translation" : "events"
+      },
+      {
+        "forms" : [
+          "sostenibles"
+        ],
+        "note" : "Plural of sostenible: good for the environment in the long run.",
+        "pos" : "adjective",
+        "translation" : "sustainable"
+      },
+      {
+        "forms" : [
+          "coge"
+        ],
+        "note" : "Tú imperative and él/ella form of coger: «coge el ferry» = take the ferry. Everyday in Spain; in much of Latin America people say toma instead.",
+        "pos" : "verb",
+        "translation" : "takes, catches; take!"
       }
     ]
   },
@@ -211625,6 +213932,107 @@
         }
       }
     ],
+    "hamburg" : [
+      {
+        "answers" : [
+          {
+            "de" : "Eine große Karte",
+            "en" : "A big map",
+            "es" : "Un mapa grande",
+            "fr" : "Une grande carte",
+            "it" : "Una grande mappa"
+          },
+          {
+            "de" : "Ein Rad aus Holz",
+            "en" : "A wooden wheel",
+            "es" : "Una rueda de madera",
+            "fr" : "Une roue en bois",
+            "it" : "Una ruota di legno"
+          },
+          {
+            "de" : "Ein kleines Boot",
+            "en" : "A little boat",
+            "es" : "Un barquito",
+            "fr" : "Un petit bateau",
+            "it" : "Una barchetta"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Was hängt Wichern für die Kinder auf?",
+          "en" : "What does Wichern hang up for the children?",
+          "es" : "¿Qué cuelga Wichern para los niños?",
+          "fr" : "Qu'est-ce que Wichern accroche pour les enfants ?",
+          "it" : "Che cosa appende Wichern per i bambini?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Zehn Kerzen mehr",
+            "en" : "Ten more candles",
+            "es" : "Diez velas más",
+            "fr" : "Dix bougies de plus",
+            "it" : "Dieci candele in più"
+          },
+          {
+            "de" : "Keine Kerze mehr",
+            "en" : "No more candles",
+            "es" : "Ninguna vela más",
+            "fr" : "Aucune bougie de plus",
+            "it" : "Nessuna candela in più"
+          },
+          {
+            "de" : "Eine Kerze mehr",
+            "en" : "One more candle",
+            "es" : "Una vela más",
+            "fr" : "Une bougie de plus",
+            "it" : "Una candela in più"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Wie viele Kerzen mehr brennen jeden Tag?",
+          "en" : "How many more candles burn each day?",
+          "es" : "¿Cuántas velas más se encienden cada día?",
+          "fr" : "Combien de bougies de plus brûlent chaque jour ?",
+          "it" : "Quante candele in più ogni giorno?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Brücken",
+            "en" : "Bridges",
+            "es" : "Puentes",
+            "fr" : "De ponts",
+            "it" : "Ponti"
+          },
+          {
+            "de" : "Berge",
+            "en" : "Mountains",
+            "es" : "Montañas",
+            "fr" : "De montagnes",
+            "it" : "Montagne"
+          },
+          {
+            "de" : "Vulkane",
+            "en" : "Volcanoes",
+            "es" : "Volcanes",
+            "fr" : "De volcans",
+            "it" : "Vulcani"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Wovon hat Hamburg mehr als Venedig?",
+          "en" : "What does Hamburg have more of than Venice?",
+          "es" : "¿De qué hay más en Hamburgo que en Venecia?",
+          "fr" : "Hambourg a plus de quoi que Venise ?",
+          "it" : "Che cosa c'è di più ad Amburgo che a Venezia?"
+        }
+      }
+    ],
     "have-courage" : [
       {
         "answers" : [
@@ -212127,6 +214535,107 @@
           "es" : "¿Cuánto tiempo están las hojas en el agua?",
           "fr" : "Combien de temps les feuilles restent-elles dans l'eau ?",
           "it" : "Quanto tempo restano le foglie nell'acqua?"
+        }
+      }
+    ],
+    "the-christmas-mug" : [
+      {
+        "answers" : [
+          {
+            "de" : "In einer Bäckerei in Paris",
+            "en" : "At a bakery in Paris",
+            "es" : "En una panadería de París",
+            "fr" : "Dans une boulangerie à Paris",
+            "it" : "In una panetteria a Parigi"
+          },
+          {
+            "de" : "Am Christkindlmarkt in Wien",
+            "en" : "At a Christmas market in Vienna",
+            "es" : "En un mercado navideño de Viena",
+            "fr" : "Sur un marché de Noël à Vienne",
+            "it" : "A un mercatino di Natale a Vienna"
+          },
+          {
+            "de" : "Am Bahnhof in Rom",
+            "en" : "At a station in Rome",
+            "es" : "En una estación de Roma",
+            "fr" : "Dans une gare à Rome",
+            "it" : "In una stazione a Roma"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Wo ist Otto?",
+          "en" : "Where is Otto?",
+          "es" : "¿Dónde está Otto?",
+          "fr" : "Où est Otto ?",
+          "it" : "Dov'è Otto?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Einen Kaffee mit Milch",
+            "en" : "A coffee with milk",
+            "es" : "Un café con leche",
+            "fr" : "Un café au lait",
+            "it" : "Un caffè con il latte"
+          },
+          {
+            "de" : "Eine heiße Schokolade",
+            "en" : "A hot chocolate",
+            "es" : "Un chocolate caliente",
+            "fr" : "Un chocolat chaud",
+            "it" : "Una cioccolata calda"
+          },
+          {
+            "de" : "Einen Punsch ohne Alkohol",
+            "en" : "An alcohol-free punch",
+            "es" : "Un ponche sin alcohol",
+            "fr" : "Un punch sans alcool",
+            "it" : "Un punch analcolico"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Was bestellt Otto?",
+          "en" : "What does Otto order?",
+          "es" : "¿Qué pide Otto?",
+          "fr" : "Qu'est-ce qu'Otto commande ?",
+          "it" : "Che cosa ordina Otto?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Sie behält es",
+            "en" : "She keeps it",
+            "es" : "Se la queda",
+            "fr" : "Elle la garde",
+            "it" : "La tiene"
+          },
+          {
+            "de" : "Sie zerbricht es",
+            "en" : "She breaks it",
+            "es" : "La rompe",
+            "fr" : "Elle la casse",
+            "it" : "La rompe"
+          },
+          {
+            "de" : "Sie verkauft es",
+            "en" : "She sells it",
+            "es" : "La vende",
+            "fr" : "Elle la vend",
+            "it" : "La vende"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Was macht Otto mit dem Häferl?",
+          "en" : "What does Otto do with the mug?",
+          "es" : "¿Qué hace Otto con la taza?",
+          "fr" : "Qu'est-ce qu'Otto fait de la tasse ?",
+          "it" : "Che cosa fa Otto con la tazza?"
         }
       }
     ],
@@ -276031,6 +278540,1281 @@
       "summary" : "Nel 1796 una donna che si definiva soltanto \"un'orfana americana\" ha pubblicato il primo libro di cucina americano di cui abbiamo notizia, e la sua torta di zucca si prepara ancora ogni novembre.",
       "title" : "Due parole e una torta",
       "translationGroup" : "the-first-pumpkin-pie"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-11-29",
+      "id" : "hamburg",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A friend can tell an old story in the present: \"It's December 1839\" puts you right there, so the verbs stay in the present: runs, keep, hangs.",
+              "example" : "It's December 1839 in Hamburg.",
+              "title" : "It's + a month and year: telling it now"
+            },
+            {
+              "body" : "\"One more\" means one extra thing, added to what is already there.",
+              "example" : "Every day, one more candle burns, until Christmas Eve.",
+              "title" : "One more: adding one"
+            },
+            {
+              "body" : "To give a tip, use the base verb with no subject: try. It sounds warm, like advice from a friend.",
+              "example" : "Try a Franzbrötchen, Hamburg's flat cinnamon pastry.",
+              "title" : "Try: a friendly tip"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's December 1839 in Hamburg. Johann Hinrich Wichern runs the Rauhes Haus. It's a home for children with nobody to look after them. And they keep asking: when is Christmas?",
+            "So Wichern hangs up a wooden wheel with candles. Every day, one more candle burns, until Christmas Eve. It's the first Advent wreath.",
+            "Today, old red warehouses stand on the water in the Speicherstadt. Try a Franzbrötchen, Hamburg's flat cinnamon pastry. Then take ferry 62 with just a city ticket!",
+            "And Hamburg has more bridges than Amsterdam, London and Venice put together! Wreaths now have four candles. Many people light one on the first Sunday of Advent. Then every Sunday, there's one more light."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the past simple. Regular verbs add -ed (burn → burned), and some have their own form (run → ran, hang → hung).",
+              "example" : "In December 1839, Johann Hinrich Wichern ran the Rauhes Haus in Hamburg.",
+              "title" : "The past simple: ran, hung, burned"
+            },
+            {
+              "body" : "\"Until\" says when something stops: one more candle every day, and it ends on Christmas Eve.",
+              "example" : "Every day, one more candle burned, until Christmas Eve.",
+              "title" : "Until: up to that moment"
+            },
+            {
+              "body" : "\"Get\" + an adjective shows a change. With a comparative (smaller, bigger) it means \"became more like this\".",
+              "example" : "Later, the wreath got smaller, with four candles.",
+              "title" : "Got + comparative: a change"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "In December 1839, Johann Hinrich Wichern ran the Rauhes Haus in Hamburg. It was a home for children with nobody to look after them.",
+            "They kept asking: when is Christmas? So he hung up a wooden wheel with candles. Every day, one more candle burned, until Christmas Eve. It was the first Advent wreath.",
+            "Today, old red warehouses stand on the water in the Speicherstadt. At midday, try a Franzbrötchen, Hamburg's flat cinnamon pastry.",
+            "Take ferry 62 from Landungsbrücken with a city ticket. And Hamburg has more bridges than Amsterdam, London and Venice put together!",
+            "Later, the wreath got smaller, with four candles. On the first Sunday of Advent, many people light one. Then every Sunday, there's one more light."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Keep\" + a verb with -ing means doing something many times: they kept asking = they asked again and again.",
+              "example" : "They kept asking when Christmas would come, so he put candles on it.",
+              "title" : "Kept + -ing: again and again"
+            },
+            {
+              "body" : "In a past story, \"will\" turns into \"would\": \"When will Christmas come?\" becomes asking when Christmas would come.",
+              "example" : "They kept asking when Christmas would come, so he put candles on it.",
+              "title" : "Would: the future seen from the past"
+            },
+            {
+              "body" : "\"With just\" + a thing means you need only that and nothing else: here, no special ticket.",
+              "example" : "Hop on ferry 62 at Landungsbrücken with just a city ticket.",
+              "title" : "With just: nothing more needed"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "In December 1839, in Hamburg, Johann Hinrich Wichern hung up a wooden wheel as big as a wagon wheel. That was at the Rauhes Haus, his home for children with nobody to look after them.",
+            "They kept asking when Christmas would come, so he put candles on it. One more was lit each day until Christmas Eve. That was the first Advent wreath.",
+            "Today, start your morning in the Speicherstadt, a World Heritage Site with old red-brick warehouses on the water. At midday, try a Franzbrötchen, Hamburg's flat cinnamon pastry.",
+            "Hop on ferry 62 at Landungsbrücken with just a city ticket. Hamburg has more bridges than Amsterdam, London and Venice put together!",
+            "Later, the wreath shrank to four candles to fit living rooms. On the first Sunday of Advent, many people light one, then one more light each Sunday."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"The size of\" + a thing compares sizes without an adjective: a wheel the size of a wagon wheel = as big as a wagon wheel.",
+              "example" : "In December 1839, in Hamburg, Johann Hinrich Wichern hung up a wooden wheel the size of a wagon wheel.",
+              "title" : "The size of: comparing how big"
+            },
+            {
+              "body" : "After a comma, \"which\" can point back to the whole action before it, not just one noun: lighting one more each day also helped them learn to count.",
+              "example" : "Every day another one was lit until Christmas Eve, which also helped them learn to count.",
+              "title" : "Which: commenting on the whole idea"
+            },
+            {
+              "body" : "An everyday idiom for food or drink that is exactly what you need at that moment. \"Really\" makes it stronger.",
+              "example" : "By midday, in the harbour wind, a Franzbrötchen, Hamburg's flat cinnamon pastry, really hits the spot.",
+              "title" : "Hit the spot: just what you wanted"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "In December 1839, in Hamburg, Johann Hinrich Wichern hung up a wooden wheel the size of a wagon wheel. That was at the Rauhes Haus, his home for children with nobody to look after them.",
+            "They kept asking when Christmas would come, so he answered with candles. Every day another one was lit until Christmas Eve, which also helped them learn to count. That was the first Advent wreath.",
+            "Today, you might start your morning among the Speicherstadt's old red-brick warehouses and canals, a World Heritage Site since 2015. By midday, in the harbour wind, a Franzbrötchen, Hamburg's flat cinnamon pastry, really hits the spot.",
+            "Ride ferry 62 from Landungsbrücken on a city ticket, no boat tour needed. And Hamburg has more than 2,000 bridges, more than Amsterdam, London and Venice put together!",
+            "Later, the wreath shrank to four candles for living rooms. On the first Sunday of Advent, many people light just one. Then, every Sunday, one more light."
+          ]
+        }
+      ],
+      "summary" : "In 1839, children in Hamburg kept asking when Christmas would come, and the answer was a big wheel full of candles: the first Advent wreath.",
+      "title" : "Hamburg: The First Advent Wreath",
+      "translationGroup" : "hamburg"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-11-29",
+      "id" : "hamburg-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "On est en (we are in) plus a month and year puts the listener right there, so the story goes on in the present: dirige, demandent, accroche.",
+              "example" : "On est en décembre 1839, à Hambourg.",
+              "title" : "On est en décembre 1839: telling it now"
+            },
+            {
+              "body" : "Une … de plus means one extra, added to what is already there.",
+              "example" : "Chaque jour, une bougie de plus brûle, jusqu'à la veille de Noël.",
+              "title" : "De plus: one more"
+            },
+            {
+              "body" : "To give a friend a tip, use the tu form without tu. Verbs in -er drop the -s: tu goûtes → goûte.",
+              "example" : "Goûte un Franzbrötchen, la viennoiserie plate à la cannelle de Hambourg.",
+              "title" : "The tu imperative for a tip"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "On est en décembre 1839, à Hambourg. Johann Hinrich Wichern dirige le Rauhes Haus. C'est un foyer pour des enfants sans personne pour s'occuper d'eux. Et ils demandent sans arrêt : c'est quand, Noël ?",
+            "Alors Wichern accroche une roue en bois avec des bougies. Chaque jour, une bougie de plus brûle, jusqu'à la veille de Noël. Et voilà la première couronne de l'Avent.",
+            "Aujourd'hui, à la Speicherstadt, on voit de vieux entrepôts rouges sur l'eau. Goûte un Franzbrötchen, la viennoiserie plate à la cannelle de Hambourg. Puis prends le ferry 62 : un ticket de transport suffit.",
+            "Et Hambourg a plus de ponts qu'Amsterdam, Londres et Venise réunies ! Maintenant, une couronne a quatre bougies. Le premier dimanche de l'Avent, beaucoup en allument une. Après, chaque dimanche, une lumière de plus."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A single event takes the passé composé (il a accroché). The background and what happened again and again take the imparfait (ils demandaient).",
+              "example" : "Alors il a accroché une roue en bois avec des bougies.",
+              "title" : "Passé composé and imparfait"
+            },
+            {
+              "body" : "Plus + adjective means -er: petite → plus petite. With devenir it shows a change: est devenue plus petite = got smaller.",
+              "example" : "Plus tard, la couronne est devenue plus petite, avec quatre bougies.",
+              "title" : "Plus petite: comparing"
+            },
+            {
+              "body" : "En stands for de + the noun already mentioned and goes before the verb: ils allument une bougie → ils en allument une.",
+              "example" : "Le premier dimanche de l'Avent, beaucoup de gens en allument juste une.",
+              "title" : "En: some of them"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En décembre 1839, Johann Hinrich Wichern dirigeait le Rauhes Haus, à Hambourg. C'était un foyer pour des enfants sans personne pour s'occuper d'eux.",
+            "Ils demandaient sans arrêt : c'est quand, Noël ? Alors il a accroché une roue en bois avec des bougies. Chaque jour, une bougie de plus brûlait, jusqu'à la veille de Noël. C'était la première couronne de l'Avent.",
+            "Aujourd'hui, à la Speicherstadt, on voit de vieux entrepôts rouges sur l'eau. À midi, goûte un Franzbrötchen, la viennoiserie plate à la cannelle de Hambourg.",
+            "Prends le ferry 62 aux Landungsbrücken avec un ticket normal. Et Hambourg a plus de ponts qu'Amsterdam, Londres et Venise réunies.",
+            "Plus tard, la couronne est devenue plus petite, avec quatre bougies. Le premier dimanche de l'Avent, beaucoup de gens en allument juste une. Puis, chaque dimanche, une lumière de plus."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Ne pas arrêter de + infinitive means to keep doing something: ils n'arrêtaient pas de demander = they kept asking.",
+              "example" : "Ils n'arrêtaient pas de demander quand Noël allait arriver, alors il a mis des bougies dessus.",
+              "title" : "Ne pas arrêter de: again and again"
+            },
+            {
+              "body" : "In a past story, Noël va arriver (is going to come) becomes Noël allait arriver (was going to, would come).",
+              "example" : "Ils n'arrêtaient pas de demander quand Noël allait arriver, alors il a mis des bougies dessus.",
+              "title" : "Allait + infinitive: the future seen from the past"
+            },
+            {
+              "body" : "Qui adds information about the enfants. Ne … personne means nobody: the verb sits between ne and personne.",
+              "example" : "C'était au Rauhes Haus, son foyer pour des enfants qui n'avaient personne pour s'occuper d'eux.",
+              "title" : "Qui n'avaient personne"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En décembre 1839, à Hambourg, Johann Hinrich Wichern a accroché une roue en bois grande comme une roue de charrette. C'était au Rauhes Haus, son foyer pour des enfants qui n'avaient personne pour s'occuper d'eux.",
+            "Ils n'arrêtaient pas de demander quand Noël allait arriver, alors il a mis des bougies dessus. Chaque jour, une de plus brûlait, jusqu'à la veille de Noël. C'était la première couronne de l'Avent.",
+            "Aujourd'hui, commence ta matinée à la Speicherstadt, classée au patrimoine mondial, avec ses vieux entrepôts de brique rouge sur l'eau. À midi, goûte un Franzbrötchen, la viennoiserie plate à la cannelle de Hambourg.",
+            "Aux Landungsbrücken, saute dans le ferry 62 : un ticket de transport normal suffit. Et Hambourg a plus de ponts qu'Amsterdam, Londres et Venise réunies.",
+            "Plus tard, la couronne a rapetissé, avec quatre bougies, pour tenir dans les salons. Le premier dimanche de l'Avent, beaucoup de gens en allument juste une, puis, chaque dimanche, une lumière de plus."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "De la taille de + noun compares sizes without an adjective: de la taille d'une roue de charrette = the size of a wagon wheel.",
+              "example" : "En décembre 1839, à Hambourg, Johann Hinrich Wichern a accroché une roue en bois de la taille d'une roue de charrette.",
+              "title" : "De la taille de: how big"
+            },
+            {
+              "body" : "After a comma, ce qui points back to the whole action before it, not to one noun: one more candle each day helped them learn to count.",
+              "example" : "Chaque jour, une de plus brûlait jusqu'à la veille de Noël, ce qui les aidait aussi à apprendre à compter.",
+              "title" : "Ce qui: commenting on the whole idea"
+            },
+            {
+              "body" : "An everyday idiom for something that arrives exactly at the right moment. Vraiment makes it stronger.",
+              "example" : "Vers midi, dans le vent du port, un Franzbrötchen, la viennoiserie plate à la cannelle de Hambourg, ça tombe vraiment à pic.",
+              "title" : "Tomber à pic: just what you need"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En décembre 1839, à Hambourg, Johann Hinrich Wichern a accroché une roue en bois de la taille d'une roue de charrette. C'était au Rauhes Haus, son foyer pour des enfants qui n'avaient personne pour s'occuper d'eux.",
+            "Comme ils n'arrêtaient pas de demander quand Noël allait enfin arriver, il leur a répondu avec des bougies. Chaque jour, une de plus brûlait jusqu'à la veille de Noël, ce qui les aidait aussi à apprendre à compter. C'était la première couronne de l'Avent.",
+            "Aujourd'hui, commence ta matinée entre les vieux entrepôts de brique rouge et les canaux de la Speicherstadt, classée au patrimoine mondial depuis 2015. Vers midi, dans le vent du port, un Franzbrötchen, la viennoiserie plate à la cannelle de Hambourg, ça tombe vraiment à pic.",
+            "Prends le ferry 62 aux Landungsbrücken avec un ticket normal, pas besoin d'une balade en bateau. Et Hambourg a plus de 2 000 ponts, plus qu'Amsterdam, Londres et Venise réunies.",
+            "Plus tard, la couronne a rapetissé pour les salons, avec quatre bougies. Le premier dimanche de l'Avent, beaucoup n'en allument qu'une. Puis, chaque dimanche, une lumière de plus."
+          ]
+        }
+      ],
+      "summary" : "En 1839, à Hambourg, des enfants demandaient sans arrêt quand Noël allait arriver, et la réponse, c'était une grande roue pleine de bougies : la première couronne de l'Avent.",
+      "title" : "Hambourg : la première couronne de l'Avent",
+      "translationGroup" : "hamburg"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-11-29",
+      "id" : "hamburg-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "An old story can be told in the present: „Es ist Dezember 1839“ puts you right there, so the verbs stay in the present: leitet, fragen, hängt.",
+              "example" : "Es ist Dezember 1839 in Hamburg.",
+              "title" : "Es ist + month and year: telling it now"
+            },
+            {
+              "body" : "Aufhängen (to hang up) is a separable verb: the verb takes second place and auf goes to the very end.",
+              "example" : "Also hängt Wichern ein Rad aus Holz mit Kerzen auf.",
+              "title" : "Aufhängen splits: hängt … auf"
+            },
+            {
+              "body" : "To give a friend a tip, use the du imperative with no du: probieren → probier!, nehmen → nimm!",
+              "example" : "Nimm auch die Fähre 62, da reicht eine normale Fahrkarte!",
+              "title" : "A tip to a friend: probier, nimm"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es ist Dezember 1839 in Hamburg. Johann Hinrich Wichern leitet das Rauhe Haus. Dort wohnen Kinder, weil sie sonst niemanden haben. Und sie fragen ständig: Wann ist Weihnachten?",
+            "Also hängt Wichern ein Rad aus Holz mit Kerzen auf. Jeden Tag brennt dann eine Kerze mehr, bis Heiligabend. Das ist der erste Adventskranz.",
+            "Heute stehen in der Speicherstadt alte rote Speicher am Wasser. Probier mal ein Franzbrötchen, das flache Zimtgebäck aus Hamburg. Nimm auch die Fähre 62, da reicht eine normale Fahrkarte!",
+            "Und Hamburg hat mehr Brücken, als Amsterdam, London und Venedig zusammen haben! Am ersten Advent zünden viele die erste von vier Kerzen an. Dann wird es jeden Sonntag ein Licht mehr."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells finished events with haben + the past participle at the end. With separable verbs, -ge- sits in the middle: aufhängen → aufgehängt.",
+              "example" : "Also hat er ein Holzrad mit Kerzen aufgehängt.",
+              "title" : "Das Perfekt: hat … aufgehängt"
+            },
+            {
+              "body" : "German puts mehr after the noun to mean one extra: eine Kerze mehr = one more candle.",
+              "example" : "Jeden Tag hat eine Kerze mehr gebrannt, bis Heiligabend.",
+              "title" : "Eine Kerze mehr: one more"
+            },
+            {
+              "body" : "Werden (to become) builds its Perfekt with sein: der Kranz ist kleiner geworden = the wreath got smaller.",
+              "example" : "Später ist der Kranz kleiner geworden, mit vier Kerzen.",
+              "title" : "Ist … geworden: it became"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Im Dezember 1839 hat Johann Hinrich Wichern in Hamburg das Rauhe Haus geleitet. Dort haben Kinder gelebt, für die sonst niemand da war.",
+            "Sie haben immer wieder gefragt: Wann ist Weihnachten? Also hat er ein Holzrad mit Kerzen aufgehängt. Jeden Tag hat eine Kerze mehr gebrannt, bis Heiligabend. Das war der erste Adventskranz.",
+            "Heute stehen in der Speicherstadt alte rote Speicher am Wasser. Probier mittags ein Franzbrötchen, ein flaches Zimtgebäck aus Hamburg.",
+            "Nimm an den Landungsbrücken die Fähre 62, da reicht eine normale Fahrkarte. Hamburg hat mehr Brücken, als Amsterdam, London und Venedig zusammen haben!",
+            "Später ist der Kranz kleiner geworden, mit vier Kerzen. Am ersten Advent zünden viele nur eine an. Dann wird es jeden Sonntag ein Licht mehr."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "So + adjective + wie compares two equal things: so groß wie ein Wagenrad = as big as a wagon wheel.",
+              "example" : "Im Dezember 1839 hat Johann Hinrich Wichern in Hamburg ein Holzrad aufgehängt, so groß wie ein Wagenrad.",
+              "title" : "So groß wie: as big as"
+            },
+            {
+              "body" : "After weil (because) the verb goes to the end of its part, and the main part then starts with its verb: hat er.",
+              "example" : "Weil sie ständig wissen wollten, wann Weihnachten kommt, hat er Kerzen aufs Rad gestellt.",
+              "title" : "Weil sends the verb to the end"
+            },
+            {
+              "body" : "Damit gives the purpose of something, and the verb goes to the end: damit er ins Wohnzimmer passt.",
+              "example" : "Später ist der Kranz auf vier Kerzen geschrumpft, damit er ins Wohnzimmer passt.",
+              "title" : "Damit: so that"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Im Dezember 1839 hat Johann Hinrich Wichern in Hamburg ein Holzrad aufgehängt, so groß wie ein Wagenrad. Im Rauhen Haus hat er sich um Kinder gekümmert, für die sonst niemand da war.",
+            "Weil sie ständig wissen wollten, wann Weihnachten kommt, hat er Kerzen aufs Rad gestellt. Jeden Tag hat eine mehr gebrannt, bis Heiligabend. Das war der erste Adventskranz.",
+            "Heute kannst du den Tag in der Speicherstadt anfangen, wo alte rote Backsteinspeicher am Wasser stehen. Die ist sogar Welterbe. Probier mittags ein Franzbrötchen, Hamburgs flaches Zimtgebäck.",
+            "Spring an den Landungsbrücken auf die Fähre 62, da reicht eine normale Fahrkarte. Übrigens: Hamburg hat mehr Brücken, als Amsterdam, London und Venedig zusammen haben.",
+            "Später ist der Kranz auf vier Kerzen geschrumpft, damit er ins Wohnzimmer passt. Am ersten Advent zünden viele nur eine an, dann wird es jedes Mal ein Licht mehr."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After a comma, was can point back to the whole action before it, not just one noun: lighting one more each day helped them learn to count.",
+              "example" : "Bis Heiligabend ist jeden Tag eine mehr angezündet worden, was ihnen sogar beim Zählenlernen geholfen hat.",
+              "title" : "Was: commenting on the whole idea"
+            },
+            {
+              "body" : "Ist + past participle + worden says what was done, without saying who did it. In the passive it is worden, not geworden.",
+              "example" : "Bis Heiligabend ist jeden Tag eine mehr angezündet worden, was ihnen sogar beim Zählenlernen geholfen hat.",
+              "title" : "Passive in the Perfekt: ist … angezündet worden"
+            },
+            {
+              "body" : "Sich etwas sparen means to skip it because you don't need it: spar dir die Rundfahrt = don't bother with the tour.",
+              "example" : "Mein Tipp: Nimm an den Landungsbrücken die Fähre 62 und spar dir die Rundfahrt, da reicht eine normale Fahrkarte.",
+              "title" : "Spar dir …: don't bother"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Im Dezember 1839 hat Johann Hinrich Wichern in Hamburg ein Holzrad aufgehängt, so groß wie ein Wagenrad. Im Rauhen Haus hat er sich um Kinder gekümmert, für die sonst niemand da war.",
+            "Weil sie ständig wissen wollten, wann endlich Weihnachten ist, hat er mit Kerzen geantwortet. Bis Heiligabend ist jeden Tag eine mehr angezündet worden, was ihnen sogar beim Zählenlernen geholfen hat. Das war der erste Adventskranz.",
+            "Heutzutage kannst du den Tag zwischen alten Backsteinspeichern und Kanälen der Speicherstadt anfangen, die seit 2015 Welterbe ist. Mittags im Hafenwind ist ein Franzbrötchen, Hamburgs flaches Zimtgebäck, genau das Richtige.",
+            "Mein Tipp: Nimm an den Landungsbrücken die Fähre 62 und spar dir die Rundfahrt, da reicht eine normale Fahrkarte. Hamburg hat mehr als 2000 Brücken, also mehr, als Amsterdam, London und Venedig zusammen haben!",
+            "Später ist der Kranz auf vier Kerzen geschrumpft, damit er ins Wohnzimmer passt. Am ersten Advent zünden viele nur eine an. Dann wird es jedes Mal ein Licht mehr."
+          ]
+        }
+      ],
+      "summary" : "1839 wollen Kinder in Hamburg immer wieder wissen, wann endlich Weihnachten ist, und die Antwort ist ein großes Rad voller Kerzen: der erste Adventskranz.",
+      "title" : "Hamburg: Der erste Adventskranz",
+      "translationGroup" : "hamburg"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-11-29",
+      "id" : "hamburg-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A friend can tell an old story in the present: «es diciembre de 1839» puts you right there, so the verbs stay in the present: dirige, preguntan, cuelga.",
+              "example" : "Es diciembre de 1839 en Hamburgo.",
+              "title" : "Es + month and year: telling it now"
+            },
+            {
+              "body" : "Más goes after the noun when you add to what is already there: una vela más = one more candle.",
+              "example" : "Luego, cada día se enciende una vela más, hasta Nochebuena.",
+              "title" : "Una vela más: one more"
+            },
+            {
+              "body" : "To give a friend a tip, use the tú imperative, which usually looks like the él/ella present: prueba, coge.",
+              "example" : "Prueba un Franzbrötchen, un bollo plano de canela típico de Hamburgo.",
+              "title" : "Prueba: the tú imperative for a tip"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es diciembre de 1839 en Hamburgo. Johann Hinrich Wichern dirige el Rauhes Haus. En ese hogar viven niños porque nadie más los cuida. Y los niños preguntan: ¿cuándo es Navidad?",
+            "Así que Wichern cuelga una rueda de madera con velas. Luego, cada día se enciende una vela más, hasta Nochebuena. Es la primera corona de Adviento.",
+            "Hoy, en la Speicherstadt, hay viejos almacenes rojos junto al agua. Prueba un Franzbrötchen, un bollo plano de canela típico de Hamburgo. Después, coge el ferry 62: ¡te vale un billete normal de transporte!",
+            "¡Y Hamburgo tiene más puentes que Ámsterdam, Londres y Venecia juntas! El primer domingo de Adviento, muchos encienden la primera de cuatro velas. Y cada domingo hay una luz más."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Something done once and finished takes the pretérito indefinido: colgar → colgó = he hung.",
+              "example" : "Así que Wichern colgó una rueda de madera con velas.",
+              "title" : "Colgó: the indefinido for one event"
+            },
+            {
+              "body" : "Something that happened again and again takes the imperfect: cada día se encendía = every day one was lit.",
+              "example" : "Cada día se encendía una vela más, hasta Nochebuena.",
+              "title" : "Se encendía: the imperfect for what repeats"
+            },
+            {
+              "body" : "Hacerse + adjective says something changed: se hizo más pequeña = it got smaller.",
+              "example" : "Con el tiempo, la corona se hizo más pequeña y se quedó con cuatro velas.",
+              "title" : "Se hizo + adjective: a change"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En diciembre de 1839, Johann Hinrich Wichern dirigía el Rauhes Haus, en Hamburgo. Allí vivían niños porque nadie más los cuidaba.",
+            "Los niños preguntaban una y otra vez: ¿cuándo llega la Navidad? Así que Wichern colgó una rueda de madera con velas. Cada día se encendía una vela más, hasta Nochebuena. Esa fue la primera corona de Adviento.",
+            "Hoy, en la Speicherstadt, hay viejos almacenes rojos junto al agua. A mediodía, prueba un Franzbrötchen, el típico bollo plano de canela de Hamburgo.",
+            "Coge el ferry 62 en Landungsbrücken con un billete normal de transporte. Y, sorpresa: ¡Hamburgo tiene más puentes que Ámsterdam, Londres y Venecia juntas!",
+            "Con el tiempo, la corona se hizo más pequeña y se quedó con cuatro velas. El primer domingo de Adviento, mucha gente enciende solo una. Y cada domingo hay una luz más."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "No parar de + verb means doing something all the time: no paraban de preguntar = they kept asking.",
+              "example" : "Los niños no paraban de preguntar cuándo llegaría la Navidad, así que puso velas en la rueda.",
+              "title" : "No parar de + infinitive: again and again"
+            },
+            {
+              "body" : "After sin nadie que, the verb takes the subjunctive; in a past story it is the imperfect subjunctive: cuide → cuidara.",
+              "example" : "Fue en el Rauhes Haus, el hogar que dirigía para niños sin nadie que los cuidara.",
+              "title" : "Sin nadie que los cuidara"
+            },
+            {
+              "body" : "After a place, donde adds more about it: en Landungsbrücken, and there a normal ticket is enough.",
+              "example" : "Súbete al ferry 62 en Landungsbrücken, donde te vale un billete normal de transporte.",
+              "title" : "Donde: adding something about a place"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En diciembre de 1839, en Hamburgo, Johann Hinrich Wichern colgó una rueda de madera tan grande como una rueda de carro. Fue en el Rauhes Haus, el hogar que dirigía para niños sin nadie que los cuidara.",
+            "Los niños no paraban de preguntar cuándo llegaría la Navidad, así que puso velas en la rueda. Cada día se encendía una más, hasta Nochebuena. Esa fue la primera corona de Adviento.",
+            "Hoy puedes empezar la mañana en la Speicherstadt, Patrimonio de la Humanidad, entre viejos almacenes de ladrillo rojo junto al agua. A mediodía, prueba un Franzbrötchen, el típico bollo plano de canela de Hamburgo.",
+            "Súbete al ferry 62 en Landungsbrücken, donde te vale un billete normal de transporte. Y, sorpresa: Hamburgo tiene más puentes que Ámsterdam, Londres y Venecia juntas.",
+            "Con el tiempo, la corona se quedó en cuatro velas para que cupiera en los salones. El primer domingo de Adviento, mucha gente enciende solo una, y cada domingo, una luz más."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Del tamaño de + a thing compares sizes without an adjective: del tamaño de una rueda de carro = the size of a wagon wheel.",
+              "example" : "En diciembre de 1839, en Hamburgo, Johann Hinrich Wichern colgó una rueda de madera del tamaño de una rueda de carro.",
+              "title" : "Del tamaño de: comparing how big"
+            },
+            {
+              "body" : "After a comma, lo que points back to the whole action, not to one noun: lighting one more each day helped them learn to count.",
+              "example" : "Cada día se encendía una más hasta Nochebuena, lo que les ayudaba a aprender a contar.",
+              "title" : "Lo que: commenting on the whole idea"
+            },
+            {
+              "body" : "Sentar bien or de maravilla says food or drink does you good at that moment. The thing you eat is the subject.",
+              "example" : "A mediodía, con el viento del puerto, sienta de maravilla un Franzbrötchen, el típico bollo plano de canela de Hamburgo.",
+              "title" : "Sienta de maravilla: just what you need"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En diciembre de 1839, en Hamburgo, Johann Hinrich Wichern colgó una rueda de madera del tamaño de una rueda de carro. Fue en el Rauhes Haus, el hogar que dirigía para niños sin nadie que los cuidara.",
+            "Los niños no paraban de preguntar cuándo llegaría la Navidad, así que les contestó con velas. Cada día se encendía una más hasta Nochebuena, lo que les ayudaba a aprender a contar. Esa fue la primera corona de Adviento.",
+            "Hoy puedes empezar la mañana en la Speicherstadt, Patrimonio de la Humanidad desde 2015, entre canales y viejos almacenes de ladrillo rojo. A mediodía, con el viento del puerto, sienta de maravilla un Franzbrötchen, el típico bollo plano de canela de Hamburgo.",
+            "Un consejo: el ferry 62 desde Landungsbrücken se coge con un billete normal de transporte, así que ahórrate el paseo turístico. ¡Y Hamburgo tiene más de 2000 puentes, más que Ámsterdam, Londres y Venecia juntas!",
+            "Con el tiempo, la corona se quedó en cuatro velas para que cupiera en los salones. El primer domingo de Adviento, muchos encienden solo una. Y cada domingo, una luz más."
+          ]
+        }
+      ],
+      "summary" : "En 1839, unos niños de Hamburgo no paraban de preguntar cuándo llegaría la Navidad, y la respuesta fue una gran rueda llena de velas: la primera corona de Adviento.",
+      "title" : "Hamburgo: la primera corona de Adviento",
+      "translationGroup" : "hamburg"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-11-29",
+      "id" : "hamburg-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A friend can tell an old story in the present: \"Siamo a dicembre del 1839\" (we're in December 1839) puts you right there, so the verbs stay in the present: dirige, chiedono, appende.",
+              "example" : "Siamo a dicembre del 1839, ad Amburgo.",
+              "title" : "Siamo a + month: telling it now"
+            },
+            {
+              "body" : "\"In più\" after a noun means extra, added to what is already there: una candela in più = one more candle.",
+              "example" : "Ogni giorno si accende una candela in più.",
+              "title" : "In più: one more"
+            },
+            {
+              "body" : "To give a friend a tip, use the tu imperative. For -are verbs it ends in -a: provare → prova.",
+              "example" : "Prova un Franzbrötchen, un dolce schiacciato alla cannella, tipico di Amburgo.",
+              "title" : "Prova: a tip with the tu imperative"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo a dicembre del 1839, ad Amburgo. Johann Hinrich Wichern dirige la Rauhes Haus. È una casa per bambini rimasti senza nessuno. E loro chiedono: quando arriva Natale?",
+            "Allora Wichern appende una ruota di legno con delle candele. Ogni giorno si accende una candela in più. E così fino alla vigilia di Natale. È la prima corona dell'Avvento.",
+            "Oggi nella Speicherstadt ci sono vecchi magazzini rossi sull'acqua. Prova un Franzbrötchen, un dolce schiacciato alla cannella, tipico di Amburgo. Poi prendi il traghetto 62: basta un normale biglietto dei mezzi!",
+            "E Amburgo ha più ponti di Amsterdam, Londra e Venezia insieme! La prima domenica d'Avvento, tanti accendono solo una delle quattro candele. Poi, ogni domenica, c'è una luce in più."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A single event takes the passato prossimo (ha appeso); what kept happening or what something was like takes the imperfetto (chiedevano, era).",
+              "example" : "Allora Wichern ha appeso una ruota di legno con delle candele.",
+              "title" : "Passato prossimo and imperfetto"
+            },
+            {
+              "body" : "\"Fino a\" says when something stops; with the article it becomes fino alla: one more candle every day, and it ends on Christmas Eve.",
+              "example" : "Ogni giorno si accendeva una candela in più, fino alla vigilia di Natale.",
+              "title" : "Fino a: up to that moment"
+            },
+            {
+              "body" : "\"Ne\" stands for \"of them\" with a number: tanti ne accendono solo una = many light only one of them.",
+              "example" : "La prima domenica d'Avvento tanti ne accendono solo una.",
+              "title" : "Ne: of them"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Nel dicembre del 1839, ad Amburgo, Johann Hinrich Wichern dirigeva la Rauhes Haus. Era una casa per bambini che non avevano nessuno.",
+            "I bambini chiedevano sempre: quando arriva Natale? Allora Wichern ha appeso una ruota di legno con delle candele. Ogni giorno si accendeva una candela in più, fino alla vigilia di Natale. È nata così la prima corona dell'Avvento.",
+            "Oggi nella Speicherstadt ci sono vecchi magazzini rossi sull'acqua. A mezzogiorno prova un Franzbrötchen, il dolce schiacciato alla cannella tipico di Amburgo.",
+            "Prendi il traghetto 62 a Landungsbrücken: basta un normale biglietto dei mezzi. Sorpresa: Amburgo ha più ponti di Amsterdam, Londra e Venezia insieme!",
+            "Col tempo la corona è diventata più piccola, con quattro candele. La prima domenica d'Avvento tanti ne accendono solo una. Poi, ogni domenica, c'è una luce in più."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Continuare a\" + infinitive means to keep doing something: continuavano a chiedere = they kept asking.",
+              "example" : "I bambini continuavano a chiedere quando sarebbe arrivato Natale, così lui ha messo delle candele sulla ruota.",
+              "title" : "Continuare a + infinitive: again and again"
+            },
+            {
+              "body" : "In a past story, Italian uses the past conditional for what was still to come: quando arriverà? becomes chiedere quando sarebbe arrivato.",
+              "example" : "I bambini continuavano a chiedere quando sarebbe arrivato Natale, così lui ha messo delle candele sulla ruota.",
+              "title" : "Sarebbe arrivato: the future seen from the past"
+            },
+            {
+              "body" : "After a place, \"dove\" (where) adds more about it: on ferry 62, and there an ordinary ticket is enough.",
+              "example" : "A Landungsbrücken sali sul traghetto 62, dove basta un normale biglietto dei mezzi.",
+              "title" : "Dove: adding something about a place"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Nel dicembre del 1839, ad Amburgo, Johann Hinrich Wichern ha appeso una ruota di legno grande come una ruota di carro. È successo alla Rauhes Haus, la sua casa per bambini che non avevano nessuno.",
+            "I bambini continuavano a chiedere quando sarebbe arrivato Natale, così lui ha messo delle candele sulla ruota. Ogni giorno se ne accendeva una in più, fino alla vigilia. È nata così la prima corona dell'Avvento.",
+            "Oggi puoi cominciare la mattina nella Speicherstadt, patrimonio dell'umanità, con i suoi vecchi magazzini di mattoni rossi sull'acqua. A mezzogiorno prova un Franzbrötchen, il dolce schiacciato alla cannella tipico di Amburgo.",
+            "A Landungsbrücken sali sul traghetto 62, dove basta un normale biglietto dei mezzi. Sorpresa: Amburgo ha più ponti di Amsterdam, Londra e Venezia insieme.",
+            "Col tempo la corona si è fatta più piccola, con quattro candele, così ci stava in salotto. La prima domenica d'Avvento tanti ne accendono solo una: poi, ogni domenica, una luce in più."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Non facevano che chiedere\" means they did nothing but ask, they asked all the time. It is a lively spoken way to stress repetition.",
+              "example" : "I bambini non facevano che chiedere quando sarebbe arrivato Natale, e lui ha risposto con le candele.",
+              "title" : "Non fare che + infinitive: nothing but"
+            },
+            {
+              "body" : "\"Cosa che\" points back to the whole action before it, not just one noun: lighting one more each day helped them learn to count.",
+              "example" : "Fino alla vigilia se ne accendeva ogni giorno una in più, cosa che li aiutava a imparare a contare.",
+              "title" : "Cosa che: commenting on the whole idea"
+            },
+            {
+              "body" : "\"Ci vuole\" means it is needed; \"è proprio quello che ci vuole\" is the everyday way to say something hits the spot.",
+              "example" : "A mezzogiorno, col vento sui moli, un Franzbrötchen, il dolce schiacciato alla cannella di Amburgo, è proprio quello che ci vuole.",
+              "title" : "Quello che ci vuole: just what you need"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Nel dicembre del 1839, ad Amburgo, Johann Hinrich Wichern ha appeso una ruota di legno grande come quelle dei carri. È successo alla Rauhes Haus, la sua casa per bambini senza nessuno che badasse a loro.",
+            "I bambini non facevano che chiedere quando sarebbe arrivato Natale, e lui ha risposto con le candele. Fino alla vigilia se ne accendeva ogni giorno una in più, cosa che li aiutava a imparare a contare. È nata così la prima corona dell'Avvento.",
+            "Oggi puoi cominciare la mattina tra i canali e i vecchi magazzini di mattoni rossi della Speicherstadt, patrimonio dell'umanità dal 2015. A mezzogiorno, col vento sui moli, un Franzbrötchen, il dolce schiacciato alla cannella di Amburgo, è proprio quello che ci vuole.",
+            "Un consiglio: da Landungsbrücken prendi il traghetto 62 con un normale biglietto dei mezzi, niente giro turistico. E Amburgo ha più di 2.000 ponti, più di Amsterdam, Londra e Venezia insieme!",
+            "Col tempo la corona si è rimpicciolita, con quattro candele, perché ci stesse in salotto. La prima domenica d'Avvento tanti ne accendono soltanto una. Poi, ogni domenica, c'è una luce in più."
+          ]
+        }
+      ],
+      "summary" : "Nel 1839, ad Amburgo, dei bambini chiedevano sempre quando arrivava Natale, e la risposta è stata una grande ruota piena di candele: la prima corona dell'Avvento.",
+      "title" : "Amburgo: la prima corona dell'Avvento",
+      "translationGroup" : "hamburg"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-christmas-mug",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "What can I get you? is the friendly way to ask for an order. Answer with the thing and please.",
+              "example" : "What can I get you?",
+              "title" : "What can I get you? at a counter"
+            },
+            {
+              "body" : "A becomes an when the next word starts with a vowel sound: an alcohol-free punch, a deposit.",
+              "example" : "An alcohol-free punch, please.",
+              "title" : "An before a vowel sound"
+            },
+            {
+              "body" : "Can I + verb asks whether something is possible or allowed. The verb has no to.",
+              "example" : "And can I keep the mug?",
+              "title" : "Can I …? to ask permission"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Stallholder: Hello! What can I get you? 😊",
+            "Otto: An alcohol-free punch, please. It's my first time at the Christmas market in Vienna.",
+            "Stallholder: Lovely! There's also a deposit on the mug.",
+            "Otto: A deposit? What's that? 🤔",
+            "Stallholder: It's extra money for the mug. If you bring it back, you get the money back.",
+            "Otto: And can I keep the mug?",
+            "Stallholder: Of course! But then we keep the deposit.",
+            "Otto: Good, then I'm keeping it. Thank you! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Have + past participle talks about experience up to now, with no exact time: I've read a lot.",
+              "example" : "I've read a lot about this Christmas market in Vienna, and today's my first time here.",
+              "title" : "Present perfect: I've read"
+            },
+            {
+              "body" : "After if, English uses the present, even when it talks about later: if you bring the mug back.",
+              "example" : "If you bring the mug back, you get your deposit back.",
+              "title" : "If + present for what can happen"
+            },
+            {
+              "body" : "Yours stands for your + noun: the mug is yours = it's your mug.",
+              "example" : "Then we keep the deposit, and the mug is yours.",
+              "title" : "Yours: it belongs to you"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Stallholder: Hello! What would you like? 😊",
+            "Otto: An alcohol-free punch, please. I've read a lot about this Christmas market in Vienna, and today's my first time here.",
+            "Stallholder: How nice, right on the first Sunday of Advent! There's also a deposit on the mug.",
+            "Otto: Sorry, I'm new here. How does the deposit work? 🤔",
+            "Stallholder: It's a little extra money. If you bring the mug back, you get your deposit back.",
+            "Otto: And if I want to keep it?",
+            "Stallholder: You can do that too. Then we keep the deposit, and the mug is yours.",
+            "Otto: Then I'll keep it to remember my first Advent in Vienna. 🙂",
+            "Stallholder: Good idea! Careful, the punch is hot.",
+            "Otto: Thanks, and happy Advent! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "I'd love (I would love) is a friendly, polite way to say what you'd like.",
+              "example" : "I'd love a punch, but no alcohol, please.",
+              "title" : "I'd love: a warm way to order"
+            },
+            {
+              "body" : "That get used again and again tells you which mugs. That works for things in everyday speech.",
+              "example" : "At our market you drink from mugs that get used again and again.",
+              "title" : "Relative clause with that"
+            },
+            {
+              "body" : "Has + subject + been asks about something that started earlier and is still going on.",
+              "example" : "Has the market been open long?",
+              "title" : "Has it been open long?"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Stallholder: Hello! What can I get you? 😊",
+            "Otto: I'd love a punch, but no alcohol, please.",
+            "Stallholder: Sure. Plus there's a deposit on the mug.",
+            "Otto: Sorry, I'm new to Vienna. What exactly is the deposit for? 🤔",
+            "Stallholder: At our market you drink from mugs that get used again and again. If you bring yours back, you get the deposit back.",
+            "Otto: And what if I don't bring it back? I really like it, you see.",
+            "Stallholder: Then it's just a souvenir. You don't get the deposit back, but the mug is yours. 🙂",
+            "Otto: Then I'll take it home, to remember today. Has the market been open long?",
+            "Stallholder: Since the 13th of November, and it's on until the 26th of December. So you've got lots of time!",
+            "Otto: Good to know. Thank you, and happy Advent! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "What if + present asks what happens if something turns out that way: what if I can't part with it?",
+              "example" : "And what if I can't part with it?",
+              "title" : "What if …? asking about a possibility"
+            },
+            {
+              "body" : "After all at the end reminds the listener of a good reason: it's my first Advent here, so I want the mug.",
+              "example" : "It's my first Sunday of Advent in Vienna, after all.",
+              "title" : "After all: giving your reason"
+            },
+            {
+              "body" : "Is + past participle says what is done without saying who does it: everything is served in reusable crockery.",
+              "example" : "Everything here is served in reusable crockery.",
+              "title" : "Passive: is served"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Stallholder: Hello there! What'll it be? 😊",
+            "Otto: Hello! An alcohol-free punch, please, to warm me up.",
+            "Stallholder: Coming up. Plus the deposit on the mug.",
+            "Otto: Sorry, I'm new here, so let me get this straight: I pay extra for the mug? 😅",
+            "Stallholder: Exactly. Everything here is served in reusable crockery. Bring the mug back and you'll get your deposit back.",
+            "Otto: And what if I can't part with it? It's my first Sunday of Advent in Vienna, after all.",
+            "Stallholder: Then just hang on to it. We keep the deposit, and the mug goes home with you. 🙂",
+            "Otto: Deal! Has the market actually been around long?",
+            "Stallholder: The huts first opened on Rathausplatz in 1975. And this year it's an ÖkoEvent PLUS for the first time. That's the city's top award for green events.",
+            "Otto: Then this punch tastes twice as good. Happy Advent! 😄"
+          ]
+        }
+      ],
+      "summary" : "On the first Sunday of Advent 2026, Otto orders a punch at the Christmas market on Vienna's Rathausplatz, and it comes with something she's never heard of.",
+      "title" : "The Christmas Mug",
+      "translationGroup" : "the-christmas-mug"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-christmas-mug-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A friendly spoken way to ask for an order: the question word quoi simply goes at the end.",
+              "example" : "Je vous sers quoi ?",
+              "title" : "Je vous sers quoi ?: at a counter"
+            },
+            {
+              "body" : "After si (if), French uses the present, even when it talks about later: si vous rapportez la tasse.",
+              "example" : "Si vous rapportez la tasse, on vous le rend.",
+              "title" : "Si + present for what can happen"
+            },
+            {
+              "body" : "Je peux + infinitive asks whether something is possible or allowed. In talk, the rising voice makes it a question.",
+              "example" : "Et je peux la garder ?",
+              "title" : "Je peux + infinitive: can I?"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Vendeuse : Bonjour ! Je vous sers quoi ? 😊",
+            "Otto : Un punch sans alcool, s'il vous plaît. C'est ma première fois au marché de Noël de Vienne.",
+            "Vendeuse : Super ! Il y a une consigne pour la tasse.",
+            "Otto : Une consigne ? Qu'est-ce que c'est ? 🤔",
+            "Vendeuse : C'est de l'argent en plus. Si vous rapportez la tasse, on vous le rend.",
+            "Otto : Et je peux la garder ?",
+            "Vendeuse : Bien sûr ! Mais on garde la consigne.",
+            "Otto : Alors je garde la tasse. Merci ! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Avoir + past participle tells what has already happened: lire → j'ai lu. Beaucoup goes between the two parts.",
+              "example" : "J'ai beaucoup lu sur ce marché de Noël, et aujourd'hui, c'est ma première fois.",
+              "title" : "Passé composé: j'ai lu"
+            },
+            {
+              "body" : "In everyday questions French often keeps the normal word order and puts comment at the end. Marcher here means to work.",
+              "example" : "Ça marche comment, la consigne ?",
+              "title" : "Ça marche comment ?"
+            },
+            {
+              "body" : "Être à + person says who something belongs to: la tasse est à vous = the mug is yours.",
+              "example" : "Nous, on garde la consigne, et la tasse est à vous.",
+              "title" : "Être à: it's yours"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Vendeuse : Bonjour ! Qu'est-ce que je vous sers ? 😊",
+            "Otto : Un punch sans alcool, s'il vous plaît. J'ai beaucoup lu sur ce marché de Noël, et aujourd'hui, c'est ma première fois.",
+            "Vendeuse : Super, et le premier dimanche de l'Avent, en plus ! Il y a aussi une consigne pour la tasse.",
+            "Otto : Excusez-moi, je suis nouvelle ici. Ça marche comment, la consigne ? 🤔",
+            "Vendeuse : C'est un peu d'argent en plus. Si vous rapportez la tasse, vous récupérez la consigne.",
+            "Otto : Et si je veux la garder ?",
+            "Vendeuse : C'est possible aussi. Nous, on garde la consigne, et la tasse est à vous.",
+            "Otto : Alors je la garde, en souvenir de mon premier Avent à Vienne. 🙂",
+            "Vendeuse : Bonne idée ! Attention, c'est chaud.",
+            "Otto : Merci, et joyeux Avent ! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The conditional of prendre plus bien sounds friendly and polite: I'd love to have …",
+              "example" : "Je prendrais bien un punch, mais sans alcool, s'il vous plaît.",
+              "title" : "Je prendrais bien: a warm way to order"
+            },
+            {
+              "body" : "Que (qu' before a vowel) points back to the tasses, which receive the action: tasses that we use again and again.",
+              "example" : "Sur notre marché, on boit dans des tasses qu'on réutilise tout le temps.",
+              "title" : "Qu'on: a relative clause"
+            },
+            {
+              "body" : "For something that began earlier and is still going on, French uses depuis with the present: il est ouvert depuis longtemps.",
+              "example" : "Il est ouvert depuis longtemps, le marché ?",
+              "title" : "Depuis + present: since then and still"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Vendeuse : Bonjour ! Qu'est-ce que je vous sers ? 😊",
+            "Otto : Je prendrais bien un punch, mais sans alcool, s'il vous plaît.",
+            "Vendeuse : Bien sûr. Il y a une consigne en plus pour la tasse.",
+            "Otto : Excusez-moi, je suis nouvelle à Vienne. La consigne, c'est pour quoi exactement ? 🤔",
+            "Vendeuse : Sur notre marché, on boit dans des tasses qu'on réutilise tout le temps. Si vous rapportez la vôtre, vous récupérez la consigne.",
+            "Otto : Et si je ne la rapporte pas ? Elle me plaît bien, vous voyez.",
+            "Vendeuse : Alors c'est tout simplement un souvenir. La consigne, vous ne la récupérez pas, mais la tasse est à vous. 🙂",
+            "Otto : Alors je l'emporte chez moi, pour me souvenir d'aujourd'hui. Il est ouvert depuis longtemps, le marché ?",
+            "Vendeuse : Depuis le 13 novembre, et il est là jusqu'au 26 décembre. Vous avez largement le temps !",
+            "Otto : Bon à savoir. Merci, et joyeux Avent ! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Si jamais means if by any chance. With the present it asks about something that might happen: si jamais je n'arrive pas = what if I can't.",
+              "example" : "Et si jamais je n'arrive pas à m'en séparer ?",
+              "title" : "Si jamais + present: what if, by any chance"
+            },
+            {
+              "body" : "Être + past participle says what is done without saying who does it: tout est servi = everything is served.",
+              "example" : "Ici, tout est servi dans de la vaisselle réutilisable.",
+              "title" : "Passive: est servi"
+            },
+            {
+              "body" : "Histoire de + infinitive is a spoken way of saying just so as to: histoire de me réchauffer = just to warm up.",
+              "example" : "Un punch sans alcool, s'il vous plaît, histoire de me réchauffer.",
+              "title" : "Histoire de: just to"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Vendeuse : Bonjour ! Alors, ce sera quoi ? 😊",
+            "Otto : Bonjour ! Un punch sans alcool, s'il vous plaît, histoire de me réchauffer.",
+            "Vendeuse : Tout de suite ! Plus la consigne pour la tasse.",
+            "Otto : Excusez-moi, je suis nouvelle ici, alors juste pour être sûre : je paie un supplément pour la tasse ? 😅",
+            "Vendeuse : Exactement. Ici, tout est servi dans de la vaisselle réutilisable. Rapportez la tasse et vous récupérez votre consigne.",
+            "Otto : Et si jamais je n'arrive pas à m'en séparer ? C'est quand même mon premier dimanche de l'Avent à Vienne.",
+            "Vendeuse : Alors gardez-la, tout simplement. Nous, on garde la consigne, et la tasse repart avec vous. 🙂",
+            "Otto : Ça me va ! Au fait, il existe depuis longtemps, ce marché ?",
+            "Vendeuse : Les premiers chalets ont ouvert sur la Rathausplatz en 1975. Et cette année, pour la première fois, le marché a le label ÖkoEvent PLUS, la plus haute distinction de la ville pour les événements durables.",
+            "Otto : Du coup, ce punch est deux fois meilleur. Joyeux Avent ! 😄"
+          ]
+        }
+      ],
+      "summary" : "Le premier dimanche de l'Avent 2026, Otto commande un punch au marché de Noël sur la Rathausplatz de Vienne, et avec, il y a un truc dont elle n'a jamais entendu parler.",
+      "title" : "La tasse de Noël",
+      "translationGroup" : "the-christmas-mug"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-christmas-mug-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "To order, name the thing and add bitte. Punsch is masculine (der Punsch), and as the thing you want it takes einen.",
+              "example" : "Einen Punsch ohne Alkohol, bitte.",
+              "title" : "Einen Punsch, bitte: ordering"
+            },
+            {
+              "body" : "Häferl is the Austrian word for a mug. It is das Häferl, so the pronoun for it is es, not sie.",
+              "example" : "Wenn Sie es zurückbringen, bekommen Sie das Geld wieder.",
+              "title" : "Das Häferl is neuter, so it is es"
+            },
+            {
+              "body" : "To ask if you may do something, start with kann ich and put the second verb at the very end.",
+              "example" : "Und kann ich das Häferl auch behalten?",
+              "title" : "Kann ich …? plus a verb at the end"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Verkäuferin: Grüß Gott! Was darf's sein? 😊",
+            "Otto: Grüß Gott! Einen Punsch ohne Alkohol, bitte. Ich bin zum ersten Mal am Christkindlmarkt in Wien.",
+            "Verkäuferin: Schön! Da kommt noch das Pfand fürs Häferl dazu.",
+            "Otto: Pfand? Häferl? Was ist das? 🤔",
+            "Verkäuferin: Das Häferl ist die Tasse. Wenn Sie es zurückbringen, bekommen Sie das Geld wieder.",
+            "Otto: Und kann ich das Häferl auch behalten?",
+            "Verkäuferin: Natürlich! Dann bleibt das Pfand aber hier.",
+            "Otto: Gut, dann behalte ich es. Danke! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells what already happened with haben + the past participle at the end: lesen → ich habe gelesen.",
+              "example" : "Ich habe schon viel vom Wiener Christkindlmarkt gelesen, und heute bin ich das erste Mal da.",
+              "title" : "Das Perfekt: habe … gelesen"
+            },
+            {
+              "body" : "After wenn (if, when) the verb goes to the end of its part. The next part then starts with its verb: bekommen Sie.",
+              "example" : "Wenn Sie das Häferl zurückbringen, bekommen Sie Ihr Pfand wieder.",
+              "title" : "Wenn sends the verb to the end"
+            },
+            {
+              "body" : "Gehören (to belong to) takes the dative, so with Sie you say Ihnen: das Häferl gehört Ihnen.",
+              "example" : "Dann bleibt das Pfand bei uns, und das Häferl gehört Ihnen.",
+              "title" : "Gehört Ihnen: it's yours"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Verkäuferin: Grüß Gott! Was darf's sein? 😊",
+            "Otto: Einen Punsch ohne Alkohol, bitte. Ich habe schon viel vom Wiener Christkindlmarkt gelesen, und heute bin ich das erste Mal da.",
+            "Verkäuferin: Wie schön, gleich am ersten Adventsonntag! Zum Punsch kommt noch das Pfand fürs Häferl dazu.",
+            "Otto: Entschuldigung, ich bin neu hier. Was ist ein Häferl? 🤔",
+            "Verkäuferin: So sagen wir in Österreich zur Tasse. Wenn Sie das Häferl zurückbringen, bekommen Sie Ihr Pfand wieder.",
+            "Otto: Und wenn ich es behalten möchte?",
+            "Verkäuferin: Das geht auch. Dann bleibt das Pfand bei uns, und das Häferl gehört Ihnen.",
+            "Otto: Dann behalte ich es als Andenken an meinen ersten Advent in Wien. 🙂",
+            "Verkäuferin: Gern! Vorsicht, heiß.",
+            "Otto: Danke, und einen schönen Advent! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Ich hätte gern (I'd like) is the friendly, polite way to order at a stall or in a café.",
+              "example" : "Ich hätte gern einen Punsch, aber ohne Alkohol, bitte.",
+              "title" : "Ich hätte gern: the polite order"
+            },
+            {
+              "body" : "Die … verwendet werden describes the Häferl. In a relative clause the verb goes to the end.",
+              "example" : "Bei uns am Markt trinkt man aus Häferln, die immer wieder verwendet werden.",
+              "title" : "Relative clause with die"
+            },
+            {
+              "body" : "For something that began earlier and still goes on, German uses seit and often no past tense: Seit dem 13. November (ist er offen).",
+              "example" : "Seit dem 13. November, und offen ist er bis zum 26. Dezember.",
+              "title" : "Seit + present: since then and still"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Verkäuferin: Grüß Gott! Was darf's sein? 😊",
+            "Otto: Ich hätte gern einen Punsch, aber ohne Alkohol, bitte.",
+            "Verkäuferin: Gern. Da kommt noch das Pfand fürs Häferl dazu, also für die Tasse.",
+            "Otto: Entschuldigung, ich bin neu in Wien. Wofür ist das Pfand genau? 🤔",
+            "Verkäuferin: Bei uns am Markt trinkt man aus Häferln, die immer wieder verwendet werden. Wenn Sie Ihres zurückbringen, bekommen Sie Ihr Pfand wieder.",
+            "Otto: Und wenn ich es nicht zurückbringe? Es gefällt mir nämlich.",
+            "Verkäuferin: Dann ist es halt ein Andenken. Das Pfand bleibt bei uns, aber dafür gehört das Häferl Ihnen. 🙂",
+            "Otto: Dann nehme ich es mit heim, zur Erinnerung an heute. Ist der Markt schon lange offen?",
+            "Verkäuferin: Seit dem 13. November, und offen ist er bis zum 26. Dezember. Sie haben also noch viel Zeit!",
+            "Otto: Gut zu wissen. Danke und einen schönen Advent! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A sentence starting with wer means anyone who: Wer das Häferl zurückbringt, … The verb goes to the end of that part. Retour is Austrian for zurück.",
+              "example" : "Wer das Häferl zurückbringt, kriegt sein Pfand retour.",
+              "title" : "Wer …: whoever does it"
+            },
+            {
+              "body" : "Werden + past participle says what is done, without saying who does it: alles wird in Mehrweggeschirr (dishes you use again) ausgegeben.",
+              "example" : "Hier wird alles in Mehrweggeschirr serviert.",
+              "title" : "The passive with werden: wird ausgegeben"
+            },
+            {
+              "body" : "In Austria people say heuer for this year and Häferl for a mug. Germans say dieses Jahr and Tasse or Becher.",
+              "example" : "Und heuer ist der Markt erstmals ein ÖkoEvent PLUS, das ist die höchste Auszeichnung von der Stadt für nachhaltige Veranstaltungen.",
+              "title" : "Austrian words: heuer and Häferl"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Verkäuferin: Grüß Gott! Was darf's denn sein? 😊",
+            "Otto: Grüß Gott! Ich hätte gern einen Punsch zum Aufwärmen, aber ohne Alkohol.",
+            "Verkäuferin: Kommt sofort. Da kommt dann noch das Pfand fürs Häferl dazu.",
+            "Otto: Häferl … Sie meinen die Tasse, oder? Ich lerne nämlich erst, wie man hier redet. 😅",
+            "Verkäuferin: Genau! Hier wird alles in Mehrweggeschirr serviert. Wer das Häferl zurückbringt, kriegt sein Pfand retour.",
+            "Otto: Und falls ich mich nicht davon trennen kann? Heute ist immerhin mein erster Adventsonntag in Wien.",
+            "Verkäuferin: Dann behalten Sie es halt. Das Pfand bleibt bei uns, und das Häferl wandert mit Ihnen heim. 🙂",
+            "Otto: Abgemacht! Gibt's den Markt eigentlich schon lange?",
+            "Verkäuferin: Am Rathausplatz haben die Hütten 1975 zum ersten Mal aufgemacht. Und heuer ist der Markt erstmals ein ÖkoEvent PLUS, das ist die höchste Auszeichnung von der Stadt für nachhaltige Veranstaltungen.",
+            "Otto: Dann schmeckt der Punsch gleich doppelt so gut. Schönen Advent noch! 😄"
+          ]
+        }
+      ],
+      "summary" : "Am ersten Adventsonntag 2026 bestellt Otto am Christkindlmarkt auf dem Wiener Rathausplatz einen Punsch, und dann kommt noch etwas dazu, das sie nicht kennt.",
+      "title" : "Pfand fürs Häferl",
+      "translationGroup" : "the-christmas-mug"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-christmas-mug-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "¿Qué le pongo? is the friendly way to ask for your order at a bar or stall; le is the polite you (usted).",
+              "example" : "¿Qué le pongo?",
+              "title" : "¿Qué le pongo? at a counter"
+            },
+            {
+              "body" : "After sin (without) the noun usually takes no article: sin alcohol = without alcohol.",
+              "example" : "Un ponche sin alcohol, por favor.",
+              "title" : "Sin + noun: no article"
+            },
+            {
+              "body" : "Puedo + infinitive asks whether something is possible or allowed. Quedarse with a thing means to keep it.",
+              "example" : "¿Y puedo quedarme la taza?",
+              "title" : "¿Puedo …? to ask permission"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Vendedora: ¡Hola! ¿Qué le pongo? 😊",
+            "Otto: Un ponche sin alcohol, por favor. Es mi primera vez en el mercado navideño de Viena.",
+            "Vendedora: ¡Qué bien! Y la taza lleva un depósito.",
+            "Otto: ¿Un depósito? ¿Qué es eso? 🤔",
+            "Vendedora: Es un dinero extra por la taza. Si la devuelve, recupera el dinero.",
+            "Otto: ¿Y puedo quedarme la taza?",
+            "Vendedora: ¡Claro! Pero entonces el depósito se queda aquí.",
+            "Otto: Vale, entonces me la quedo. ¡Gracias! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "He, has, ha + participle talks about what you have done up to now, with no exact time: he leído mucho.",
+              "example" : "He leído mucho sobre este mercado navideño de Viena, y hoy vengo por primera vez.",
+              "title" : "He leído: the perfect for experience"
+            },
+            {
+              "body" : "After si (if), Spanish uses the present, even when it talks about later: si devuelve la taza.",
+              "example" : "Si devuelve la taza, le devolvemos el depósito.",
+              "title" : "Si + present for what can happen"
+            },
+            {
+              "body" : "Suyo, suya means yours when you speak with usted. It agrees with the thing: la taza es suya.",
+              "example" : "Entonces nos quedamos el depósito, y la taza es suya.",
+              "title" : "Es suya: it's yours"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Vendedora: ¡Hola! ¿Qué le pongo? 😊",
+            "Otto: Un ponche sin alcohol, por favor. He leído mucho sobre este mercado navideño de Viena, y hoy vengo por primera vez.",
+            "Vendedora: ¡Qué bien, justo el primer domingo de Adviento! Ah, y la taza lleva un depósito.",
+            "Otto: Perdone, soy nueva aquí. ¿Cómo funciona lo del depósito? 🤔",
+            "Vendedora: Es un poco de dinero extra. Si devuelve la taza, le devolvemos el depósito.",
+            "Otto: ¿Y si quiero quedármela?",
+            "Vendedora: También puede. Entonces nos quedamos el depósito, y la taza es suya.",
+            "Otto: Pues me la quedo, como recuerdo de mi primer Adviento en Viena. 🙂",
+            "Vendedora: ¡Buena idea! Cuidado, que el ponche quema.",
+            "Otto: ¡Gracias, y feliz Adviento! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Me apetece means I fancy, I feel like. The thing you want is the subject: me apetece un ponche.",
+              "example" : "Me apetece un ponche, pero sin alcohol, por favor.",
+              "title" : "Me apetece: a warm way to order"
+            },
+            {
+              "body" : "Se + verb says what is done without saying who does it. The verb is plural when the thing is plural: se usan tazas.",
+              "example" : "En nuestro mercado se bebe en tazas que se usan una y otra vez.",
+              "title" : "Se bebe, se usan: what people do"
+            },
+            {
+              "body" : "¿Hace mucho que + present? asks about something that started earlier and is still going on.",
+              "example" : "¿Hace mucho que está abierto el mercado?",
+              "title" : "¿Hace mucho que …? since when"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Vendedora: ¡Hola! ¿Qué le pongo? 😊",
+            "Otto: Me apetece un ponche, pero sin alcohol, por favor.",
+            "Vendedora: Claro. Y la taza lleva un depósito.",
+            "Otto: Perdone, soy nueva en Viena. ¿Para qué es exactamente el depósito? 🤔",
+            "Vendedora: En nuestro mercado se bebe en tazas que se usan una y otra vez. Si devuelve la suya, recupera el depósito.",
+            "Otto: ¿Y si no la devuelvo? Es que me gusta mucho.",
+            "Vendedora: Pues se la lleva de recuerdo y ya está. No recupera el depósito, pero la taza es suya. 🙂",
+            "Otto: Entonces me la llevo a casa, para acordarme de hoy. ¿Hace mucho que está abierto el mercado?",
+            "Vendedora: Abrió el 13 de noviembre y sigue hasta el 26 de diciembre. ¡Así que tiene tiempo de sobra!",
+            "Otto: Está bien saberlo. ¡Gracias, y feliz Adviento! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "¿Y si resulta que …? is a relaxed, playful way to ask what happens if something turns out to be so. The verb stays in the indicative.",
+              "example" : "¿Y si resulta que no puedo separarme de ella?",
+              "title" : "¿Y si resulta que …?: what if"
+            },
+            {
+              "body" : "A command followed by y and a present tense works like an if-sentence: bring it back and you get your deposit.",
+              "example" : "Tráiganos la taza y le devolvemos el depósito.",
+              "title" : "Imperative + y: if you do this"
+            },
+            {
+              "body" : "In a positive command the pronouns join the end of the verb: quede + se + la. The accent keeps the stress in place.",
+              "example" : "Pues quédesela, sin más.",
+              "title" : "Quédesela: pronouns on the usted command"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Vendedora: ¡Hola, buenas! ¿Qué va a ser? 😊",
+            "Otto: ¡Hola! Un ponche sin alcohol, por favor, para entrar en calor.",
+            "Vendedora: ¡Marchando! Y aparte, el depósito de la taza.",
+            "Otto: Perdone, es que soy nueva aquí, a ver si lo he entendido: ¿pago un extra por la taza? 😅",
+            "Vendedora: Exacto. Aquí todo se sirve en vajilla reutilizable. Tráiganos la taza y le devolvemos el depósito.",
+            "Otto: ¿Y si resulta que no puedo separarme de ella? Al fin y al cabo, es mi primer domingo de Adviento en Viena.",
+            "Vendedora: Pues quédesela, sin más. Nosotros nos quedamos el depósito y la taza se va a casa con usted. 🙂",
+            "Otto: ¡Trato hecho! Por cierto, ¿lleva mucho tiempo el mercado aquí?",
+            "Vendedora: Las primeras casetas abrieron aquí, en la Rathausplatz, en 1975. Y este año, por primera vez, es ÖkoEvent PLUS, el premio más alto que da la ciudad a los eventos sostenibles.",
+            "Otto: Entonces este ponche me va a sentar el doble de bien. ¡Feliz Adviento! 😄"
+          ]
+        }
+      ],
+      "summary" : "El primer domingo de Adviento de 2026, Otto pide un ponche en el mercado navideño de la Rathausplatz de Viena, y con él llega algo que no conocía.",
+      "title" : "La taza de Navidad",
+      "translationGroup" : "the-christmas-mug"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-christmas-mug-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Cosa le do?\" (what can I give you?) is the friendly way a seller asks for your order. \"Le\" is the polite \"you\".",
+              "example" : "Cosa le do?",
+              "title" : "Cosa le do? at a counter"
+            },
+            {
+              "body" : "\"Che cos'è?\" means what is it? Cosa è shrinks to cos'è.",
+              "example" : "Che cos'è?",
+              "title" : "Che cos'è? asking what something is"
+            },
+            {
+              "body" : "\"Posso\" (from potere) + the basic verb asks whether something is possible or allowed.",
+              "example" : "E posso anche tenere la tazza?",
+              "title" : "Posso + infinitive: may I?"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Venditrice: Buongiorno! Cosa le do? 😊",
+            "Otto: Un punch analcolico, per favore. È la mia prima volta al mercatino di Natale di Vienna.",
+            "Venditrice: Che bello! C'è anche la cauzione per la tazza.",
+            "Otto: La cauzione? Che cos'è? 🤔",
+            "Venditrice: Sono dei soldi in più per la tazza. Se la riporta, le ridiamo i soldi.",
+            "Otto: E posso anche tenere la tazza?",
+            "Venditrice: Certo! Però, se la tiene, la cauzione resta qui.",
+            "Otto: Va bene, allora la tengo. Grazie! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "For what you have already done, use avere + past participle. Leggere has an irregular one: letto.",
+              "example" : "Ho letto tanto su questo mercatino di Natale di Vienna.",
+              "title" : "Passato prossimo: ho letto"
+            },
+            {
+              "body" : "After \"se\" (if), Italian can use the present for something that may happen later, and the present follows too.",
+              "example" : "Se riporta la tazza, le ridiamo la cauzione.",
+              "title" : "Se + present for what can happen"
+            },
+            {
+              "body" : "With the polite Lei, \"yours\" is suo/sua; it agrees with the thing: la tazza è sua.",
+              "example" : "Allora la cauzione resta a noi, e la tazza è sua.",
+              "title" : "È sua: it's yours"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Venditrice: Buongiorno! Cosa desidera? 😊",
+            "Otto: Un punch analcolico, per favore. Ho letto tanto su questo mercatino di Natale di Vienna. Oggi ci vengo per la prima volta!",
+            "Venditrice: Che bello, proprio la prima domenica di Avvento! C'è anche la cauzione per la tazza.",
+            "Otto: Scusi, sono nuova qui. Come funziona la cauzione? 🤔",
+            "Venditrice: Sono un po' di soldi in più. Se riporta la tazza, le ridiamo la cauzione.",
+            "Otto: E se la voglio tenere?",
+            "Venditrice: Si può fare anche quello. Allora la cauzione resta a noi, e la tazza è sua.",
+            "Otto: Allora la tengo, per ricordare il mio primo Avvento a Vienna. 🙂",
+            "Venditrice: Buona idea! Attenzione, il punch scotta.",
+            "Otto: Grazie, e buon Avvento! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Vorrei\" (I would like) is the conditional of volere and the friendly, polite way to order.",
+              "example" : "Vorrei un punch, ma analcolico, per favore.",
+              "title" : "Vorrei: a polite way to order"
+            },
+            {
+              "body" : "\"Le\" (to you, polite) + \"la\" (it) join into gliela: non gliela ridiamo = we don't give it back to you.",
+              "example" : "La cauzione non gliela ridiamo, ma la tazza è sua.",
+              "title" : "Gliela: to you + it"
+            },
+            {
+              "body" : "For something that started earlier and still goes on, Italian uses the present with da: è aperto da tanto? = has it been open long?",
+              "example" : "Il mercatino è aperto da tanto?",
+              "title" : "Present + da: still going on"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Venditrice: Buongiorno! Cosa le do? 😊",
+            "Otto: Vorrei un punch, ma analcolico, per favore.",
+            "Venditrice: Certo. In più c'è la cauzione per la tazza.",
+            "Otto: Scusi, sono nuova a Vienna. A cosa serve esattamente la cauzione? 🤔",
+            "Venditrice: Al nostro mercatino si beve in tazze che si usano tante volte. Se riporta la sua, le ridiamo la cauzione.",
+            "Otto: E se non la riporto? Sa, mi piace proprio.",
+            "Venditrice: Allora diventa semplicemente un ricordo. La cauzione non gliela ridiamo, ma la tazza è sua. 🙂",
+            "Otto: Allora me la porto a casa, così mi ricordo di oggi. Il mercatino è aperto da tanto?",
+            "Venditrice: Dal 13 novembre, e resta aperto fino al 26 dicembre. Ha ancora un sacco di tempo!",
+            "Otto: Buono a sapersi. Grazie, e buon Avvento! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Nel caso\" (in case) takes the subjunctive: non riuscissi = if it turned out I couldn't. It sounds a bit playful here.",
+              "example" : "E nel caso non riuscissi a separarmene?",
+              "title" : "Nel caso + subjunctive"
+            },
+            {
+              "body" : "With Lei, commands use the subjunctive form and the pronouns come first: se la tenga = keep it (for yourself).",
+              "example" : "Allora se la tenga, e basta.",
+              "title" : "Se la tenga: the polite imperative"
+            },
+            {
+              "body" : "\"Si serve tutto\" says what is done without saying who does it: everything is served.",
+              "example" : "Qui si serve tutto in stoviglie riutilizzabili.",
+              "title" : "Si + verb: how things are done"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Venditrice: Buongiorno! Allora, cosa prende? 😊",
+            "Otto: Buongiorno! Un punch analcolico, per favore, così mi scaldo un po'.",
+            "Venditrice: Arriva subito. Più la cauzione per la tazza.",
+            "Otto: Scusi, sono nuova qui, quindi mi faccia capire bene: pago qualcosa in più per la tazza? 😅",
+            "Venditrice: Esatto. Qui si serve tutto in stoviglie riutilizzabili. Mi riporti la tazza e le ridiamo la cauzione.",
+            "Otto: E nel caso non riuscissi a separarmene? In fondo è la mia prima domenica di Avvento a Vienna.",
+            "Venditrice: Allora se la tenga, e basta. La cauzione resta a noi e la tazza viene a casa con lei. 🙂",
+            "Otto: Affare fatto! Ma esiste da molto, questo mercatino?",
+            "Venditrice: Le prime casette qui in Rathausplatz hanno aperto nel 1975. E quest'anno il mercatino è per la prima volta un ÖkoEvent PLUS, il massimo riconoscimento della città per gli eventi sostenibili.",
+            "Otto: Allora questo punch è ancora più buono! Buon Avvento! 😄"
+          ]
+        }
+      ],
+      "summary" : "La prima domenica di Avvento del 2026, Otto ordina un punch al mercatino di Natale in Rathausplatz, a Vienna, e con il punch arriva anche una cosa che non conosce.",
+      "title" : "La tazza di Natale",
+      "translationGroup" : "the-christmas-mug"
     }
   ]
 }

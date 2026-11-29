@@ -1,10 +1,34 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 47,
+  "contentVersion" : 48,
   "generatedAt" : "2026-11-29",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-11-29",
+      "titles" : {
+        "english" : "The Christmas Mug",
+        "french" : "La tasse de Noël",
+        "german" : "Pfand fürs Häferl",
+        "italian" : "La tazza di Natale",
+        "spanish" : "La taza de Navidad"
+      },
+      "translationGroup" : "the-christmas-mug"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-11-29",
+      "titles" : {
+        "english" : "Hamburg: The First Advent Wreath",
+        "french" : "Hambourg : la première couronne de l'Avent",
+        "german" : "Hamburg: Der erste Adventskranz",
+        "italian" : "Amburgo: la prima corona dell'Avvento",
+        "spanish" : "Hamburgo: la primera corona de Adviento"
+      },
+      "translationGroup" : "hamburg"
+    },
     {
       "category" : "recipes",
       "dateAdded" : "2026-11-29",
@@ -43,5 +67,5 @@
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "e6bec5f07158704835c582e33ee989dbcdf85de18906d8d11178671404d251fa"
+  "sha256" : "917bd2ba331216e6956f3e1052163af25945d52cbbfb1c87aa077ecefaa656de"
 }
