@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 46,
-  "generatedAt" : "2026-11-26",
+  "contentVersion" : 47,
+  "generatedAt" : "2026-11-29",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-11-29",
+      "titles" : {
+        "english" : "Two Words and a Pie",
+        "french" : "Deux mots et une tarte",
+        "german" : "Zwei Wörter und ein Kürbiskuchen",
+        "italian" : "Due parole e una torta",
+        "spanish" : "Dos palabras y una tarta"
+      },
+      "translationGroup" : "the-first-pumpkin-pie"
+    },
     {
       "category" : "bookQuotes",
       "dateAdded" : "2026-11-26",
@@ -28,20 +40,8 @@
         "spanish" : "La mesa higiénica"
       },
       "translationGroup" : "the-hygienic-table"
-    },
-    {
-      "category" : "news",
-      "dateAdded" : "2026-11-24",
-      "titles" : {
-        "english" : "The Leaks Seen from Space",
-        "french" : "Les fuites vues de l'espace",
-        "german" : "Die Lecks, die man nur aus dem All sieht",
-        "italian" : "Le perdite viste dallo spazio",
-        "spanish" : "Las fugas que se ven desde el espacio"
-      },
-      "translationGroup" : "leaks-seen-from-space"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "96c973ee339c182a0e40e6ff4d83231b29d308bdc9a3774cce1b069d7c148125"
+  "sha256" : "e6bec5f07158704835c582e33ee989dbcdf85de18906d8d11178671404d251fa"
 }

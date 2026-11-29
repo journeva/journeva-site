@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 46,
-  "generatedAt" : "2026-11-26",
+  "contentVersion" : 47,
+  "generatedAt" : "2026-11-29",
   "glossary" : {
     "english" : [
       {
@@ -14435,7 +14435,8 @@
       },
       {
         "forms" : [
-          "rich"
+          "rich",
+          "richer"
         ],
         "note" : "As in \"rich sauce.\"",
         "pos" : "adjective",
@@ -24788,7 +24789,8 @@
       },
       {
         "forms" : [
-          "pumpkin"
+          "pumpkin",
+          "pumpkins"
         ],
         "note" : "A large round orange vegetable; in Haiti the soup is made from the joumou squash.",
         "pos" : "noun",
@@ -25828,7 +25830,8 @@
       },
       {
         "forms" : [
-          "chapter"
+          "chapter",
+          "chapters"
         ],
         "note" : "\"Chapter 64\" = the 64th part.",
         "pos" : "noun",
@@ -33735,6 +33738,231 @@
         "note" : "Without someone to guide or lead you: to use your brains unguided.",
         "pos" : "adjective",
         "translation" : "unguided, without help"
+      },
+      {
+        "forms" : [
+          "1796"
+        ],
+        "note" : "Said \"seventeen ninety-six\": English says years in two pairs.",
+        "pos" : "number",
+        "translation" : "1796"
+      },
+      {
+        "forms" : [
+          "45"
+        ],
+        "note" : "Said \"forty-five\"; 45 to 50 minutes = between 45 and 50 minutes.",
+        "pos" : "number",
+        "translation" : "45"
+      },
+      {
+        "forms" : [
+          "amelia",
+          "amelia's"
+        ],
+        "note" : "Amelia Simmons, who wrote American Cookery (1796); Amelia's book = the book of Amelia.",
+        "pos" : "noun",
+        "translation" : "Amelia"
+      },
+      {
+        "forms" : [
+          "simmons"
+        ],
+        "note" : "Amelia Simmons: all we know about her is her name and the words \"an American orphan\" on her book's title page.",
+        "pos" : "noun",
+        "translation" : "Simmons"
+      },
+      {
+        "forms" : [
+          "hartford"
+        ],
+        "note" : "A city in Connecticut, in the north-east of the USA, where American Cookery was printed in 1796.",
+        "pos" : "noun",
+        "translation" : "Hartford"
+      },
+      {
+        "forms" : [
+          "connecticut"
+        ],
+        "note" : "Said \"kuh-NET-i-kut\" (the second c is silent): a small state in the north-east of the USA.",
+        "pos" : "noun",
+        "translation" : "Connecticut"
+      },
+      {
+        "forms" : [
+          "americans"
+        ],
+        "note" : "An American = a person from the United States; Americans = the people.",
+        "pos" : "noun",
+        "translation" : "Americans, people from the USA"
+      },
+      {
+        "forms" : [
+          "orphan"
+        ],
+        "note" : "A child whose mother and father have died.",
+        "pos" : "noun",
+        "translation" : "orphan, a child with no parents"
+      },
+      {
+        "forms" : [
+          "pie"
+        ],
+        "note" : "Food baked in pastry; pumpkin pie = a sweet open tart with a pumpkin filling.",
+        "pos" : "noun",
+        "translation" : "pie, a tart"
+      },
+      {
+        "forms" : [
+          "pompkin"
+        ],
+        "note" : "The old spelling of \"pumpkin\" in Amelia Simmons's 1796 cookbook; today it is spelled pumpkin.",
+        "pos" : "noun",
+        "translation" : "pumpkin (old spelling)"
+      },
+      {
+        "forms" : [
+          "let's"
+        ],
+        "note" : "Short for \"let us\": let's make one = we make one now, together.",
+        "pos" : "other",
+        "translation" : "let us"
+      },
+      {
+        "forms" : [
+          "cranberries"
+        ],
+        "note" : "Small red sour berries from North America; one cranberry, two cranberries.",
+        "pos" : "noun",
+        "translation" : "cranberries"
+      },
+      {
+        "forms" : [
+          "butternut"
+        ],
+        "note" : "A long, pale orange squash with sweet orange flesh, good for pies and soups.",
+        "pos" : "noun",
+        "translation" : "butternut squash"
+      },
+      {
+        "forms" : [
+          "squash"
+        ],
+        "note" : "A family of vegetables like pumpkin and courgette; butternut squash is one kind.",
+        "pos" : "noun",
+        "translation" : "squash"
+      },
+      {
+        "forms" : [
+          "carving"
+        ],
+        "note" : "Carving pumpkins = big pumpkins grown to cut faces into, not for eating; from the verb carve, to cut.",
+        "pos" : "adjective",
+        "translation" : "carving (for cutting faces into)"
+      },
+      {
+        "forms" : [
+          "crust"
+        ],
+        "note" : "The pastry under (and around) a pie.",
+        "pos" : "noun",
+        "translation" : "crust, pastry case"
+      },
+      {
+        "forms" : [
+          "criss-cross"
+        ],
+        "note" : "Lines that cross each other, like a net: a criss-cross of pastry on top of a pie.",
+        "pos" : "noun",
+        "translation" : "criss-cross, a pattern of crossing lines"
+      },
+      {
+        "forms" : [
+          "molasses"
+        ],
+        "note" : "A thick dark brown syrup left over when sugar is made; British English also says black treacle.",
+        "pos" : "noun",
+        "translation" : "molasses, dark sugar syrup"
+      },
+      {
+        "forms" : [
+          "purée"
+        ],
+        "note" : "Said \"PURE-ay\": cooked food crushed until smooth; a tin of pumpkin purée.",
+        "pos" : "noun",
+        "translation" : "purée, a smooth mash"
+      },
+      {
+        "forms" : [
+          "puddings"
+        ],
+        "note" : "In old cookbooks, puddings are soft baked or boiled dishes, sweet or savoury; in British English pudding also means dessert.",
+        "pos" : "noun",
+        "translation" : "puddings"
+      },
+      {
+        "forms" : [
+          "grainy"
+        ],
+        "note" : "With small hard bits inside, not smooth: grainy pumpkin flesh.",
+        "pos" : "adjective",
+        "translation" : "grainy, not smooth"
+      },
+      {
+        "forms" : [
+          "watery"
+        ],
+        "note" : "With too much water, so the taste is weak.",
+        "pos" : "adjective",
+        "translation" : "watery, full of water"
+      },
+      {
+        "forms" : [
+          "roasted"
+        ],
+        "note" : "Cooked in a hot oven without water; from the verb roast.",
+        "pos" : "adjective",
+        "translation" : "roasted, cooked in the oven"
+      },
+      {
+        "forms" : [
+          "steamed"
+        ],
+        "note" : "Cooked in the steam from boiling water; from the verb steam.",
+        "pos" : "adjective",
+        "translation" : "steamed, cooked over boiling water"
+      },
+      {
+        "forms" : [
+          "spelled"
+        ],
+        "note" : "Past of spell: she spelled it \"Pompkin\" = she wrote it with these letters; British English also says spelt.",
+        "pos" : "verb",
+        "translation" : "spelled, wrote (a word) with these letters"
+      },
+      {
+        "forms" : [
+          "whisk"
+        ],
+        "note" : "To mix fast with a fork or a whisk: whisk in 2 eggs = add them and mix fast.",
+        "pos" : "verb",
+        "translation" : "to whisk, to beat quickly"
+      },
+      {
+        "forms" : [
+          "wobbles"
+        ],
+        "note" : "From wobble: to move a little from side to side; the middle of the pie wobbles when it is almost set.",
+        "pos" : "verb",
+        "translation" : "wobbles, shakes a little"
+      },
+      {
+        "forms" : [
+          "tinned"
+        ],
+        "note" : "tinned purée = purée from a tin (US: canned).",
+        "pos" : "adjective",
+        "translation" : "from a tin, canned"
       }
     ],
     "french" : [
@@ -79409,6 +79637,249 @@
         "note" : "Not being grown up in your thinking yet; in Kant, sortir d'une immaturité = to grow out of it, to start thinking for yourself.",
         "pos" : "noun",
         "translation" : "immaturity"
+      },
+      {
+        "forms" : [
+          "1796"
+        ],
+        "note" : "Read « dix-sept cent quatre-vingt-seize » or « mille sept cent quatre-vingt-seize »; en 1796 = in 1796.",
+        "pos" : "number",
+        "translation" : "1796"
+      },
+      {
+        "forms" : [
+          "45"
+        ],
+        "note" : "Read « quarante-cinq »; de 45 à 50 minutes, often just 45 à 50 minutes = 45 to 50 minutes.",
+        "pos" : "number",
+        "translation" : "45"
+      },
+      {
+        "forms" : [
+          "amelia",
+          "d'amelia"
+        ],
+        "note" : "A first name, never translated; de shortens to d' before the vowel: le livre d'Amelia = Amelia's book.",
+        "pos" : "noun",
+        "translation" : "Amelia (first name)"
+      },
+      {
+        "forms" : [
+          "simmons"
+        ],
+        "note" : "Amelia Simmons, author of a 1796 cookbook; a surname, never translated.",
+        "pos" : "noun",
+        "translation" : "Simmons (surname)"
+      },
+      {
+        "forms" : [
+          "hartford"
+        ],
+        "note" : "A city name takes no article: à Hartford = in Hartford.",
+        "pos" : "noun",
+        "translation" : "Hartford (city in Connecticut)"
+      },
+      {
+        "forms" : [
+          "connecticut"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine American state, so « dans le Connecticut » for in it.",
+        "pos" : "noun",
+        "translation" : "Connecticut (American state)"
+      },
+      {
+        "forms" : [
+          "pompkin"
+        ],
+        "note" : "An English word, kept in quotation marks: how the word pumpkin was spelled in 1796.",
+        "pos" : "noun",
+        "translation" : "old English spelling of pumpkin"
+      },
+      {
+        "forms" : [
+          "orpheline"
+        ],
+        "gender" : "feminine",
+        "note" : "A girl or woman whose parents are dead; masculine un orphelin.",
+        "pos" : "noun",
+        "translation" : "orphan (female)"
+      },
+      {
+        "forms" : [
+          "canneberges"
+        ],
+        "gender" : "feminine",
+        "note" : "Small sour red berries; in Quebec people say atocas.",
+        "pos" : "noun",
+        "translation" : "cranberries"
+      },
+      {
+        "forms" : [
+          "citrouille"
+        ],
+        "gender" : "feminine",
+        "note" : "The big orange pumpkin; une tarte à la citrouille = a pumpkin pie. Potiron is a close cousin.",
+        "pos" : "noun",
+        "translation" : "pumpkin"
+      },
+      {
+        "forms" : [
+          "butternut"
+        ],
+        "gender" : "feminine",
+        "note" : "Short for courge butternut, a pear-shaped squash with sweet orange flesh; une butternut.",
+        "pos" : "noun",
+        "translation" : "butternut squash"
+      },
+      {
+        "forms" : [
+          "lourde"
+        ],
+        "note" : "Feminine of lourd; lourde pour sa taille = heavy for its size.",
+        "pos" : "adjective",
+        "translation" : "heavy (feminine)"
+      },
+      {
+        "forms" : [
+          "écrase-la"
+        ],
+        "note" : "Tu imperative of écraser with la (it) after a hyphen: écrase-la à la fourchette = mash it with a fork.",
+        "pos" : "verb",
+        "translation" : "mash it, crush it"
+      },
+      {
+        "forms" : [
+          "enfourne"
+        ],
+        "note" : "Imperative of enfourner (to put in the oven, from four = oven): enfourne à 180 degrés = bake at 180 degrees.",
+        "pos" : "verb",
+        "translation" : "put in the oven (tu form)"
+      },
+      {
+        "forms" : [
+          "tremble"
+        ],
+        "note" : "Present (and subjunctive) of trembler: le centre tremble à peine = the middle barely wobbles.",
+        "pos" : "verb",
+        "translation" : "wobbles, shakes"
+      },
+      {
+        "forms" : [
+          "roux"
+        ],
+        "note" : "Sucre roux = brown sugar; also used for red hair (cheveux roux). Same form in the masculine singular and plural.",
+        "pos" : "adjective",
+        "translation" : "reddish-brown"
+      },
+      {
+        "forms" : [
+          "mélasse"
+        ],
+        "gender" : "feminine",
+        "note" : "A thick dark syrup left when sugar is made.",
+        "pos" : "noun",
+        "translation" : "molasses"
+      },
+      {
+        "forms" : [
+          "d'halloween"
+        ],
+        "note" : "De shortens to d' before Halloween; les citrouilles d'Halloween = the big Halloween pumpkins.",
+        "pos" : "noun",
+        "translation" : "of Halloween"
+      },
+      {
+        "forms" : [
+          "chapitres"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of chapitre, a part of a book.",
+        "pos" : "noun",
+        "translation" : "chapters"
+      },
+      {
+        "forms" : [
+          "cuisinaient"
+        ],
+        "note" : "Imparfait of cuisiner (to cook), for a habit: on cuisinait avec des livres anglais.",
+        "pos" : "verb",
+        "translation" : "cooked, used to cook"
+      },
+      {
+        "forms" : [
+          "connaisse"
+        ],
+        "note" : "Subjunctive of connaître; le premier qu'on connaisse = the first one we know of.",
+        "pos" : "verb",
+        "translation" : "know (subjunctive)"
+      },
+      {
+        "forms" : [
+          "croisillon"
+        ],
+        "gender" : "masculine",
+        "note" : "A cross pattern of strips; un croisillon de pâte = a criss-cross of pastry on a pie.",
+        "pos" : "noun",
+        "translation" : "criss-cross, lattice"
+      },
+      {
+        "forms" : [
+          "l'écrivait"
+        ],
+        "note" : "Le (it) shortens to l' before the verb; imparfait of écrire: comme elle l'écrivait = as she spelled it.",
+        "pos" : "verb",
+        "translation" : "wrote it, used to write it"
+      },
+      {
+        "forms" : [
+          "puddings"
+        ],
+        "gender" : "masculine",
+        "note" : "An English loanword; here the baked English puddings of old cookbooks.",
+        "pos" : "noun",
+        "translation" : "puddings"
+      },
+      {
+        "forms" : [
+          "rôtie"
+        ],
+        "note" : "Past participle of rôtir, used as an adjective: de la chair rôtie = roasted flesh.",
+        "pos" : "adjective",
+        "translation" : "roasted (feminine)"
+      },
+      {
+        "forms" : [
+          "vapeur"
+        ],
+        "gender" : "feminine",
+        "note" : "La vapeur = steam; after a food it means steamed: légumes vapeur, chair rôtie ou vapeur.",
+        "pos" : "noun",
+        "translation" : "steam; steamed"
+      },
+      {
+        "forms" : [
+          "granuleuses"
+        ],
+        "note" : "With little grains you feel in the mouth; from grain. Masculine granuleux; une chair granuleuse = grainy flesh.",
+        "pos" : "adjective",
+        "translation" : "grainy (feminine plural)"
+      },
+      {
+        "forms" : [
+          "laisse-la"
+        ],
+        "note" : "Laisser (to let) + la: « Laisse-la refroidir » = let it (the pie, la tarte) cool.",
+        "pos" : "verb",
+        "translation" : "let it (her)"
+      },
+      {
+        "forms" : [
+          "refroidir"
+        ],
+        "note" : "« Laisse-la refroidir, puis coupe » = let it cool, then cut.",
+        "pos" : "verb",
+        "translation" : "to cool, to cool down"
       }
     ],
     "german" : [
@@ -127257,6 +127728,357 @@
         "note" : "Partizip II of zurückhalten, with -ge- after the separable particle zurück-: „hätte er seine zurückgehalten“ = he would have held his back.",
         "pos" : "verb",
         "translation" : "held back"
+      },
+      {
+        "forms" : [
+          "1796"
+        ],
+        "note" : "Said „siebzehnhundertsechsundneunzig“: German says years in hundreds, and in the tens the units come first. A year alone needs no „im“: „1796 hat Amelia Simmons …“.",
+        "pos" : "number",
+        "translation" : "1796"
+      },
+      {
+        "forms" : [
+          "45"
+        ],
+        "note" : "Said „fünfundvierzig“: in German the units come first, five-and-forty; „45 bis 50 Minuten“ = 45 to 50 minutes.",
+        "pos" : "number",
+        "translation" : "45"
+      },
+      {
+        "forms" : [
+          "amelia"
+        ],
+        "note" : "Amelia Simmons wrote the first known cookbook by an American (1796); the title page is all we know about her.",
+        "pos" : "other",
+        "translation" : "Amelia (a woman's first name)"
+      },
+      {
+        "forms" : [
+          "amelias"
+        ],
+        "note" : "Possessive of Amelia: German adds -s with no apostrophe: „Amelias Buch“ = Amelia's book.",
+        "pos" : "other",
+        "translation" : "Amelia's"
+      },
+      {
+        "forms" : [
+          "amerikaner"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Amerikaner, plural die Amerikaner (same form): „Amerikaner hatten aus englischen Büchern gekocht“ = Americans had cooked from English books.",
+        "pos" : "noun",
+        "translation" : "Americans; an American (man)"
+      },
+      {
+        "forms" : [
+          "amerikas"
+        ],
+        "gender" : "neuter",
+        "note" : "Genitive of Amerika: „Amerikas Köche“ = America's cooks, the cooks in America.",
+        "pos" : "noun",
+        "translation" : "America's"
+      },
+      {
+        "forms" : [
+          "braunem"
+        ],
+        "note" : "Braun after „mit“ with a masculine noun and no article: „mit braunem Zucker“ = with brown sugar.",
+        "pos" : "adjective",
+        "translation" : "brown"
+      },
+      {
+        "forms" : [
+          "butternut"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Butternut, short for der Butternut-Kürbis: a pear-shaped squash with sweet orange flesh.",
+        "pos" : "noun",
+        "translation" : "butternut squash"
+      },
+      {
+        "forms" : [
+          "butternut-kürbis"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Butternut-Kürbis: a pear-shaped squash with sweet orange flesh, good for a pie.",
+        "pos" : "noun",
+        "translation" : "butternut squash"
+      },
+      {
+        "forms" : [
+          "connecticut"
+        ],
+        "note" : "A small state in the northeast of America; German keeps the English name: „in Hartford, Connecticut“.",
+        "pos" : "other",
+        "translation" : "Connecticut"
+      },
+      {
+        "forms" : [
+          "cranberries",
+          "cranberrys"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Cranberry, plural Cranberrys: a small sour red berry from North America.",
+        "pos" : "noun",
+        "translation" : "cranberries"
+      },
+      {
+        "forms" : [
+          "englischen"
+        ],
+        "note" : "Englisch after a preposition in the plural: „aus englischen Büchern“ = from English books.",
+        "pos" : "adjective",
+        "translation" : "English"
+      },
+      {
+        "forms" : [
+          "körnig"
+        ],
+        "note" : "From das Korn (grain): with a rough, sandy feel in the mouth. Big carving pumpkins are „wässrig und körnig“ = watery and grainy.",
+        "pos" : "adjective",
+        "translation" : "grainy"
+      },
+      {
+        "forms" : [
+          "gedämpft"
+        ],
+        "note" : "Past participle of dämpfen (to steam): cooked over boiling water, not in it.",
+        "pos" : "adjective",
+        "translation" : "steamed"
+      },
+      {
+        "forms" : [
+          "gewürze"
+        ],
+        "gender" : "neuter",
+        "note" : "Plural of das Gewürz: cinnamon, ginger and nutmeg are Gewürze.",
+        "pos" : "noun",
+        "translation" : "spices"
+      },
+      {
+        "forms" : [
+          "halloween-kürbisse"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Halloween-Kürbis: the big pumpkins people carve faces into; good for a lantern, watery in a pie.",
+        "pos" : "noun",
+        "translation" : "big Halloween pumpkins"
+      },
+      {
+        "forms" : [
+          "hartford"
+        ],
+        "note" : "A city in Connecticut, in the northeast of America, where Amelia Simmons's cookbook came out in 1796.",
+        "pos" : "other",
+        "translation" : "Hartford"
+      },
+      {
+        "forms" : [
+          "heutige"
+        ],
+        "note" : "From heute (today): „der heutige Kuchen“ = today's pie, the pie as we make it now.",
+        "pos" : "adjective",
+        "translation" : "today's"
+      },
+      {
+        "forms" : [
+          "kürbiskuchen"
+        ],
+        "gender" : "masculine",
+        "note" : "Kürbis + Kuchen: der Kürbiskuchen, a sweet pie with a pumpkin filling; a dish many Americans eat at the end of November.",
+        "pos" : "noun",
+        "translation" : "pumpkin pie"
+      },
+      {
+        "forms" : [
+          "kürbispüree"
+        ],
+        "gender" : "neuter",
+        "note" : "Kürbis + Püree: das Kürbispüree, cooked and mashed pumpkin; „eine Dose Kürbispüree“ = a tin of pumpkin purée.",
+        "pos" : "noun",
+        "translation" : "pumpkin purée"
+      },
+      {
+        "forms" : [
+          "melasse"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Melasse: a thick dark syrup left over when sugar is made.",
+        "pos" : "noun",
+        "translation" : "molasses"
+      },
+      {
+        "forms" : [
+          "mürbeteigboden"
+        ],
+        "gender" : "masculine",
+        "note" : "Mürbeteig (shortcrust pastry) + Boden (base): der Mürbeteigboden, the pastry base of a tart or pie.",
+        "pos" : "noun",
+        "translation" : "shortcrust pastry case"
+      },
+      {
+        "forms" : [
+          "pompkin"
+        ],
+        "note" : "An old way to write the English word pumpkin, used in Amelia Simmons's cookbook of 1796. In German: der Kürbis.",
+        "pos" : "noun",
+        "translation" : "old English spelling of pumpkin"
+      },
+      {
+        "forms" : [
+          "puddingrezepten"
+        ],
+        "gender" : "neuter",
+        "note" : "Pudding + Rezept, dative plural after „zwischen“: „zwischen den Puddingrezepten“ = among the pudding recipes. Here an old English baked pudding, not the German Pudding dessert.",
+        "pos" : "noun",
+        "translation" : "pudding recipes"
+      },
+      {
+        "forms" : [
+          "püree"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Püree: cooked food mashed until smooth.",
+        "pos" : "noun",
+        "translation" : "purée"
+      },
+      {
+        "forms" : [
+          "reichhaltigeres"
+        ],
+        "note" : "Comparative of reichhaltig (rich, with lots in it): „ihr reichhaltigeres Rezept“ = her richer recipe, with cream and nine eggs.",
+        "pos" : "adjective",
+        "translation" : "richer"
+      },
+      {
+        "forms" : [
+          "schnitzkürbisse"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Schnitzkürbis, from schnitzen (to carve): the big pumpkins for Halloween faces.",
+        "pos" : "noun",
+        "translation" : "carving pumpkins"
+      },
+      {
+        "forms" : [
+          "schreibweise"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Schreibweise, from schreiben (to write) + Weise (way): the way a word is written; „eine alte Schreibweise“ = an old spelling.",
+        "pos" : "noun",
+        "translation" : "spelling"
+      },
+      {
+        "forms" : [
+          "simmons"
+        ],
+        "note" : "Amelia Simmons, author of the first known cookbook by an American, 1796.",
+        "pos" : "other",
+        "translation" : "Simmons (a family name)"
+      },
+      {
+        "forms" : [
+          "teigboden"
+        ],
+        "gender" : "masculine",
+        "note" : "Teig (dough, pastry) + Boden (base): der Teigboden, the pastry base you pour a filling into.",
+        "pos" : "noun",
+        "translation" : "pastry case"
+      },
+      {
+        "forms" : [
+          "teiggitter"
+        ],
+        "gender" : "neuter",
+        "note" : "Teig + Gitter (grid, lattice): das Teiggitter, strips of pastry laid criss-cross on top of a pie.",
+        "pos" : "noun",
+        "translation" : "lattice of pastry, criss-cross of pastry"
+      },
+      {
+        "forms" : [
+          "tischen"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Tisch, dative plural after „auf“: „auf Millionen Tischen“ = on millions of tables.",
+        "pos" : "noun",
+        "translation" : "tables"
+      },
+      {
+        "forms" : [
+          "titelseite"
+        ],
+        "gender" : "feminine",
+        "note" : "Titel + Seite: die Titelseite, the first printed page of a book with its title and author.",
+        "pos" : "noun",
+        "translation" : "title page"
+      },
+      {
+        "forms" : [
+          "verrühr"
+        ],
+        "note" : "Du imperative of verrühren (to stir together): „Verrühr ihn mit 2 Eiern“ = mix it with 2 eggs. Not separable: ver- stays on.",
+        "pos" : "verb",
+        "translation" : "mix, stir together"
+      },
+      {
+        "forms" : [
+          "wackelt"
+        ],
+        "note" : "Er/sie/es form of wackeln (to wobble): „die Mitte wackelt nur noch ein bisschen“ = the middle only wobbles a little now.",
+        "pos" : "verb",
+        "translation" : "wobbles"
+      },
+      {
+        "forms" : [
+          "waise"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Waise, a child whose parents have died; always feminine in grammar, for a girl or a boy. „eine amerikanische Waise“ = an American orphan.",
+        "pos" : "noun",
+        "translation" : "orphan"
+      },
+      {
+        "forms" : [
+          "wässrig"
+        ],
+        "note" : "From Wasser: full of water, with little taste.",
+        "pos" : "adjective",
+        "translation" : "watery"
+      },
+      {
+        "forms" : [
+          "amerikanerin"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Amerikanerin, the woman form of der Amerikaner (-in makes the feminine): „das erste bekannte von einer Amerikanerin“ = the first known one by an American woman.",
+        "pos" : "noun",
+        "translation" : "an American (woman)"
+      },
+      {
+        "forms" : [
+          "abkühlen"
+        ],
+        "note" : "Separable: kühlt … ab = abkühlen. „Erst abkühlen lassen“ = let it cool first.",
+        "pos" : "verb",
+        "translation" : "to cool down"
+      },
+      {
+        "forms" : [
+          "anschneiden"
+        ],
+        "note" : "Separable: schneidet … an = anschneiden, to cut into a cake or bread for the first time.",
+        "pos" : "verb",
+        "translation" : "to cut (the first slice)"
+      },
+      {
+        "forms" : [
+          "dosenpüree"
+        ],
+        "gender" : "neuter",
+        "note" : "Dose (tin) + Püree: das Dosenpüree = tinned purée.",
+        "pos" : "noun",
+        "translation" : "purée from a tin"
       }
     ],
     "italian" : [
@@ -130276,6 +131098,7 @@
           "cucinare",
           "cucinata",
           "cucinate",
+          "cucinato",
           "cucinava",
           "cucinavano",
           "cucini"
@@ -136868,7 +137691,8 @@
           "saperne",
           "sapeva",
           "sapevo",
-          "sappia"
+          "sappia",
+          "sappiamo"
         ],
         "note" : "From sapere. \"Sapere di\" = to taste of, to smell of: \"sanno di granita\" = they taste of granita.",
         "pos" : "verb",
@@ -148525,7 +149349,8 @@
       },
       {
         "forms" : [
-          "inglese"
+          "inglese",
+          "inglesi"
         ],
         "note" : "«Una versione inglese».",
         "pos" : "adjective",
@@ -155928,7 +156753,8 @@
       },
       {
         "forms" : [
-          "zucca"
+          "zucca",
+          "zucche"
         ],
         "gender" : "feminine",
         "note" : "La zucca is pumpkin or squash; una zuppa di zucca = a pumpkin soup (di + the ingredient).",
@@ -157463,6 +158289,7 @@
       },
       {
         "forms" : [
+          "capitoli",
           "capitolo"
         ],
         "gender" : "masculine",
@@ -167799,6 +168626,284 @@
         "note" : "Viltà is cowardice; it ends in stressed -à, so the plural is the same: la pigrizia e la viltà = laziness and cowardice.",
         "pos" : "noun",
         "translation" : "cowardice"
+      },
+      {
+        "forms" : [
+          "1796"
+        ],
+        "note" : "Millesettecentonovantasei; years take the article: nel 1796 = in 1796, è il 1796 = it's 1796.",
+        "pos" : "number",
+        "translation" : "1796"
+      },
+      {
+        "forms" : [
+          "45"
+        ],
+        "note" : "Quarantacinque: 45 o 50 minuti = 45 to 50 minutes.",
+        "pos" : "number",
+        "translation" : "45"
+      },
+      {
+        "forms" : [
+          "acquose"
+        ],
+        "note" : "Feminine plural of acquoso (full of water): le zucche grandi sono acquose = big pumpkins are watery.",
+        "pos" : "adjective",
+        "translation" : "watery"
+      },
+      {
+        "forms" : [
+          "amelia"
+        ],
+        "note" : "Amelia Simmons, author of a cookbook printed in Hartford in 1796; her title page is all we know about her. Il libro di Amelia = Amelia's book.",
+        "pos" : "other",
+        "translation" : "Amelia"
+      },
+      {
+        "forms" : [
+          "arrostita"
+        ],
+        "note" : "Feminine of arrostito, from arrostire (to roast): zucca arrostita = roasted pumpkin.",
+        "pos" : "adjective",
+        "translation" : "roasted"
+      },
+      {
+        "forms" : [
+          "brisée"
+        ],
+        "note" : "From French; in Italian kitchens pasta brisée is plain shortcrust pastry: una base di pasta brisée = a pastry case.",
+        "pos" : "noun",
+        "translation" : "shortcrust (pastry)"
+      },
+      {
+        "forms" : [
+          "butternut"
+        ],
+        "gender" : "feminine",
+        "note" : "Una (zucca) butternut: a pear-shaped squash with sweet orange flesh; also called zucca violina.",
+        "pos" : "noun",
+        "translation" : "butternut squash"
+      },
+      {
+        "forms" : [
+          "canna"
+        ],
+        "gender" : "feminine",
+        "note" : "Zucchero di canna = brown sugar, literally cane sugar.",
+        "pos" : "noun",
+        "translation" : "cane"
+      },
+      {
+        "forms" : [
+          "connecticut"
+        ],
+        "note" : "A state in the north-east of America; Italian uses the article: nel Connecticut = in Connecticut.",
+        "pos" : "other",
+        "translation" : "Connecticut"
+      },
+      {
+        "forms" : [
+          "frontespizio"
+        ],
+        "gender" : "masculine",
+        "note" : "The first printed page of a book, with its title and author: il frontespizio dice = the title page says.",
+        "pos" : "noun",
+        "translation" : "title page"
+      },
+      {
+        "forms" : [
+          "grafia"
+        ],
+        "gender" : "feminine",
+        "note" : "The way a word is written: la vecchia grafia inglese = the old English spelling.",
+        "pos" : "noun",
+        "translation" : "spelling"
+      },
+      {
+        "forms" : [
+          "granulose"
+        ],
+        "note" : "Feminine plural of granuloso: acquose e granulose = watery and grainy.",
+        "pos" : "adjective",
+        "translation" : "grainy"
+      },
+      {
+        "forms" : [
+          "hartford"
+        ],
+        "note" : "A city in Connecticut, in the north-east of America: a Hartford = in Hartford.",
+        "pos" : "other",
+        "translation" : "Hartford"
+      },
+      {
+        "forms" : [
+          "inforna"
+        ],
+        "note" : "Imperative, tu form, of infornare (in + forno, oven): inforna a 180 gradi = bake at 180 degrees.",
+        "pos" : "verb",
+        "translation" : "bake (put in the oven)"
+      },
+      {
+        "forms" : [
+          "intagliare"
+        ],
+        "note" : "To cut shapes into wood or a pumpkin: le zucche da intagliare = carving pumpkins.",
+        "pos" : "verb",
+        "translation" : "to carve"
+      },
+      {
+        "forms" : [
+          "melassa"
+        ],
+        "gender" : "feminine",
+        "note" : "A thick dark syrup left when sugar is made.",
+        "pos" : "noun",
+        "translation" : "molasses"
+      },
+      {
+        "forms" : [
+          "mirtilli"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of mirtillo (blueberry); mirtilli rossi = cranberries, red berries from North America.",
+        "pos" : "noun",
+        "translation" : "cranberries (mirtilli rossi)"
+      },
+      {
+        "forms" : [
+          "pompkin"
+        ],
+        "note" : "Old English spelling of pumpkin, used in Amelia Simmons's 1796 book; in Italian, zucca.",
+        "pos" : "noun",
+        "translation" : "pumpkin (old spelling)"
+      },
+      {
+        "forms" : [
+          "preparala"
+        ],
+        "note" : "Prepara (tu imperative of preparare) + la (it): preparala anche tu = make it yourself too.",
+        "pos" : "verb",
+        "translation" : "make it, prepare it"
+      },
+      {
+        "forms" : [
+          "pudding"
+        ],
+        "gender" : "masculine",
+        "note" : "An English dish, sweet or savoury, often baked; Italian keeps the English word and the plural is the same: tra i pudding = among the puddings.",
+        "pos" : "noun",
+        "translation" : "pudding"
+      },
+      {
+        "forms" : [
+          "purea"
+        ],
+        "gender" : "feminine",
+        "note" : "Mashed fruit or vegetables: una latta di purea = a tin of purée.",
+        "pos" : "noun",
+        "translation" : "purée"
+      },
+      {
+        "forms" : [
+          "ricettario"
+        ],
+        "gender" : "masculine",
+        "note" : "A book of recipes (ricette): il primo ricettario americano = the first American cookbook.",
+        "pos" : "noun",
+        "translation" : "cookbook"
+      },
+      {
+        "forms" : [
+          "simmons"
+        ],
+        "note" : "Amelia Simmons's family name; it never changes.",
+        "pos" : "other",
+        "translation" : "Simmons"
+      },
+      {
+        "forms" : [
+          "stampe"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of stampa; dare alle stampe = to publish a book, literally to give it to the presses.",
+        "pos" : "noun",
+        "translation" : "presses, print"
+      },
+      {
+        "forms" : [
+          "trema"
+        ],
+        "note" : "Present of tremare, lui/lei form: il centro trema solo un po' = the middle only wobbles a little.",
+        "pos" : "verb",
+        "translation" : "wobbles, trembles"
+      },
+      {
+        "forms" : [
+          "un'orfana"
+        ],
+        "gender" : "feminine",
+        "note" : "Un' + orfana: a woman whose parents have died; for a man, un orfano. \"Un'orfana americana\" = \"an American orphan\".",
+        "pos" : "noun",
+        "translation" : "an orphan (a girl or woman)"
+      },
+      {
+        "forms" : [
+          "vapore"
+        ],
+        "gender" : "masculine",
+        "note" : "Al vapore = steamed: zucca al vapore = steamed pumpkin.",
+        "pos" : "noun",
+        "translation" : "steam"
+      },
+      {
+        "forms" : [
+          "all'antica"
+        ],
+        "note" : "All'antica = in the old way: scriveva all'antica = she spelled it the old way.",
+        "pos" : "adverb",
+        "translation" : "the old way, old-style"
+      },
+      {
+        "forms" : [
+          "foderata"
+        ],
+        "note" : "Feminine of foderato, from foderare (to line): una tortiera foderata di brisée = a tin lined with shortcrust pastry.",
+        "pos" : "adjective",
+        "translation" : "lined"
+      },
+      {
+        "forms" : [
+          "guscio"
+        ],
+        "gender" : "masculine",
+        "note" : "Un guscio is a shell (of an egg, a nut); in the kitchen, un guscio di pasta is a pastry case.",
+        "pos" : "noun",
+        "translation" : "shell; (pastry) case"
+      },
+      {
+        "forms" : [
+          "tortiera"
+        ],
+        "gender" : "feminine",
+        "note" : "The round tin a torta bakes in: una tortiera da 24 cm = a 24 cm tin.",
+        "pos" : "noun",
+        "translation" : "cake tin, pie dish"
+      },
+      {
+        "forms" : [
+          "raffreddare"
+        ],
+        "note" : "«Lasciala raffreddare» = let it cool.",
+        "pos" : "verb",
+        "translation" : "to cool, to cool down"
+      },
+      {
+        "forms" : [
+          "tagliarla"
+        ],
+        "note" : "Tagliare (to cut) + la (it, la torta): «prima di tagliarla» = before cutting it.",
+        "pos" : "verb",
+        "translation" : "to cut it"
       }
     ],
     "spanish" : [
@@ -168900,7 +170005,8 @@
       },
       {
         "forms" : [
-          "cremosa"
+          "cremosa",
+          "cremoso"
         ],
         "gender" : "feminine",
         "note" : "Feminine form of cremoso.",
@@ -209617,6 +210723,298 @@
         "note" : "Feminine plural of latino, agreeing with palabras: «dos palabras latinas» = two Latin words, the same as «dos palabras en latín».",
         "pos" : "adjective",
         "translation" : "Latin"
+      },
+      {
+        "forms" : [
+          "1796"
+        ],
+        "note" : "Read «mil setecientos noventa y seis»: the year Amelia Simmons's cookbook came out in Hartford.",
+        "pos" : "number",
+        "translation" : "1796"
+      },
+      {
+        "forms" : [
+          "45"
+        ],
+        "note" : "Read «cuarenta y cinco»: entre 45 y 50 minutos = 45 to 50 minutes.",
+        "pos" : "number",
+        "translation" : "45"
+      },
+      {
+        "forms" : [
+          "aguadas"
+        ],
+        "note" : "From aguado, aguada: with too much water. «Las grandes de Halloween son aguadas» = the big carving pumpkins are watery.",
+        "pos" : "adjective",
+        "translation" : "watery"
+      },
+      {
+        "forms" : [
+          "amelia"
+        ],
+        "note" : "Amelia Simmons, who wrote the first known cookbook by an American (Hartford, 1796). We know almost nothing else about her.",
+        "pos" : "noun",
+        "translation" : "Amelia (first name)"
+      },
+      {
+        "forms" : [
+          "americana",
+          "americano"
+        ],
+        "note" : "«Una huérfana americana» = an American orphan, the words on Amelia's title page; «el primer libro de cocina americano» = the first American cookbook.",
+        "pos" : "adjective",
+        "translation" : "American"
+      },
+      {
+        "forms" : [
+          "américa"
+        ],
+        "gender" : "feminine",
+        "note" : "Here the country that became the United States; «los cocineros de América» = cooks in America.",
+        "pos" : "noun",
+        "translation" : "America"
+      },
+      {
+        "forms" : [
+          "aplasta",
+          "aplástalos"
+        ],
+        "note" : "From aplastar, to crush or mash: «aplasta 500 g» = mash 500 g; with the pronoun on the end, aplástalos = mash them.",
+        "pos" : "verb",
+        "translation" : "mash (imperative); mash them"
+      },
+      {
+        "forms" : [
+          "arándanos"
+        ],
+        "gender" : "masculine",
+        "note" : "«Arándanos rojos» = cranberries; arándanos on its own usually means blueberries.",
+        "pos" : "noun",
+        "translation" : "cranberries (arándanos rojos); blueberries"
+      },
+      {
+        "forms" : [
+          "asa"
+        ],
+        "note" : "From asar, to roast in the oven: «asa o cuece al vapor 500 g» = roast or steam 500 g. (Un asa is also a handle, but here it's the verb.)",
+        "pos" : "verb",
+        "translation" : "roast (imperative)"
+      },
+      {
+        "forms" : [
+          "batiendo"
+        ],
+        "note" : "Gerund of batir: «incorpora los huevos batiendo bien» = whisk the eggs in well.",
+        "pos" : "verb",
+        "translation" : "beating, whisking"
+      },
+      {
+        "forms" : [
+          "básicamente"
+        ],
+        "note" : "«Básicamente, la tarta de hoy» = basically today's pie.",
+        "pos" : "adverb",
+        "translation" : "basically"
+      },
+      {
+        "forms" : [
+          "capítulos"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of capítulo: «tomó prestados capítulos enteros» = she borrowed whole chapters.",
+        "pos" : "noun",
+        "translation" : "chapters"
+      },
+      {
+        "forms" : [
+          "connecticut"
+        ],
+        "note" : "A state in the north-east of America; Hartford is its capital today.",
+        "pos" : "noun",
+        "translation" : "Connecticut"
+      },
+      {
+        "forms" : [
+          "enrejado"
+        ],
+        "gender" : "masculine",
+        "note" : "«Un enrejado de masa» = a criss-cross of pastry strips on top of a pie.",
+        "pos" : "noun",
+        "translation" : "lattice, criss-cross"
+      },
+      {
+        "forms" : [
+          "granulosas"
+        ],
+        "note" : "From granuloso, granulosa: with a grainy texture. «Aguadas y granulosas» = watery and grainy.",
+        "pos" : "adjective",
+        "translation" : "grainy"
+      },
+      {
+        "forms" : [
+          "halloween"
+        ],
+        "note" : "The night of 31 October; «las calabazas grandes de Halloween» = the big pumpkins people carve.",
+        "pos" : "noun",
+        "translation" : "Halloween"
+      },
+      {
+        "forms" : [
+          "hartford"
+        ],
+        "note" : "A city in Connecticut, where Amelia Simmons's cookbook came out in 1796.",
+        "pos" : "noun",
+        "translation" : "Hartford"
+      },
+      {
+        "forms" : [
+          "huérfana"
+        ],
+        "gender" : "feminine",
+        "note" : "A girl or woman whose parents have died; huérfano for a man. «Una huérfana americana» = an American orphan.",
+        "pos" : "noun",
+        "translation" : "orphan (a woman)"
+      },
+      {
+        "forms" : [
+          "ingleses"
+        ],
+        "note" : "Plural of inglés: «libros ingleses» = English books.",
+        "pos" : "adjective",
+        "translation" : "English (plural)"
+      },
+      {
+        "forms" : [
+          "melaza"
+        ],
+        "gender" : "feminine",
+        "note" : "A thick dark syrup made from sugar cane.",
+        "pos" : "noun",
+        "translation" : "molasses"
+      },
+      {
+        "forms" : [
+          "moreno"
+        ],
+        "note" : "«Azúcar moreno» = brown sugar; for a person, moreno means dark-haired or tanned.",
+        "pos" : "adjective",
+        "translation" : "brown (sugar)"
+      },
+      {
+        "forms" : [
+          "pesada"
+        ],
+        "note" : "Feminine of pesado: «una calabaza pequeña y pesada para su tamaño» = a small pumpkin, heavy for its size.",
+        "pos" : "adjective",
+        "translation" : "heavy"
+      },
+      {
+        "forms" : [
+          "pompkin"
+        ],
+        "note" : "How Amelia Simmons spelled the English word pumpkin (calabaza) in 1796; always in quotation marks.",
+        "pos" : "noun",
+        "translation" : "old English spelling of pumpkin"
+      },
+      {
+        "forms" : [
+          "portada"
+        ],
+        "gender" : "feminine",
+        "note" : "The first page of a book with its title and author: «su portada solo dice…» = her title page only says…",
+        "pos" : "noun",
+        "translation" : "title page; cover"
+      },
+      {
+        "forms" : [
+          "prestados"
+        ],
+        "note" : "«Tomar prestado» = to borrow; prestados agrees with capítulos: «tomó prestados capítulos enteros» = she borrowed whole chapters.",
+        "pos" : "adjective",
+        "translation" : "borrowed"
+      },
+      {
+        "forms" : [
+          "pudines"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of pudin. In old English cookbooks a pudding is often a baked dish, sweet or savoury.",
+        "pos" : "noun",
+        "translation" : "puddings"
+      },
+      {
+        "forms" : [
+          "quebrada"
+        ],
+        "note" : "«Masa quebrada» = shortcrust pastry; on its own quebrada means broken.",
+        "pos" : "adjective",
+        "translation" : "shortcrust (in masa quebrada)"
+      },
+      {
+        "forms" : [
+          "sabemos"
+        ],
+        "note" : "From saber: «de ella solo sabemos dos palabras» = we only know two words about her.",
+        "pos" : "verb",
+        "translation" : "we know"
+      },
+      {
+        "forms" : [
+          "simmons"
+        ],
+        "note" : "Amelia Simmons: her 1796 title page calls her only «una huérfana americana».",
+        "pos" : "noun",
+        "translation" : "Simmons (surname)"
+      },
+      {
+        "forms" : [
+          "tiembla",
+          "tiemble"
+        ],
+        "note" : "From temblar (e → ie): «el centro solo tiembla un poco» = the middle only wobbles a little; after hasta que it takes the subjunctive: hasta que apenas tiemble.",
+        "pos" : "verb",
+        "translation" : "wobbles, trembles"
+      },
+      {
+        "forms" : [
+          "vapor"
+        ],
+        "gender" : "masculine",
+        "note" : "«Al vapor» = steamed: «cuece al vapor» = steam (it).",
+        "pos" : "noun",
+        "translation" : "steam"
+      },
+      {
+        "forms" : [
+          "bátelo"
+        ],
+        "note" : "Tú imperative of batir (bate) with lo (it) attached; the accent keeps the stress on ba-: «Añade 2 huevos … y bátelo todo» = add 2 eggs … and beat it all.",
+        "pos" : "verb",
+        "translation" : "beat it"
+      },
+      {
+        "forms" : [
+          "hazte"
+        ],
+        "note" : "Tú imperative of hacerse (haz + te). «Hazte con una calabaza pequeña» = get yourself a small pumpkin; hacerse con algo = to get hold of something.",
+        "pos" : "verb",
+        "translation" : "get yourself, get hold of"
+      },
+      {
+        "forms" : [
+          "cortarla"
+        ],
+        "note" : "Cortar (to cut) + la (it, la tarta): «antes de cortarla» = before cutting it.",
+        "pos" : "verb",
+        "translation" : "to cut it"
+      },
+      {
+        "forms" : [
+          "enfriar"
+        ],
+        "note" : "«Déjala enfriar» = let it cool.",
+        "pos" : "verb",
+        "translation" : "to cool, to cool down"
       }
     ]
   },
@@ -210830,6 +212228,107 @@
           "es" : "¿Dónde tienes que toser?",
           "fr" : "Où est-ce que tu dois tousser ?",
           "it" : "Dove devi tossire?"
+        }
+      }
+    ],
+    "the-first-pumpkin-pie" : [
+      {
+        "answers" : [
+          {
+            "de" : "1796",
+            "en" : "In 1796",
+            "es" : "En 1796",
+            "fr" : "En 1796",
+            "it" : "Nel 1796"
+          },
+          {
+            "de" : "1996",
+            "en" : "In 1996",
+            "es" : "En 1996",
+            "fr" : "En 1996",
+            "it" : "Nel 1996"
+          },
+          {
+            "de" : "1696",
+            "en" : "In 1696",
+            "es" : "En 1696",
+            "fr" : "En 1696",
+            "it" : "Nel 1696"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Wann schreibt Amelia Simmons ihr Kochbuch?",
+          "en" : "When does Amelia Simmons write her cookbook?",
+          "es" : "¿Cuándo escribe Amelia Simmons su libro de cocina?",
+          "fr" : "Quand Amelia Simmons écrit-elle son livre de cuisine ?",
+          "it" : "In che anno Amelia Simmons scrive il suo libro di cucina?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Kartoffel",
+            "en" : "Potato",
+            "es" : "Patata",
+            "fr" : "La pomme de terre",
+            "it" : "La patata"
+          },
+          {
+            "de" : "Karotte",
+            "en" : "Carrot",
+            "es" : "Zanahoria",
+            "fr" : "La carotte",
+            "it" : "La carota"
+          },
+          {
+            "de" : "Kürbis",
+            "en" : "Pumpkin",
+            "es" : "Calabaza",
+            "fr" : "La citrouille",
+            "it" : "La zucca"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Welches Gemüse kommt in den Kuchen?",
+          "en" : "What vegetable goes in the pie?",
+          "es" : "¿Qué verdura lleva la tarta?",
+          "fr" : "Quel légume va dans la tarte ?",
+          "it" : "Quale verdura va nella torta?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "80 Grad",
+            "en" : "80 degrees",
+            "es" : "A 80 grados",
+            "fr" : "80 degrés",
+            "it" : "80 gradi"
+          },
+          {
+            "de" : "180 Grad",
+            "en" : "180 degrees",
+            "es" : "A 180 grados",
+            "fr" : "180 degrés",
+            "it" : "180 gradi"
+          },
+          {
+            "de" : "280 Grad",
+            "en" : "280 degrees",
+            "es" : "A 280 grados",
+            "fr" : "280 degrés",
+            "it" : "280 gradi"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Wie heiß ist der Ofen für den Kuchen?",
+          "en" : "How hot is the oven for the pie?",
+          "es" : "¿A qué temperatura se hornea la tarta?",
+          "fr" : "À quelle température cuit la tarte ?",
+          "it" : "A quanti gradi va il forno per la torta?"
         }
       }
     ],
@@ -273937,6 +275436,601 @@
       "summary" : "Nel 1784 un professore di Königsberg ha risposto alla grande domanda di una rivista, e le sue due parole latine spingono ancora chi impara a smettere di sbirciare e a provare.",
       "title" : "Abbi coraggio",
       "translationGroup" : "have-courage"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-first-pumpkin-pie",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A recipe gives steps with the base verb and no subject: pick, cook, mash, add, pour, bake. It sounds friendly, not rude.",
+              "example" : "Pour it into a pastry case and bake at 180 degrees.",
+              "title" : "The imperative for a recipe"
+            },
+            {
+              "body" : "The story is in the present, but \"back then\" opens a short look at the past, so has → had.",
+              "example" : "Back then, cooks in America had English books.",
+              "title" : "Back then + had: one look back"
+            },
+            {
+              "body" : "Storytellers often say \"It's 1796\" and go on in the present, as if you are there: it's, writes, know.",
+              "example" : "It's 1796 in Hartford, Connecticut, and Amelia Simmons writes a cookbook.",
+              "title" : "It's 1796: telling the past in the present"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's 1796 in Hartford, Connecticut, and Amelia Simmons writes a cookbook. But all we know about her is two words: \"American orphan\".",
+            "Back then, cooks in America had English books. But Amelia's book is different: corn, cranberries, pumpkin pie!",
+            "Let's make one. Pick a small pumpkin, heavy for its size. Cook 500 g until soft, and mash it. Then add eggs, milk, sugar and spices.",
+            "Pour it into a pastry case and bake at 180 degrees. After 45 to 50 minutes, the middle only wobbles a little.",
+            "Amelia is just a name and two words. But her pie is on millions of tables every November."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the past simple: regular verbs add -ed (publish → published, use → used); some verbs have their own form (have → had).",
+              "example" : "Back then, cooks in America used English books.",
+              "title" : "The past simple: published, used, had"
+            },
+            {
+              "body" : "\"Until\" says when an action stops: you bake, and you stop when the middle only wobbles. After \"until\", English uses the present.",
+              "example" : "Bake at 180 degrees for 45 to 50 minutes, until the middle only wobbles a little.",
+              "title" : "Until: up to the moment that"
+            },
+            {
+              "body" : "\"For its size\" compares a thing with what you expect from its size: a small pumpkin that weighs a lot.",
+              "example" : "Pick a small pumpkin, heavy for its size, or a butternut squash.",
+              "title" : "Heavy for its size"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "In 1796, in Hartford, Connecticut, Amelia Simmons published a little cookbook. People call it the first one by an American.",
+            "Back then, cooks in America used English books. Amelia's book had corn, cranberries and pumpkin pie, which she spelled \"Pompkin\". We know just two words about her: \"American orphan\".",
+            "Pick a small pumpkin, heavy for its size, or a butternut squash. Cook 500 g until soft and mash it. Mix in 2 eggs, 150 ml of milk, 100 g of brown sugar and spices.",
+            "Pour it into a pastry case. Bake at 180 degrees for 45 to 50 minutes, until the middle only wobbles a little.",
+            "A name, two words, and a pie on millions of tables every November."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Had + past participle goes one step further back: cooks used English books before the moment of 1796.",
+              "example" : "Until then, cooks in America had used English books, but hers had corn, cranberries and pumpkin.",
+              "title" : "The past perfect: had used"
+            },
+            {
+              "body" : "\"Barely\" means only just, almost not: the middle moves, but very little. It goes before the verb.",
+              "example" : "Bake in a 24 cm pastry case at 180 degrees for 45 to 50 minutes, until it barely wobbles.",
+              "title" : "Barely: almost not"
+            },
+            {
+              "body" : "\"One\" stands for a noun we have just said, so we don't repeat it: the first one = the first cookbook.",
+              "example" : "In 1796, in Hartford, Connecticut, Amelia Simmons published a thin cookbook, the first known one by an American.",
+              "title" : "The first one: one instead of the noun"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "In 1796, in Hartford, Connecticut, Amelia Simmons published a thin cookbook, the first known one by an American.",
+            "Until then, cooks in America had used English books, but hers had corn, cranberries and pumpkin. The title page calls her \"an American orphan\".",
+            "One \"Pompkin\" recipe was milk, eggs, molasses and ginger in a crust: basically today's pie.",
+            "Pick a small pumpkin, heavy for its size, or a butternut; carving pumpkins are watery. Cook and mash 500 g, or use a tin of purée. Beat in 2 eggs, 150 ml milk, 100 g brown sugar and spices. Bake in a 24 cm pastry case at 180 degrees for 45 to 50 minutes, until it barely wobbles. Let it cool before cutting.",
+            "A woman we know only by her name and two words, and a pie on millions of tables every November."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A verb plus a small word can take a new meaning: put out a book = publish it; go for something = choose it.",
+              "example" : "In 1796, in Hartford, Connecticut, Amelia Simmons put out a thin cookbook, the first known one by an American.",
+              "title" : "Phrasal verbs: put out, go for"
+            },
+            {
+              "body" : "\"Still\" at the start of a clause means \"in spite of that\": she borrowed from an English book, but her recipes are American anyway.",
+              "example" : "Until then, Americans had cooked from English books, and she borrowed whole chapters from one; still, her recipes use corn, cranberries and pumpkin.",
+              "title" : "Still after a semicolon: in spite of that"
+            },
+            {
+              "body" : "\"As she spelled it\" adds a short comment on a word: this is her way of writing it, not ours.",
+              "example" : "Her richer \"Pompkin\", as she spelled it, sits among the puddings: cream, nine eggs and spices under a criss-cross of pastry, roughly today's pie.",
+              "title" : "As she spelled it: as + clause for a comment"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "In 1796, in Hartford, Connecticut, Amelia Simmons put out a thin cookbook, the first known one by an American.",
+            "Until then, Americans had cooked from English books, and she borrowed whole chapters from one; still, her recipes use corn, cranberries and pumpkin. The title page calls her \"an American orphan\".",
+            "Her richer \"Pompkin\", as she spelled it, sits among the puddings: cream, nine eggs and spices under a criss-cross of pastry, roughly today's pie.",
+            "Go for a small pumpkin, heavy for its size, or a butternut; carving pumpkins are watery and grainy. Mash 500 g, roasted or steamed, or use tinned purée. Whisk in 2 eggs, 150 ml cream, 100 g brown sugar and spices. Bake in a 24 cm pastry case at 180 degrees for 45 to 50 minutes, until it barely wobbles. Let it cool before cutting.",
+            "A woman we know only by her name and two words, and a pie on millions of tables every November."
+          ]
+        }
+      ],
+      "summary" : "In 1796, a woman who described herself only as \"an American orphan\" published the first known American cookbook, and her pumpkin pie is still baked every November.",
+      "title" : "Two Words and a Pie",
+      "translationGroup" : "the-first-pumpkin-pie"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-first-pumpkin-pie-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A recipe speaks to a friend with the tu form and no tu: choisis, écrase, ajoute, verse. Verbs in -er drop the -s of tu verses, so the step is simply verse.",
+              "example" : "Puis ajoute des œufs, du lait, du sucre et des épices.",
+              "title" : "The tu imperative in a recipe"
+            },
+            {
+              "body" : "The story is in the present, but à l'époque (back then) opens one short look at the past in the imparfait: ils ont → ils avaient. The next sentence is back in the present.",
+              "example" : "À l'époque, les cuisiniers américains avaient des livres anglais.",
+              "title" : "À l'époque + avaient: one look back"
+            },
+            {
+              "body" : "Storytellers often say on est en (we are in) plus a year and go on in the present, as if you are there. En comes before a year: en 1796.",
+              "example" : "On est en 1796, à Hartford, dans le Connecticut.",
+              "title" : "On est en 1796: telling the past in the present"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "On est en 1796, à Hartford, dans le Connecticut. Amelia Simmons écrit un livre de cuisine. Mais sur elle, on a juste deux mots : « une orpheline américaine ».",
+            "À l'époque, les cuisiniers américains avaient des livres anglais. Alors son livre est différent : maïs, canneberges, tarte à la citrouille.",
+            "Choisis une petite citrouille, lourde pour sa taille. Fais cuire 500 g et écrase-la quand elle est tendre. Puis ajoute des œufs, du lait, du sucre et des épices.",
+            "Verse dans un fond de tarte et enfourne à 180 degrés. Après 45 à 50 minutes, le centre tremble juste un peu.",
+            "Amelia, c'est juste un nom et deux mots. Mais sa tarte est sur des millions de tables chaque novembre."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "One finished event takes the passé composé: elle a publié. A habit or a background takes the imparfait: les cuisiniers utilisaient (cooks used to use) English books.",
+              "example" : "À l'époque, les cuisiniers américains utilisaient des livres anglais.",
+              "title" : "Passé composé for events, imparfait for habits"
+            },
+            {
+              "body" : "Jusqu'à ce que (until) is followed by the subjunctive. For most -er verbs it looks just like the present: le centre tremble.",
+              "example" : "Enfourne 45 à 50 minutes à 180 degrés, jusqu'à ce que le centre tremble à peine.",
+              "title" : "Jusqu'à ce que + subjunctive"
+            },
+            {
+              "body" : "In a positive command the object pronoun comes after the verb, joined by a hyphen: tu l'écrases → écrase-la (mash it). La stands for la chair.",
+              "example" : "Fais cuire 500 g de chair et écrase-la quand elle est tendre.",
+              "title" : "Écrase-la: the pronoun after the imperative"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1796, à Hartford, dans le Connecticut, Amelia Simmons a publié un petit livre de cuisine. On l'appelle le premier livre de cuisine américain.",
+            "À l'époque, les cuisiniers américains utilisaient des livres anglais. Celui d'Amelia parlait de maïs, de canneberges et de tarte à la citrouille. Elle l'écrivait « Pompkin ». D'elle, on connaît juste deux mots : « une orpheline américaine ».",
+            "Choisis une petite citrouille, lourde pour sa taille, ou une butternut. Fais cuire 500 g de chair et écrase-la quand elle est tendre. Ajoute 2 œufs, 150 ml de lait, 100 g de sucre roux et des épices.",
+            "Verse dans un fond de tarte. Enfourne 45 à 50 minutes à 180 degrés, jusqu'à ce que le centre tremble à peine.",
+            "Un nom, deux mots, et une tarte sur des millions de tables chaque novembre."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Avoir in the imparfait + past participle goes one step further back: before 1796, cooks had used English books. Jusque-là (until then) often calls for it.",
+              "example" : "Jusque-là, les Américains avaient cuisiné avec des livres anglais, mais le sien parlait de maïs, de canneberges et de citrouille.",
+              "title" : "Plus-que-parfait: avaient cuisiné"
+            },
+            {
+              "body" : "Dont replaces de + a noun: on connaît le nom de cette femme → une femme dont on connaît le nom. Ne … que means only: on ne connaît que le nom = we only know the name.",
+              "example" : "Une femme dont on ne connaît que le nom et deux mots, et une tarte sur des millions de tables chaque novembre.",
+              "title" : "Dont + ne … que"
+            },
+            {
+              "body" : "À peine means only just, almost not: the middle moves, but very little. It comes right after the verb: ça tremble à peine.",
+              "example" : "Enfourne 45 à 50 minutes à 180 degrés, jusqu'à ce que ça tremble à peine.",
+              "title" : "À peine: barely"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1796, à Hartford, dans le Connecticut, Amelia Simmons a publié un livre de cuisine tout mince, le premier américain connu.",
+            "Jusque-là, les Américains avaient cuisiné avec des livres anglais, mais le sien parlait de maïs, de canneberges et de citrouille. Sa page de titre dit « une orpheline américaine ».",
+            "Une recette de « Pompkin » : lait, œufs, mélasse et gingembre dans une pâte, presque la tarte d'aujourd'hui.",
+            "Choisis une petite citrouille bien lourde, ou une butternut. Celles d'Halloween sont pleines d'eau. Fais cuire et écrase 500 g, ou prends une boîte de purée. Incorpore 2 œufs, 150 ml de lait, 100 g de sucre roux et des épices. Verse dans un fond de tarte de 24 cm. Enfourne 45 à 50 minutes à 180 degrés, jusqu'à ce que ça tremble à peine. Laisse-la refroidir, puis coupe.",
+            "Une femme dont on ne connaît que le nom et deux mots, et une tarte sur des millions de tables chaque novembre."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After a superlative or le premier, French often puts the relative clause in the subjunctive to soften the claim: le premier qu'on connaisse = the first one we know of (as far as we know).",
+              "example" : "En 1796, à Hartford, dans le Connecticut, Amelia Simmons a sorti un livre de cuisine tout mince, le premier américain connu.",
+              "title" : "Le premier … qu'on connaisse: subjunctive"
+            },
+            {
+              "body" : "N'empêche at the start of a clause is the spoken way to say in spite of that: she borrowed from an English book, but her recipes are American anyway.",
+              "example" : "Jusque-là, les Américains cuisinaient avec des livres anglais, et elle a repris des chapitres entiers à l'un d'eux. N'empêche, ses recettes, c'est maïs, canneberges et citrouille.",
+              "title" : "N'empêche: still, all the same"
+            },
+            {
+              "body" : "Comme + clause adds a short comment, and le stands for the whole idea, here the way the word is written: comme elle l'écrivait = as she spelled it.",
+              "example" : "Sa « Pompkin » la plus riche, comme elle l'écrivait, se cache parmi les puddings : crème, neuf œufs et épices sous un croisillon de pâte, à peu près la tarte d'aujourd'hui.",
+              "title" : "Comme elle l'écrivait: the neutral le"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1796, à Hartford, dans le Connecticut, Amelia Simmons a sorti un livre de cuisine tout mince, le premier américain connu.",
+            "Jusque-là, les Américains cuisinaient avec des livres anglais, et elle a repris des chapitres entiers à l'un d'eux. N'empêche, ses recettes, c'est maïs, canneberges et citrouille. Sa page de titre dit « une orpheline américaine ».",
+            "Sa « Pompkin » la plus riche, comme elle l'écrivait, se cache parmi les puddings : crème, neuf œufs et épices sous un croisillon de pâte, à peu près la tarte d'aujourd'hui.",
+            "Prends une petite citrouille bien lourde, ou une butternut. Celles d'Halloween sont pleines d'eau et granuleuses. Écrase 500 g de chair rôtie ou vapeur, ou prends une boîte de purée. Incorpore 2 œufs, 150 ml de crème, 100 g de sucre roux et des épices. Verse dans un fond de tarte de 24 cm. Enfourne 45 à 50 minutes à 180 degrés, jusqu'à ce que ça tremble à peine. Laisse-la refroidir, puis coupe.",
+            "Une femme dont on ne connaît que le nom et deux mots, et une tarte sur des millions de tables chaque novembre."
+          ]
+        }
+      ],
+      "summary" : "En 1796, une femme qui se présentait seulement comme « une orpheline américaine » a publié le premier livre de cuisine américain connu, et sa tarte à la citrouille se fait encore chaque novembre.",
+      "title" : "Deux mots et une tarte",
+      "translationGroup" : "the-first-pumpkin-pie"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-first-pumpkin-pie-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A recipe talks to you like a friend: take the du form and drop -st, with no „du“: du nimmst → nimm, du kochst → koch, du gießt → gieß, du backst → back.",
+              "example" : "Gieß alles in einen Teigboden und back ihn bei 180 Grad.",
+              "title" : "The du imperative for a recipe"
+            },
+            {
+              "body" : "The story is in the present, but „damals“ (back then) opens a short look at the past, so haben → hatten. After „damals“ the verb comes second: damals hatten Köche …",
+              "example" : "Damals hatten Köche in Amerika englische Bücher.",
+              "title" : "Damals + hatten: one look back"
+            },
+            {
+              "body" : "Dazugeben (to add) splits in a main clause: „gib“ comes first and „dazu“ goes to the very end. Read both parts together.",
+              "example" : "Dann gib Eier, Milch, Zucker und Gewürze dazu.",
+              "title" : "Gib … dazu: a verb in two parts"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "1796 schreibt Amelia Simmons in Hartford, Connecticut, ein Kochbuch. Aber von ihr haben wir nur zwei Wörter: „eine amerikanische Waise“.",
+            "Damals hatten Köche in Amerika englische Bücher. Amelias Buch ist da anders: Mais, Cranberrys, Kürbiskuchen!",
+            "Back jetzt einen! Nimm einen kleinen Kürbis, schwer für seine Größe. Koch 500 g weich und zerdrück ihn. Dann gib Eier, Milch, Zucker und Gewürze dazu.",
+            "Gieß alles in einen Teigboden und back ihn bei 180 Grad. Nach 45 bis 50 Minuten wackelt die Mitte nur noch ein bisschen.",
+            "Von Amelia bleiben ein Name und zwei Wörter. Aber ihr Kuchen steht jeden November auf Millionen Tischen."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells finished events with haben + the past participle at the end: benutzen → hat benutzt, herausbringen → hat herausgebracht. Verbs with an unstressed prefix like be- take no ge-: benutzt, not gebenutzt.",
+              "example" : "Damals haben Köche in Amerika englische Bücher benutzt.",
+              "title" : "Das Perfekt: haben + participle at the end"
+            },
+            {
+              "body" : "„Bis“ says when an action stops: you bake, and you stop when the middle only wobbles. It sends the verb to the end of its clause: bis die Mitte … wackelt.",
+              "example" : "Back ihn bei 180 Grad 45 bis 50 Minuten, bis die Mitte nur noch ein bisschen wackelt.",
+              "title" : "Bis: until, with the verb at the end"
+            },
+            {
+              "body" : "„Für seine Größe“ compares a thing with what you expect from its size. Der Kürbis is masculine, so its size is „seine Größe“, and the pumpkin itself is „ihn“.",
+              "example" : "Nimm einen kleinen Kürbis, schwer für seine Größe, oder einen Butternut-Kürbis.",
+              "title" : "Schwer für seine Größe: seine for der Kürbis"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "1796 hat Amelia Simmons in Hartford, Connecticut, ein kleines Kochbuch herausgebracht. Viele nennen es das erste amerikanische Kochbuch.",
+            "Damals haben Köche in Amerika englische Bücher benutzt. In Amelias Buch gab es Mais, Cranberrys und Kürbiskuchen. Der Kürbis heißt bei ihr „Pompkin“, eine alte Schreibweise. Von ihr haben wir nur zwei Wörter: „eine amerikanische Waise“.",
+            "Nimm einen kleinen Kürbis, schwer für seine Größe, oder einen Butternut-Kürbis. Koch 500 g weich und zerdrück ihn. Verrühr ihn mit 2 Eiern, 150 ml Milch, 100 g braunem Zucker und Gewürzen.",
+            "Gieß alles in einen Mürbeteigboden. Back ihn bei 180 Grad 45 bis 50 Minuten, bis die Mitte nur noch ein bisschen wackelt.",
+            "Ein Name, zwei Wörter und ein Kuchen auf Millionen Tischen, jeden November."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Hatte(n) + past participle goes one step further back: cooks used English books before the moment of 1796. „Bis dahin“ (until then) often comes with it.",
+              "example" : "Bis dahin hatten Amerikas Köche englische Bücher benutzt, aber bei ihr gab es Mais, Cranberrys und Kürbis.",
+              "title" : "Das Plusquamperfekt: hatten benutzt"
+            },
+            {
+              "body" : "„Kaum“ means almost not; with „noch“ it says something is nearly over: the filling still moves, but only just.",
+              "example" : "Back in einem Mürbeteigboden von 24 cm bei 180 Grad 45 bis 50 Minuten, bis die Füllung kaum wackelt. Erst abkühlen lassen, dann anschneiden.",
+              "title" : "Kaum noch: hardly any more"
+            },
+            {
+              "body" : "When the relative pronoun needs a preposition, the preposition comes first and the verb goes to the end: eine Frau, von der wir … kennen = a woman of whom we know …",
+              "example" : "Eine Frau, von der wir nur den Namen und zwei Wörter kennen, und ein Kuchen auf Millionen Tischen, jeden November.",
+              "title" : "Von der: a relative clause after a preposition"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "1796 hat Amelia Simmons in Hartford, Connecticut, ein dünnes Kochbuch herausgebracht, das erste bekannte von einer Amerikanerin.",
+            "Bis dahin hatten Amerikas Köche englische Bücher benutzt, aber bei ihr gab es Mais, Cranberrys und Kürbis. Die Titelseite nennt sie nur „eine amerikanische Waise“.",
+            "Ein Rezept für „Pompkin“: Milch, Eier, Melasse und Ingwer im Teigboden, praktisch der Kuchen von heute.",
+            "Nimm einen kleinen Kürbis, schwer für seine Größe, oder einen Butternut; Halloween-Kürbisse sind wässrig. Koch und zerdrück 500 g, oder nimm eine Dose Kürbispüree. Verrühr das mit 2 Eiern, 150 ml Milch, 100 g braunem Zucker und Gewürzen. Back in einem Mürbeteigboden von 24 cm bei 180 Grad 45 bis 50 Minuten, bis die Füllung kaum wackelt. Erst abkühlen lassen, dann anschneiden.",
+            "Eine Frau, von der wir nur den Namen und zwei Wörter kennen, und ein Kuchen auf Millionen Tischen, jeden November."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Herausbringen (to bring out, to publish) keeps its particle in front of the participle: heraus + gebracht = herausgebracht. In a main clause in the present it splits: sie bringt ein Buch heraus.",
+              "example" : "1796 hat Amelia Simmons in Hartford, Connecticut, ein dünnes Kochbuch herausgebracht, das erste bekannte von einer Amerikanerin.",
+              "title" : "Herausbringen: a separable verb in the Perfekt"
+            },
+            {
+              "body" : "„Trotzdem“ at the start of a clause means in spite of that, and the verb comes right after it: trotzdem kocht sie … She borrowed from an English book, but her recipes are American anyway.",
+              "example" : "Bis dahin hatten Amerikaner aus englischen Büchern gekocht, und aus einem hat sie ganze Kapitel übernommen; trotzdem kocht sie mit Mais, Cranberrys und Kürbis.",
+              "title" : "Trotzdem after a semicolon: in spite of that"
+            },
+            {
+              "body" : "„Wie sie Kürbis geschrieben hat“ adds a short comment on a word: this is her way of writing it, not ours. Wie sends the verb to the end, so the Perfekt ends with „geschrieben hat“.",
+              "example" : "Ihr reichhaltigeres Rezept für „Pompkin“, wie sie Kürbis geschrieben hat, steht zwischen den Puddingrezepten: Sahne, neun Eier und Gewürze unter einem Teiggitter, ungefähr der heutige Kuchen.",
+              "title" : "Wie sie Kürbis geschrieben hat: wie + clause"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "1796 hat Amelia Simmons in Hartford, Connecticut, ein dünnes Kochbuch herausgebracht, das erste bekannte von einer Amerikanerin.",
+            "Bis dahin hatten Amerikaner aus englischen Büchern gekocht, und aus einem hat sie ganze Kapitel übernommen; trotzdem kocht sie mit Mais, Cranberrys und Kürbis. Ihre Titelseite verrät nur: „eine amerikanische Waise“.",
+            "Ihr reichhaltigeres Rezept für „Pompkin“, wie sie Kürbis geschrieben hat, steht zwischen den Puddingrezepten: Sahne, neun Eier und Gewürze unter einem Teiggitter, ungefähr der heutige Kuchen.",
+            "Such dir einen kleinen, für seine Größe schweren Kürbis aus, oder einen Butternut-Kürbis; Schnitzkürbisse sind wässrig und körnig. Zerdrück 500 g, geröstet oder gedämpft, oder nimm Dosenpüree. Verquirl es mit 2 Eiern, 150 ml Sahne, 100 g braunem Zucker und Gewürzen. Back in einem Mürbeteigboden von 24 cm bei 180 Grad 45 bis 50 Minuten, bis die Füllung kaum wackelt. Erst abkühlen lassen, dann anschneiden.",
+            "Eine Frau, von der wir nur den Namen und zwei Wörter kennen, und ein Kuchen auf Millionen Tischen, jeden November."
+          ]
+        }
+      ],
+      "summary" : "1796 hat eine Frau, die sich nur „eine amerikanische Waise“ nannte, das erste bekannte amerikanische Kochbuch herausgebracht, und ihren Kürbiskuchen backt man noch heute jeden November.",
+      "title" : "Zwei Wörter und ein Kürbiskuchen",
+      "translationGroup" : "the-first-pumpkin-pie"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-first-pumpkin-pie-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A recipe talks to you as a friend with the tú imperative: elige, cuece, aplasta, añade, vierte, hornea. For most verbs it looks like the él/ella form of the present.",
+              "example" : "Luego añade huevos, leche, azúcar y especias.",
+              "title" : "The tú imperative for a recipe"
+            },
+            {
+              "body" : "The story is in the present, but «en aquel entonces» opens a short look at the past, so the verb moves to the imperfect: son → eran.",
+              "example" : "En aquel entonces, en América los libros de cocina eran ingleses.",
+              "title" : "Eran: one look back"
+            },
+            {
+              "body" : "With a positive imperative, the object pronoun goes on the end of the verb: aplasta + la = aplástala. The accent keeps the stress where it was.",
+              "example" : "Cuece 500 g hasta que esté blanda y aplástala.",
+              "title" : "Aplástala: the pronoun joins the imperative"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "En 1796, en Hartford, Connecticut, Amelia Simmons escribe un libro de cocina. Pero de ella solo sabemos dos palabras: \"una huérfana americana\".",
+            "En aquel entonces, en América los libros de cocina eran ingleses. Por eso el libro de Amelia es diferente. ¡Tiene maíz, arándanos rojos y tarta de calabaza!",
+            "Ahora, hazla tú. Elige una calabaza pequeña, pesada para su tamaño. Cuece 500 g hasta que esté blanda y aplástala. Luego añade huevos, leche, azúcar y especias.",
+            "Vierte la mezcla en una base de masa y hornea a 180 grados. A los 45 o 50 minutos, el centro solo tiembla un poco.",
+            "Amelia es solo un nombre y dos palabras. Pero su tarta está en millones de mesas cada noviembre."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The pretérito indefinido tells a single finished event (publicó = she published); the imperfect tells what was usual back then (usaban = they used).",
+              "example" : "En aquella época, los cocineros de América usaban libros ingleses.",
+              "title" : "Publicó and usaban: event and background"
+            },
+            {
+              "body" : "«Para su tamaño» compares a thing with what you expect from its size: a small pumpkin that weighs a lot. The adjective agrees with calabaza: pequeña, pesada.",
+              "example" : "Elige una calabaza pequeña y pesada para su tamaño, o una calabaza violín.",
+              "title" : "Pesada para su tamaño"
+            },
+            {
+              "body" : "For a range Spanish says entre … y …: entre 45 y 50 minutos = 45 to 50 minutes.",
+              "example" : "Hornea a 180 grados entre 45 y 50 minutos.",
+              "title" : "Entre 45 y 50 minutos"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1796, en Hartford, Connecticut, Amelia Simmons publicó un librito de cocina. Dicen que es el primero escrito por una americana.",
+            "En aquella época, los cocineros de América usaban libros ingleses. El libro de Amelia tenía maíz, arándanos rojos y tarta de calabaza. La calabaza la escribía a la antigua: \"Pompkin\". De ella solo sabemos dos palabras: \"una huérfana americana\".",
+            "Elige una calabaza pequeña y pesada para su tamaño, o una calabaza violín. Cuece 500 g hasta que esté blanda y aplástala. Luego añade 2 huevos, 150 ml de leche, 100 g de azúcar moreno y especias.",
+            "Vierte la mezcla en una base de masa quebrada. Hornea a 180 grados entre 45 y 50 minutos. Está lista cuando el centro solo tiembla un poco.",
+            "Un nombre, dos palabras y una tarta en millones de mesas cada noviembre."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Haber in the imperfect + past participle goes one step further back: the cooks used English books before 1796.",
+              "example" : "Hasta entonces, los cocineros de América habían usado libros ingleses, pero el suyo tenía maíz, arándanos rojos y calabaza.",
+              "title" : "The pluperfect: habían usado"
+            },
+            {
+              "body" : "When hasta que points to a moment that hasn't come yet, the verb goes into the subjunctive: tiembla → tiemble. Apenas means almost not.",
+              "example" : "Hornea en una base de masa quebrada de 24 cm a 180 grados entre 45 y 50 minutos, hasta que apenas tiemble.",
+              "title" : "Hasta que + subjunctive"
+            },
+            {
+              "body" : "After a preposition Spanish uses el/la que, agreeing with the noun: una mujer de la que sabemos = a woman we know about.",
+              "example" : "Una mujer de la que solo sabemos el nombre y dos palabras, y una tarta en millones de mesas cada noviembre.",
+              "title" : "De la que: a relative after a preposition"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1796, en Hartford, Connecticut, Amelia Simmons publicó un libro de cocina fino, el primero que se conoce de una americana.",
+            "Hasta entonces, los cocineros de América habían usado libros ingleses, pero el suyo tenía maíz, arándanos rojos y calabaza. De ella, la portada solo dice \"una huérfana americana\".",
+            "Una receta de \"Pompkin\" llevaba leche, huevos, melaza y jengibre en una masa: básicamente, la tarta de hoy.",
+            "Elige una calabaza pequeña y pesada para su tamaño, o una calabaza violín; las grandes de Halloween son aguadas. Cuece y aplasta 500 g, o usa una lata de puré. Añade 2 huevos, 150 ml de leche, 100 g de azúcar moreno y especias, y bate. Hornea en una base de masa quebrada de 24 cm a 180 grados entre 45 y 50 minutos, hasta que apenas tiemble. Déjala enfriar antes de cortarla.",
+            "Una mujer de la que solo sabemos el nombre y dos palabras, y una tarta en millones de mesas cada noviembre."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken Spanish often uses a common verb where writing uses a precise one: sacar un libro = publicar un libro; hacerse con algo = conseguirlo, elegirlo.",
+              "example" : "En 1796, en Hartford, Connecticut, Amelia Simmons sacó un libro de cocina fino, el primero que se conoce de una americana.",
+              "title" : "Sacar un libro: everyday verbs with a new meaning"
+            },
+            {
+              "body" : "«Aun así» after a semicolon means \"in spite of that\": she borrowed from an English book, but her recipes are American anyway.",
+              "example" : "Hasta entonces, en América se cocinaba con libros ingleses, y ella tomó prestados capítulos enteros de uno; aun así, sus recetas llevan maíz, arándanos rojos y calabaza.",
+              "title" : "Aun así: in spite of that"
+            },
+            {
+              "body" : "«Como ella lo escribía» adds a short comment on a word: this is her way of writing it, not ours. Lo stands for the word, so it is masculine.",
+              "example" : "Su \"Pompkin\" más cremoso, como ella lo escribía, aparece entre los pudines: nata, nueve huevos y especias bajo un enrejado de masa, más o menos la tarta de hoy.",
+              "title" : "Como ella lo escribía: a comment on a word"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1796, en Hartford, Connecticut, Amelia Simmons sacó un libro de cocina fino, el primero que se conoce de una americana.",
+            "Hasta entonces, en América se cocinaba con libros ingleses, y ella tomó prestados capítulos enteros de uno; aun así, sus recetas llevan maíz, arándanos rojos y calabaza. Su portada solo dice \"una huérfana americana\".",
+            "Su \"Pompkin\" más cremoso, como ella lo escribía, aparece entre los pudines: nata, nueve huevos y especias bajo un enrejado de masa, más o menos la tarta de hoy.",
+            "Hazte con una calabaza pequeña y pesada para su tamaño, o una calabaza violín; las grandes de Halloween son aguadas y granulosas. Asa o cuece al vapor 500 g y aplástalos, o usa una lata de puré. Incorpora 2 huevos, 150 ml de nata, 100 g de azúcar moreno y especias, batiendo. Hornea en una base de masa quebrada de 24 cm a 180 grados entre 45 y 50 minutos, hasta que apenas tiemble. Déjala enfriar antes de cortarla.",
+            "Una mujer de la que solo sabemos el nombre y dos palabras, y una tarta en millones de mesas cada noviembre."
+          ]
+        }
+      ],
+      "summary" : "En 1796, una mujer que solo se presentaba como \"una huérfana americana\" publicó el primer libro de cocina americano que se conoce, y su tarta de calabaza se sigue horneando cada noviembre.",
+      "title" : "Dos palabras y una tarta",
+      "translationGroup" : "the-first-pumpkin-pie"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-11-29",
+      "id" : "the-first-pumpkin-pie-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A recipe speaks to you as tu: scegli, cuoci, aggiungi, versa, inforna. For -are verbs the tu imperative ends in -a (versa, inforna); for the others it is the same as the tu present (scegli, cuoci).",
+              "example" : "Versa tutto in una base di brisée e inforna a 180 gradi.",
+              "title" : "The imperative for a recipe"
+            },
+            {
+              "body" : "The story is in the present, but \"a quei tempi\" (back then) opens a short look at the past, so sono → erano (the imperfect of essere).",
+              "example" : "A quei tempi, in America, i libri di cucina erano inglesi.",
+              "title" : "A quei tempi + erano: one look back"
+            },
+            {
+              "body" : "With a tu imperative, a small pronoun like la (it) is written onto the end of the verb: schiaccia + la = schiacciala, prepara + la = preparala.",
+              "example" : "Cuoci 500 g di zucca finché è morbida e schiacciala.",
+              "title" : "Schiacciala: the pronoun joins the imperative"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "È il 1796, a Hartford, nel Connecticut. Amelia Simmons scrive un libro di cucina. Ma di lei sappiamo solo due parole: \"un'orfana americana\".",
+            "A quei tempi, in America, i libri di cucina erano inglesi. Il libro di Amelia invece è diverso. Dentro ci sono mais, mirtilli rossi e torta di zucca!",
+            "Adesso preparala anche tu! Scegli una zucca piccola ma pesante. Cuoci 500 g di zucca finché è morbida e schiacciala. Poi aggiungi uova, latte, zucchero e spezie.",
+            "Versa tutto in una base di brisée e inforna a 180 gradi. Dopo 45 o 50 minuti, il centro trema solo un po'.",
+            "Amelia è solo un nome e due parole. Ma ogni novembre la sua torta arriva su milioni di tavole."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A finished event takes the passato prossimo: avere + past participle. Regular -are verbs make the participle with -ato: pubblicare → ha pubblicato.",
+              "example" : "Nel 1796, a Hartford, nel Connecticut, Amelia Simmons ha pubblicato un piccolo libro di cucina.",
+              "title" : "Passato prossimo: ha pubblicato"
+            },
+            {
+              "body" : "Cooks used English books again and again, for years, so Italian uses the imperfect (usavano), not the passato prossimo.",
+              "example" : "A quei tempi in America i cuochi usavano libri inglesi.",
+              "title" : "The imperfect for what people usually did"
+            },
+            {
+              "body" : "Finché says when an action stops: you bake, and you stop when the middle only trembles a little. After finché Italian uses the present.",
+              "example" : "Inforna a 180 gradi per 45 o 50 minuti, finché il centro trema solo un po'.",
+              "title" : "Finché: until"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Nel 1796, a Hartford, nel Connecticut, Amelia Simmons ha pubblicato un piccolo libro di cucina. Per molti è il primo ricettario americano.",
+            "A quei tempi in America i cuochi usavano libri inglesi. Nel libro di Amelia, invece, c'erano mais, mirtilli rossi e torta di zucca. Per dire zucca, Amelia scriveva all'antica: \"Pompkin\". Di lei sappiamo solo due parole: \"un'orfana americana\".",
+            "Scegli una zucca piccola ma pesante, o una butternut. Cuoci 500 g di zucca finché è morbida, poi schiacciala. Aggiungi 2 uova, 150 ml di latte, 100 g di zucchero di canna e spezie.",
+            "Versa tutto in una base di pasta brisée. Inforna a 180 gradi per 45 o 50 minuti, finché il centro trema solo un po'.",
+            "Un nome, due parole e una torta su milioni di tavole ogni novembre."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Imperfect of avere + past participle goes one step further back: the cooks used English books before the moment of 1796.",
+              "example" : "Fino ad allora i cuochi in America avevano usato libri inglesi, ma nel suo c'erano mais, mirtilli rossi e zucca.",
+              "title" : "The trapassato prossimo: avevano usato"
+            },
+            {
+              "body" : "After a preposition, Italian uses cui, not che: avere notizia di qualcosa → il primo ricettario di cui abbiamo notizia (the first cookbook we know of).",
+              "example" : "Nel 1796, a Hartford, nel Connecticut, Amelia Simmons ha pubblicato un libro di cucina sottile, il primo ricettario americano di cui abbiamo notizia.",
+              "title" : "Di cui: of which, of whom"
+            },
+            {
+              "body" : "Appena before a verb means only just, almost not: the middle moves, but very little.",
+              "example" : "Inforna a 180 gradi per 45 o 50 minuti, finché il centro trema appena.",
+              "title" : "Appena: barely"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Nel 1796, a Hartford, nel Connecticut, Amelia Simmons ha pubblicato un libro di cucina sottile, il primo ricettario americano di cui abbiamo notizia.",
+            "Fino ad allora i cuochi in America avevano usato libri inglesi, ma nel suo c'erano mais, mirtilli rossi e zucca. Il frontespizio dice solo \"un'orfana americana\".",
+            "In una ricetta di \"Pompkin\" c'erano latte, uova, melassa e zenzero in un guscio di pasta: in pratica la torta di oggi.",
+            "Scegli una zucca piccola ma pesante, o una butternut; quelle da intagliare sono acquose. Cuoci e schiaccia 500 g, oppure usa la purea in scatola. Incorpora 2 uova, 150 ml di latte, 100 g di zucchero di canna e spezie. Versa tutto in una tortiera da 24 cm foderata di brisée. Inforna a 180 gradi per 45 o 50 minuti, finché il centro trema appena. Lasciala raffreddare prima di tagliarla.",
+            "Una donna di cui conosciamo solo il nome e due parole, e una torta su milioni di tavole ogni novembre."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Dare alle stampe (literally give to the presses) means to publish a book; puntare su qualcosa (to bet on something) means to choose it, to go for it.",
+              "example" : "Nel 1796, a Hartford, nel Connecticut, Amelia Simmons ha pubblicato un libro di cucina sottile, il primo ricettario americano di cui abbiamo notizia.",
+              "title" : "Idioms: dare alle stampe, puntare su"
+            },
+            {
+              "body" : "Eppure opens a clause that goes against what came before: she borrowed from an English book, and yet her recipes are American.",
+              "example" : "Fino ad allora in America si cucinava con libri inglesi, e lei da uno ha copiato capitoli interi; eppure le sue ricette usano mais, mirtilli rossi e zucca.",
+              "title" : "Eppure: and yet"
+            },
+            {
+              "body" : "Come + clause adds a short comment on a word: this is her way of writing it, not ours. Lei after the verb stresses whose way it is.",
+              "example" : "Tra i pudding c'è il suo \"Pompkin\" più ricco, come lo scriveva lei.",
+              "title" : "Come lo scriveva lei: a comment with come"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Nel 1796, a Hartford, nel Connecticut, Amelia Simmons ha pubblicato un libro di cucina sottile, il primo ricettario americano di cui abbiamo notizia.",
+            "Fino ad allora in America si cucinava con libri inglesi, e lei da uno ha copiato capitoli interi; eppure le sue ricette usano mais, mirtilli rossi e zucca. Il frontespizio dice soltanto \"un'orfana americana\".",
+            "Tra i pudding c'è il suo \"Pompkin\" più ricco, come lo scriveva lei. Panna, nove uova e spezie sotto una griglia di pasta: quasi la torta di oggi.",
+            "Punta su una zucca piccola ma pesante, o una butternut; quelle da intagliare sono acquose e granulose. Schiaccia 500 g di zucca al forno o al vapore, oppure usa la purea in scatola. Incorpora 2 uova, 150 ml di panna, 100 g di zucchero di canna e spezie. Versa in una tortiera da 24 cm foderata di brisée e inforna a 180 gradi per 45 o 50 minuti, finché il centro trema appena. Lasciala raffreddare prima di tagliarla.",
+            "Una donna di cui conosciamo solo il nome e due parole, e una torta su milioni di tavole ogni novembre."
+          ]
+        }
+      ],
+      "summary" : "Nel 1796 una donna che si definiva soltanto \"un'orfana americana\" ha pubblicato il primo libro di cucina americano di cui abbiamo notizia, e la sua torta di zucca si prepara ancora ogni novembre.",
+      "title" : "Due parole e una torta",
+      "translationGroup" : "the-first-pumpkin-pie"
     }
   ]
 }
