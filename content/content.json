@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 48,
-  "generatedAt" : "2026-11-29",
+  "contentVersion" : 49,
+  "generatedAt" : "2026-11-30",
   "glossary" : {
     "english" : [
       {
@@ -2240,7 +2240,8 @@
       },
       {
         "forms" : [
-          "example"
+          "example",
+          "examples"
         ],
         "note" : "As in \"for example.\"",
         "pos" : "noun",
@@ -3624,7 +3625,8 @@
       {
         "forms" : [
           "learn",
-          "learning"
+          "learning",
+          "learns"
         ],
         "note" : "\"Learning\" is the present participle.",
         "pos" : "verb",
@@ -4730,7 +4732,8 @@
       {
         "forms" : [
           "photo",
-          "photograph"
+          "photograph",
+          "photos"
         ],
         "note" : "\"Photo\" is the short form of \"photograph.\"",
         "pos" : "noun",
@@ -16786,7 +16789,8 @@
       {
         "forms" : [
           "wind",
-          "wind's"
+          "wind's",
+          "winds"
         ],
         "note" : "\"Wind's\" is possessive.",
         "pos" : "noun",
@@ -17567,7 +17571,8 @@
       },
       {
         "forms" : [
-          "flies"
+          "flies",
+          "flying"
         ],
         "note" : "He/she/it form of \"fly.\"",
         "pos" : "verb",
@@ -30283,7 +30288,8 @@
       },
       {
         "forms" : [
-          "temperature"
+          "temperature",
+          "temperatures"
         ],
         "note" : "For an oven it is given in degrees: 180 degrees.",
         "pos" : "noun",
@@ -34321,6 +34327,342 @@
         "note" : "A boat tour = a trip on the water to see a place.",
         "pos" : "noun",
         "translation" : "a small ship"
+      },
+      {
+        "forms" : [
+          "1957"
+        ],
+        "note" : "A year, read \"nineteen fifty-seven\".",
+        "pos" : "number",
+        "translation" : "1957"
+      },
+      {
+        "forms" : [
+          "1959"
+        ],
+        "note" : "A year, read \"nineteen fifty-nine\".",
+        "pos" : "number",
+        "translation" : "1959"
+      },
+      {
+        "forms" : [
+          "1961"
+        ],
+        "note" : "A year, read \"nineteen sixty-one\".",
+        "pos" : "number",
+        "translation" : "1961"
+      },
+      {
+        "forms" : [
+          "58"
+        ],
+        "note" : "Said \"fifty-eight\".",
+        "pos" : "number",
+        "translation" : "58"
+      },
+      {
+        "forms" : [
+          "antarctic"
+        ],
+        "note" : "The Antarctic Treaty = the treaty about Antarctica, signed in Washington in 1959. Stress on the second syllable: an-TARK-tik.",
+        "pos" : "adjective",
+        "translation" : "of Antarctica, near the South Pole"
+      },
+      {
+        "forms" : [
+          "antarctica"
+        ],
+        "note" : "The frozen continent around the South Pole. Said an-TARK-ti-ka; no \"the\" before it.",
+        "pos" : "noun",
+        "translation" : "Antarctica"
+      },
+      {
+        "forms" : [
+          "argentina"
+        ],
+        "note" : "A country in South America; one of the twelve countries that signed the Antarctic Treaty.",
+        "pos" : "noun",
+        "translation" : "Argentina"
+      },
+      {
+        "forms" : [
+          "continent"
+        ],
+        "note" : "Africa, Asia and Antarctica are continents.",
+        "pos" : "noun",
+        "translation" : "one of the very large land areas of the world"
+      },
+      {
+        "forms" : [
+          "draft"
+        ],
+        "note" : "A first draft = the first written version, before changes. American English also uses it for other meanings.",
+        "pos" : "noun",
+        "translation" : "a first version of a text, not yet final"
+      },
+      {
+        "forms" : [
+          "dragged"
+        ],
+        "note" : "Drag on (past: dragged on) = last much longer than people want: the argument dragged on until the last day.",
+        "pos" : "verb",
+        "translation" : "went on for too long"
+      },
+      {
+        "forms" : [
+          "geophysical"
+        ],
+        "note" : "The International Geophysical Year (1957 and 1958) was a big science project on the Earth, its air, sea and ice.",
+        "pos" : "adjective",
+        "translation" : "about the physics of the Earth"
+      },
+      {
+        "forms" : [
+          "inspect"
+        ],
+        "note" : "Inspect a station = go in and check what happens there.",
+        "pos" : "verb",
+        "translation" : "to look at something carefully to check it"
+      },
+      {
+        "forms" : [
+          "meetings"
+        ],
+        "note" : "Plural of \"meeting\"; in sixty meetings = across sixty separate meetings (not more than sixty).",
+        "pos" : "noun",
+        "translation" : "times when people come together to talk"
+      },
+      {
+        "forms" : [
+          "observers"
+        ],
+        "note" : "Plural of \"observer\"; here, people a country sends to look inside a station.",
+        "pos" : "noun",
+        "translation" : "people sent to watch and check"
+      },
+      {
+        "forms" : [
+          "relieved"
+        ],
+        "note" : "Feel relieved = feel relief: they felt relieved when everyone had signed.",
+        "pos" : "adjective",
+        "translation" : "happy because a worry has gone"
+      },
+      {
+        "forms" : [
+          "shares"
+        ],
+        "note" : "He/she/everyone shares: present simple with -s after a singular subject. Share what you learn = tell others what you find out.",
+        "pos" : "verb",
+        "translation" : "gives part of what one has to others"
+      },
+      {
+        "forms" : [
+          "signatures"
+        ],
+        "note" : "Plural of \"signature\"; when the signatures came = when everyone had signed.",
+        "pos" : "noun",
+        "translation" : "names written by hand to show agreement"
+      },
+      {
+        "forms" : [
+          "treaty"
+        ],
+        "note" : "Sign a treaty = countries agree to it officially; plural: treaties.",
+        "pos" : "noun",
+        "translation" : "a written agreement between countries"
+      },
+      {
+        "forms" : [
+          "warier"
+        ],
+        "note" : "Comparative of \"wary\" (wary, warier, wariest): careful and a little distrustful.",
+        "pos" : "adjective",
+        "translation" : "more careful because of possible danger"
+      },
+      {
+        "forms" : [
+          "100th"
+        ],
+        "note" : "Said \"hundredth\": its 100th year = the year it turns 100.",
+        "pos" : "number",
+        "translation" : "hundredth, number 100 in a row"
+      },
+      {
+        "forms" : [
+          "1926"
+        ],
+        "note" : "A year, read \"nineteen twenty-six\".",
+        "pos" : "number",
+        "translation" : "1926"
+      },
+      {
+        "forms" : [
+          "africa's"
+        ],
+        "note" : "South Africa's park = the park of South Africa (a country in the south of Africa).",
+        "pos" : "noun",
+        "translation" : "of Africa"
+      },
+      {
+        "forms" : [
+          "artificial"
+        ],
+        "note" : "Artificial intelligence = a computer program that learns from many examples.",
+        "pos" : "adjective",
+        "translation" : "made by people, not natural"
+      },
+      {
+        "forms" : [
+          "computer"
+        ],
+        "note" : "A computer can learn from photos when people show it what is in them.",
+        "pos" : "noun",
+        "translation" : "a machine that stores information and runs programs"
+      },
+      {
+        "forms" : [
+          "drones"
+        ],
+        "note" : "Plural of \"drone\"; people control them from the ground. Here they fly over the park and take photos.",
+        "pos" : "noun",
+        "translation" : "small flying machines with no pilot on board"
+      },
+      {
+        "forms" : [
+          "elephants"
+        ],
+        "note" : "Plural of \"elephant\".",
+        "pos" : "noun",
+        "translation" : "very large grey animals with a long nose (a trunk)"
+      },
+      {
+        "forms" : [
+          "expects"
+        ],
+        "note" : "He/she/it form of \"expect\": the park expects 50 to 60 million photos.",
+        "pos" : "verb",
+        "translation" : "thinks something will happen or arrive"
+      },
+      {
+        "forms" : [
+          "grazing"
+        ],
+        "note" : "-ing form of \"graze\": herds grazing = groups of animals eating grass.",
+        "pos" : "verb",
+        "translation" : "eating grass in a field"
+      },
+      {
+        "forms" : [
+          "helicopters"
+        ],
+        "note" : "Plural of \"helicopter\"; they can fly low and stay in one place in the air.",
+        "pos" : "noun",
+        "translation" : "aircraft with long blades that turn on top"
+      },
+      {
+        "forms" : [
+          "herds"
+        ],
+        "note" : "Plural of \"herd\": herds of zebras or elephants.",
+        "pos" : "noun",
+        "translation" : "large groups of animals of one kind that live together"
+      },
+      {
+        "forms" : [
+          "intelligence"
+        ],
+        "note" : "Artificial intelligence = a computer program that learns from many examples.",
+        "pos" : "noun",
+        "translation" : "the ability to learn and understand"
+      },
+      {
+        "forms" : [
+          "kruger"
+        ],
+        "note" : "Kruger National Park, a very large national park in South Africa; a national park since 1926.",
+        "pos" : "other",
+        "translation" : "Kruger"
+      },
+      {
+        "forms" : [
+          "labelled"
+        ],
+        "note" : "Photos labelled \"zebra\" = photos marked with the word \"zebra\". American English: labeled.",
+        "pos" : "adjective",
+        "translation" : "with a name or word added to say what it is"
+      },
+      {
+        "forms" : [
+          "lions"
+        ],
+        "note" : "Plural of \"lion\".",
+        "pos" : "noun",
+        "translation" : "large wild cats; the males have long hair around the head"
+      },
+      {
+        "forms" : [
+          "noisy"
+        ],
+        "note" : "Noisy helicopters = helicopters that make a lot of noise. Opposite: quiet.",
+        "pos" : "adjective",
+        "translation" : "making a lot of noise, loud"
+      },
+      {
+        "forms" : [
+          "planes"
+        ],
+        "note" : "Plural of \"plane\" (short for aeroplane; American English: airplane). Small planes = little planes with few seats.",
+        "pos" : "noun",
+        "translation" : "machines with wings that fly through the air"
+      },
+      {
+        "forms" : [
+          "predators"
+        ],
+        "note" : "Plural of \"predator\": lions are predators.",
+        "pos" : "noun",
+        "translation" : "animals that hunt and eat other animals"
+      },
+      {
+        "forms" : [
+          "program"
+        ],
+        "note" : "A computer program; this spelling is used for computers in British English too (a TV programme).",
+        "pos" : "noun",
+        "translation" : "a set of instructions that makes a computer do something"
+      },
+      {
+        "forms" : [
+          "search"
+        ],
+        "note" : "Search the photos for animals = look through them to find the animals.",
+        "pos" : "verb",
+        "translation" : "to look carefully through something to find something"
+      },
+      {
+        "forms" : [
+          "teach"
+        ],
+        "note" : "Teach it with photos = help it learn by showing it photos.",
+        "pos" : "verb",
+        "translation" : "to show someone how to do something or what something is"
+      },
+      {
+        "forms" : [
+          "zebra"
+        ],
+        "note" : "Plural: zebras.",
+        "pos" : "noun",
+        "translation" : "a wild African animal like a horse, with black and white stripes"
+      },
+      {
+        "forms" : [
+          "zebras"
+        ],
+        "note" : "Plural of \"zebra\".",
+        "pos" : "noun",
+        "translation" : "wild African animals like horses, with black and white stripes"
       }
     ],
     "french" : [
@@ -39780,7 +40122,8 @@
       {
         "forms" : [
           "utilisaient",
-          "utilise"
+          "utilise",
+          "utiliser"
         ],
         "note" : "From utiliser (to use).",
         "pos" : "verb",
@@ -47673,6 +48016,7 @@
       {
         "forms" : [
           "envoya",
+          "envoyer",
           "envoyé"
         ],
         "note" : "Past participle of envoyer.",
@@ -50797,7 +51141,8 @@
       {
         "forms" : [
           "traîne",
-          "traînent"
+          "traînent",
+          "traîné"
         ],
         "note" : "Traîner: il/elle traîne, ils/elles traînent; « la toux traîne » = the cough lingers.",
         "pos" : "verb",
@@ -52393,6 +52738,7 @@
       {
         "forms" : [
           "découvre",
+          "découvrent",
           "découvrir",
           "découvrit"
         ],
@@ -53703,7 +54049,8 @@
       },
       {
         "forms" : [
-          "méfiant"
+          "méfiant",
+          "méfiants"
         ],
         "note" : "Cautious.",
         "pos" : "adjective",
@@ -65074,7 +65421,8 @@
       },
       {
         "forms" : [
-          "découverte"
+          "découverte",
+          "découvertes"
         ],
         "gender" : "feminine",
         "note" : "From découvrir (to discover): « sa découverte » = her finding, what she found.",
@@ -66945,6 +67293,7 @@
       {
         "forms" : [
           "signe",
+          "signent",
           "signé",
           "signée"
         ],
@@ -80660,6 +81009,472 @@
         "note" : "An official mark of quality: « avoir le label » = to be certified.",
         "pos" : "noun",
         "translation" : "label, certification"
+      },
+      {
+        "forms" : [
+          "1957"
+        ],
+        "note" : "Read « mille neuf cent cinquante-sept »; years take en: en 1957.",
+        "pos" : "number",
+        "translation" : "1957"
+      },
+      {
+        "forms" : [
+          "1959"
+        ],
+        "note" : "Read « mille neuf cent cinquante-neuf »; with a month, en décembre 1959.",
+        "pos" : "number",
+        "translation" : "1959"
+      },
+      {
+        "forms" : [
+          "1961"
+        ],
+        "note" : "Read « mille neuf cent soixante et un », with et and no hyphens before un.",
+        "pos" : "number",
+        "translation" : "1961"
+      },
+      {
+        "forms" : [
+          "58"
+        ],
+        "note" : "Read « cinquante-huit », with a hyphen between the tens and the units.",
+        "pos" : "number",
+        "translation" : "58"
+      },
+      {
+        "forms" : [
+          "l'antarctique"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: l'Antarctique, the frozen continent around the South Pole; the article shortens to l' before the vowel.",
+        "pos" : "noun",
+        "translation" : "Antarctica"
+      },
+      {
+        "forms" : [
+          "l'argentine"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine country, so l'Argentine, en Argentine (in Argentina) and de l'Argentine au Japon.",
+        "pos" : "noun",
+        "translation" : "Argentina"
+      },
+      {
+        "forms" : [
+          "traité"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: un traité, a treaty; le traité sur l'Antarctique. The same spelling is also the past participle of traiter (to treat).",
+        "pos" : "noun",
+        "translation" : "treaty (noun); also treated (participle)"
+      },
+      {
+        "forms" : [
+          "station",
+          "stations"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: une station, a train station, a ski resort, or here a research station on the ice; plural les stations (toutes les stations = every station).",
+        "pos" : "noun",
+        "translation" : "station; a research station"
+      },
+      {
+        "forms" : [
+          "continent"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: un continent; l'Antarctique is the continent around the South Pole.",
+        "pos" : "noun",
+        "translation" : "continent"
+      },
+      {
+        "forms" : [
+          "discussions"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of discussion (feminine); les discussions often means the talks between countries.",
+        "pos" : "noun",
+        "translation" : "talks, discussions"
+      },
+      {
+        "forms" : [
+          "réunions"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of réunion (feminine), a meeting; se réunir means to meet.",
+        "pos" : "noun",
+        "translation" : "meetings"
+      },
+      {
+        "forms" : [
+          "désaccord"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: un désaccord, a point people don't agree on; the opposite of un accord. Être en désaccord = to disagree.",
+        "pos" : "noun",
+        "translation" : "disagreement"
+      },
+      {
+        "forms" : [
+          "observateurs"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of observateur (masculine), someone sent to watch and report; from observer.",
+        "pos" : "noun",
+        "translation" : "observers"
+      },
+      {
+        "forms" : [
+          "vigueur"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine; mostly heard in entrer en vigueur, to come into force (a law or a treaty).",
+        "pos" : "noun",
+        "translation" : "force, vigour"
+      },
+      {
+        "forms" : [
+          "l'accord"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: un accord, an agreement between people or countries; être d'accord = to agree. In music it also means a chord.",
+        "pos" : "noun",
+        "translation" : "the agreement, the deal"
+      },
+      {
+        "forms" : [
+          "soulagement"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: le soulagement; quel soulagement ! = what a relief!",
+        "pos" : "noun",
+        "translation" : "relief"
+      },
+      {
+        "forms" : [
+          "géophysique"
+        ],
+        "note" : "Same form in the masculine and feminine: l'Année géophysique internationale, the International Geophysical Year.",
+        "pos" : "adjective",
+        "translation" : "geophysical"
+      },
+      {
+        "forms" : [
+          "internationale"
+        ],
+        "note" : "Feminine of international: une année internationale.",
+        "pos" : "adjective",
+        "translation" : "international (feminine)"
+      },
+      {
+        "forms" : [
+          "immense"
+        ],
+        "note" : "Same form in the masculine and feminine: un endroit immense, a huge place.",
+        "pos" : "adjective",
+        "translation" : "huge"
+      },
+      {
+        "forms" : [
+          "prudent",
+          "prudents"
+        ],
+        "note" : "Masculine singular and plural; feminine prudente(s). The noun is la prudence.",
+        "pos" : "adjective",
+        "translation" : "careful, cautious"
+      },
+      {
+        "forms" : [
+          "soulagés"
+        ],
+        "note" : "Masculine plural of soulagé, relieved; from soulager, to relieve.",
+        "pos" : "adjective",
+        "translation" : "relieved"
+      },
+      {
+        "forms" : [
+          "inspecter"
+        ],
+        "note" : "Infinitive after pouvoir: peut inspecter n'importe quelle station = can inspect any station.",
+        "pos" : "verb",
+        "translation" : "to inspect"
+      },
+      {
+        "forms" : [
+          "lequel"
+        ],
+        "note" : "Masculine of laquelle; n'importe lequel des douze = any one of the twelve, it doesn't matter which.",
+        "pos" : "pronoun",
+        "translation" : "which one, any one"
+      },
+      {
+        "forms" : [
+          "1926"
+        ],
+        "note" : "Read « mille neuf cent vingt-six »; years take en: en 1926.",
+        "pos" : "number",
+        "translation" : "1926"
+      },
+      {
+        "forms" : [
+          "kruger"
+        ],
+        "note" : "Name of the Kruger National Park in South Africa: le parc national Kruger, or simply le parc Kruger.",
+        "pos" : "other",
+        "translation" : "Kruger (the park's name)"
+      },
+      {
+        "forms" : [
+          "artificielle"
+        ],
+        "note" : "Feminine of artificiel: l'intelligence artificielle, artificial intelligence (short form l'IA).",
+        "pos" : "adjective",
+        "translation" : "artificial (feminine)"
+      },
+      {
+        "forms" : [
+          "informatique"
+        ],
+        "note" : "Un programme informatique = a computer program; l'informatique (noun) = computing, IT.",
+        "pos" : "adjective",
+        "translation" : "computer (as an adjective); computing"
+      },
+      {
+        "forms" : [
+          "avions"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of l'avion (m.): de petits avions, small planes.",
+        "pos" : "noun",
+        "translation" : "planes, aeroplanes"
+      },
+      {
+        "forms" : [
+          "broutent"
+        ],
+        "note" : "From brouter, to graze (eat grass): des troupeaux qui broutent, herds grazing.",
+        "pos" : "verb",
+        "translation" : "graze"
+      },
+      {
+        "forms" : [
+          "bruyants"
+        ],
+        "note" : "Masculine plural of bruyant: des hélicoptères très bruyants.",
+        "pos" : "adjective",
+        "translation" : "noisy, loud (masculine plural)"
+      },
+      {
+        "forms" : [
+          "centième"
+        ],
+        "note" : "Ordinal of cent (100): sa centième année, its 100th year.",
+        "pos" : "adjective",
+        "translation" : "hundredth"
+      },
+      {
+        "forms" : [
+          "chassent"
+        ],
+        "note" : "From chasser, to hunt: des prédateurs chassent, predators are hunting.",
+        "pos" : "verb",
+        "translation" : "hunt"
+      },
+      {
+        "forms" : [
+          "comptage"
+        ],
+        "gender" : "masculine",
+        "note" : "Le comptage (m.) = the counting of something, here of the animals; from compter, to count.",
+        "pos" : "noun",
+        "translation" : "count, counting"
+      },
+      {
+        "forms" : [
+          "d'exemples"
+        ],
+        "gender" : "masculine",
+        "note" : "De + exemples, shortened to d' before the vowel: beaucoup d'exemples, many examples.",
+        "pos" : "noun",
+        "translation" : "of examples"
+      },
+      {
+        "forms" : [
+          "drones"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of le drone (m.), a small flying machine without a pilot on board.",
+        "pos" : "noun",
+        "translation" : "drones"
+      },
+      {
+        "forms" : [
+          "hélicoptères"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of l'hélicoptère (m.): depuis des hélicoptères, from helicopters.",
+        "pos" : "noun",
+        "translation" : "helicopters"
+      },
+      {
+        "forms" : [
+          "l'entraîne"
+        ],
+        "note" : "Le/la shortened to l' + entraîne (from entraîner, to train): on l'entraîne, people train it.",
+        "pos" : "verb",
+        "translation" : "trains it"
+      },
+      {
+        "forms" : [
+          "lions"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of le lion (m.); the s is silent.",
+        "pos" : "noun",
+        "translation" : "lions"
+      },
+      {
+        "forms" : [
+          "partagé"
+        ],
+        "note" : "Past participle of partager, to share: a partagé = shared, has shared.",
+        "pos" : "verb",
+        "translation" : "shared"
+      },
+      {
+        "forms" : [
+          "prédateurs"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of le prédateur (m.), an animal that hunts other animals.",
+        "pos" : "noun",
+        "translation" : "predators"
+      },
+      {
+        "forms" : [
+          "scrutaient"
+        ],
+        "note" : "Imparfait of scruter, to scan or study closely: ils scrutaient le sol, they were scanning the ground.",
+        "pos" : "verb",
+        "translation" : "were scanning, were watching closely"
+      },
+      {
+        "forms" : [
+          "survolent"
+        ],
+        "note" : "From survoler, to fly over: les drones survolent le parc, the drones fly over the park.",
+        "pos" : "verb",
+        "translation" : "fly over"
+      },
+      {
+        "forms" : [
+          "survoler"
+        ],
+        "note" : "Infinitive: sur (over) + voler (to fly); ont commencé à survoler, started flying over.",
+        "pos" : "verb",
+        "translation" : "to fly over"
+      },
+      {
+        "forms" : [
+          "troupeaux"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of le troupeau (m.), a herd; -eau nouns take -x in the plural.",
+        "pos" : "noun",
+        "translation" : "herds"
+      },
+      {
+        "forms" : [
+          "volent"
+        ],
+        "note" : "From voler, to fly: les drones volent au-dessus du parc. (Voler also means to steal; here it's flying.)",
+        "pos" : "verb",
+        "translation" : "fly"
+      },
+      {
+        "forms" : [
+          "zèbre"
+        ],
+        "gender" : "masculine",
+        "note" : "Le zèbre (m.): « Ça, c'est un zèbre », this is a zebra.",
+        "pos" : "noun",
+        "translation" : "zebra"
+      },
+      {
+        "forms" : [
+          "zèbres"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of le zèbre (m.).",
+        "pos" : "noun",
+        "translation" : "zebras"
+      },
+      {
+        "forms" : [
+          "éléphants"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of l'éléphant (m.); des éléphants, with a liaison: des‿éléphants.",
+        "pos" : "noun",
+        "translation" : "elephants"
+      },
+      {
+        "forms" : [
+          "étiquetées"
+        ],
+        "note" : "Past participle of étiqueter, to label, agreeing with photos (f. pl.): des photos étiquetées.",
+        "pos" : "adjective",
+        "translation" : "labelled (feminine plural)"
+      },
+      {
+        "forms" : [
+          "lèvent"
+        ],
+        "note" : "Present of lever, ils/elles form: les animaux ne lèvent pas la tête = the animals don't look up (lever la tête = to look up).",
+        "pos" : "verb",
+        "translation" : "raise, lift (they)"
+      },
+      {
+        "forms" : [
+          "prévoit"
+        ],
+        "note" : "Present of prévoir, il/elle form: le parc prévoit entre 50 et 60 millions de photos = the park expects 50 to 60 million photos. Past participle prévu.",
+        "pos" : "verb",
+        "translation" : "expects, plans for"
+      },
+      {
+        "forms" : [
+          "discrets"
+        ],
+        "note" : "Masculine plural of discret (f. discrète): pas vraiment discrets = not exactly quiet, hard to miss. The adverb is discrètement.",
+        "pos" : "adjective",
+        "translation" : "discreet, unobtrusive (masculine plural)"
+      },
+      {
+        "forms" : [
+          "vaquent"
+        ],
+        "note" : "From vaquer, mostly heard in vaquer à ses occupations, to go about one's business: les animaux vaquent à leurs occupations.",
+        "pos" : "verb",
+        "translation" : "go about (their business)"
+      },
+      {
+        "forms" : [
+          "occupations"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of l'occupation (f.), what someone is busy with; vaquer à ses occupations = to go about one's business.",
+        "pos" : "noun",
+        "translation" : "activities, business"
+      },
+      {
+        "forms" : [
+          "montrent"
+        ],
+        "note" : "From montrer, to show: des gens lui montrent les photos, people show it the photos.",
+        "pos" : "verb",
+        "translation" : "show"
       }
     ],
     "german" : [
@@ -85736,7 +86551,8 @@
       },
       {
         "forms" : [
-          "vorsichtig"
+          "vorsichtig",
+          "vorsichtiger"
         ],
         "note" : "Same form as adjective and adverb.",
         "pos" : "adjective",
@@ -90674,6 +91490,7 @@
       },
       {
         "forms" : [
+          "entwurf",
           "entwürfe"
         ],
         "gender" : "masculine",
@@ -118856,7 +119673,8 @@
       },
       {
         "forms" : [
-          "misstrauisch"
+          "misstrauisch",
+          "misstrauischer"
         ],
         "note" : "From das Misstrauen (mistrust); describes someone who does not quite trust you.",
         "pos" : "adjective",
@@ -124140,7 +124958,8 @@
       },
       {
         "forms" : [
-          "eiskalten"
+          "eiskalten",
+          "eiskalter"
         ],
         "note" : "Eiskalt = eis (ice) + kalt (cold), much stronger than kalt; -en after „einem“: „in einem eiskalten Winter“.",
         "pos" : "adjective",
@@ -129450,6 +130269,545 @@
         "note" : "Separable: … an = anzünden, to light; „viele zünden eine Kerze an“ = many light a candle.",
         "pos" : "verb",
         "translation" : "light (with „an“)"
+      },
+      {
+        "forms" : [
+          "1957"
+        ],
+        "note" : "Said „neunzehnhundertsiebenundfünfzig“: German says years in hundreds, and in the tens the units come first.",
+        "pos" : "number",
+        "translation" : "1957"
+      },
+      {
+        "forms" : [
+          "1959"
+        ],
+        "note" : "Said „neunzehnhundertneunundfünfzig“: German says years in hundreds; „Dezember 1959“ needs no „im“ after „es ist“.",
+        "pos" : "number",
+        "translation" : "1959"
+      },
+      {
+        "forms" : [
+          "1961"
+        ],
+        "note" : "Said „neunzehnhunderteinundsechzig“: a year alone needs no „im“: „1961 ist der Vertrag in Kraft getreten“.",
+        "pos" : "number",
+        "translation" : "1961"
+      },
+      {
+        "forms" : [
+          "58"
+        ],
+        "note" : "Said „achtundfünfzig“: in German the units come before the tens.",
+        "pos" : "number",
+        "translation" : "58"
+      },
+      {
+        "forms" : [
+          "abmachung"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Abmachung: an everyday word for a deal or agreement, from „etwas abmachen“ (to agree on something).",
+        "pos" : "noun",
+        "translation" : "agreement, deal"
+      },
+      {
+        "forms" : [
+          "antarktis"
+        ],
+        "note" : "Die Antarktis, always with the article: „über die Antarktis“ = about Antarctica.",
+        "pos" : "other",
+        "translation" : "Antarctica"
+      },
+      {
+        "forms" : [
+          "antarktisvertrag"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Antarktisvertrag: Antarktis + Vertrag (treaty), signed in Washington in 1959; German writes the compound as one word.",
+        "pos" : "noun",
+        "translation" : "the Antarctic Treaty"
+      },
+      {
+        "forms" : [
+          "argentinien"
+        ],
+        "note" : "A country name without an article: „von Argentinien bis Japan“ = from Argentina to Japan.",
+        "pos" : "other",
+        "translation" : "Argentina"
+      },
+      {
+        "forms" : [
+          "beobachter"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Beobachter, plural die Beobachter (the same form): someone sent to watch, from „beobachten“ (to observe).",
+        "pos" : "noun",
+        "translation" : "observer(s)"
+      },
+      {
+        "forms" : [
+          "erleichterung"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Erleichterung, from „leicht“ (light): „Was für eine Erleichterung!“ = what a relief!",
+        "pos" : "noun",
+        "translation" : "relief"
+      },
+      {
+        "forms" : [
+          "geophysikalischen"
+        ],
+        "note" : "Geophysikalisch with the -en ending after „im“: „im Internationalen Geophysikalischen Jahr“ = in the International Geophysical Year (capitalised because it is part of a name).",
+        "pos" : "adjective",
+        "translation" : "geophysical"
+      },
+      {
+        "forms" : [
+          "getreten"
+        ],
+        "note" : "Past participle of treten, with „sein“: „der Vertrag ist in Kraft getreten“ = the treaty came into force.",
+        "pos" : "verb",
+        "translation" : "stepped; (in Kraft getreten) came into force"
+      },
+      {
+        "forms" : [
+          "globus"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Globus: the round model of the Earth; „ganz unten auf dem Globus“ = right at the bottom of the globe, i.e. the bottom of the world.",
+        "pos" : "noun",
+        "translation" : "globe"
+      },
+      {
+        "forms" : [
+          "hingezogen"
+        ],
+        "note" : "Past participle of „sich hinziehen“ (to drag on); the particle hin- sits inside the participle: „hat sich bis zum letzten Tag hingezogen“ = dragged on until the last day.",
+        "pos" : "verb",
+        "translation" : "dragged on (sich hinziehen)"
+      },
+      {
+        "forms" : [
+          "internationalen"
+        ],
+        "note" : "International with the -en ending after „im“; capitalised here because it is part of a name (das Internationale Geophysikalische Jahr).",
+        "pos" : "adjective",
+        "translation" : "international"
+      },
+      {
+        "forms" : [
+          "kontinent"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Kontinent: „der gefrorene Kontinent“ = the frozen continent.",
+        "pos" : "noun",
+        "translation" : "continent"
+      },
+      {
+        "forms" : [
+          "kontrollieren"
+        ],
+        "note" : "The everyday German word for to check or inspect; like most -ieren verbs, its participle has no ge-: kontrolliert.",
+        "pos" : "verb",
+        "translation" : "to check, inspect"
+      },
+      {
+        "forms" : [
+          "mitnehmen"
+        ],
+        "note" : "Separable verb (mit + nehmen), written as one word in the infinitive; „sich etwas mitnehmen“ also means to take a lesson away: „Das kann man sich mitnehmen“ = that's worth taking home.",
+        "pos" : "verb",
+        "translation" : "to take along, take away"
+      },
+      {
+        "forms" : [
+          "reinkommen"
+        ],
+        "note" : "Spoken short form of „hereinkommen“, separable (rein + kommen), one word in the infinitive: „wenn jeder reinkommen kann“ = if anyone can come in.",
+        "pos" : "verb",
+        "translation" : "to come in"
+      },
+      {
+        "forms" : [
+          "sitzungen"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Sitzung, a formal meeting where people sit down to talk: „in über einem Jahr und sechzig Sitzungen“ = in more than a year and sixty meetings.",
+        "pos" : "noun",
+        "translation" : "meetings, sessions"
+      },
+      {
+        "forms" : [
+          "streitpunkt"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Streitpunkt: Streit (argument) + Punkt (point), the one thing people can't agree on.",
+        "pos" : "noun",
+        "translation" : "point of dispute, sticking point"
+      },
+      {
+        "forms" : [
+          "unterzeichnet"
+        ],
+        "note" : "Past participle of unterzeichnen, a more official word for unterschreiben (to sign); unter- is inseparable here, so there is no ge-.",
+        "pos" : "verb",
+        "translation" : "signed"
+      },
+      {
+        "forms" : [
+          "wissenschaft"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Wissenschaft: „für Frieden und Wissenschaft“ = for peace and science; der Wissenschaftler = the scientist.",
+        "pos" : "noun",
+        "translation" : "science"
+      },
+      {
+        "forms" : [
+          "wissenschaftsprojekt"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Wissenschaftsprojekt: Wissenschaft + s + Projekt; the joining -s- is common after -schaft.",
+        "pos" : "noun",
+        "translation" : "science project"
+      },
+      {
+        "forms" : [
+          "sahara"
+        ],
+        "note" : "Die Sahara, the desert in North Africa, always with the article.",
+        "pos" : "other",
+        "translation" : "the Sahara"
+      },
+      {
+        "forms" : [
+          "stadtpark"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Stadtpark: Stadt (city) + Park.",
+        "pos" : "noun",
+        "translation" : "city park"
+      },
+      {
+        "forms" : [
+          "autorennen"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Autorennen, plural die Autorennen (the same form): Auto + Rennen (race).",
+        "pos" : "noun",
+        "translation" : "car race(s)"
+      },
+      {
+        "forms" : [
+          "bauernhöfe"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Bauernhof (farm): Bauer (farmer) + Hof (yard).",
+        "pos" : "noun",
+        "translation" : "farms"
+      },
+      {
+        "forms" : [
+          "1926"
+        ],
+        "note" : "Said „neunzehnhundertsechsundzwanzig“: the year the Kruger Park became a national park, so 2026 is its 100th year.",
+        "pos" : "number",
+        "translation" : "1926"
+      },
+      {
+        "forms" : [
+          "beispielen"
+        ],
+        "gender" : "neuter",
+        "note" : "Dative plural of das Beispiel: „aus vielen Beispielen lernen“ = to learn from many examples.",
+        "pos" : "noun",
+        "translation" : "examples"
+      },
+      {
+        "forms" : [
+          "beschriftung",
+          "beschriftungen"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Beschriftung, plural Beschriftungen: the words written on or under something; „Fotos mit Beschriftungen“ = labelled photos.",
+        "pos" : "noun",
+        "translation" : "label, caption"
+      },
+      {
+        "forms" : [
+          "beschrifteten"
+        ],
+        "note" : "From beschriften (to label): „mit beschrifteten Fotos“ = with labelled photos; the -en ending follows „mit“ (dative plural).",
+        "pos" : "adjective",
+        "translation" : "labelled"
+      },
+      {
+        "forms" : [
+          "computerprogramm"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Computerprogramm: Computer + Programm, written as one word in German.",
+        "pos" : "noun",
+        "translation" : "computer program"
+      },
+      {
+        "forms" : [
+          "programm"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Programm: a computer program, or a TV or event programme; „so ein Programm“ = a program like that.",
+        "pos" : "noun",
+        "translation" : "program"
+      },
+      {
+        "forms" : [
+          "drohnen"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Drohne: a small flying machine with no one on board.",
+        "pos" : "noun",
+        "translation" : "drones"
+      },
+      {
+        "forms" : [
+          "durchsehen"
+        ],
+        "note" : "Durchsehen = to go through something carefully, one by one: „sie wird die Fotos durchsehen“. Separable: … durch = durchsehen, to look through.",
+        "pos" : "verb",
+        "translation" : "to look through"
+      },
+      {
+        "forms" : [
+          "durchsuchen"
+        ],
+        "note" : "Durchsuchen = to search something for what you want; not separable: „sie durchsucht die Fotos“, „sie nach Tierarten durchsuchen“ = to search them for kinds of animals.",
+        "pos" : "verb",
+        "translation" : "to search (through)"
+      },
+      {
+        "forms" : [
+          "elefanten"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Elefant.",
+        "pos" : "noun",
+        "translation" : "elephants"
+      },
+      {
+        "forms" : [
+          "flugzeugen"
+        ],
+        "gender" : "neuter",
+        "note" : "Dative plural of das Flugzeug (plane): „aus kleinen Flugzeugen“ = from small planes.",
+        "pos" : "noun",
+        "translation" : "planes"
+      },
+      {
+        "forms" : [
+          "flüge"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Flug: „mehr als 800 Flüge“ = more than 800 flights.",
+        "pos" : "noun",
+        "translation" : "flights"
+      },
+      {
+        "forms" : [
+          "grasende"
+        ],
+        "note" : "From grasen (to graze, to eat grass): „grasende Herden“ = herds grazing.",
+        "pos" : "adjective",
+        "translation" : "grazing"
+      },
+      {
+        "forms" : [
+          "herden"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Herde: a big group of animals that live and move together.",
+        "pos" : "noun",
+        "translation" : "herds"
+      },
+      {
+        "forms" : [
+          "hubschrauber",
+          "hubschraubern"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Hubschrauber, the same form in the plural; „hubschraubern“ is the dative plural: „aus Hubschraubern“ = from helicopters.",
+        "pos" : "noun",
+        "translation" : "helicopter(s)"
+      },
+      {
+        "forms" : [
+          "hundertstes"
+        ],
+        "note" : "Ordinal of hundert: „sein hundertstes Jahr“ = its 100th year; the -es ending goes with a neuter noun (das Jahr).",
+        "pos" : "number",
+        "translation" : "hundredth"
+      },
+      {
+        "forms" : [
+          "intelligenz"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Intelligenz: „künstliche Intelligenz“ = artificial intelligence, short „KI“.",
+        "pos" : "noun",
+        "translation" : "intelligence"
+      },
+      {
+        "forms" : [
+          "künstliche"
+        ],
+        "note" : "From künstlich (made by people, not by nature): „künstliche Intelligenz“ = artificial intelligence.",
+        "pos" : "adjective",
+        "translation" : "artificial"
+      },
+      {
+        "forms" : [
+          "jagende"
+        ],
+        "note" : "From jagen (to hunt): „jagende Raubtiere“ = predators hunting.",
+        "pos" : "adjective",
+        "translation" : "hunting"
+      },
+      {
+        "forms" : [
+          "kruger-nationalpark"
+        ],
+        "note" : "Der Kruger-Nationalpark: a big national park in the north-east of South Africa; German joins the name and „Nationalpark“ with a hyphen.",
+        "pos" : "other",
+        "translation" : "Kruger National Park"
+      },
+      {
+        "forms" : [
+          "kruger-park"
+        ],
+        "note" : "Der Kruger-Park: the short, everyday name of the Kruger-Nationalpark in South Africa.",
+        "pos" : "other",
+        "translation" : "Kruger Park"
+      },
+      {
+        "forms" : [
+          "nationalpark"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Nationalpark: a large protected area of nature, run by the state.",
+        "pos" : "noun",
+        "translation" : "national park"
+      },
+      {
+        "forms" : [
+          "löwen"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Löwe.",
+        "pos" : "noun",
+        "translation" : "lions"
+      },
+      {
+        "forms" : [
+          "raubtiere"
+        ],
+        "gender" : "neuter",
+        "note" : "Plural of das Raubtier: an animal that hunts other animals (rauben = to rob + Tier = animal).",
+        "pos" : "noun",
+        "translation" : "predators"
+      },
+      {
+        "forms" : [
+          "runtergeschaut"
+        ],
+        "note" : "Spoken Partizip II of runterschauen (to look down), from „herunter“: „Leute haben runtergeschaut“ = people looked down.",
+        "pos" : "verb",
+        "translation" : "looked down"
+      },
+      {
+        "forms" : [
+          "starkem"
+        ],
+        "note" : "Dative of stark: „trotz starkem Wind“ = despite strong winds; spoken German often uses the dative after „trotz“.",
+        "pos" : "adjective",
+        "translation" : "strong"
+      },
+      {
+        "forms" : [
+          "südafrika"
+        ],
+        "note" : "Südafrika, the country at the southern tip of Africa; no article: „in Südafrika“.",
+        "pos" : "other",
+        "translation" : "South Africa"
+      },
+      {
+        "forms" : [
+          "südliche"
+        ],
+        "note" : "From südlich (in the south): „die südliche Hälfte des Parks“ = the southern half of the park.",
+        "pos" : "adjective",
+        "translation" : "southern"
+      },
+      {
+        "forms" : [
+          "tierarten"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Tierart: Tier (animal) + Art (kind); „mehr als 50 Tierarten“ = more than 50 kinds of animals, not 50 animals.",
+        "pos" : "noun",
+        "translation" : "kinds of animals, species"
+      },
+      {
+        "forms" : [
+          "trainieren"
+        ],
+        "note" : "Trainieren: to practise, or to teach a person, an animal or a computer program by repeating: „Menschen trainieren so ein Programm“.",
+        "pos" : "verb",
+        "translation" : "to train"
+      },
+      {
+        "forms" : [
+          "weitermachen"
+        ],
+        "note" : "Weitermachen = to keep doing what you are doing: „die Tiere machen einfach weiter“ = the animals simply carry on. Separable: … weiter = weitermachen, to carry on.",
+        "pos" : "verb",
+        "translation" : "to carry on"
+      },
+      {
+        "forms" : [
+          "zebra",
+          "zebras"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Zebra, plural die Zebras: the black-and-white striped horse of Africa.",
+        "pos" : "noun",
+        "translation" : "zebra(s)"
+      },
+      {
+        "forms" : [
+          "zählung"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Zählung, from zählen (to count): „die Zählung geht weiter“ = the count goes on.",
+        "pos" : "noun",
+        "translation" : "count"
+      },
+      {
+        "forms" : [
+          "kleinflugzeugen"
+        ],
+        "gender" : "neuter",
+        "note" : "Dative plural of das Kleinflugzeug: klein (small) + Flugzeug (plane); „aus Kleinflugzeugen“ = from small planes.",
+        "pos" : "noun",
+        "translation" : "small planes"
+      },
+      {
+        "forms" : [
+          "neuigkeiten"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Neuigkeit (a piece of news), from neu (new); the everyday word for news you pass on: „leise Neuigkeiten aus dem Park“ = quiet news from the park.",
+        "pos" : "noun",
+        "translation" : "news"
       }
     ],
     "italian" : [
@@ -131420,7 +132778,8 @@
           "cercare",
           "cercato",
           "cercava",
-          "cercavano"
+          "cercavano",
+          "cercherà"
         ],
         "note" : "From cercare.",
         "pos" : "verb",
@@ -132035,6 +133394,7 @@
       },
       {
         "forms" : [
+          "condividi",
           "condividono"
         ],
         "note" : "From condividere, \"to share.\"",
@@ -132140,7 +133500,8 @@
           "contando",
           "contano",
           "contare",
-          "contava"
+          "contava",
+          "contavano"
         ],
         "note" : "From contare, \"to count\" or \"to matter\"; « leggere e contare » = reading and doing sums.",
         "pos" : "verb",
@@ -133575,6 +134936,7 @@
       },
       {
         "forms" : [
+          "esempi",
           "esempio"
         ],
         "gender" : "masculine",
@@ -134530,10 +135892,12 @@
           "guardano",
           "guardare",
           "guardarla",
+          "guardarle",
           "guardassi",
           "guardati",
           "guardato",
           "guardava",
+          "guardavano",
           "guardi"
         ],
         "note" : "From guardare.",
@@ -140194,10 +141558,11 @@
       },
       {
         "forms" : [
-          "stazione"
+          "stazione",
+          "stazioni"
         ],
         "gender" : "feminine",
-        "note" : "As in a train station.",
+        "note" : "As in a train station; also a research station: una stazione in Antartide = a research station in Antarctica.",
         "pos" : "noun",
         "translation" : "station"
       },
@@ -142592,6 +143957,7 @@
         "forms" : [
           "controlla",
           "controllando",
+          "controllano",
           "controllare",
           "controllati",
           "controllava"
@@ -143000,6 +144366,7 @@
       },
       {
         "forms" : [
+          "durate",
           "durato"
         ],
         "note" : "Past participle of \"durare.\"",
@@ -143915,7 +145282,8 @@
       {
         "forms" : [
           "manda",
-          "mandano"
+          "mandano",
+          "mandare"
         ],
         "note" : "From \"mandare.\"",
         "pos" : "verb",
@@ -145138,6 +146506,7 @@
           "riuscire",
           "riuscissi",
           "riuscita",
+          "riusciti",
           "riuscito"
         ],
         "note" : "Infinitive and past participle.",
@@ -147791,6 +149160,7 @@
       },
       {
         "forms" : [
+          "alti",
           "alto"
         ],
         "note" : "As in 'Alto sopra il Brasile,' high above Brazil.",
@@ -148628,6 +149998,7 @@
       },
       {
         "forms" : [
+          "contati",
           "contato",
           "contino"
         ],
@@ -149384,6 +150755,7 @@
         "forms" : [
           "scoperta",
           "scoprire",
+          "scoprono",
           "scoprì"
         ],
         "note" : "From scoprire.",
@@ -153879,6 +155251,7 @@
       {
         "forms" : [
           "discusso",
+          "discute",
           "discuterne",
           "discutono"
         ],
@@ -156745,9 +158118,9 @@
         "forms" : [
           "trattato"
         ],
-        "note" : "Past participle of trattarsi di, to be a matter of: non si è trattato di un miracolo = it was not a miracle.",
+        "note" : "As a noun, il trattato = the treaty: il Trattato Antartico = the Antarctic Treaty. Also the past participle of trattarsi di, to be a matter of: non si è trattato di un miracolo = it was not a miracle.",
         "pos" : "verb",
-        "translation" : "been a matter of (si è trattato di)"
+        "translation" : "treaty (noun); also been a matter of (si è trattato di)"
       },
       {
         "forms" : [
@@ -164494,6 +165867,7 @@
       },
       {
         "forms" : [
+          "firmano",
           "firmare",
           "firmi"
         ],
@@ -165501,6 +166875,7 @@
       },
       {
         "forms" : [
+          "volano",
           "volare"
         ],
         "note" : "«Fare volare gli aquiloni» = to fly kites.",
@@ -169490,7 +170865,8 @@
       },
       {
         "forms" : [
-          "intelligenza"
+          "intelligenza",
+          "l'intelligenza"
         ],
         "gender" : "feminine",
         "note" : "Intelligenza artificiale = artificial intelligence, AI; Italians also just say l'IA.",
@@ -170714,6 +172090,411 @@
         "note" : "Eventi sostenibili = events that take care of the environment.",
         "pos" : "adjective",
         "translation" : "sustainable"
+      },
+      {
+        "forms" : [
+          "1957"
+        ],
+        "note" : "A year, read \"millenovecentocinquantasette\": nel 1957 = in 1957.",
+        "pos" : "number",
+        "translation" : "1957"
+      },
+      {
+        "forms" : [
+          "1959"
+        ],
+        "note" : "A year, read \"millenovecentocinquantanove\": nel dicembre del 1959 = in December 1959.",
+        "pos" : "number",
+        "translation" : "1959"
+      },
+      {
+        "forms" : [
+          "1961"
+        ],
+        "note" : "A year, read \"millenovecentosessantuno\": nel 1961 = in 1961.",
+        "pos" : "number",
+        "translation" : "1961"
+      },
+      {
+        "forms" : [
+          "58"
+        ],
+        "note" : "Cinquantotto, written as one word: oggi sono 58 = today there are 58.",
+        "pos" : "number",
+        "translation" : "58"
+      },
+      {
+        "forms" : [
+          "antartide",
+          "dell'antartide",
+          "l'antartide",
+          "sull'antartide"
+        ],
+        "note" : "L'Antartide (feminine) is the frozen continent around the South Pole: dell'Antartide = of/about Antarctica, sull'Antartide = on/about Antarctica.",
+        "pos" : "other",
+        "translation" : "Antarctica"
+      },
+      {
+        "forms" : [
+          "antartico"
+        ],
+        "note" : "The adjective from l'Antartide: il Trattato Antartico = the Antarctic Treaty.",
+        "pos" : "adjective",
+        "translation" : "Antarctic"
+      },
+      {
+        "forms" : [
+          "argentina",
+          "dall'argentina"
+        ],
+        "note" : "A country in South America; it takes the article: l'Argentina, dall'Argentina al Giappone = from Argentina to Japan.",
+        "pos" : "other",
+        "translation" : "Argentina; (dall'Argentina) from Argentina"
+      },
+      {
+        "forms" : [
+          "bozza"
+        ],
+        "gender" : "feminine",
+        "note" : "A first version of a text: una prima bozza = a first draft.",
+        "pos" : "noun",
+        "translation" : "draft"
+      },
+      {
+        "forms" : [
+          "condiviso"
+        ],
+        "note" : "Past participle of condividere, to share: viene condiviso = is shared.",
+        "pos" : "verb",
+        "translation" : "shared"
+      },
+      {
+        "forms" : [
+          "continente"
+        ],
+        "gender" : "masculine",
+        "note" : "Il continente: il continente ghiacciato = the frozen continent.",
+        "pos" : "noun",
+        "translation" : "continent"
+      },
+      {
+        "forms" : [
+          "diffidenti"
+        ],
+        "note" : "Plural of diffidente; più diffidenti = warier.",
+        "pos" : "adjective",
+        "translation" : "wary, distrustful"
+      },
+      {
+        "forms" : [
+          "firma",
+          "firme"
+        ],
+        "gender" : "feminine",
+        "note" : "La firma, plural le firme: mettere la propria firma su = to put your name to, to sign.",
+        "pos" : "noun",
+        "translation" : "signature(s)"
+      },
+      {
+        "forms" : [
+          "geofisico"
+        ],
+        "note" : "About the physics of the Earth: l'Anno geofisico internazionale = the International Geophysical Year.",
+        "pos" : "adjective",
+        "translation" : "geophysical"
+      },
+      {
+        "forms" : [
+          "ghiacciato"
+        ],
+        "note" : "From ghiaccio (ice): il continente ghiacciato = the frozen continent.",
+        "pos" : "adjective",
+        "translation" : "frozen, icy"
+      },
+      {
+        "forms" : [
+          "ispezionare"
+        ],
+        "note" : "Regular -are verb: può ispezionare qualsiasi stazione = can inspect any station.",
+        "pos" : "verb",
+        "translation" : "to inspect"
+      },
+      {
+        "forms" : [
+          "mettersi"
+        ],
+        "note" : "Reflexive mettere: mettersi d'accordo su = to agree on.",
+        "pos" : "verb",
+        "translation" : "to put oneself; (mettersi d'accordo) to agree"
+      },
+      {
+        "forms" : [
+          "osservatori"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of osservatore, someone sent to watch and check.",
+        "pos" : "noun",
+        "translation" : "observers"
+      },
+      {
+        "forms" : [
+          "patto"
+        ],
+        "gender" : "masculine",
+        "note" : "Il patto: an agreement between people or countries.",
+        "pos" : "noun",
+        "translation" : "deal, pact"
+      },
+      {
+        "forms" : [
+          "prudente",
+          "prudenti"
+        ],
+        "note" : "Prudente, plural prudenti, the same for masculine and feminine.",
+        "pos" : "adjective",
+        "translation" : "careful, cautious"
+      },
+      {
+        "forms" : [
+          "riunione",
+          "riunioni"
+        ],
+        "gender" : "feminine",
+        "note" : "La riunione, plural le riunioni: sessanta riunioni = sixty meetings.",
+        "pos" : "noun",
+        "translation" : "meeting(s)"
+      },
+      {
+        "forms" : [
+          "scoprano"
+        ],
+        "note" : "Present subjunctive of scoprire, needed after qualunque cosa: qualunque cosa scoprano = whatever they find.",
+        "pos" : "verb",
+        "translation" : "(they) discover (subjunctive)"
+      },
+      {
+        "forms" : [
+          "vigore"
+        ],
+        "gender" : "masculine",
+        "note" : "Entrare in vigore = to come into force (of a law or treaty).",
+        "pos" : "noun",
+        "translation" : "force, vigour; (in vigore) in force"
+      },
+      {
+        "forms" : [
+          "sahara"
+        ],
+        "note" : "The great desert of North Africa; masculine: il Sahara.",
+        "pos" : "other",
+        "translation" : "the Sahara"
+      },
+      {
+        "forms" : [
+          "corse"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of corsa: corse in auto = car races.",
+        "pos" : "noun",
+        "translation" : "races"
+      },
+      {
+        "forms" : [
+          "fattorie"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of fattoria: nuove fattorie = new farms.",
+        "pos" : "noun",
+        "translation" : "farms"
+      },
+      {
+        "forms" : [
+          "sospiro"
+        ],
+        "gender" : "masculine",
+        "note" : "Il sospiro: con un sospiro di sollievo = with a sigh of relief.",
+        "pos" : "noun",
+        "translation" : "sigh"
+      },
+      {
+        "forms" : [
+          "ricordarselo"
+        ],
+        "note" : "Ricordarsi (to remember) + lo (it), joined to the infinitive: vale la pena ricordarselo = it's worth remembering.",
+        "pos" : "verb",
+        "translation" : "to remember it"
+      },
+      {
+        "forms" : [
+          "1926"
+        ],
+        "note" : "A year, read \"millenovecentoventisei\": nel 1926 = in 1926.",
+        "pos" : "number",
+        "translation" : "1926"
+      },
+      {
+        "forms" : [
+          "kruger"
+        ],
+        "note" : "Name of the park in South Africa; Italians say il Kruger or il Parco nazionale Kruger.",
+        "pos" : "other",
+        "translation" : "Kruger (the national park)"
+      },
+      {
+        "forms" : [
+          "sudafrica"
+        ],
+        "note" : "Country name, masculine: il Sudafrica, but in Sudafrica = in South Africa.",
+        "pos" : "other",
+        "translation" : "South Africa"
+      },
+      {
+        "forms" : [
+          "elefanti"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of l'elefante (masculine): -e becomes -i.",
+        "pos" : "noun",
+        "translation" : "elephants"
+      },
+      {
+        "forms" : [
+          "zebra",
+          "zebre"
+        ],
+        "gender" : "feminine",
+        "note" : "La zebra, plural le zebre: feminine nouns in -a take -e in the plural.",
+        "pos" : "noun",
+        "translation" : "zebra(s)"
+      },
+      {
+        "forms" : [
+          "leoni"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il leone: -e becomes -i.",
+        "pos" : "noun",
+        "translation" : "lions"
+      },
+      {
+        "forms" : [
+          "droni"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il drone, a small flying machine with no pilot on board.",
+        "pos" : "noun",
+        "translation" : "drones"
+      },
+      {
+        "forms" : [
+          "conteggio"
+        ],
+        "gender" : "masculine",
+        "note" : "Il conteggio degli animali = the count of the animals; from contare.",
+        "pos" : "noun",
+        "translation" : "count, counting"
+      },
+      {
+        "forms" : [
+          "elicotteri",
+          "elicottero"
+        ],
+        "gender" : "masculine",
+        "note" : "L'elicottero (masculine), plural gli elicotteri: in elicottero = by helicopter.",
+        "pos" : "noun",
+        "translation" : "helicopter(s)"
+      },
+      {
+        "forms" : [
+          "rumorosi"
+        ],
+        "note" : "Masculine plural of rumoroso, from il rumore (noise).",
+        "pos" : "adjective",
+        "translation" : "noisy, loud"
+      },
+      {
+        "forms" : [
+          "aerei"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of l'aereo; piccoli aerei = small planes.",
+        "pos" : "noun",
+        "translation" : "planes"
+      },
+      {
+        "forms" : [
+          "predatori"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il predatore, an animal that hunts others.",
+        "pos" : "noun",
+        "translation" : "predators"
+      },
+      {
+        "forms" : [
+          "mandrie"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la mandria, a herd of large animals.",
+        "pos" : "noun",
+        "translation" : "herds"
+      },
+      {
+        "forms" : [
+          "pascolo"
+        ],
+        "gender" : "masculine",
+        "note" : "Al pascolo = grazing, out at pasture.",
+        "pos" : "noun",
+        "translation" : "pasture, grazing"
+      },
+      {
+        "forms" : [
+          "meridionale"
+        ],
+        "note" : "Same form for masculine and feminine: la metà meridionale = the southern half.",
+        "pos" : "adjective",
+        "translation" : "southern"
+      },
+      {
+        "forms" : [
+          "addestrano"
+        ],
+        "note" : "Present of addestrare (loro), to train an animal, a person or a program.",
+        "pos" : "verb",
+        "translation" : "they train"
+      },
+      {
+        "forms" : [
+          "etichettate"
+        ],
+        "note" : "Feminine plural of etichettato, from l'etichetta (label): foto etichettate = labelled photos.",
+        "pos" : "adjective",
+        "translation" : "labelled"
+      },
+      {
+        "forms" : [
+          "sorvolano"
+        ],
+        "note" : "Present of sorvolare (loro), sor- (over) + volare (to fly).",
+        "pos" : "verb",
+        "translation" : "they fly over"
+      },
+      {
+        "forms" : [
+          "riconosce"
+        ],
+        "note" : "Present of riconoscere (lui/lei), to recognise; finché non riconosce = until it recognises.",
+        "pos" : "verb",
+        "translation" : "recognises"
+      },
+      {
+        "forms" : [
+          "dall'alto"
+        ],
+        "note" : "Da + l'alto (the height): guardare dall'alto = to look from above.",
+        "pos" : "other",
+        "translation" : "from above"
       }
     ],
     "spanish" : [
@@ -171649,6 +173430,7 @@
       },
       {
         "forms" : [
+          "comparte",
           "comparten",
           "compartir",
           "compartían"
@@ -173186,6 +174968,7 @@
       {
         "forms" : [
           "larga",
+          "largas",
           "largo"
         ],
         "note" : "\"Larga\" (fem.) / \"largo\" (masc.); \"pasar de largo\" = to walk straight past.",
@@ -179118,6 +180901,7 @@
       },
       {
         "forms" : [
+          "trabajado",
           "trabajaron",
           "trabajó"
         ],
@@ -191218,7 +193002,8 @@
       },
       {
         "forms" : [
-          "fiaba"
+          "fiaba",
+          "fiaban"
         ],
         "note" : "Imperfect of fiarse.",
         "pos" : "verb",
@@ -192551,6 +194336,7 @@
       },
       {
         "forms" : [
+          "sintieron",
           "sintió"
         ],
         "note" : "Preterite of sentir.",
@@ -197824,7 +199610,7 @@
           "estación"
         ],
         "gender" : "feminine",
-        "note" : "La estación de tren = the railway station; las cuatro estaciones = the four seasons.",
+        "note" : "La estación de tren = the railway station; also a research station: una estación en la Antártida = a research station in Antarctica; las cuatro estaciones = the four seasons.",
         "pos" : "noun",
         "translation" : "station; season (of the year)"
       },
@@ -204497,7 +206283,8 @@
       },
       {
         "forms" : [
-          "respirar"
+          "respirar",
+          "respiraron"
         ],
         "note" : "Infinitive used like a noun: respirar lento = breathing slowly.",
         "pos" : "verb",
@@ -206184,7 +207971,8 @@
       },
       {
         "forms" : [
-          "granja"
+          "granja",
+          "granjas"
         ],
         "gender" : "feminine",
         "note" : "Note the preposition: vivir en una granja = to live on a farm.",
@@ -209229,6 +211017,7 @@
       },
       {
         "forms" : [
+          "reuniones",
           "reunión"
         ],
         "gender" : "feminine",
@@ -213322,6 +215111,447 @@
         "note" : "Tú imperative and él/ella form of coger: «coge el ferry» = take the ferry. Everyday in Spain; in much of Latin America people say toma instead.",
         "pos" : "verb",
         "translation" : "takes, catches; take!"
+      },
+      {
+        "forms" : [
+          "1957"
+        ],
+        "note" : "Read «mil novecientos cincuenta y siete»: «en 1957 y 1958» = in 1957 and 1958.",
+        "pos" : "number",
+        "translation" : "1957"
+      },
+      {
+        "forms" : [
+          "1959"
+        ],
+        "note" : "Read «mil novecientos cincuenta y nueve»: «en diciembre de 1959» = in December 1959.",
+        "pos" : "number",
+        "translation" : "1959"
+      },
+      {
+        "forms" : [
+          "1961"
+        ],
+        "note" : "Read «mil novecientos sesenta y uno»: «entró en vigor en 1961» = came into force in 1961.",
+        "pos" : "number",
+        "translation" : "1961"
+      },
+      {
+        "forms" : [
+          "58"
+        ],
+        "note" : "Read «cincuenta y ocho»: «hoy son 58» = today there are 58 (Spanish counts people or countries with ser: somos, son).",
+        "pos" : "number",
+        "translation" : "58"
+      },
+      {
+        "forms" : [
+          "acordar"
+        ],
+        "note" : "Acordar algo = to agree on something: «acordar un primer borrador» = to agree on a first draft. Not the same as acordarse (to remember).",
+        "pos" : "verb",
+        "translation" : "to agree on"
+      },
+      {
+        "forms" : [
+          "alargó"
+        ],
+        "note" : "Alargarse = to drag on, to run long: «una discusión se alargó hasta el último día» = one argument dragged on until the last day.",
+        "pos" : "verb",
+        "translation" : "dragged on, went on (se alargó)"
+      },
+      {
+        "forms" : [
+          "aliviados"
+        ],
+        "note" : "Masculine plural of aliviado: «se sintieron aliviados» = they felt relieved.",
+        "pos" : "adjective",
+        "translation" : "relieved"
+      },
+      {
+        "forms" : [
+          "antártico"
+        ],
+        "note" : "«El Tratado Antártico» = the Antarctic Treaty, signed in Washington in 1959.",
+        "pos" : "adjective",
+        "translation" : "Antarctic"
+      },
+      {
+        "forms" : [
+          "antártida"
+        ],
+        "note" : "La Antártida = Antarctica, the frozen continent around the South Pole; Spanish uses the article: «hablan de la Antártida».",
+        "pos" : "other",
+        "translation" : "Antarctica"
+      },
+      {
+        "forms" : [
+          "argentina"
+        ],
+        "note" : "The country: «desde Argentina hasta Japón» = from Argentina to Japan.",
+        "pos" : "other",
+        "translation" : "Argentina"
+      },
+      {
+        "forms" : [
+          "asustarse"
+        ],
+        "note" : "Asustarse = to get frightened: «nadie tiene por qué asustarse» = nobody needs to be afraid.",
+        "pos" : "verb",
+        "translation" : "to get scared, to be afraid"
+      },
+      {
+        "forms" : [
+          "borrador"
+        ],
+        "gender" : "masculine",
+        "note" : "Un borrador = a first version of a text: «ni siquiera en un borrador» = not even on a draft.",
+        "pos" : "noun",
+        "translation" : "draft"
+      },
+      {
+        "forms" : [
+          "continente"
+        ],
+        "gender" : "masculine",
+        "note" : "«El continente helado» = the frozen continent.",
+        "pos" : "noun",
+        "translation" : "continent"
+      },
+      {
+        "forms" : [
+          "cuántos"
+        ],
+        "note" : "Cuántos / cuántas asks for a number: «¿Cuántos países firman primero?» = how many countries sign first?",
+        "pos" : "adjective",
+        "translation" : "how many"
+      },
+      {
+        "forms" : [
+          "encuentran",
+          "encuentren"
+        ],
+        "note" : "Encontrar = to find: «lo que encuentran los científicos» = what scientists find; «todo lo que encuentren» = whatever they find (subjunctive for anything at all).",
+        "pos" : "verb",
+        "translation" : "find; (subjunctive) find"
+      },
+      {
+        "forms" : [
+          "enviar"
+        ],
+        "note" : "«Enviar observadores a cualquier estación» = to send observers into any station.",
+        "pos" : "verb",
+        "translation" : "to send"
+      },
+      {
+        "forms" : [
+          "firman"
+        ],
+        "note" : "«Al final firman el Tratado Antártico» = in the end they sign the Antarctic Treaty; «al principio firman doce países» = at the start, twelve countries sign.",
+        "pos" : "verb",
+        "translation" : "sign"
+      },
+      {
+        "forms" : [
+          "firmas"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la firma, a signature: «cuando por fin llegaron las firmas» = when the signatures finally came. (Also «tú firmas» = you sign.)",
+        "pos" : "noun",
+        "translation" : "signatures"
+      },
+      {
+        "forms" : [
+          "geofísico"
+        ],
+        "note" : "«El Año Geofísico Internacional» = the International Geophysical Year (1957–1958), a big science project.",
+        "pos" : "adjective",
+        "translation" : "geophysical"
+      },
+      {
+        "forms" : [
+          "inspeccionar"
+        ],
+        "note" : "«Inspeccionar cualquier estación» = to inspect any station.",
+        "pos" : "verb",
+        "translation" : "to inspect"
+      },
+      {
+        "forms" : [
+          "observadores"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of el observador: «enviar observadores» = to send observers.",
+        "pos" : "noun",
+        "translation" : "observers"
+      },
+      {
+        "forms" : [
+          "prudentes"
+        ],
+        "note" : "Plural of prudente (same for masculine and feminine): «los países son prudentes» = the countries are careful.",
+        "pos" : "adjective",
+        "translation" : "careful, cautious"
+      },
+      {
+        "forms" : [
+          "quiera"
+        ],
+        "note" : "Subjunctive of querer: «cuando quiera» = whenever it likes (an open time, so the subjunctive).",
+        "pos" : "verb",
+        "translation" : "wants, likes (subjunctive)"
+      },
+      {
+        "forms" : [
+          "sáhara"
+        ],
+        "note" : "El Sáhara = the Sahara, the big desert in North Africa.",
+        "pos" : "other",
+        "translation" : "the Sahara"
+      },
+      {
+        "forms" : [
+          "tratado"
+        ],
+        "gender" : "masculine",
+        "note" : "El tratado = the treaty: «el Tratado Antártico» = the Antarctic Treaty. Also the participle of tratar (treated).",
+        "pos" : "noun",
+        "translation" : "treaty (noun); also treated (participle)"
+      },
+      {
+        "forms" : [
+          "1926"
+        ],
+        "note" : "Read «mil novecientos veintiséis»: «se convirtió en parque nacional en 1926» = became a national park in 1926.",
+        "pos" : "number",
+        "translation" : "1926"
+      },
+      {
+        "forms" : [
+          "revisará"
+        ],
+        "note" : "Future of revisar: «la inteligencia artificial las revisará» = artificial intelligence will look through them.",
+        "pos" : "verb",
+        "translation" : "will look through, will check"
+      },
+      {
+        "forms" : [
+          "avioneta",
+          "avionetas"
+        ],
+        "note" : "La avioneta = a small plane: «desde helicópteros o avionetas» = from helicopters or small planes.",
+        "pos" : "noun",
+        "translation" : "small planes"
+      },
+      {
+        "forms" : [
+          "buscará"
+        ],
+        "note" : "Future of buscar: «la inteligencia artificial buscará más de 50 tipos de animales» = artificial intelligence will search for more than 50 kinds of animals.",
+        "pos" : "verb",
+        "translation" : "will search, will look for"
+      },
+      {
+        "forms" : [
+          "cazando"
+        ],
+        "note" : "Gerund of cazar (to hunt): «depredadores cazando» = predators hunting.",
+        "pos" : "verb",
+        "translation" : "hunting"
+      },
+      {
+        "forms" : [
+          "cebra",
+          "cebras"
+        ],
+        "note" : "La cebra = the zebra (feminine): «Esto es una cebra» = This is a zebra.",
+        "pos" : "noun",
+        "translation" : "zebra"
+      },
+      {
+        "forms" : [
+          "celebra"
+        ],
+        "note" : "From celebrar: «este año celebra su centenario» = this year it celebrates its 100th anniversary.",
+        "pos" : "verb",
+        "translation" : "celebrates"
+      },
+      {
+        "forms" : [
+          "centenario"
+        ],
+        "note" : "El centenario = the 100th anniversary: Kruger became a national park in 1926, so 2026 is its centenary.",
+        "pos" : "noun",
+        "translation" : "100th anniversary, centenary"
+      },
+      {
+        "forms" : [
+          "depredador",
+          "depredadores"
+        ],
+        "note" : "El depredador = a predator, an animal that hunts others: «depredadores cazando» = predators hunting.",
+        "pos" : "noun",
+        "translation" : "predators"
+      },
+      {
+        "forms" : [
+          "dron",
+          "drones"
+        ],
+        "note" : "El dron, los drones = small flying machines with a camera and no pilot on board: «unos drones pequeños vuelan sobre el parque».",
+        "pos" : "noun",
+        "translation" : "drones"
+      },
+      {
+        "forms" : [
+          "ejemplos"
+        ],
+        "note" : "El ejemplo = the example: «aprende de muchos ejemplos» = it learns from many examples.",
+        "pos" : "noun",
+        "translation" : "examples"
+      },
+      {
+        "forms" : [
+          "elefante",
+          "elefantes"
+        ],
+        "note" : "El elefante = the elephant: «aquí viven elefantes, cebras y leones».",
+        "pos" : "noun",
+        "translation" : "elephants"
+      },
+      {
+        "forms" : [
+          "etiquetada",
+          "etiquetadas"
+        ],
+        "note" : "Feminine plural of etiquetado (from etiqueta, label): «fotos etiquetadas» = labelled photos.",
+        "pos" : "adjective",
+        "translation" : "labelled"
+      },
+      {
+        "forms" : [
+          "helicóptero",
+          "helicópteros"
+        ],
+        "note" : "El helicóptero = the helicopter: «desde helicópteros» = from helicopters.",
+        "pos" : "noun",
+        "translation" : "helicopters"
+      },
+      {
+        "forms" : [
+          "informática",
+          "informático"
+        ],
+        "note" : "«Un programa informático» = a computer program. La informática = computing, computer science.",
+        "pos" : "adjective",
+        "translation" : "computer (adjective)"
+      },
+      {
+        "forms" : [
+          "kruger"
+        ],
+        "note" : "Name of the Kruger National Park in South Africa: «el Parque Nacional Kruger». It became a national park in 1926.",
+        "pos" : "other",
+        "translation" : "Kruger"
+      },
+      {
+        "forms" : [
+          "leones",
+          "león"
+        ],
+        "note" : "El león, los leones = the lion, the lions.",
+        "pos" : "noun",
+        "translation" : "lions"
+      },
+      {
+        "forms" : [
+          "manada",
+          "manadas"
+        ],
+        "note" : "La manada = a herd, a group of animals living together: «manadas pastando» = herds grazing.",
+        "pos" : "noun",
+        "translation" : "herds"
+      },
+      {
+        "forms" : [
+          "mire"
+        ],
+        "note" : "Present subjunctive of mirar, used after «sin que»: «sin que nadie mire hacia arriba» = without anyone looking up.",
+        "pos" : "verb",
+        "translation" : "looks (subjunctive)"
+      },
+      {
+        "forms" : [
+          "ordenador"
+        ],
+        "note" : "El ordenador = the computer (the word used in Spain; in Latin America, la computadora).",
+        "pos" : "noun",
+        "translation" : "computer"
+      },
+      {
+        "forms" : [
+          "pastando"
+        ],
+        "note" : "Gerund of pastar (to graze, to eat grass): «manadas pastando» = herds grazing.",
+        "pos" : "verb",
+        "translation" : "grazing"
+      },
+      {
+        "forms" : [
+          "recuento"
+        ],
+        "note" : "El recuento = the count, counting how many there are: «un solo recuento al año» = just one count a year.",
+        "pos" : "noun",
+        "translation" : "count"
+      },
+      {
+        "forms" : [
+          "ruidoso",
+          "ruidosos"
+        ],
+        "note" : "From el ruido (noise): «los helicópteros eran muy ruidosos» = the helicopters were very loud.",
+        "pos" : "adjective",
+        "translation" : "loud, noisy"
+      },
+      {
+        "forms" : [
+          "sobrevolando"
+        ],
+        "note" : "Gerund of sobrevolar (to fly over): «llevan sobrevolando la mitad sur del parque» = they have been flying over the southern half of the park.",
+        "pos" : "verb",
+        "translation" : "flying over"
+      },
+      {
+        "forms" : [
+          "sudáfrica"
+        ],
+        "note" : "Sudáfrica = South Africa, the country at the southern tip of Africa.",
+        "pos" : "other",
+        "translation" : "South Africa"
+      },
+      {
+        "forms" : [
+          "vientos"
+        ],
+        "note" : "El viento = the wind: «fuertes vientos» = strong winds.",
+        "pos" : "noun",
+        "translation" : "winds"
+      },
+      {
+        "forms" : [
+          "volar"
+        ],
+        "note" : "«Empezaron a volar» = they started flying. Present: vuela, vuelan («los drones vuelan sobre el parque»).",
+        "pos" : "verb",
+        "translation" : "to fly"
+      },
+      {
+        "forms" : [
+          "contaban"
+        ],
+        "note" : "Imperfect of contar, for a habit: «durante años, contaban los animales una vez al año» = for years, they counted the animals once a year. No subject: «contaban» = people counted.",
+        "pos" : "verb",
+        "translation" : "they counted, they used to count"
       }
     ]
   },
@@ -213727,6 +215957,107 @@
           "es" : "¿Quién inventa la carbonara?",
           "fr" : "Qui fait la carbonara en premier ?",
           "it" : "Chi fa la carbonara per primo?"
+        }
+      }
+    ],
+    "counting-kruger-from-the-sky" : [
+      {
+        "answers" : [
+          {
+            "de" : "In Kanada",
+            "en" : "In Canada",
+            "es" : "En Canadá",
+            "fr" : "Au Canada",
+            "it" : "In Canada"
+          },
+          {
+            "de" : "In Norwegen",
+            "en" : "In Norway",
+            "es" : "En Noruega",
+            "fr" : "En Norvège",
+            "it" : "In Norvegia"
+          },
+          {
+            "de" : "In Südafrika",
+            "en" : "In South Africa",
+            "es" : "En Sudáfrica",
+            "fr" : "En Afrique du Sud",
+            "it" : "In Sudafrica"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "In welchem Land ist der Park?",
+          "en" : "In which country is the park?",
+          "es" : "¿En qué país está el parque?",
+          "fr" : "Dans quel pays est le parc ?",
+          "it" : "In quale paese si trova il parco?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Kleine Drohnen",
+            "en" : "Small drones",
+            "es" : "Drones pequeños",
+            "fr" : "De petits drones",
+            "it" : "Piccoli droni"
+          },
+          {
+            "de" : "Große Ballons",
+            "en" : "Big balloons",
+            "es" : "Globos grandes",
+            "fr" : "De gros ballons",
+            "it" : "Grandi palloni"
+          },
+          {
+            "de" : "Drachen aus Papier",
+            "en" : "Paper kites",
+            "es" : "Cometas de papel",
+            "fr" : "Des cerfs-volants en papier",
+            "it" : "Aquiloni di carta"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Was fliegt jetzt über den Park?",
+          "en" : "What flies over the park now?",
+          "es" : "¿Qué vuela ahora sobre el parque?",
+          "fr" : "Qu'est-ce qui vole au-dessus du parc maintenant ?",
+          "it" : "Che cosa vola sopra il parco adesso?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Mit Booten",
+            "en" : "From boats",
+            "es" : "Desde barcos",
+            "fr" : "Depuis des bateaux",
+            "it" : "In barca"
+          },
+          {
+            "de" : "Mit Hubschraubern",
+            "en" : "From helicopters",
+            "es" : "Desde helicópteros",
+            "fr" : "Depuis des hélicoptères",
+            "it" : "In elicottero"
+          },
+          {
+            "de" : "Mit Zügen",
+            "en" : "From trains",
+            "es" : "Desde trenes",
+            "fr" : "Depuis des trains",
+            "it" : "In treno"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Wie haben die Menschen die Tiere früher gezählt?",
+          "en" : "How did people count the animals before?",
+          "es" : "¿Cómo se contaban antes los animales?",
+          "fr" : "Avant, comment est-ce qu'on comptait les animaux ?",
+          "it" : "Come contavano gli animali prima?"
         }
       }
     ],
@@ -279815,6 +282146,596 @@
       "summary" : "La prima domenica di Avvento del 2026, Otto ordina un punch al mercatino di Natale in Rathausplatz, a Vienna, e con il punch arriva anche una cosa che non conosce.",
       "title" : "La tazza di Natale",
       "translationGroup" : "the-christmas-mug"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-11-30",
+      "id" : "counting-kruger-from-the-sky",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Before\" opens a look at the past, so the verbs change for two sentences: there is → there was, are → were. The rest of the story stays in the present.",
+              "example" : "Before, there was one count a year, from helicopters.",
+              "title" : "There was / were: one short look back"
+            },
+            {
+              "body" : "In the present simple, \"not\" needs \"do\": the animals don't look up, not the animals look not up.",
+              "example" : "But the drones are quiet, so the animals don't look up.",
+              "title" : "Don't + verb: the negative in the present"
+            },
+            {
+              "body" : "\"Nobody\" already means \"not anybody\", so the verb stays positive and takes -s: nobody looks up, not nobody doesn't look up.",
+              "example" : "The count goes on, and nobody looks up.",
+              "title" : "Nobody: a negative without not"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's November 2026 in Kruger National Park, South Africa. Elephants, zebras and lions live here. And now small drones fly over the park.",
+            "Before, there was one count a year, from helicopters. The helicopters were very loud. But the drones are quiet, so the animals don't look up.",
+            "The days are hot, but the drones take millions of photos. Then a computer learns, because people show it the photos: \"This is a zebra.\"",
+            "The plan? The computer counts more than 50 kinds of animals. And this year, the park is 100 years old. The count goes on, and nobody looks up."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The past simple tells finished events: regular verbs add -ed (count → counted, start → started), others have their own form (take → took).",
+              "example" : "Even on hot days, the drones took millions of photos.",
+              "title" : "Past simple: counted, started, took"
+            },
+            {
+              "body" : "\"So quiet that…\" puts the cause first and the result after \"that\": the drones are very quiet, and because of this the animals don't look up.",
+              "example" : "They're so quiet that the animals don't even look up.",
+              "title" : "So + adjective + that: a result"
+            },
+            {
+              "body" : "\"On its own\" (on my own, on her own) means alone, with nobody helping. The possessive changes with the person or thing.",
+              "example" : "Then it finds zebras on its own.",
+              "title" : "On its own: without help"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "On 25 November 2026, South Africa's Kruger National Park shared quiet news. Elephants, zebras and lions live there.",
+            "For years, people counted the animals once a year from very loud helicopters.",
+            "In October, small drones started flying over half the park. They're so quiet that the animals don't even look up. Even on hot days, the drones took millions of photos.",
+            "Artificial intelligence is a computer program that learns from many examples. People show it photos with labels, like \"zebra\". Then it finds zebras on its own. It should count more than 50 kinds of animals in the photos.",
+            "Kruger became a national park in 1926, so this is its 100th year. The count goes on, and nobody looks up."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Have been flying\" describes an activity that started in the past and is still going on; \"since\" names the moment it began.",
+              "example" : "Since October, small drones have been flying over the southern half of the park.",
+              "title" : "Present perfect continuous: since October"
+            },
+            {
+              "body" : "After a comma, \"which\" adds extra information about the noun before it; the sentence still works without it. \"That\" is not used after a comma.",
+              "example" : "For years, the count happened once a year, in winter, from helicopters or small planes, which are never quiet.",
+              "title" : "Non-defining relative clause with which"
+            },
+            {
+              "body" : "After a preposition like \"without\", English uses the -ing form, and the person doing it comes before it: without anyone looking up.",
+              "example" : "Its animals are being counted without anyone looking up.",
+              "title" : "Without + -ing: not doing something"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "On 25 November 2026, South Africa's Kruger National Park shared quiet news. Since October, small drones have been flying over the southern half of the park.",
+            "For years, the count happened once a year, in winter, from helicopters or small planes, which are never quiet.",
+            "In temperatures over 40 degrees, the drones have made more than 800 flights. They're so quiet that the animals carry on: the photos show predators hunting and herds grazing.",
+            "The park expects 50 to 60 million photos, and artificial intelligence will look through them. It's a computer program that learns from many examples. People usually teach it with labelled photos, then check its results. It should count more than 50 kinds of animals.",
+            "Kruger became a national park in 1926, so this is its 100th year. Its animals are being counted without anyone looking up."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Too calm to be news\" means so calm that it hardly seems like news; \"too\" + adjective + \"to\" + verb says something goes past a limit.",
+              "example" : "On 25 November 2026, South Africa's Kruger National Park shared news that sounds almost too calm to be news.",
+              "title" : "Too + adjective + to: past a limit"
+            },
+            {
+              "body" : "\"With people looking down\" packs a whole clause (while people looked down) into a short phrase that describes the situation around the main action.",
+              "example" : "For years, the count happened once a year, in winter, with people looking down from noisy helicopters or small planes.",
+              "title" : "With + noun + -ing: setting the scene"
+            },
+            {
+              "body" : "\"Are being\" + past participle describes something happening to the subject right now, when who does it matters less than the action.",
+              "example" : "Its animals are being counted without a single one looking up.",
+              "title" : "Present continuous passive: are being counted"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "On 25 November 2026, South Africa's Kruger National Park shared news that sounds almost too calm to be news. Since October, small drones have been flying over the southern half of the park.",
+            "For years, the count happened once a year, in winter, with people looking down from noisy helicopters or small planes.",
+            "Despite temperatures over 40 degrees and strong winds, the drones have made more than 800 flights. They fly so high and quietly that the animals simply carry on: the photos show predators hunting and herds grazing.",
+            "The park expects 50 to 60 million photos, and artificial intelligence will search them for more than 50 kinds of animals. It's a computer program that learns from many examples: people usually show it photos labelled \"zebra\" until it spots zebras by itself, then check its results.",
+            "Kruger became a national park in 1926, so this is its 100th year. Its animals are being counted without a single one looking up."
+          ]
+        }
+      ],
+      "summary" : "In November 2026, South Africa's Kruger National Park shared a new way to count its animals, with drones so quiet that nobody looks up.",
+      "title" : "The Quiet Count in Kruger",
+      "translationGroup" : "counting-kruger-from-the-sky"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-11-30",
+      "id" : "counting-kruger-from-the-sky-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "« Avant » opens one short look at the past in the imparfait: il y a → il y avait, sont → étaient. The rest of the story stays in the present.",
+              "example" : "Avant, il y avait un comptage par an, depuis des hélicoptères.",
+              "title" : "Il y avait, étaient: one look back"
+            },
+            {
+              "body" : "The French negative wraps the verb: ne before it, pas after it. Lever becomes ne lèvent pas; before a vowel, ne becomes n'.",
+              "example" : "Ils sont silencieux, donc les animaux ne lèvent pas la tête.",
+              "title" : "Ne … pas: the negative"
+            },
+            {
+              "body" : "Personne as a subject takes ne before the verb but no pas: personne ne lève, never personne ne lève pas. The verb stays singular.",
+              "example" : "Le comptage continue, et personne ne lève la tête.",
+              "title" : "Personne ne: nobody"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "On est en novembre 2026, au parc Kruger, en Afrique du Sud. Des éléphants, des zèbres et des lions vivent ici. Et maintenant, de petits drones volent au-dessus du parc.",
+            "Avant, il y avait un comptage par an, depuis des hélicoptères. Les hélicoptères étaient très bruyants. Mais les drones ? Ils sont silencieux, donc les animaux ne lèvent pas la tête.",
+            "Les journées sont chaudes, mais les drones prennent des millions de photos. Ensuite, un ordinateur apprend, parce que des gens lui montrent les photos : « Ça, c'est un zèbre. »",
+            "L'idée ? L'ordinateur compte plus de 50 sortes d'animaux. Cette année, le parc a 100 ans. Le comptage continue, et personne ne lève la tête."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the passé composé: avoir in the present + the past participle (commencer → commencé, prendre → pris, annoncer → annoncé).",
+              "example" : "Même sous la chaleur, les drones ont pris des millions de photos.",
+              "title" : "Passé composé: ont commencé, ont pris"
+            },
+            {
+              "body" : "Something done again and again in the past takes the imparfait: on comptait (people used to count), while one event takes the passé composé.",
+              "example" : "Avant, on les comptait une fois par an, depuis des hélicoptères très bruyants.",
+              "title" : "Imparfait for a habit"
+            },
+            {
+              "body" : "Tellement silencieux que… puts the cause first and the result after que: the drones are very quiet, so the animals didn't look up.",
+              "example" : "Ils sont tellement silencieux que les animaux n'ont même pas levé la tête.",
+              "title" : "Tellement + adjective + que: a result"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Le 25 novembre 2026, en Afrique du Sud, le parc national Kruger a annoncé une nouvelle tranquille. Des éléphants, des zèbres et des lions vivent là-bas.",
+            "Avant, on les comptait une fois par an, depuis des hélicoptères très bruyants.",
+            "En octobre, de petits drones ont commencé à survoler la moitié du parc. Ils sont tellement silencieux que les animaux n'ont même pas levé la tête. Même sous la chaleur, les drones ont pris des millions de photos.",
+            "L'intelligence artificielle, c'est un programme informatique qui apprend avec beaucoup d'exemples. On lui montre des photos avec une étiquette, comme « zèbre ». Puis elle trouve les zèbres toute seule. Elle doit compter plus de 50 sortes d'animaux.",
+            "Kruger est devenu un parc national en 1926, donc c'est sa centième année. On compte ses animaux, et personne ne lève la tête."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "For something that started in the past and is still happening, French uses depuis with the present: les drones survolent le parc depuis octobre (they have been flying over it since October).",
+              "example" : "Depuis octobre, de petits drones survolent la moitié sud du parc.",
+              "title" : "Depuis + present: still going on"
+            },
+            {
+              "body" : "Aller in the present + an infinitive says what is going to happen: va passer = is going to look through. The object pronoun les goes before the infinitive.",
+              "example" : "L'intelligence artificielle, un programme informatique qui apprend à partir de beaucoup d'exemples, va les passer en revue.",
+              "title" : "Va + infinitive: the near future"
+            },
+            {
+              "body" : "Sans que (without) is followed by the subjunctive, here lève, and often by a ne that is not a negation: sans que personne ne lève la tête.",
+              "example" : "On compte ses animaux sans que personne ne lève la tête.",
+              "title" : "Sans que + subjunctive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Le 25 novembre 2026, en Afrique du Sud, le parc national Kruger a annoncé une nouvelle tranquille. Depuis octobre, de petits drones survolent la moitié sud du parc.",
+            "Pendant des années, le comptage se faisait une fois par an, en hiver, depuis des hélicoptères ou de petits avions, qui sont toujours bruyants.",
+            "Les drones sont si silencieux que les animaux continuent comme si de rien n'était. Sur les photos, des prédateurs chassent et des troupeaux broutent. Sous plus de 40 degrés, les drones ont fait plus de 800 vols.",
+            "Le parc prévoit 50 à 60 millions de photos. L'intelligence artificielle, un programme informatique qui apprend à partir de beaucoup d'exemples, va les passer en revue. En général, on l'entraîne avec des photos étiquetées, puis on vérifie ses résultats. Elle doit compter plus de 50 espèces d'animaux.",
+            "Kruger est devenu un parc national en 1926, donc c'est sa centième année. On compte ses animaux sans que personne ne lève la tête."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Trop calme pour en être une means so calm it hardly counts as news; en stands for « une nouvelle », so French doesn't repeat the noun.",
+              "example" : "Le 25 novembre 2026, en Afrique du Sud, le parc national Kruger a annoncé une nouvelle presque trop calme pour en être une.",
+              "title" : "Trop + adjective + pour: past a limit"
+            },
+            {
+              "body" : "After a preposition, a relative clause about things uses lequel, agreeing with the noun: photos is feminine plural, so dans lesquelles.",
+              "example" : "Le parc prévoit 50 à 60 millions de photos, dans lesquelles l'intelligence artificielle va chercher plus de 50 espèces d'animaux.",
+              "title" : "Dans lesquelles: preposition + lequel"
+            },
+            {
+              "body" : "Jusqu'à ce que (until) always takes the subjunctive: elle repère, here the same form as the present, because the moment hasn't come yet.",
+              "example" : "En général, on lui montre des photos étiquetées « zèbre » jusqu'à ce qu'elle repère les zèbres seule, puis on vérifie ses résultats.",
+              "title" : "Jusqu'à ce que + subjunctive"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Le 25 novembre 2026, en Afrique du Sud, le parc national Kruger a annoncé une nouvelle presque trop calme pour en être une. Depuis octobre, de petits drones survolent la moitié sud du parc.",
+            "Pendant longtemps, le comptage se faisait une fois par an, en hiver, avec des gens qui scrutaient le sol depuis des hélicoptères ou de petits avions, pas vraiment discrets.",
+            "Les drones volent si haut et si discrètement que les animaux vaquent à leurs occupations : sur les photos, des prédateurs chassent et des troupeaux broutent. Malgré plus de 40 degrés et un vent fort, les drones ont fait plus de 800 vols.",
+            "Le parc prévoit 50 à 60 millions de photos, dans lesquelles l'intelligence artificielle va chercher plus de 50 espèces d'animaux. C'est un programme informatique qui apprend avec beaucoup d'exemples. En général, on lui montre des photos étiquetées « zèbre » jusqu'à ce qu'elle repère les zèbres seule, puis on vérifie ses résultats.",
+            "Kruger est devenu un parc national en 1926, donc c'est sa centième année. On compte ses animaux sans qu'un seul d'entre eux ne lève la tête."
+          ]
+        }
+      ],
+      "summary" : "En novembre 2026, le parc national Kruger, en Afrique du Sud, a présenté une nouvelle façon de compter ses animaux, avec des drones si silencieux que personne ne lève la tête.",
+      "title" : "Le comptage silencieux de Kruger",
+      "translationGroup" : "counting-kruger-from-the-sky"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-11-30",
+      "id" : "counting-kruger-from-the-sky-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "„Früher“ (before) opens a look at the past, so two verbs change: es gibt → es gab (there was), sind → waren (were). The rest of the story stays in the present.",
+              "example" : "Früher gab es einmal im Jahr eine Zählung mit Hubschraubern.",
+              "title" : "Es gab and waren: one short look back"
+            },
+            {
+              "body" : "„Also“ (so) takes first place in its clause, so the verb follows straight away and the subject comes after it: also schauen die Tiere, not also die Tiere schauen.",
+              "example" : "Aber die Drohnen sind leise, also schauen die Tiere nicht nach oben.",
+              "title" : "Also: the verb comes right after it"
+            },
+            {
+              "body" : "„Denn“ (because) gives a reason but changes nothing in the word order: the verb stays in second place, denn Menschen zeigen ihm.",
+              "example" : "Dann lernt ein Computer aus den Fotos, denn Menschen zeigen ihm: „Das ist ein Zebra.“",
+              "title" : "Denn: a reason with normal word order"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es ist November 2026, im Kruger-Nationalpark in Südafrika. Elefanten, Zebras und Löwen leben hier. Und jetzt fliegen kleine Drohnen über den Park.",
+            "Früher gab es einmal im Jahr eine Zählung mit Hubschraubern. Die Hubschrauber waren sehr laut. Aber die Drohnen sind leise, also schauen die Tiere nicht nach oben.",
+            "Die Tage sind heiß, aber die Drohnen machen Millionen Fotos. Dann lernt ein Computer aus den Fotos, denn Menschen zeigen ihm: „Das ist ein Zebra.“",
+            "Und der Plan? Der Computer zählt mehr als 50 Tierarten. Dieses Jahr ist der Park auch 100 Jahre alt. Die Zählung geht weiter, und niemand schaut nach oben."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells finished events in the Perfekt: „haben“ in second place and the participle at the end (gezählt, geschaut, gemacht). „Anfangen“ keeps its ge- in the middle: angefangen.",
+              "example" : "Sogar an heißen Tagen haben die Drohnen Millionen Fotos gemacht.",
+              "title" : "Perfekt: haben + participle at the end"
+            },
+            {
+              "body" : "„So leise, dass …“ gives the result of something: after „dass“ the conjugated verb moves to the very end of the clause, here „haben“.",
+              "example" : "Sie sind so leise, dass die Tiere nicht mal nach oben geschaut haben.",
+              "title" : "So … dass: the verb goes to the end"
+            },
+            {
+              "body" : "„Soll“ + an infinitive at the end says what someone wants or plans to happen: es soll … zählen means it is meant to count, not that it already has.",
+              "example" : "Es soll mehr als 50 Tierarten zählen.",
+              "title" : "Sollen: what is planned"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Am 25. November 2026 gab es leise Neuigkeiten aus dem Kruger-Nationalpark in Südafrika. Dort leben Elefanten, Zebras und Löwen.",
+            "Jahrelang haben Menschen die Tiere einmal im Jahr aus sehr lauten Hubschraubern gezählt.",
+            "Im Oktober haben kleine Drohnen angefangen, über den halben Park zu fliegen. Sie sind so leise, dass die Tiere nicht mal nach oben geschaut haben. Sogar an heißen Tagen haben die Drohnen Millionen Fotos gemacht.",
+            "Künstliche Intelligenz ist ein Computerprogramm, das aus vielen Beispielen lernt. Menschen zeigen ihm Fotos mit Beschriftungen wie „Zebra“. Dann findet es die Tiere selbst. Es soll mehr als 50 Tierarten zählen.",
+            "Der Kruger-Park ist seit 1926 ein Nationalpark, also ist dieses Jahr sein hundertstes. Man zählt seine Tiere, und niemand schaut nach oben."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "For something that started in the past and is still happening, German uses „seit“ with the present tense, where English says „have been flying“: seit Oktober fliegen.",
+              "example" : "Am 25. November 2026 gab es leise Neuigkeiten aus dem Kruger-Nationalpark in Südafrika: Seit Oktober fliegen kleine Drohnen über die südliche Hälfte des Parks.",
+              "title" : "Seit + present: still going on"
+            },
+            {
+              "body" : "A relative clause adds information about the noun before it: the pronoun matches the noun (die for the plural Flugzeuge), and the verb goes to the end.",
+              "example" : "Jahrelang hat man einmal im Jahr gezählt, im Winter, aus Hubschraubern oder kleinen Flugzeugen, die nie leise sind.",
+              "title" : "Relative clause: die nie leise sind"
+            },
+            {
+              "body" : "When the person or animal in the „without“ part is different from the subject, German uses „ohne dass“ + a full clause with the verb at the end: ohne dass eins von ihnen nach oben schaut.",
+              "example" : "Seine Tiere werden gezählt, ohne dass eins von ihnen nach oben schaut.",
+              "title" : "Ohne dass: without anyone doing something"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Am 25. November 2026 gab es leise Neuigkeiten aus dem Kruger-Nationalpark in Südafrika: Seit Oktober fliegen kleine Drohnen über die südliche Hälfte des Parks.",
+            "Jahrelang hat man einmal im Jahr gezählt, im Winter, aus Hubschraubern oder kleinen Flugzeugen, die nie leise sind.",
+            "Die Drohnen sind so leise, dass die Tiere einfach weitermachen: Die Fotos zeigen jagende Raubtiere und grasende Herden. Bei über 40 Grad haben die Drohnen mehr als 800 Flüge gemacht.",
+            "Der Park erwartet 50 bis 60 Millionen Fotos, und die wird künstliche Intelligenz durchsehen: ein Computerprogramm, das aus vielen Beispielen lernt. Normalerweise trainieren Menschen so ein Programm mit beschrifteten Fotos und prüfen dann seine Ergebnisse. Es soll mehr als 50 Tierarten zählen.",
+            "Der Kruger-Park ist seit 1926 ein Nationalpark, also ist dieses Jahr sein hundertstes. Seine Tiere werden gezählt, ohne dass eins von ihnen nach oben schaut."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Zu ruhig für eine Nachricht“ means so calm that it hardly seems like news: „zu“ + adjective says something goes past a limit, and „für“ names what it is measured against.",
+              "example" : "Am 25. November 2026 hat der Kruger-Nationalpark in Südafrika etwas bekannt gegeben, das fast zu ruhig für eine Nachricht klingt.",
+              "title" : "Zu + adjective + für: past a limit"
+            },
+            {
+              "body" : "„Bis“ joins a clause that says how long something goes on; like other subordinate clauses it sends the conjugated verb to the end: bis es Zebras selbst erkennt.",
+              "example" : "Das ist ein Computerprogramm, das aus vielen Beispielen lernt: Normalerweise zeigen ihm Menschen Fotos mit der Beschriftung „Zebra“, bis es Zebras selbst erkennt, und prüfen dann seine Ergebnisse.",
+              "title" : "Bis: until, with the verb at the end"
+            },
+            {
+              "body" : "The passive with „werden“ puts the focus on what happens, not on who does it: seine Tiere werden gezählt (its animals are being counted). German has no separate continuous form.",
+              "example" : "Seine Tiere werden gezählt, ohne dass auch nur eins nach oben schaut.",
+              "title" : "Werden + participle: werden gezählt"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Am 25. November 2026 hat der Kruger-Nationalpark in Südafrika etwas bekannt gegeben, das fast zu ruhig für eine Nachricht klingt. Seit Oktober fliegen kleine Drohnen über die südliche Hälfte des Parks.",
+            "Jahrelang gab es die Zählung einmal im Jahr, im Winter: Leute haben aus Hubschraubern oder Kleinflugzeugen runtergeschaut, und leise war das nie.",
+            "Die Drohnen fliegen so hoch und leise, dass die Tiere einfach weitermachen: Die Fotos zeigen jagende Raubtiere und grasende Herden. Trotz über 40 Grad und starkem Wind haben die Drohnen mehr als 800 Flüge geschafft.",
+            "Der Park erwartet 50 bis 60 Millionen Fotos, und künstliche Intelligenz wird sie nach mehr als 50 Tierarten durchsuchen. Das ist ein Computerprogramm, das aus vielen Beispielen lernt: Normalerweise zeigen ihm Menschen Fotos mit der Beschriftung „Zebra“, bis es Zebras selbst erkennt, und prüfen dann seine Ergebnisse.",
+            "Der Kruger-Park ist seit 1926 ein Nationalpark, also ist dieses Jahr sein hundertstes. Seine Tiere werden gezählt, ohne dass auch nur eins nach oben schaut."
+          ]
+        }
+      ],
+      "summary" : "Im November 2026 hat der Kruger-Nationalpark in Südafrika eine neue Art vorgestellt, seine Tiere zu zählen: mit Drohnen, die so leise sind, dass niemand nach oben schaut.",
+      "title" : "Die leise Zählung im Kruger-Park",
+      "translationGroup" : "counting-kruger-from-the-sky"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-11-30",
+      "id" : "counting-kruger-from-the-sky-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "«Antes» opens a look at the past, so two verbs move to the imperfect: hay → había (there was), son → eran (were). The rest of the story stays in the present.",
+              "example" : "Antes, había un solo recuento al año, desde helicópteros.",
+              "title" : "Había, eran: one short look back"
+            },
+            {
+              "body" : "«Por eso» starts a sentence that gives the result of the one before: the drones are quiet, and that is why the animals don't look up.",
+              "example" : "Por eso los animales no miran hacia arriba.",
+              "title" : "Por eso: that's why"
+            },
+            {
+              "body" : "When «nadie» (nobody) comes before the verb, the sentence needs no «no»: nadie mira, not nadie no mira. The verb takes the él/ella form.",
+              "example" : "El recuento sigue y nadie mira hacia arriba.",
+              "title" : "Nadie + verb: no «no» needed"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Estamos en noviembre de 2026, en el Parque Nacional Kruger, en Sudáfrica. Aquí viven elefantes, cebras y leones. Y ahora unos drones pequeños vuelan sobre el parque.",
+            "Antes, había un solo recuento al año, desde helicópteros. Los helicópteros eran muy ruidosos, pero los drones son silenciosos. Por eso los animales no miran hacia arriba.",
+            "Hace mucho calor, pero los drones sacan millones de fotos. Luego un ordenador aprende de ellas, porque la gente le dice: «Esto es una cebra».",
+            "¿Y el plan? El ordenador cuenta más de 50 tipos de animales. Y este año, el parque cumple 100 años. El recuento sigue y nadie mira hacia arriba."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A repeated action in the past takes the imperfect (contaban, every year), while a single event takes the pretérito (empezaron, in October; hicieron, from hacer).",
+              "example" : "Durante años, contaban los animales una vez al año, desde helicópteros muy ruidosos.",
+              "title" : "Contaban or empezaron: habit and event"
+            },
+            {
+              "body" : "«Tan silenciosos que…» puts the cause first and the result after «que»: the drones are very quiet, and because of this the animals don't look up.",
+              "example" : "Son tan silenciosos que los animales ni siquiera miran hacia arriba.",
+              "title" : "Tan + adjective + que: a result"
+            },
+            {
+              "body" : "«Por sí solo / sola» means without help. It agrees with the subject: here «la inteligencia artificial» is feminine, so «sola».",
+              "example" : "Después, encuentra las cebras por sí sola.",
+              "title" : "Por sí sola: on its own"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "El 25 de noviembre de 2026, el Parque Nacional Kruger de Sudáfrica dio una noticia muy silenciosa. Allí viven elefantes, cebras y leones.",
+            "Durante años, contaban los animales una vez al año, desde helicópteros muy ruidosos.",
+            "En octubre, unos drones pequeños empezaron a volar sobre la mitad del parque. Son tan silenciosos que los animales ni siquiera miran hacia arriba. Incluso en días de mucho calor, los drones hicieron millones de fotos.",
+            "La inteligencia artificial es un programa informático que aprende de muchos ejemplos. La gente le enseña fotos con etiquetas, como «cebra». Después, encuentra las cebras por sí sola. Va a contar más de 50 tipos de animales.",
+            "Kruger se convirtió en parque nacional en 1926, así que este año cumple 100 años. Cuentan sus animales y nadie mira hacia arriba."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Where English says «have been flying since», Spanish uses the present with «desde»: the action started in October and is still happening.",
+              "example" : "Desde octubre, unos drones pequeños vuelan sobre la mitad sur del parque.",
+              "title" : "Desde + present: still going on"
+            },
+            {
+              "body" : "After a comma, «que» adds extra information about the noun before it; the sentence still works without that part.",
+              "example" : "Durante años, el recuento se hacía una vez al año, en invierno, desde helicópteros o avionetas, que nunca son silenciosos.",
+              "title" : "Que after a comma: extra information"
+            },
+            {
+              "body" : "When «sin» joins a clause with its own subject, it becomes «sin que» and the verb goes into the subjunctive: sin que nadie mire (mirar → mire).",
+              "example" : "Sus animales se están contando sin que nadie mire hacia arriba.",
+              "title" : "Sin que + subjunctive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "El 25 de noviembre de 2026, el Parque Nacional Kruger de Sudáfrica dio una noticia de lo más silenciosa. Desde octubre, unos drones pequeños vuelan sobre la mitad sur del parque.",
+            "Durante años, el recuento se hacía una vez al año, en invierno, desde helicópteros o avionetas, que nunca son silenciosos.",
+            "Los drones son tan silenciosos que los animales siguen a lo suyo: en las fotos se ven depredadores cazando y manadas pastando. Con un calor de más de 40 grados, ya han hecho más de 800 vuelos.",
+            "El parque espera entre 50 y 60 millones de fotos, y la inteligencia artificial, un programa informático que aprende de muchos ejemplos, las revisará. Normalmente, la gente le enseña con fotos etiquetadas y luego comprueba sus resultados. Debería contar más de 50 tipos de animales.",
+            "Kruger se convirtió en parque nacional en 1926, así que este año cumple cien años. Sus animales se están contando sin que nadie mire hacia arriba."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "«Demasiado tranquila para ser noticia» means so calm that it hardly seems like news: «demasiado» + adjective + «para» + infinitive says something goes past a limit.",
+              "example" : "El 25 de noviembre de 2026, el Parque Nacional Kruger de Sudáfrica dio una noticia que suena casi demasiado tranquila para ser noticia.",
+              "title" : "Demasiado + adjective + para: past a limit"
+            },
+            {
+              "body" : "«Llevan sobrevolando» stresses that the action started in the past and is still going on; it is the everyday way to say «have been flying».",
+              "example" : "Desde octubre, unos pequeños drones llevan sobrevolando la mitad sur del parque.",
+              "title" : "Llevar + gerund: how long something has been going on"
+            },
+            {
+              "body" : "Spanish often turns a sentence passive with «se» + verb, and «estar» + gerund adds that it is happening right now; who counts matters less than the counting.",
+              "example" : "Sus animales se están contando sin que ni uno solo mire hacia arriba.",
+              "title" : "Se están contando: the passive with se"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "El 25 de noviembre de 2026, el Parque Nacional Kruger de Sudáfrica dio una noticia que suena casi demasiado tranquila para ser noticia. Desde octubre, unos pequeños drones llevan sobrevolando la mitad sur del parque.",
+            "Durante años, el recuento se hacía una vez al año, en invierno, con gente mirando hacia abajo desde helicópteros o avionetas, que no eran precisamente silenciosos.",
+            "Los drones vuelan tan alto y hacen tan poco ruido que los animales siguen a lo suyo: las fotos muestran depredadores cazando y manadas pastando. Aun con más de 40 grados y fuertes vientos, han hecho más de 800 vuelos.",
+            "El parque espera entre 50 y 60 millones de fotos, y la inteligencia artificial buscará en ellas más de 50 tipos de animales. Es un programa informático que aprende de muchos ejemplos. Normalmente, la gente le enseña fotos etiquetadas como «cebra» hasta que reconoce las cebras él solo, y luego comprueba sus resultados.",
+            "Kruger se convirtió en parque nacional en 1926, así que este año celebra su centenario. Sus animales se están contando sin que ni uno solo mire hacia arriba."
+          ]
+        }
+      ],
+      "summary" : "En noviembre de 2026, el Parque Nacional Kruger de Sudáfrica presentó una nueva forma de contar sus animales, con drones tan silenciosos que nadie mira hacia arriba.",
+      "title" : "El recuento silencioso de Kruger",
+      "translationGroup" : "counting-kruger-from-the-sky"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-11-30",
+      "id" : "counting-kruger-from-the-sky-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Prima\" (before) opens a look at the past, so two verbs change for two sentences: c'è → c'era, sono → erano. The rest of the story stays in the present.",
+              "example" : "Prima c'era un solo conteggio all'anno, in elicottero.",
+              "title" : "C'era and erano: one short look back"
+            },
+            {
+              "body" : "Italian makes a verb negative with non placed just before it: gli animali non guardano in alto. There is no helper verb like English \"don't\".",
+              "example" : "Ma i droni sono silenziosi, così gli animali non guardano in alto.",
+              "title" : "Non goes right before the verb"
+            },
+            {
+              "body" : "When nessuno (nobody) comes before the verb, it is already negative, so non is left out: nessuno guarda in alto. The verb is singular.",
+              "example" : "Il conteggio va avanti, e nessuno guarda in alto.",
+              "title" : "Nessuno before the verb: no non"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo a novembre 2026, nel Parco nazionale Kruger, in Sudafrica. Qui vivono elefanti, zebre e leoni. E adesso sopra il parco volano dei piccoli droni.",
+            "Prima c'era un solo conteggio all'anno, in elicottero. E gli elicotteri erano molto rumorosi. Ma i droni sono silenziosi, così gli animali non guardano in alto.",
+            "Le giornate sono calde, ma i droni fanno milioni di foto. Poi un computer impara dalle foto, perché le persone gli dicono: «Questa è una zebra.»",
+            "Il piano? Il computer deve contare più di 50 tipi di animali. E quest'anno il parco compie 100 anni. Il conteggio va avanti, e nessuno guarda in alto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take avere + past participle: hanno cominciato, hanno fatto (from fare). Diventare takes essere instead, so the participle agrees: il Kruger è diventato.",
+              "example" : "Anche con il caldo, i droni hanno fatto milioni di foto.",
+              "title" : "Passato prossimo with avere"
+            },
+            {
+              "body" : "Something that happened again and again in the past takes the imperfect, not the passato prossimo: li contavano una volta all'anno (contare, they counted).",
+              "example" : "Per anni li contavano una volta all'anno dall'alto, con elicotteri molto rumorosi.",
+              "title" : "Imperfect for a habit: contavano"
+            },
+            {
+              "body" : "\"Così silenziosi che…\" gives the cause first and the result after che: the drones are very quiet, and because of that the animals don't even look up.",
+              "example" : "Sono così silenziosi che gli animali non guardano nemmeno in alto.",
+              "title" : "Così + adjective + che: a result"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Il 25 novembre 2026 il Parco nazionale Kruger, in Sudafrica, ha dato una notizia. Ed è una notizia che non fa rumore. Lì vivono elefanti, zebre e leoni.",
+            "Per anni li contavano una volta all'anno dall'alto, con elicotteri molto rumorosi.",
+            "A ottobre dei piccoli droni hanno cominciato a volare su metà del parco. Sono così silenziosi che gli animali non guardano nemmeno in alto. Anche con il caldo, i droni hanno fatto milioni di foto.",
+            "L'intelligenza artificiale è un programma per computer che impara da tanti esempi. Le persone le mostrano delle foto con un'etichetta, come «zebra». Poi trova le zebre da sola. Deve contare più di 50 tipi di animali.",
+            "Il Kruger è diventato un parco nazionale nel 1926, quindi quest'anno compie 100 anni. Il parco conta i suoi animali, e nessuno guarda in alto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Where English says \"have been flying since\", Italian uses da + the present tense: da ottobre volano = they have been flying since October and still are.",
+              "example" : "Da ottobre dei piccoli droni volano sopra la metà sud del parco.",
+              "title" : "Da + present: something still going on"
+            },
+            {
+              "body" : "Ne replaces a phrase with di: ne controllano i risultati = they check its results (i risultati dell'intelligenza artificiale). It goes before the verb.",
+              "example" : "Di solito le persone la addestrano con foto etichettate, e poi ne controllano i risultati.",
+              "title" : "Ne: of it, its"
+            },
+            {
+              "body" : "When the two parts of the sentence have different subjects, \"without\" becomes senza che + the subjunctive: senza che nessuno guardi (not guarda) in alto.",
+              "example" : "I suoi animali vengono contati senza che nessuno guardi in alto.",
+              "title" : "Senza che + subjunctive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Il 25 novembre 2026 il Parco nazionale Kruger, in Sudafrica, ha dato una notizia che non fa rumore. Da ottobre dei piccoli droni volano sopra la metà sud del parco.",
+            "Per anni il conteggio si faceva una volta all'anno, in inverno, da elicotteri o piccoli aerei, che non sono mai silenziosi.",
+            "I droni invece sono così silenziosi che gli animali fanno la loro vita: nelle foto si vedono predatori a caccia e mandrie al pascolo. Con oltre 40 gradi, i droni hanno già fatto più di 800 voli.",
+            "Il parco si aspetta dai 50 ai 60 milioni di foto. A guardarle tutte sarà l'intelligenza artificiale, un programma per computer che impara da tanti esempi. Di solito le persone la addestrano con foto etichettate, e poi ne controllano i risultati. Deve contare più di 50 specie animali.",
+            "Il Kruger è diventato parco nazionale nel 1926, quindi quest'anno compie 100 anni. I suoi animali vengono contati senza che nessuno guardi in alto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Troppo tranquilla per essere una notizia\" says the news goes past a limit, as in troppo bello per essere vero: so calm that it hardly counts as news. Per takes the infinitive.",
+              "example" : "Il 25 novembre 2026 il Parco nazionale Kruger, in Sudafrica, ha dato una notizia quasi troppo tranquilla per essere una notizia.",
+              "title" : "Troppo + adjective + per + infinitive"
+            },
+            {
+              "body" : "Come se (as if) is always followed by the imperfect subjunctive: come se niente fosse = as if nothing were happening, the Italian way to say \"carry on\".",
+              "example" : "I droni volano così alti e silenziosi che gli animali continuano come se niente fosse: nelle foto si vedono predatori a caccia e mandrie al pascolo.",
+              "title" : "Come se + imperfect subjunctive"
+            },
+            {
+              "body" : "Venire + past participle forms a passive for an action in progress, when who does it matters less: i suoi animali vengono contati = its animals are being counted.",
+              "example" : "E i suoi animali vengono contati senza che neanche uno di loro guardi in alto.",
+              "title" : "Passive with venire: vengono contati"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Il 25 novembre 2026 il Parco nazionale Kruger, in Sudafrica, ha dato una notizia quasi troppo tranquilla per essere una notizia. Da ottobre dei piccoli droni sorvolano la metà meridionale del parco.",
+            "Per anni il conteggio si faceva una volta all'anno, in inverno, con osservatori che guardavano giù da elicotteri o piccoli aerei, mezzi non proprio silenziosi.",
+            "I droni volano così alti e silenziosi che gli animali continuano come se niente fosse: nelle foto si vedono predatori a caccia e mandrie al pascolo. Nonostante un caldo di oltre 40 gradi e il vento forte, i droni hanno fatto più di 800 voli.",
+            "Il parco si aspetta dai 50 ai 60 milioni di foto, in cui l'intelligenza artificiale cercherà più di 50 specie animali. È un programma per computer che impara da tanti esempi. Di solito le persone gli mostrano foto con l'etichetta «zebra» finché non riconosce le zebre da solo, e poi ne controllano i risultati.",
+            "Il Kruger è diventato parco nazionale nel 1926, quindi quest'anno compie 100 anni. E i suoi animali vengono contati senza che neanche uno di loro guardi in alto."
+          ]
+        }
+      ],
+      "summary" : "Nel novembre 2026 il Parco nazionale Kruger, in Sudafrica, ha presentato un nuovo modo di contare i suoi animali: con droni così silenziosi che nessuno guarda in alto.",
+      "title" : "Il conteggio silenzioso nel Kruger",
+      "translationGroup" : "counting-kruger-from-the-sky"
     }
   ]
 }

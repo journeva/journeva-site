@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 48,
-  "generatedAt" : "2026-11-29",
+  "contentVersion" : 49,
+  "generatedAt" : "2026-11-30",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "news",
+      "dateAdded" : "2026-11-30",
+      "titles" : {
+        "english" : "The Quiet Count in Kruger",
+        "french" : "Le comptage silencieux de Kruger",
+        "german" : "Die leise Zählung im Kruger-Park",
+        "italian" : "Il conteggio silenzioso nel Kruger",
+        "spanish" : "El recuento silencioso de Kruger"
+      },
+      "translationGroup" : "counting-kruger-from-the-sky"
+    },
     {
       "category" : "conversations",
       "dateAdded" : "2026-11-29",
@@ -52,20 +64,8 @@
         "spanish" : "Ten valor"
       },
       "translationGroup" : "have-courage"
-    },
-    {
-      "category" : "health",
-      "dateAdded" : "2026-11-25",
-      "titles" : {
-        "english" : "The Hygienic Table",
-        "french" : "La table hygiénique",
-        "german" : "Der hygienische Tisch",
-        "italian" : "La tavola igienica",
-        "spanish" : "La mesa higiénica"
-      },
-      "translationGroup" : "the-hygienic-table"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "917bd2ba331216e6956f3e1052163af25945d52cbbfb1c87aa077ecefaa656de"
+  "sha256" : "0d4cfb0bc3dd074f2568af90ca6202610ae2b2a31032933e5706d930a1660869"
 }
