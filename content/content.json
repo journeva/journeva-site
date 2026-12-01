@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 49,
-  "generatedAt" : "2026-11-30",
+  "contentVersion" : 50,
+  "generatedAt" : "2026-12-01",
   "glossary" : {
     "english" : [
       {
@@ -217273,6 +217273,107 @@
         }
       }
     ],
+    "the-ice-for-everyone" : [
+      {
+        "answers" : [
+          {
+            "de" : "Die Sahara",
+            "en" : "The Sahara",
+            "es" : "El Sáhara",
+            "fr" : "Le Sahara",
+            "it" : "Il Sahara"
+          },
+          {
+            "de" : "Die Antarktis",
+            "en" : "Antarctica",
+            "es" : "La Antártida",
+            "fr" : "L'Antarctique",
+            "it" : "L'Antartide"
+          },
+          {
+            "de" : "Ein Stadtpark",
+            "en" : "A city park",
+            "es" : "Un parque de la ciudad",
+            "fr" : "Un parc en ville",
+            "it" : "Un parco in città"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Über welchen Ort sprechen die Länder?",
+          "en" : "Which place do the countries talk about?",
+          "es" : "¿De qué lugar hablan los países?",
+          "fr" : "De quel endroit parlent les pays ?",
+          "it" : "Di quale posto parlano i paesi?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Zwei",
+            "en" : "Two",
+            "es" : "Dos",
+            "fr" : "Deux",
+            "it" : "Due"
+          },
+          {
+            "de" : "Hundert",
+            "en" : "A hundred",
+            "es" : "Cien",
+            "fr" : "Cent",
+            "it" : "Cento"
+          },
+          {
+            "de" : "Zwölf",
+            "en" : "Twelve",
+            "es" : "Doce",
+            "fr" : "Douze",
+            "it" : "Dodici"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Wie viele Länder unterschreiben zuerst?",
+          "en" : "How many countries sign first?",
+          "es" : "¿Cuántos países firman al principio?",
+          "fr" : "Combien de pays signent d'abord ?",
+          "it" : "Quanti paesi firmano per primi?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Frieden und Wissenschaft",
+            "en" : "Peace and science",
+            "es" : "Para la paz y la ciencia",
+            "fr" : "La paix et la science",
+            "it" : "La pace e la scienza"
+          },
+          {
+            "de" : "Autorennen",
+            "en" : "Car races",
+            "es" : "Para carreras de coches",
+            "fr" : "Des courses de voitures",
+            "it" : "Corse in auto"
+          },
+          {
+            "de" : "Neue Bauernhöfe",
+            "en" : "New farms",
+            "es" : "Para granjas nuevas",
+            "fr" : "De nouvelles fermes",
+            "it" : "Nuove fattorie"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Wofür ist das Eis da?",
+          "en" : "What is the ice for?",
+          "es" : "¿Para qué es el hielo?",
+          "fr" : "La glace, c'est pour quoi ?",
+          "it" : "A che cosa serve il ghiaccio?"
+        }
+      }
+    ],
     "the-sixteenth-birthday" : [
       {
         "answers" : [
@@ -282736,6 +282837,596 @@
       "summary" : "Nel novembre 2026 il Parco nazionale Kruger, in Sudafrica, ha presentato un nuovo modo di contare i suoi animali: con droni così silenziosi che nessuno guarda in alto.",
       "title" : "Il conteggio silenzioso nel Kruger",
       "translationGroup" : "counting-kruger-from-the-sky"
+    },
+    {
+      "category" : "lifeLessons",
+      "dateAdded" : "2026-12-01",
+      "id" : "the-ice-for-everyone",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Before that, in 1957 and 1958\" opens a short look at the past, so the verbs change for one paragraph: there is → there was, are → were. The rest of the story stays in the present.",
+              "example" : "Before that, in 1957 and 1958, there was a big science project.",
+              "title" : "There was: one look back"
+            },
+            {
+              "body" : "\"Every\" takes a singular noun and a singular verb, even when it means all of them: every country is, not every countries are.",
+              "example" : "Every country is careful, so the talks are long.",
+              "title" : "Every + singular noun"
+            },
+            {
+              "body" : "\"Can\" + the base verb says what someone is free to do. It never takes -s: every country can visit, not every country cans visit.",
+              "example" : "And every country can visit every station, at any time.",
+              "title" : "Can for what is allowed"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's December 1959, in Washington, and twelve countries meet. They talk about Antarctica, a very cold place. But who can use the ice?",
+            "Before that, in 1957 and 1958, there was a big science project. Scientists from all twelve countries were on the ice together.",
+            "Every country is careful, so the talks are long. Then they sign the Antarctic Treaty: what a relief! The ice is only for peace and science. Everyone shares what they learn. And every country can visit every station, at any time.",
+            "That's the idea: share, and leave the door open. It starts with twelve countries, and today there are 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The past simple tells finished events: regular verbs add -ed (sign → signed, work → worked), others have their own form (take → took, feel → felt).",
+              "example" : "In the end, they all signed the Antarctic Treaty and felt relieved.",
+              "title" : "Past simple: signed, worked, took"
+            },
+            {
+              "body" : "To say how long something lasts, English often uses \"take\": it takes an hour, the talks took more than a year.",
+              "example" : "The countries were careful, so the talks took more than a year.",
+              "title" : "Take + time: the talks took a year"
+            },
+            {
+              "body" : "In a positive sentence, \"any\" means every one, whichever you choose: any station, at any time.",
+              "example" : "And each of the twelve can visit any station, at any time.",
+              "title" : "Any: it doesn't matter which"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "On 1 December 1959, in Washington, twelve countries signed a treaty. It was about Antarctica, a huge, freezing place.",
+            "Before that, in 1957 and 1958, there was a big science project. Scientists from the twelve countries worked there side by side.",
+            "But who could use the ice? The countries were careful, so the talks took more than a year. In the end, they all signed the Antarctic Treaty and felt relieved.",
+            "The rules are simple. Antarctica is only for peace and science. Countries share what they find. And each of the twelve can visit any station, at any time.",
+            "That's the lesson: share, and leave the door open. Twelve countries signed in 1959, and today there are 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Had worked\" goes one step further back than the story's past: the scientists worked together in 1957 and 1958, before the treaty was signed in 1959.",
+              "example" : "Their scientists, from Argentina to Japan, already knew each other: in 1957 and 1958 they had worked there side by side.",
+              "title" : "Past perfect: had worked"
+            },
+            {
+              "body" : "At the start of a sentence, \"still\" means \"even so\": it brings a result that comes in spite of what was just said.",
+              "example" : "Still, all twelve signed, and the treaty came into force in 1961.",
+              "title" : "Still at the start: in spite of that"
+            },
+            {
+              "body" : "\"What\" can mean \"the thing that\" and start a whole subject: what scientists find is shared = the things they find are shared. The verb after it is singular.",
+              "example" : "The rules are simple: Antarctica is for peace and science only, and what scientists find is shared openly.",
+              "title" : "What as a subject: what scientists find"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "On 1 December 1959, in Washington, twelve countries signed a treaty about Antarctica, the frozen continent at the bottom of the world.",
+            "Their scientists, from Argentina to Japan, already knew each other: in 1957 and 1958 they had worked there side by side.",
+            "Their governments were more careful. The talks took over a year, and at first nobody could even agree on a draft. Still, all twelve signed, and the treaty came into force in 1961.",
+            "The rules are simple: Antarctica is for peace and science only, and what scientists find is shared openly. Any of the twelve can inspect any station, at any time. When nobody has anything to hide, nobody needs to worry.",
+            "It works far from the ice, too: share what you learn, and leave the door open. Twelve countries signed in 1959; today there are 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Had grown\" and \"had worked\" step back from 1959 to the years before it: the idea and the teamwork were already there when the treaty was signed.",
+              "example" : "The idea had grown on the ice.",
+              "title" : "Past perfect for the time before the story"
+            },
+            {
+              "body" : "In speech, English often builds the passive with \"get\" instead of \"be\": it gets shared, it got signed. It sounds relaxed and puts the focus on what happens.",
+              "example" : "Antarctica is for peace alone, whatever scientists find gets shared freely, and any of the twelve may send observers into any station, whenever they like.",
+              "title" : "Get + past participle: gets shared"
+            },
+            {
+              "body" : "\"If\" + present, then present, states something that is always true, not one event: if anyone can walk in, nobody needs to be afraid.",
+              "example" : "If anyone can walk in, nobody needs to be afraid.",
+              "title" : "If + present for a general truth"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "On 1 December 1959, in Washington, twelve countries put their names to a treaty about Antarctica, a frozen continent with no people of its own.",
+            "The idea had grown on the ice. During the International Geophysical Year of 1957 and 1958, scientists from all twelve, from Argentina to Japan, had worked there side by side.",
+            "Their governments were warier. In sixty meetings over more than a year, they couldn't agree on a first draft, and one argument dragged on until the last day. When the signatures finally came, the relief was real. The treaty came into force in 1961.",
+            "The deal is simple. Antarctica is for peace alone, whatever scientists find gets shared freely, and any of the twelve may send observers into any station, whenever they like. If anyone can walk in, nobody needs to be afraid.",
+            "That's worth taking home: share what you know, and leave the door open. Twelve countries signed in 1959. Today there are 58."
+          ]
+        }
+      ],
+      "summary" : "In December 1959, twelve careful countries agreed to keep a whole frozen continent for peace and science, with every door left open.",
+      "title" : "The Ice for Everyone",
+      "translationGroup" : "the-ice-for-everyone"
+    },
+    {
+      "category" : "lifeLessons",
+      "dateAdded" : "2026-12-01",
+      "id" : "the-ice-for-everyone-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "« En 1957 et 1958 » opens one short look at the past in the imparfait: il y a → il y avait, sont → étaient. The rest of the story stays in the present.",
+              "example" : "En 1957 et 1958, il y avait un grand projet scientifique.",
+              "title" : "Il y avait, étaient: one look back"
+            },
+            {
+              "body" : "Chaque (each, every) always takes a singular noun and a singular verb, even when it means all of them: chaque pays est, never chaque pays sont.",
+              "example" : "Chaque pays est prudent, alors les discussions sont longues.",
+              "title" : "Chaque + singular noun"
+            },
+            {
+              "body" : "The tu imperative drops the tu, and -er verbs also drop the final -s: tu partages → partage, tu laisses → laisse.",
+              "example" : "Voilà l'idée : partage, et laisse la porte ouverte.",
+              "title" : "Partage, laisse: speaking to a friend"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Nous sommes en décembre 1959, à Washington, et douze pays se réunissent. Ils parlent de l'Antarctique, un endroit très froid. Mais qui peut utiliser la glace ?",
+            "En 1957 et 1958, il y avait un grand projet scientifique. Les scientifiques des douze pays étaient sur la glace, côte à côte.",
+            "Chaque pays est prudent, alors les discussions sont longues. Puis ils signent le traité sur l'Antarctique : quel soulagement ! La glace, c'est seulement pour la paix et la science. Tout le monde partage ses découvertes. Et chaque pays peut aller voir toutes les stations, à tout moment.",
+            "Voilà l'idée : partage, et laisse la porte ouverte. Ça commence avec douze pays, et aujourd'hui, il y en a 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the passé composé: avoir in the present + the past participle (signer → signé, durer → duré, travailler → travaillé).",
+              "example" : "Le 1er décembre 1959, à Washington, douze pays ont signé un traité.",
+              "title" : "Passé composé: ont signé, ont duré"
+            },
+            {
+              "body" : "How things were takes the imparfait (étaient prudents), while what happened takes the passé composé (ont duré): the two tenses work together.",
+              "example" : "Les pays étaient prudents, alors les discussions ont duré plus d'un an.",
+              "title" : "Imparfait for the background"
+            },
+            {
+              "body" : "After a number, French doesn't repeat the noun but it can't drop it either: en replaces it. Il y en a 58 = there are 58 (countries).",
+              "example" : "Douze pays ont signé en 1959, et aujourd'hui, il y en a 58.",
+              "title" : "Il y en a 58: en stands for the noun"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Le 1er décembre 1959, à Washington, douze pays ont signé un traité. C'était un traité sur l'Antarctique, un endroit immense et très froid.",
+            "Avant ça, en 1957 et 1958, il y a eu un grand projet scientifique. Leurs scientifiques y ont travaillé côte à côte.",
+            "Mais qui pouvait utiliser la glace ? Les pays étaient prudents, alors les discussions ont duré plus d'un an. À la fin, ils ont tous signé le traité sur l'Antarctique. Et ils étaient vraiment soulagés.",
+            "Les règles sont simples : l'Antarctique, c'est seulement pour la paix et la science. Les pays partagent tout ce qu'ils trouvent. Et chacun des douze peut aller voir n'importe quelle station, à tout moment.",
+            "Voilà la leçon : partage, et laisse la porte ouverte. Douze pays ont signé en 1959, et aujourd'hui, il y en a 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The plus-que-parfait (avoir or être in the imparfait + past participle) steps back before the story's past: the scientists worked together in 1957 and 1958, before the signing in 1959.",
+              "example" : "Leurs scientifiques se connaissaient déjà : en 1957 et 1958, ils avaient travaillé là-bas côte à côte, de l'Argentine au Japon.",
+              "title" : "Plus-que-parfait: ils avaient travaillé"
+            },
+            {
+              "body" : "At the start of a sentence, pourtant (even so, and yet) brings a result that comes in spite of what was just said.",
+              "example" : "Pourtant, les douze ont tous signé, et le traité est entré en vigueur en 1961.",
+              "title" : "Pourtant: even so"
+            },
+            {
+              "body" : "Personne (nobody) and rien (nothing) replace pas, and they can sit in the same clause: personne n'a rien = nobody has anything.",
+              "example" : "Quand personne n'a rien à cacher, personne n'a besoin de s'inquiéter.",
+              "title" : "Personne ne … rien: two negatives together"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Le 1er décembre 1959, à Washington, douze pays ont signé un traité sur l'Antarctique, le continent gelé au bout du monde.",
+            "Leurs scientifiques se connaissaient déjà : en 1957 et 1958, ils avaient travaillé là-bas côte à côte, de l'Argentine au Japon.",
+            "Leurs gouvernements étaient plus prudents. Les discussions ont duré plus d'un an, et au début, ils n'étaient même pas d'accord sur un projet de texte. Pourtant, les douze ont tous signé, et le traité est entré en vigueur en 1961.",
+            "Les règles sont simples : l'Antarctique, c'est uniquement pour la paix et la science, et ce que les scientifiques trouvent, on le partage librement. Chacun des douze peut inspecter n'importe quelle station, à tout moment. Quand personne n'a rien à cacher, personne n'a besoin de s'inquiéter.",
+            "Et ça marche même loin de la glace : partage ce que tu apprends, et laisse la porte ouverte. Douze pays ont signé en 1959 ; aujourd'hui, il y en a 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Naître takes être, so its plus-que-parfait is était née, and the participle agrees with the subject (l'idée, feminine → née).",
+              "example" : "L'idée était née sur la glace.",
+              "title" : "Plus-que-parfait with être: était née"
+            },
+            {
+              "body" : "French often uses a reflexive verb where English uses a passive: tout se partage = everything gets shared. It sounds lighter than est partagé.",
+              "example" : "L'Antarctique est réservé à la paix, et tout ce que les scientifiques découvrent se partage librement.",
+              "title" : "Se partager: a reflexive with passive meaning"
+            },
+            {
+              "body" : "N'importe + lequel (pronoun) or quel (adjective) means any one, it doesn't matter which; both agree with the noun: n'importe quelle station.",
+              "example" : "N'importe lequel des douze peut envoyer des observateurs dans n'importe quelle station, quand bon lui semble.",
+              "title" : "N'importe lequel, n'importe quelle: any at all"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Le 1er décembre 1959, à Washington, douze pays ont mis leur nom au bas d'un traité sur l'Antarctique, un continent gelé qui n'a pas d'habitants à lui.",
+            "L'idée était née sur la glace. Pendant l'Année géophysique internationale, en 1957 et 1958, des scientifiques des douze pays y avaient travaillé côte à côte, de l'Argentine au Japon.",
+            "Leurs gouvernements se montraient plus méfiants. En soixante réunions et plus d'un an, ils n'ont pas réussi à s'entendre sur un premier projet, et un désaccord a traîné jusqu'au dernier jour. Quand ils ont enfin signé, le soulagement était bien réel ; le traité est entré en vigueur en 1961.",
+            "L'accord est simple. L'Antarctique est réservé à la paix, et tout ce que les scientifiques découvrent se partage librement. N'importe lequel des douze peut envoyer des observateurs dans n'importe quelle station, quand bon lui semble. Si tout le monde peut entrer, personne n'a besoin d'avoir peur.",
+            "Voilà une leçon à retenir : partage ce que tu sais, et laisse la porte ouverte. Douze pays ont signé en 1959. Aujourd'hui, ils sont 58."
+          ]
+        }
+      ],
+      "summary" : "En décembre 1959, douze pays prudents ont décidé de garder tout un continent gelé pour la paix et la science, et d'y laisser toutes les portes ouvertes.",
+      "title" : "La glace pour tous",
+      "translationGroup" : "the-ice-for-everyone"
+    },
+    {
+      "category" : "lifeLessons",
+      "dateAdded" : "2026-12-01",
+      "id" : "the-ice-for-everyone-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "The years 1957 and 1958 open a short look at the past, so that paragraph says „es gab“ (there was) and „waren“ (were) instead of „es gibt“ and „sind“. The rest of the story stays in the present.",
+              "example" : "1957 und 1958 gab es ein großes Wissenschaftsprojekt.",
+              "title" : "Es gab: one look back"
+            },
+            {
+              "body" : "„Jeder, jede, jedes“ (every) takes a singular noun and a singular verb, and its ending follows the noun's gender: jedes Land, jede Station.",
+              "example" : "Jedes Land ist vorsichtig, also dauern die Gespräche lange.",
+              "title" : "Jedes + singular noun"
+            },
+            {
+              "body" : "„Darf“ + an infinitive at the end says what someone is allowed to do: jedes Land darf … besuchen. The infinitive always goes to the end of the clause.",
+              "example" : "Und jedes Land darf jede Station besuchen, jederzeit.",
+              "title" : "Dürfen for what is allowed"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es ist Dezember 1959, und in Washington treffen sich zwölf Länder. Sie sprechen über die Antarktis, einen eiskalten Ort. Aber wer darf das Eis nutzen?",
+            "1957 und 1958 gab es ein großes Wissenschaftsprojekt. Wissenschaftler aus allen zwölf Ländern waren auf dem Eis, Seite an Seite.",
+            "Jedes Land ist vorsichtig, also dauern die Gespräche lange. Dann unterschreiben sie den Antarktisvertrag: Was für eine Erleichterung! Das Eis ist nur für Frieden und Wissenschaft da. Alle teilen ihr Wissen. Und jedes Land darf jede Station besuchen, jederzeit.",
+            "Das ist die Idee: Wissen teilen und die Tür offen lassen. Es beginnt mit zwölf Ländern, und heute sind es 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells finished events in the Perfekt: a form of „haben“ in second place and the participle at the end (unterschrieben, gearbeitet, gedauert). Verbs starting with unter- here take no ge-.",
+              "example" : "Am Ende haben sie alle den Antarktisvertrag unterschrieben und waren erleichtert.",
+              "title" : "Perfekt: haben + participle at the end"
+            },
+            {
+              "body" : "For „sein“ German usually keeps the simple past even in speech: sie waren vorsichtig, not sie sind vorsichtig gewesen. The same goes for „hatte“ and the modals (durfte).",
+              "example" : "Die Länder waren vorsichtig, also haben die Gespräche über ein Jahr gedauert.",
+              "title" : "War and hatte stay short"
+            },
+            {
+              "body" : "„Jedes der zwölf Länder“ means each of the twelve countries: „der“ here is the genitive plural, and the verb stays singular because of „jedes“.",
+              "example" : "Und jedes der zwölf Länder darf jede Station besuchen, jederzeit.",
+              "title" : "Jedes der zwölf: one of a group"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Am 1. Dezember 1959 haben zwölf Länder in Washington einen Vertrag über die Antarktis unterschrieben. Das ist ein riesiger, eiskalter Ort.",
+            "Vorher, 1957 und 1958, gab es ein großes Wissenschaftsprojekt. Wissenschaftler aus den zwölf Ländern haben dort Seite an Seite gearbeitet.",
+            "Aber wer durfte das Eis eigentlich nutzen? Die Länder waren vorsichtig, also haben die Gespräche über ein Jahr gedauert. Am Ende haben sie alle den Antarktisvertrag unterschrieben und waren erleichtert.",
+            "Die Regeln sind einfach. Die Antarktis ist nur für Frieden und Wissenschaft da. Die Länder teilen, was sie finden. Und jedes der zwölf Länder darf jede Station besuchen, jederzeit.",
+            "Das lernen wir daraus: Wissen teilen und die Tür offen lassen. 1959 waren es zwölf Länder, heute sind es 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Hatten … gearbeitet“ goes one step further back than the story's past: the scientists worked together in 1957 and 1958, before the treaty of 1959. Build it with „hatte(n)“ or „war(en)“ + the participle.",
+              "example" : "Ihre Wissenschaftler kannten sich schon: 1957 und 1958 hatten sie Seite an Seite gearbeitet, von Argentinien bis Japan.",
+              "title" : "Plusquamperfekt: hatten gearbeitet"
+            },
+            {
+              "body" : "„Trotzdem“ (still, even so) brings a result in spite of what was just said. It takes first place in the sentence, so the verb comes right after it: trotzdem haben alle …",
+              "example" : "Trotzdem haben alle zwölf unterschrieben, und 1961 ist der Vertrag in Kraft getreten.",
+              "title" : "Trotzdem: verb straight after it"
+            },
+            {
+              "body" : "In a clause with „wenn“ the conjugated verb goes to the end (wenn niemand etwas zu verstecken hat), and the main clause then starts with its verb: muss sich …",
+              "example" : "Wenn niemand etwas zu verstecken hat, muss sich niemand Sorgen machen.",
+              "title" : "Wenn: verb at the end of the clause"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Am 1. Dezember 1959 haben zwölf Länder in Washington einen Vertrag über die Antarktis unterschrieben, den gefrorenen Kontinent ganz unten auf dem Globus.",
+            "Ihre Wissenschaftler kannten sich schon: 1957 und 1958 hatten sie Seite an Seite gearbeitet, von Argentinien bis Japan.",
+            "Die Regierungen waren vorsichtiger. Die Gespräche haben über ein Jahr gedauert, und anfangs konnten sie sich nicht mal auf einen Entwurf einigen. Trotzdem haben alle zwölf unterschrieben, und 1961 ist der Vertrag in Kraft getreten.",
+            "Die Regeln sind einfach: Die Antarktis ist nur für Frieden und Wissenschaft da, und was Forscher finden, wird offen geteilt. Jedes der zwölf darf jede Station kontrollieren, jederzeit. Wenn niemand etwas zu verstecken hat, muss sich niemand Sorgen machen.",
+            "Das funktioniert auch weit weg vom Eis: teil, was du lernst, und lass die Tür offen. 1959 haben zwölf Länder unterschrieben; heute sind es 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„War gewachsen“ and „hatten gearbeitet“ step back from 1959 to the years before it. Verbs of change like „wachsen“ take „sein“, most others „haben“.",
+              "example" : "Die Idee war auf dem Eis gewachsen.",
+              "title" : "Plusquamperfekt for the time before the story"
+            },
+            {
+              "body" : "The passive with „werden“ puts the focus on what happens, not on who does it: alles wird mit allen geteilt (everything gets shared with everyone). The participle goes to the end of the clause.",
+              "example" : "Die Antarktis ist allein für den Frieden da, und alles, was Forscher finden, wird mit allen geteilt.",
+              "title" : "Werden + participle: wird geteilt"
+            },
+            {
+              "body" : "„Wenn“ + present, then present, states something that is always true, not a single event: wenn jeder reinkommen kann, muss niemand Angst haben.",
+              "example" : "Wenn jeder einfach reinkommen kann, muss niemand Angst haben.",
+              "title" : "Wenn + present for a general truth"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Am 1. Dezember 1959 haben zwölf Länder in Washington einen Vertrag über die Antarktis unterzeichnet, einen gefrorenen Kontinent ohne eigene Bewohner.",
+            "Die Idee war auf dem Eis gewachsen. Im Internationalen Geophysikalischen Jahr 1957 und 1958 hatten Wissenschaftler aus allen zwölf Ländern Seite an Seite gearbeitet, von Argentinien bis Japan.",
+            "Die Regierungen waren misstrauischer. In über einem Jahr und sechzig Sitzungen gab es nicht mal einen ersten Entwurf. Ein Streitpunkt hat sich bis zum letzten Tag hingezogen. Als endlich alle unterschrieben hatten, war die Erleichterung wirklich groß; 1961 ist der Vertrag in Kraft getreten.",
+            "Die Abmachung ist einfach. Die Antarktis ist allein für den Frieden da, und alles, was Forscher finden, wird mit allen geteilt. Jedes der zwölf Länder darf Beobachter in jede Station schicken, wann es will. Wenn jeder einfach reinkommen kann, muss niemand Angst haben.",
+            "Das kann man sich mitnehmen: teil, was du weißt, und lass die Tür offen. 1959 haben zwölf Länder unterschrieben. Heute sind es 58."
+          ]
+        }
+      ],
+      "summary" : "Im Dezember 1959 haben sich zwölf vorsichtige Länder geeinigt: Ein ganzer gefrorener Kontinent ist nur für Frieden und Wissenschaft da, und jede Tür dort bleibt offen.",
+      "title" : "Das Eis für alle",
+      "translationGroup" : "the-ice-for-everyone"
+    },
+    {
+      "category" : "lifeLessons",
+      "dateAdded" : "2026-12-01",
+      "id" : "the-ice-for-everyone-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "«En 1957 y 1958» opens a short look at the past, so that paragraph moves to the imperfect: hay → había (there was, there were). The rest of the story stays in the present.",
+              "example" : "En 1957 y 1958, había un gran proyecto científico.",
+              "title" : "Había: one look back"
+            },
+            {
+              "body" : "«Así que» joins a cause to its result, like English «so»: the first part gives the reason, the second what follows from it.",
+              "example" : "Todos los países son prudentes, así que las reuniones son largas.",
+              "title" : "Así que: so, that's why"
+            },
+            {
+              "body" : "The tú imperative of a regular verb looks like the él/ella present: compartir → comparte, dejar → deja. It is how you tell one friend to do something.",
+              "example" : "Esa es la idea: comparte y deja la puerta abierta.",
+              "title" : "Comparte, deja: telling a friend"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Estamos en diciembre de 1959, en Washington, y doce países se reúnen. Hablan de la Antártida, un lugar muy frío. Pero ¿quién puede usar el hielo?",
+            "En 1957 y 1958, había un gran proyecto científico. Y en el hielo había científicos de los doce países, todos juntos.",
+            "Todos los países son prudentes, así que las reuniones son largas. Al final firman el Tratado Antártico: ¡qué alivio! El hielo es solo para la paz y la ciencia. Todos comparten sus resultados. Y cada país puede visitar todas las estaciones, en cualquier momento.",
+            "Esa es la idea: comparte y deja la puerta abierta. Al principio firman doce países, y hoy ya son 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The pretérito indefinido tells finished events: firmar → firmaron, durar → duraron, trabajar → trabajaron. Description stays in the imperfect: los países eran prudentes.",
+              "example" : "Los países eran prudentes, así que las negociaciones duraron más de un año.",
+              "title" : "Pretérito for events: firmaron, duraron"
+            },
+            {
+              "body" : "To say how someone feels, Spanish uses the reflexive sentirse + adjective. It is irregular in the pretérito: se sintió, se sintieron.",
+              "example" : "Al final, todos firmaron el Tratado Antártico y se sintieron aliviados.",
+              "title" : "Sentirse: se sintieron aliviados"
+            },
+            {
+              "body" : "«Cualquier» before a noun means any one, whichever you choose: cualquier estación, en cualquier momento. It has the same form for masculine and feminine.",
+              "example" : "Y cada uno de los doce puede visitar cualquier estación, en cualquier momento.",
+              "title" : "Cualquier: it doesn't matter which"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "El 1 de diciembre de 1959, en Washington, doce países firmaron un tratado. Era sobre la Antártida, un lugar enorme y muy frío.",
+            "Antes, en 1957 y 1958, hubo un gran proyecto científico. Los científicos de esos doce países trabajaron allí codo con codo.",
+            "Pero ¿quién podía usar el hielo? Los países eran prudentes, así que las negociaciones duraron más de un año. Al final, todos firmaron el Tratado Antártico y se sintieron aliviados.",
+            "Las reglas son sencillas. La Antártida es solo para la paz y la ciencia. Los países comparten lo que encuentran. Y cada uno de los doce puede visitar cualquier estación, en cualquier momento.",
+            "Esa es la lección: comparte y deja la puerta abierta. Doce países firmaron en 1959, y hoy ya son 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "«Habían trabajado» (había + participle) goes one step further back than the story's past: the scientists worked together in 1957 and 1958, before the signing in 1959.",
+              "example" : "Los científicos ya se conocían: en 1957 y 1958 habían trabajado allí codo con codo, desde Argentina hasta Japón.",
+              "title" : "Pluscuamperfecto: habían trabajado"
+            },
+            {
+              "body" : "«Aun así» at the start of a sentence brings a result that comes in spite of what was just said, like English «still» or «even so».",
+              "example" : "Aun así, los doce firmaron, y el tratado entró en vigor en 1961.",
+              "title" : "Aun así: even so"
+            },
+            {
+              "body" : "Spanish usually makes the passive with se + verb in the third person: se comparte = it is shared. It puts the focus on what happens, not on who does it.",
+              "example" : "Las reglas son sencillas: la Antártida es solo para la paz y la ciencia, y lo que encuentran los científicos se comparte con todos.",
+              "title" : "Se comparte: the passive with se"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "El 1 de diciembre de 1959, en Washington, doce países firmaron un tratado sobre la Antártida, el continente helado del extremo sur.",
+            "Los científicos ya se conocían: en 1957 y 1958 habían trabajado allí codo con codo, desde Argentina hasta Japón.",
+            "Los gobiernos, en cambio, eran más prudentes. Las negociaciones duraron más de un año, y al principio no había manera de ponerse de acuerdo ni siquiera en un borrador. Aun así, los doce firmaron, y el tratado entró en vigor en 1961.",
+            "Las reglas son sencillas: la Antártida es solo para la paz y la ciencia, y lo que encuentran los científicos se comparte con todos. Cualquiera de los doce puede inspeccionar cualquier estación, en cualquier momento. Cuando nadie tiene nada que esconder, nadie tiene por qué preocuparse.",
+            "Y también funciona lejos del hielo: comparte lo que aprendes y deja la puerta abierta. Doce países firmaron en 1959; hoy son 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "«Ir + gerundio» shows something growing step by step over time; in the pluperfect, «había ido creciendo» says it had been building up before the story's moment.",
+              "example" : "La idea había ido creciendo en el hielo.",
+              "title" : "Ir + gerundio: había ido creciendo"
+            },
+            {
+              "body" : "After «todo lo que» and «cuando» about something open or not yet known, Spanish uses the subjunctive: todo lo que encuentren = whatever they find, cuando quiera = whenever it likes.",
+              "example" : "La Antártida es solo para la paz, todo lo que encuentren los científicos se comparte libremente, y cualquiera de los doce puede enviar observadores a cualquier estación, cuando quiera.",
+              "title" : "Subjunctive for anything at all: encuentren, quiera"
+            },
+            {
+              "body" : "«Si» + present, then present, states something that is always true, not one event: si cualquiera puede entrar, nadie tiene por qué asustarse.",
+              "example" : "Si cualquiera puede entrar, nadie tiene por qué asustarse.",
+              "title" : "Si + present for a general truth"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "El 1 de diciembre de 1959, en Washington, doce países pusieron su firma en un tratado sobre la Antártida, un continente helado sin habitantes propios.",
+            "La idea había ido creciendo en el hielo. Durante el Año Geofísico Internacional de 1957 y 1958, científicos de los doce países habían trabajado allí codo con codo, desde Argentina hasta Japón.",
+            "Los gobiernos se fiaban menos. En sesenta reuniones y más de un año no hubo manera de acordar un primer borrador, y una discusión se alargó hasta el último día. Cuando por fin llegaron las firmas, todos respiraron aliviados; el tratado entró en vigor en 1961.",
+            "El trato es sencillo. La Antártida es solo para la paz, todo lo que encuentren los científicos se comparte libremente, y cualquiera de los doce puede enviar observadores a cualquier estación, cuando quiera. Si cualquiera puede entrar, nadie tiene por qué asustarse.",
+            "Y esto vale también para tu vida: comparte lo que sabes y deja la puerta abierta. Doce países firmaron en 1959. Hoy son 58."
+          ]
+        }
+      ],
+      "summary" : "En diciembre de 1959, doce países prudentes acordaron dedicar todo un continente helado a la paz y la ciencia, y dejar abiertas todas sus puertas.",
+      "title" : "Hielo para todos",
+      "translationGroup" : "the-ice-for-everyone"
+    },
+    {
+      "category" : "lifeLessons",
+      "dateAdded" : "2026-12-01",
+      "id" : "the-ice-for-everyone-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Nel 1957 e nel 1958\" opens a short look at the past, so that paragraph uses the imperfect: c'è → c'era, sono → erano. The rest of the story stays in the present.",
+              "example" : "Nel 1957 e nel 1958 c'era un grande progetto scientifico.",
+              "title" : "C'era and erano: one look back"
+            },
+            {
+              "body" : "Ogni (every) never changes and always takes a singular noun and a singular verb, even when it means all of them: ogni paese è, not ogni paesi sono.",
+              "example" : "Ogni paese è prudente, quindi si discute a lungo.",
+              "title" : "Ogni + singular noun"
+            },
+            {
+              "body" : "Può (from potere, can) + the infinitive says what someone is free to do: ogni paese può visitare. The second verb never changes; quando vuole = whenever it wants.",
+              "example" : "E ogni paese può visitare tutte le stazioni, quando vuole.",
+              "title" : "Potere + infinitive for what is allowed"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo nel dicembre del 1959, a Washington, e dodici paesi si incontrano. Parlano dell'Antartide, un posto molto freddo. Ma chi può usare il ghiaccio?",
+            "Nel 1957 e nel 1958 c'era un grande progetto scientifico. E gli scienziati dei dodici paesi erano sul ghiaccio, fianco a fianco.",
+            "Ogni paese è prudente, quindi si discute a lungo. Poi firmano il Trattato Antartico: che sollievo! Il ghiaccio è solo per la pace e la scienza. Tutti condividono quello che imparano. E ogni paese può visitare tutte le stazioni, quando vuole.",
+            "Ecco l'idea: condividi, e lascia la porta aperta. Tutto comincia con dodici paesi, e oggi sono 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Durare (to last) takes essere, so the participle agrees with the subject: le trattative sono durate (feminine plural). Firmare takes avere: hanno firmato. Con un sospiro di sollievo = with a sigh of relief.",
+              "example" : "I paesi erano prudenti, quindi le trattative sono durate più di un anno.",
+              "title" : "Passato prossimo with essere: sono durate"
+            },
+            {
+              "body" : "The passato prossimo tells the events (hanno firmato); the imperfect describes how things were around them: i paesi erano prudenti, chi poteva usare il ghiaccio?",
+              "example" : "Ma chi poteva usare il ghiaccio?",
+              "title" : "Imperfect for background: erano prudenti"
+            },
+            {
+              "body" : "Qualsiasi (any, whichever you choose) never changes and takes a singular noun: qualsiasi stazione, in qualsiasi momento.",
+              "example" : "E ognuno dei dodici può visitare qualsiasi stazione, in qualsiasi momento.",
+              "title" : "Qualsiasi: it doesn't matter which"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Il primo dicembre del 1959, a Washington, dodici paesi hanno firmato un trattato. Era un trattato sull'Antartide, un posto enorme e molto freddo.",
+            "Prima, nel 1957 e nel 1958, c'era un grande progetto scientifico. I loro scienziati hanno lavorato sul ghiaccio fianco a fianco.",
+            "Ma chi poteva usare il ghiaccio? I paesi erano prudenti, quindi le trattative sono durate più di un anno. Alla fine hanno firmato tutti il Trattato Antartico, con un sospiro di sollievo.",
+            "Le regole sono semplici. L'Antartide è solo per la pace e la scienza. I paesi condividono quello che scoprono. E ognuno dei dodici può visitare qualsiasi stazione, in qualsiasi momento.",
+            "Ecco la lezione: condividi, e lascia la porta aperta. Nel 1959 hanno firmato dodici paesi, e oggi sono 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Avevano lavorato goes one step further back than the story's past: the scientists worked together in 1957 and 1958, before the treaty was signed in 1959.",
+              "example" : "I loro scienziati si conoscevano già: nel 1957 e nel 1958 avevano lavorato lì fianco a fianco, dall'Argentina al Giappone.",
+              "title" : "Trapassato prossimo: avevano lavorato"
+            },
+            {
+              "body" : "At the start of a sentence, eppure means \"and yet, even so\": it brings a result that comes in spite of what was just said.",
+              "example" : "Eppure hanno firmato tutti e dodici, e il trattato è entrato in vigore nel 1961.",
+              "title" : "Eppure: and yet"
+            },
+            {
+              "body" : "When nessuno or niente comes before the verb, Italian drops non: nessuno deve. After the verb, non is needed: non ha niente.",
+              "example" : "Quando nessuno ha niente da nascondere, nessuno deve preoccuparsi.",
+              "title" : "Nessuno before the verb: no non"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Il primo dicembre del 1959, a Washington, dodici paesi hanno firmato un trattato sull'Antartide, il continente ghiacciato in fondo al mondo.",
+            "I loro scienziati si conoscevano già: nel 1957 e nel 1958 avevano lavorato lì fianco a fianco, dall'Argentina al Giappone.",
+            "I governi erano più prudenti. Le trattative sono durate più di un anno, e all'inizio non riuscivano a mettersi d'accordo nemmeno su una bozza. Eppure hanno firmato tutti e dodici, e il trattato è entrato in vigore nel 1961.",
+            "Le regole sono semplici: l'Antartide è solo per la pace e la scienza, e quello che gli scienziati scoprono viene condiviso con tutti. Ognuno dei dodici può ispezionare qualsiasi stazione, in qualsiasi momento. Quando nessuno ha niente da nascondere, nessuno deve preoccuparsi.",
+            "E vale anche lontano dal ghiaccio: condividi quello che impari, e lascia la porta aperta. Nel 1959 hanno firmato in dodici; oggi sono 58."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Era nata and avevano lavorato step back from 1959 to the years before it: the idea and the teamwork were already there when the treaty was signed.",
+              "example" : "L'idea era nata sul ghiaccio.",
+              "title" : "Trapassato prossimo for the time before"
+            },
+            {
+              "body" : "Qualunque cosa (whatever) is followed by the subjunctive: qualunque cosa scoprano, not scoprono. Venire + participle then makes a passive of action: viene condivisa.",
+              "example" : "L'Antartide serve solo alla pace, qualunque cosa scoprano gli scienziati viene condivisa liberamente, e ognuno dei dodici può mandare osservatori in qualsiasi stazione, quando vuole.",
+              "title" : "Qualunque cosa + subjunctive"
+            },
+            {
+              "body" : "Se + present, then present, states something that is always true, not one event: se chiunque può entrare, nessuno deve avere paura.",
+              "example" : "Se chiunque può entrare, nessuno deve avere paura.",
+              "title" : "Se + present for a general truth"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Il primo dicembre del 1959, a Washington, dodici paesi hanno messo la firma sotto un trattato sull'Antartide, un continente ghiacciato che non ha un popolo suo.",
+            "L'idea era nata sul ghiaccio. Durante l'Anno geofisico internazionale, tra il 1957 e il 1958, gli scienziati di tutti e dodici i paesi ci avevano lavorato fianco a fianco, dall'Argentina al Giappone.",
+            "I governi erano più diffidenti. In sessanta riunioni, durate più di un anno, non sono mai riusciti a mettersi d'accordo su una prima bozza, e una discussione è andata avanti fino all'ultimo giorno. Quando finalmente sono arrivate le firme, è stato un vero sollievo; il trattato è entrato in vigore nel 1961.",
+            "Il patto è semplice. L'Antartide serve solo alla pace, qualunque cosa scoprano gli scienziati viene condivisa liberamente, e ognuno dei dodici può mandare osservatori in qualsiasi stazione, quando vuole. Se chiunque può entrare, nessuno deve avere paura.",
+            "Vale la pena ricordarselo: condividi quello che sai, e lascia la porta aperta. Nel 1959 hanno firmato in dodici. Oggi sono 58."
+          ]
+        }
+      ],
+      "summary" : "Nel dicembre del 1959 dodici paesi prudenti hanno deciso di dedicare un intero continente ghiacciato alla pace e alla scienza, e di lasciarne aperte tutte le porte.",
+      "title" : "Il ghiaccio per tutti",
+      "translationGroup" : "the-ice-for-everyone"
     }
   ]
 }

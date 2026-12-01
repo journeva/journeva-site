@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 49,
-  "generatedAt" : "2026-11-30",
+  "contentVersion" : 50,
+  "generatedAt" : "2026-12-01",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "lifeLessons",
+      "dateAdded" : "2026-12-01",
+      "titles" : {
+        "english" : "The Ice for Everyone",
+        "french" : "La glace pour tous",
+        "german" : "Das Eis für alle",
+        "italian" : "Il ghiaccio per tutti",
+        "spanish" : "Hielo para todos"
+      },
+      "translationGroup" : "the-ice-for-everyone"
+    },
     {
       "category" : "news",
       "dateAdded" : "2026-11-30",
@@ -52,20 +64,8 @@
         "spanish" : "Dos palabras y una tarta"
       },
       "translationGroup" : "the-first-pumpkin-pie"
-    },
-    {
-      "category" : "bookQuotes",
-      "dateAdded" : "2026-11-26",
-      "titles" : {
-        "english" : "Have Courage",
-        "french" : "Aie le courage",
-        "german" : "Hab Mut",
-        "italian" : "Abbi coraggio",
-        "spanish" : "Ten valor"
-      },
-      "translationGroup" : "have-courage"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "0d4cfb0bc3dd074f2568af90ca6202610ae2b2a31032933e5706d930a1660869"
+  "sha256" : "a338012ca1cc9a8991619f10c70ce0cafc2d44752a4b172c17515563eee0fb7f"
 }
