@@ -16,15 +16,17 @@ Levels: CEFR A1, A2, B1, B2 — every story at all four; same plot and facts, ri
 
 Library: 42 stories × 5 languages × 4 levels at launch (840 texts); 110 stories in all five languages and four levels by 29 November 2026; a new story every day, delivered inside the app
 
-Categories: News (this month's good news), Life Lessons, Health Tips, Book Quotes, Cooking Recipes, Travel, Conversations (short everyday dialogues shown like a chat). Travel and Conversations are new in version 1.2
+Categories: News (this month's good news), Life, Health, Books, Recipes, Travel, Conversations (short everyday dialogues shown like a chat). Travel and Conversations are new in version 1.2; the shorter one-word names since version 1.3
 
-Features: Tap any word for its meaning and a grammar note (every word is in the glossary); narration with the words highlighted as they're read, which keeps playing with the screen locked (controls on the lock screen, AirPods and car); an optional notification when a new story is out (off by default, in Settings); saved words come back for spaced practice with their original sentence; switch language inside a story
+Features: Tap any word for its meaning and a grammar note (every word is in the glossary); narration with the words highlighted as they're read, which keeps playing with the screen locked (controls on the lock screen, AirPods and car); Practise after every story (gaps to fill with the story's words, plus three quick questions on the newer stories; up to three stars per story, and for free readers a weekly reward for a perfect A1 result, earned only, never bought); narration you can move by dragging the bar to any word or with "Play from here"; a notification when a new story is out (on by default for readers who already allow notifications, never more than one Journeva notification a day, off in Settings); saved words come back for spaced practice in a sentence; switch language inside a story
 
 Price: Free: ten starter stories at every level, plus the first Conversation and the newest Travel story; every story at A1, with narration at A1. Journeva Premium €2.99/month or €24.99/year (7-day free trial, Family Sharing) unlocks every story at every level, narration at every level, unlimited practice. Prices localised by the App Store.
 
 Privacy: No account, no ads, no analytics, no tracking. Progress stays on the device. App Store privacy label: "Data Not Collected".
 
 Availability: App Store, worldwide, September 2026
+
+Latest version: 1.3, 30 November 2026: a new story page (Read, Listen, Practise); Practise after every story with up to three stars and a weekly reward at A1; saved words practised in a sentence; each story opens with its picture and "Words in this story"; narration you can move to any word; text size and brightness in the reader; shorter category names; never more than one Journeva notification a day
 
 Developer: Shehan Chamara Withanage Perera, independent developer, Offenbach am Main (Frankfurt area), Germany
 
