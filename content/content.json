@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 50,
-  "generatedAt" : "2026-12-01",
+  "contentVersion" : 51,
+  "generatedAt" : "2026-12-02",
   "glossary" : {
     "english" : [
       {
@@ -34663,6 +34663,150 @@
         "note" : "Plural of \"zebra\".",
         "pos" : "noun",
         "translation" : "wild African animals like horses, with black and white stripes"
+      },
+      {
+        "forms" : [
+          "1919"
+        ],
+        "note" : "A year, read \"nineteen nineteen\".",
+        "pos" : "number",
+        "translation" : "1919"
+      },
+      {
+        "forms" : [
+          "1922"
+        ],
+        "note" : "A year, read \"nineteen twenty-two\".",
+        "pos" : "number",
+        "translation" : "1922"
+      },
+      {
+        "forms" : [
+          "bent"
+        ],
+        "note" : "Also the past of \"bend\": soft, bent bones = bones that are not straight.",
+        "pos" : "adjective",
+        "translation" : "not straight; curved"
+      },
+      {
+        "forms" : [
+          "britain's"
+        ],
+        "note" : "Britain's health service = the health service of Britain (the United Kingdom).",
+        "pos" : "noun",
+        "translation" : "of Britain"
+      },
+      {
+        "forms" : [
+          "chick"
+        ],
+        "note" : "Here a surname, not a baby bird: Harriette Chick (1875–1977), the British scientist who studied rickets in Vienna.",
+        "pos" : "other",
+        "translation" : "Chick (Harriette Chick's surname)"
+      },
+      {
+        "forms" : [
+          "clemens"
+        ],
+        "note" : "First name of Clemens von Pirquet, the Austrian doctor who ran the children's clinic in Vienna.",
+        "pos" : "other",
+        "translation" : "Clemens (a first name)"
+      },
+      {
+        "forms" : [
+          "clinic's"
+        ],
+        "note" : "The clinic's head = the person in charge of the clinic.",
+        "pos" : "noun",
+        "translation" : "of the clinic"
+      },
+      {
+        "forms" : [
+          "cod-liver"
+        ],
+        "note" : "Cod-liver oil = oil from the liver of the cod; it has a lot of vitamin D.",
+        "pos" : "adjective",
+        "translation" : "from the liver of the cod (a sea fish)"
+      },
+      {
+        "forms" : [
+          "d"
+        ],
+        "note" : "Vitamin D: the vitamin your skin makes in sunlight.",
+        "pos" : "noun",
+        "translation" : "D (the letter, as in vitamin D)"
+      },
+      {
+        "forms" : [
+          "harriette"
+        ],
+        "note" : "First name of Harriette Chick (1875–1977), the British scientist who studied rickets in Vienna.",
+        "pos" : "other",
+        "translation" : "Harriette (a first name)"
+      },
+      {
+        "forms" : [
+          "healed"
+        ],
+        "note" : "Past of \"heal\": sick babies healed = sick babies got well again.",
+        "pos" : "verb",
+        "translation" : "got better, became healthy again"
+      },
+      {
+        "forms" : [
+          "oil's"
+        ],
+        "note" : "The oil's secret = the secret of the oil, what made it work.",
+        "pos" : "noun",
+        "translation" : "of the oil"
+      },
+      {
+        "forms" : [
+          "pirquet"
+        ],
+        "note" : "Surname of Clemens von Pirquet, the Austrian doctor who ran the children's clinic in Vienna.",
+        "pos" : "other",
+        "translation" : "Pirquet (Clemens von Pirquet's surname)"
+      },
+      {
+        "forms" : [
+          "rickets"
+        ],
+        "note" : "Caused by too little vitamin D; always ends in -s, but it is one illness: rickets is…",
+        "pos" : "noun",
+        "translation" : "an illness of children in which the bones are soft and bend"
+      },
+      {
+        "forms" : [
+          "service"
+        ],
+        "note" : "Britain's health service = the public organisation that gives health care in Britain. Plural: services.",
+        "pos" : "noun",
+        "translation" : "an organisation that does work for people"
+      },
+      {
+        "forms" : [
+          "sun's"
+        ],
+        "note" : "Short for \"the sun is\": the sun's too weak = the sun is too weak.",
+        "pos" : "other",
+        "translation" : "the sun is"
+      },
+      {
+        "forms" : [
+          "von"
+        ],
+        "note" : "German particle in noble names: Clemens von Pirquet.",
+        "pos" : "other",
+        "translation" : "von (part of a name)"
+      },
+      {
+        "forms" : [
+          "weak"
+        ],
+        "note" : "The winter sun is weak = it is not strong enough to make much vitamin D in your skin.",
+        "pos" : "adjective",
+        "translation" : "not strong"
       }
     ],
     "french" : [
@@ -38855,6 +38999,7 @@
       },
       {
         "forms" : [
+          "poisson",
           "poissons"
         ],
         "gender" : "masculine",
@@ -52840,6 +52985,7 @@
       },
       {
         "forms" : [
+          "envisage",
           "envisagé"
         ],
         "note" : "Past participle of \"envisager.\"",
@@ -56925,6 +57071,7 @@
       },
       {
         "forms" : [
+          "croyaient",
           "croyait"
         ],
         "note" : "Croire, imperfect tense.",
@@ -57862,7 +58009,8 @@
       },
       {
         "forms" : [
-          "tombe"
+          "tombe",
+          "tombent"
         ],
         "note" : "Tomber, present tense: il tombe = he falls; « la grippe te tombe dessus » = flu hits you; as a noun, une tombe = a grave, a tomb (une petite tombe).",
         "pos" : "verb",
@@ -60921,7 +61069,8 @@
       },
       {
         "forms" : [
-          "mou"
+          "mou",
+          "mous"
         ],
         "note" : "Féminin « molle ».",
         "pos" : "adjective",
@@ -79963,6 +80112,7 @@
       },
       {
         "forms" : [
+          "test",
           "tests"
         ],
         "gender" : "masculine",
@@ -81475,6 +81625,164 @@
         "note" : "From montrer, to show: des gens lui montrent les photos, people show it the photos.",
         "pos" : "verb",
         "translation" : "show"
+      },
+      {
+        "forms" : [
+          "1919"
+        ],
+        "note" : "Read « mille neuf cent dix-neuf »; years take en: en 1919.",
+        "pos" : "number",
+        "translation" : "1919"
+      },
+      {
+        "forms" : [
+          "1922"
+        ],
+        "note" : "Read « mille neuf cent vingt-deux »; dès 1922 = as early as 1922.",
+        "pos" : "number",
+        "translation" : "1922"
+      },
+      {
+        "forms" : [
+          "harriette"
+        ],
+        "note" : "First name of Harriette Chick (1875–1977), the British scientist who studied rickets in Vienna.",
+        "pos" : "other",
+        "translation" : "Harriette (a first name)"
+      },
+      {
+        "forms" : [
+          "chick"
+        ],
+        "note" : "Surname of the British scientist Harriette Chick; a name, so it stays the same in French.",
+        "pos" : "other",
+        "translation" : "Chick (Harriette Chick's surname)"
+      },
+      {
+        "forms" : [
+          "clemens"
+        ],
+        "note" : "First name of Clemens von Pirquet, the head of the children's clinic in Vienna.",
+        "pos" : "other",
+        "translation" : "Clemens (a first name)"
+      },
+      {
+        "forms" : [
+          "von"
+        ],
+        "note" : "German particle in noble names, kept as it is in French: Clemens von Pirquet.",
+        "pos" : "other",
+        "translation" : "von (part of a name)"
+      },
+      {
+        "forms" : [
+          "pirquet"
+        ],
+        "note" : "Surname of Clemens von Pirquet, the Austrian doctor who ran the children's clinic in Vienna.",
+        "pos" : "other",
+        "translation" : "Pirquet (Clemens von Pirquet's surname)"
+      },
+      {
+        "forms" : [
+          "d"
+        ],
+        "gender" : "masculine",
+        "note" : "La vitamine D: the vitamin your skin makes in sunlight; letters are masculine in French (un D).",
+        "pos" : "noun",
+        "translation" : "D (the letter, as in vitamin D)"
+      },
+      {
+        "forms" : [
+          "faible"
+        ],
+        "note" : "Same form for masculine and feminine: le soleil est faible = the sun is weak; trop faible = too weak.",
+        "pos" : "adjective",
+        "translation" : "weak"
+      },
+      {
+        "forms" : [
+          "convient"
+        ],
+        "note" : "Present of convenir; ce qui te convient = what's right for you, what suits you.",
+        "pos" : "verb",
+        "translation" : "suits, is right for"
+      },
+      {
+        "forms" : [
+          "d'envisager"
+        ],
+        "note" : "De + envisager, shortened before the vowel: suggère d'envisager = suggests considering.",
+        "pos" : "verb",
+        "translation" : "to consider"
+      },
+      {
+        "forms" : [
+          "directeur"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine; the feminine is directrice: le directeur de la clinique = the head of the clinic.",
+        "pos" : "noun",
+        "translation" : "director, head"
+      },
+      {
+        "forms" : [
+          "déformés"
+        ],
+        "note" : "Masculine plural of déformé, from déformer (to bend out of shape): des os mous et déformés.",
+        "pos" : "adjective",
+        "translation" : "misshapen, bent out of shape"
+      },
+      {
+        "forms" : [
+          "tordus"
+        ],
+        "note" : "Masculine plural of tordu, from tordre (to twist): des os tordus = crooked bones.",
+        "pos" : "adjective",
+        "translation" : "bent, crooked"
+      },
+      {
+        "forms" : [
+          "foie"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: le foie; l'huile de foie de morue = cod-liver oil. Not to be confused with la fois (time) or la foi (faith).",
+        "pos" : "noun",
+        "translation" : "liver"
+      },
+      {
+        "forms" : [
+          "morue"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: la morue, cod (often salted); l'huile de foie de morue = cod-liver oil.",
+        "pos" : "noun",
+        "translation" : "cod"
+      },
+      {
+        "forms" : [
+          "rachitisme"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: le rachitisme, a childhood illness with soft, bent bones, caused by too little vitamin D; faire du rachitisme = to develop rickets.",
+        "pos" : "noun",
+        "translation" : "rickets"
+      },
+      {
+        "forms" : [
+          "rachitiques"
+        ],
+        "note" : "Plural of rachitique, the adjective of le rachitisme: des bébés rachitiques = babies with rickets.",
+        "pos" : "adjective",
+        "translation" : "with rickets"
+      },
+      {
+        "forms" : [
+          "agissait",
+          "agit"
+        ],
+        "note" : "Agir, said of a medicine or a remedy: le soleil agit comme l'huile = the sun works like the oil; agissait is the imparfait.",
+        "pos" : "verb",
+        "translation" : "acts, works (on something); was acting"
       }
     ],
     "german" : [
@@ -82813,6 +83121,7 @@
       },
       {
         "forms" : [
+          "fisch",
           "fische",
           "fischen"
         ],
@@ -102535,7 +102844,8 @@
       },
       {
         "forms" : [
-          "öl"
+          "öl",
+          "öls"
         ],
         "gender" : "neuter",
         "note" : "Cooking fat.",
@@ -130808,6 +131118,198 @@
         "note" : "Plural of die Neuigkeit (a piece of news), from neu (new); the everyday word for news you pass on: „leise Neuigkeiten aus dem Park“ = quiet news from the park.",
         "pos" : "noun",
         "translation" : "news"
+      },
+      {
+        "forms" : [
+          "harriette"
+        ],
+        "gender" : "feminine",
+        "note" : "The first name of Harriette Chick (1875–1977), the British scientist who worked on rickets in Vienna.",
+        "pos" : "noun",
+        "translation" : "Harriette (a first name)"
+      },
+      {
+        "forms" : [
+          "chick"
+        ],
+        "gender" : "feminine",
+        "note" : "The surname of the British scientist Harriette Chick; here a name, not the English word for a baby bird.",
+        "pos" : "noun",
+        "translation" : "Chick (Harriette Chick's surname)"
+      },
+      {
+        "forms" : [
+          "clemens"
+        ],
+        "gender" : "masculine",
+        "note" : "The first name of Clemens von Pirquet, the head of the children's clinic in Vienna.",
+        "pos" : "noun",
+        "translation" : "Clemens (a first name)"
+      },
+      {
+        "forms" : [
+          "pirquet"
+        ],
+        "gender" : "masculine",
+        "note" : "The surname of the Viennese doctor Clemens von Pirquet; „von“ in front of it is part of the name.",
+        "pos" : "noun",
+        "translation" : "Pirquet (Clemens von Pirquet's surname)"
+      },
+      {
+        "forms" : [
+          "1919"
+        ],
+        "note" : "Said „neunzehnhundertneunzehn“: German says years in hundreds and needs no „im“ in front: „1919 ist sie nach Wien gegangen“.",
+        "pos" : "number",
+        "translation" : "1919"
+      },
+      {
+        "forms" : [
+          "1922"
+        ],
+        "note" : "Said „neunzehnhundertzweiundzwanzig“: „spätestens 1922“ = by 1922 at the latest.",
+        "pos" : "number",
+        "translation" : "1922"
+      },
+      {
+        "forms" : [
+          "wissenschaftlerin"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Wissenschaftlerin, the feminine of der Wissenschaftler; -in makes the female form of most job words.",
+        "pos" : "noun",
+        "translation" : "scientist (a woman)"
+      },
+      {
+        "forms" : [
+          "kinderklinik"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Kinderklinik: Kinder (children) + Klinik (clinic); the compound takes the gender of its last part.",
+        "pos" : "noun",
+        "translation" : "children's clinic"
+      },
+      {
+        "forms" : [
+          "klinikchef"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Klinikchef: Klinik (clinic) + Chef (boss, the person in charge); spoken for der Klinikleiter. „Sogar der Klinikchef, Clemens von Pirquet“ = even the head of the clinic.",
+        "pos" : "noun",
+        "translation" : "head of the clinic"
+      },
+      {
+        "forms" : [
+          "rachitis"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Rachitis: an illness of children whose bones stay soft and bend, because they lack vitamin D.",
+        "pos" : "noun",
+        "translation" : "rickets"
+      },
+      {
+        "forms" : [
+          "krumme"
+        ],
+        "note" : "Krumm = not straight; „weiche, krumme Knochen“ = soft, bent bones (ending -e, plural with no article).",
+        "pos" : "adjective",
+        "translation" : "bent, crooked"
+      },
+      {
+        "forms" : [
+          "fischöl"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Fischöl: Fisch (fish) + Öl (oil); the compound takes the gender of its last part, das Öl.",
+        "pos" : "noun",
+        "translation" : "fish oil"
+      },
+      {
+        "forms" : [
+          "lebertran"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Lebertran: Leber (liver) + Tran (oil from fish); oil from the liver of the cod.",
+        "pos" : "noun",
+        "translation" : "cod-liver oil"
+      },
+      {
+        "forms" : [
+          "fetten",
+          "fetter"
+        ],
+        "note" : "Fett (fat) as an adjective: „fetter Fisch“ = oily fish such as salmon or herring; after „iss“ it is accusative: „iss fetten Fisch“.",
+        "pos" : "adjective",
+        "translation" : "oily, fatty"
+      },
+      {
+        "forms" : [
+          "schwach"
+        ],
+        "note" : "The opposite of stark (strong); „die Sonne ist zu schwach“ = the sun is too weak.",
+        "pos" : "adjective",
+        "translation" : "weak"
+      },
+      {
+        "forms" : [
+          "d"
+        ],
+        "gender" : "neuter",
+        "note" : "Vitamin D: the vitamin your skin makes in sunlight; letters are neuter in German: das D.",
+        "pos" : "noun",
+        "translation" : "D (the letter, as in vitamin D)"
+      },
+      {
+        "forms" : [
+          "apotheker"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Apotheker works in die Apotheke (the pharmacy); the woman is die Apothekerin. „Frag deinen Arzt oder Apotheker“ = ask your doctor or pharmacist.",
+        "pos" : "noun",
+        "translation" : "pharmacist"
+      },
+      {
+        "forms" : [
+          "empfiehlt"
+        ],
+        "note" : "Present of empfehlen (to recommend), e changes to ie: ich empfehle, er empfiehlt; the advice follows as a zu-infinitive: empfiehlt, … nachzudenken.",
+        "pos" : "verb",
+        "translation" : "recommends"
+      },
+      {
+        "forms" : [
+          "nachzudenken"
+        ],
+        "note" : "Zu-infinitive of nachdenken (to think something over): with a separable verb the zu goes between particle and verb; „über 10 Mikrogramm nachzudenken“ = to consider 10 micrograms.",
+        "pos" : "verb",
+        "translation" : "to think about, to consider"
+      },
+      {
+        "forms" : [
+          "gesundheitsdienst"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Gesundheitsdienst: Gesundheit (health) + Dienst (service); „der britische Gesundheitsdienst“ = Britain's health service.",
+        "pos" : "noun",
+        "translation" : "health service"
+      },
+      {
+        "forms" : [
+          "dezembertagen"
+        ],
+        "gender" : "masculine",
+        "note" : "Dative plural of der Dezembertag: Dezember + Tag (day); „an grauen Dezembertagen“ = on grey December days.",
+        "pos" : "noun",
+        "translation" : "December days"
+      },
+      {
+        "forms" : [
+          "test"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Test, plural die Tests; „einen Test machen“ = to run a test.",
+        "pos" : "noun",
+        "translation" : "test"
       }
     ],
     "italian" : [
@@ -131587,9 +132089,12 @@
       {
         "forms" : [
           "ammala",
+          "ammalano",
           "ammalare",
           "ammalarsi",
+          "ammalata",
           "ammalati",
+          "ammalato",
           "ammalava"
         ],
         "note" : "From ammalarsi, a reflexive verb.",
@@ -137160,6 +137665,7 @@
           "mantenga",
           "mantenuta",
           "mantenuto",
+          "mantiene",
           "mantieni"
         ],
         "note" : "From mantenere.",
@@ -137402,6 +137908,7 @@
           "migliora",
           "migliorare",
           "migliorata",
+          "migliorati",
           "migliore",
           "migliori"
         ],
@@ -138586,6 +139093,7 @@
       },
       {
         "forms" : [
+          "pesce",
           "pesci"
         ],
         "gender" : "masculine",
@@ -141438,6 +141946,7 @@
       {
         "forms" : [
           "spiega",
+          "spiegare",
           "spiegato",
           "spiego"
         ],
@@ -142941,6 +143450,7 @@
       },
       {
         "forms" : [
+          "vissuta",
           "vissute",
           "vissuto"
         ],
@@ -149370,7 +149880,8 @@
       },
       {
         "forms" : [
-          "malata"
+          "malata",
+          "malati"
         ],
         "note" : "As in 'la schiena malata,' a bad back.",
         "pos" : "adjective",
@@ -150026,7 +150537,8 @@
         "forms" : [
           "creda",
           "credetti",
-          "credeva"
+          "credeva",
+          "credevano"
         ],
         "note" : "From credere, imperfect.",
         "pos" : "verb",
@@ -156704,6 +157216,7 @@
         "forms" : [
           "guarire",
           "guarisce",
+          "guariti",
           "guarito",
           "guarì"
         ],
@@ -166698,6 +167211,7 @@
       },
       {
         "forms" : [
+          "britannica",
           "britannico"
         ],
         "note" : "Lowercase in Italian, like all nationalities: il governatore britannico.",
@@ -168076,7 +168590,8 @@
       {
         "forms" : [
           "sanitari",
-          "sanitaria"
+          "sanitaria",
+          "sanitario"
         ],
         "note" : "Masculine plural of sanitario (to do with health care): gli operatori sanitari = health workers.",
         "pos" : "adjective",
@@ -172495,6 +173010,181 @@
         "note" : "Da + l'alto (the height): guardare dall'alto = to look from above.",
         "pos" : "other",
         "translation" : "from above"
+      },
+      {
+        "forms" : [
+          "1919"
+        ],
+        "note" : "A year, read \"millenovecentodiciannove\": nel 1919 = in 1919.",
+        "pos" : "number",
+        "translation" : "1919"
+      },
+      {
+        "forms" : [
+          "1922"
+        ],
+        "note" : "A year, read \"millenovecentoventidue\": nel 1922 = in 1922.",
+        "pos" : "number",
+        "translation" : "1922"
+      },
+      {
+        "forms" : [
+          "harriette"
+        ],
+        "note" : "First name of Harriette Chick, the British scientist who studied rickets in Vienna.",
+        "pos" : "other",
+        "translation" : "Harriette (first name)"
+      },
+      {
+        "forms" : [
+          "chick"
+        ],
+        "note" : "A surname here, not an Italian word: Harriette Chick, a British scientist (1875-1977).",
+        "pos" : "other",
+        "translation" : "Chick (Harriette Chick's surname)"
+      },
+      {
+        "forms" : [
+          "clemens"
+        ],
+        "note" : "First name of Clemens von Pirquet, the Austrian doctor who ran the children's clinic in Vienna.",
+        "pos" : "other",
+        "translation" : "Clemens (first name)"
+      },
+      {
+        "forms" : [
+          "von"
+        ],
+        "note" : "A German name particle, not an Italian word: Clemens von Pirquet.",
+        "pos" : "other",
+        "translation" : "von (part of a name)"
+      },
+      {
+        "forms" : [
+          "pirquet"
+        ],
+        "note" : "Surname of Clemens von Pirquet, head of the children's clinic in Vienna.",
+        "pos" : "other",
+        "translation" : "Pirquet (surname)"
+      },
+      {
+        "forms" : [
+          "d"
+        ],
+        "gender" : "feminine",
+        "note" : "La vitamina D: the vitamin your skin makes in sunlight; read \"di\".",
+        "pos" : "noun",
+        "translation" : "D (the letter, as in vitamin D)"
+      },
+      {
+        "forms" : [
+          "scienziata"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine of scienziato: una scienziata britannica = a British scientist (a woman).",
+        "pos" : "noun",
+        "translation" : "scientist (woman)"
+      },
+      {
+        "forms" : [
+          "pediatrica"
+        ],
+        "note" : "Feminine of pediatrico, from il pediatra (children's doctor): una clinica pediatrica = a children's clinic.",
+        "pos" : "adjective",
+        "translation" : "children's, paediatric"
+      },
+      {
+        "forms" : [
+          "direttore"
+        ],
+        "gender" : "masculine",
+        "note" : "Il direttore della clinica = the head of the clinic; for a woman, la direttrice.",
+        "pos" : "noun",
+        "translation" : "director, head"
+      },
+      {
+        "forms" : [
+          "rachitismo"
+        ],
+        "gender" : "masculine",
+        "note" : "Il rachitismo: an illness of growing children whose bones stay soft and bend, from too little vitamin D.",
+        "pos" : "noun",
+        "translation" : "rickets"
+      },
+      {
+        "forms" : [
+          "molli"
+        ],
+        "note" : "Plural of molle (soft, not firm), the same for masculine and feminine: le ossa molli = soft bones.",
+        "pos" : "adjective",
+        "translation" : "soft"
+      },
+      {
+        "forms" : [
+          "storte"
+        ],
+        "note" : "Feminine plural of storto (not straight): ossa molli e storte = soft, bent bones.",
+        "pos" : "adjective",
+        "translation" : "bent, crooked"
+      },
+      {
+        "forms" : [
+          "piegavano"
+        ],
+        "note" : "Imperfect of piegarsi (to bend), for something that kept happening: ossa che si piegavano = bones that bent.",
+        "pos" : "verb",
+        "translation" : "(they) bent"
+      },
+      {
+        "forms" : [
+          "azzurro"
+        ],
+        "note" : "Pesce azzurro = oily fish such as sardines, anchovies and mackerel, named after their blue backs.",
+        "pos" : "adjective",
+        "translation" : "sky-blue; (pesce azzurro) oily fish"
+      },
+      {
+        "forms" : [
+          "fegato"
+        ],
+        "gender" : "masculine",
+        "note" : "Il fegato: olio di fegato di merluzzo = cod-liver oil.",
+        "pos" : "noun",
+        "translation" : "liver"
+      },
+      {
+        "forms" : [
+          "merluzzo"
+        ],
+        "gender" : "masculine",
+        "note" : "Il merluzzo, a sea fish: olio di fegato di merluzzo = cod-liver oil.",
+        "pos" : "noun",
+        "translation" : "cod"
+      },
+      {
+        "forms" : [
+          "dell'olio"
+        ],
+        "note" : "Di + l'olio: il segreto dell'olio = the oil's secret.",
+        "pos" : "other",
+        "translation" : "of the oil"
+      },
+      {
+        "forms" : [
+          "debole"
+        ],
+        "note" : "The same for masculine and feminine: il sole è debole = the sun is weak; troppo debole = too weak.",
+        "pos" : "adjective",
+        "translation" : "weak"
+      },
+      {
+        "forms" : [
+          "esperimento"
+        ],
+        "gender" : "masculine",
+        "note" : "L'esperimento: fare un esperimento = to run a test, to do an experiment.",
+        "pos" : "noun",
+        "translation" : "experiment, test"
       }
     ],
     "spanish" : [
@@ -215552,6 +216242,256 @@
         "note" : "Imperfect of contar, for a habit: «durante años, contaban los animales una vez al año» = for years, they counted the animals once a year. No subject: «contaban» = people counted.",
         "pos" : "verb",
         "translation" : "they counted, they used to count"
+      },
+      {
+        "forms" : [
+          "1919"
+        ],
+        "note" : "Read «mil novecientos diecinueve»: «en 1919» = in 1919.",
+        "pos" : "number",
+        "translation" : "1919"
+      },
+      {
+        "forms" : [
+          "1922"
+        ],
+        "note" : "Read «mil novecientos veintidós»: «para 1922» = by 1922.",
+        "pos" : "number",
+        "translation" : "1922"
+      },
+      {
+        "forms" : [
+          "harriette"
+        ],
+        "note" : "First name of Harriette Chick, the British scientist in this story.",
+        "pos" : "other",
+        "translation" : "Harriette (first name)"
+      },
+      {
+        "forms" : [
+          "chick"
+        ],
+        "note" : "A surname here, not an English word to translate: Harriette Chick.",
+        "pos" : "other",
+        "translation" : "Chick (Harriette Chick's surname)"
+      },
+      {
+        "forms" : [
+          "clemens"
+        ],
+        "note" : "First name of Clemens von Pirquet, head of the children's clinic in Vienna.",
+        "pos" : "other",
+        "translation" : "Clemens (first name)"
+      },
+      {
+        "forms" : [
+          "von"
+        ],
+        "note" : "A particle in German and Austrian family names, kept as it is: Clemens von Pirquet.",
+        "pos" : "other",
+        "translation" : "von (part of a name)"
+      },
+      {
+        "forms" : [
+          "pirquet"
+        ],
+        "note" : "Surname of Clemens von Pirquet, the Austrian doctor who ran the clinic.",
+        "pos" : "other",
+        "translation" : "Pirquet (surname)"
+      },
+      {
+        "forms" : [
+          "d"
+        ],
+        "gender" : "feminine",
+        "note" : "La vitamina D: the vitamin your skin makes in sunlight; letters are feminine in Spanish (la D).",
+        "pos" : "noun",
+        "translation" : "D (the letter, as in vitamin D)"
+      },
+      {
+        "forms" : [
+          "científica",
+          "científicas"
+        ],
+        "note" : "Una científica is a woman scientist, un científico a man; it is also the adjective scientific.",
+        "pos" : "noun",
+        "translation" : "scientist"
+      },
+      {
+        "forms" : [
+          "británica",
+          "británicas",
+          "británicos"
+        ],
+        "note" : "Feminine and plural forms of británico; nationalities are lowercase in Spanish: una científica británica.",
+        "pos" : "adjective",
+        "translation" : "British"
+      },
+      {
+        "forms" : [
+          "infantil",
+          "infantiles"
+        ],
+        "note" : "Una clínica infantil is a children's clinic; the same form for masculine and feminine.",
+        "pos" : "adjective",
+        "translation" : "children's, for children"
+      },
+      {
+        "forms" : [
+          "pescado",
+          "pescados"
+        ],
+        "gender" : "masculine",
+        "note" : "Pescado is fish you eat; a live fish in the water is un pez. Pescado azul = oily fish.",
+        "pos" : "noun",
+        "translation" : "fish (as food)"
+      },
+      {
+        "forms" : [
+          "bacalao"
+        ],
+        "gender" : "masculine",
+        "note" : "Aceite de hígado de bacalao = cod-liver oil, a fish oil once given to children.",
+        "pos" : "noun",
+        "translation" : "cod"
+      },
+      {
+        "forms" : [
+          "hígado",
+          "hígados"
+        ],
+        "gender" : "masculine",
+        "note" : "The organ; aceite de hígado de bacalao = cod-liver oil.",
+        "pos" : "noun",
+        "translation" : "liver"
+      },
+      {
+        "forms" : [
+          "raquitismo"
+        ],
+        "gender" : "masculine",
+        "note" : "A children's illness of soft, bent bones, caused by too little vitamin D.",
+        "pos" : "noun",
+        "translation" : "rickets"
+      },
+      {
+        "forms" : [
+          "débil",
+          "débiles"
+        ],
+        "note" : "The same form for masculine and feminine: el sol de invierno es débil.",
+        "pos" : "adjective",
+        "translation" : "weak"
+      },
+      {
+        "forms" : [
+          "enferman",
+          "enfermar",
+          "enfermó"
+        ],
+        "note" : "Present: el bebé enferma, los bebés enferman; in speech people in Spain usually say ponerse enfermo: se ponen enfermos.",
+        "pos" : "verb",
+        "translation" : "to get ill, to fall ill"
+      },
+      {
+        "forms" : [
+          "creíamos",
+          "creían"
+        ],
+        "note" : "Imperfect of creer, for what people believed over a period: no creían en su idea.",
+        "pos" : "verb",
+        "translation" : "believed, thought"
+      },
+      {
+        "forms" : [
+          "desarrollar",
+          "desarrollaron"
+        ],
+        "note" : "Pretérito of desarrollar; with an illness it means to get it: desarrollaron raquitismo.",
+        "pos" : "verb",
+        "translation" : "developed"
+      },
+      {
+        "forms" : [
+          "director",
+          "directora",
+          "directores"
+        ],
+        "gender" : "masculine",
+        "note" : "The person who runs a place: el director de la clínica; a woman is la directora.",
+        "pos" : "noun",
+        "translation" : "director, head"
+      },
+      {
+        "forms" : [
+          "fabricando"
+        ],
+        "note" : "Gerund of fabricar; seguir + gerund = to keep doing: la sigue fabricando = still makes it.",
+        "pos" : "verb",
+        "translation" : "making, producing"
+      },
+      {
+        "forms" : [
+          "plantearse"
+        ],
+        "note" : "Reflexive infinitive: plantearse algo = to think about doing something, without deciding yet.",
+        "pos" : "verb",
+        "translation" : "to consider (for yourself)"
+      },
+      {
+        "forms" : [
+          "plantee",
+          "planteen"
+        ],
+        "note" : "Present subjunctive of plantearse after sugerir que: sugiere que todos se planteen.",
+        "pos" : "verb",
+        "translation" : "consider (subjunctive)"
+      },
+      {
+        "forms" : [
+          "servicio",
+          "servicios"
+        ],
+        "gender" : "masculine",
+        "note" : "El servicio de salud = the health service, the public system of doctors and hospitals.",
+        "pos" : "noun",
+        "translation" : "service"
+      },
+      {
+        "forms" : [
+          "torcida",
+          "torcidas",
+          "torcido",
+          "torcidos"
+        ],
+        "note" : "Participle of torcer used as an adjective: huesos blandos y torcidos.",
+        "pos" : "adjective",
+        "translation" : "bent, crooked"
+      },
+      {
+        "forms" : [
+          "torcían"
+        ],
+        "note" : "Imperfect of torcerse, to bend: huesos que se torcían = bones that bent.",
+        "pos" : "verb",
+        "translation" : "bent, were bending"
+      },
+      {
+        "forms" : [
+          "explicar"
+        ],
+        "note" : "Infinitive after poder: nadie podía explicar por qué = nobody could explain why.",
+        "pos" : "verb",
+        "translation" : "to explain"
+      },
+      {
+        "forms" : [
+          "sanidad"
+        ],
+        "gender" : "feminine",
+        "note" : "La sanidad = a country's public health care, how people in Spain name it: la sanidad británica = Britain's health service.",
+        "pos" : "noun",
+        "translation" : "health service, public health care"
       }
     ]
   },
@@ -216866,6 +217806,107 @@
           "es" : "¿Cuánto tiempo están las hojas en el agua?",
           "fr" : "Combien de temps les feuilles restent-elles dans l'eau ?",
           "it" : "Quanto tempo restano le foglie nell'acqua?"
+        }
+      }
+    ],
+    "sun-in-a-spoon" : [
+      {
+        "answers" : [
+          {
+            "de" : "In Rom",
+            "en" : "In Rome",
+            "es" : "En Roma",
+            "fr" : "À Rome",
+            "it" : "A Roma"
+          },
+          {
+            "de" : "In Madrid",
+            "en" : "In Madrid",
+            "es" : "En Madrid",
+            "fr" : "À Madrid",
+            "it" : "A Madrid"
+          },
+          {
+            "de" : "In Wien",
+            "en" : "In Vienna",
+            "es" : "En Viena",
+            "fr" : "À Vienne",
+            "it" : "A Vienna"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "In welcher Stadt sind die Babys?",
+          "en" : "In which city are the babies?",
+          "es" : "¿En qué ciudad están los bebés?",
+          "fr" : "Dans quelle ville sont les bébés ?",
+          "it" : "In quale città sono i bambini?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Die Sonne",
+            "en" : "The sun",
+            "es" : "El sol",
+            "fr" : "Le soleil",
+            "it" : "Il sole"
+          },
+          {
+            "de" : "Der Regen",
+            "en" : "The rain",
+            "es" : "La lluvia",
+            "fr" : "La pluie",
+            "it" : "La pioggia"
+          },
+          {
+            "de" : "Der Schnee",
+            "en" : "The snow",
+            "es" : "La nieve",
+            "fr" : "La neige",
+            "it" : "La neve"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Was hilft den Babys im Sommer?",
+          "en" : "What helps the babies in summer?",
+          "es" : "¿Qué ayuda a los bebés en verano?",
+          "fr" : "Qu'est-ce qui aide les bébés en été ?",
+          "it" : "Che cosa aiuta i bambini d'estate?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Kuchen und Süßigkeiten",
+            "en" : "Cake and sweets",
+            "es" : "Tarta y dulces",
+            "fr" : "Du gâteau et des bonbons",
+            "it" : "Torte e dolci"
+          },
+          {
+            "de" : "Fetten Fisch und Eier",
+            "en" : "Oily fish and eggs",
+            "es" : "Pescado azul y huevos",
+            "fr" : "Du poisson gras et des œufs",
+            "it" : "Pesce azzurro e uova"
+          },
+          {
+            "de" : "Chips und Cola",
+            "en" : "Crisps and cola",
+            "es" : "Patatas fritas y cola",
+            "fr" : "Des chips et du cola",
+            "it" : "Patatine e cola"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Was sollst du laut der Geschichte essen?",
+          "en" : "What does the story tell you to eat?",
+          "es" : "¿Qué te dice la historia que comas?",
+          "fr" : "Qu'est-ce que l'histoire te dit de manger ?",
+          "it" : "Che cosa ti dice di mangiare la storia?"
         }
       }
     ],
@@ -283427,6 +284468,596 @@
       "summary" : "Nel dicembre del 1959 dodici paesi prudenti hanno deciso di dedicare un intero continente ghiacciato alla pace e alla scienza, e di lasciarne aperte tutte le porte.",
       "title" : "Il ghiaccio per tutti",
       "translationGroup" : "the-ice-for-everyone"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-02",
+      "id" : "sun-in-a-spoon",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Back then\" opens a short look at the past, so the verb changes for one sentence: nobody can say → nobody could say. The rest of the story stays in the present.",
+              "example" : "Back then, nobody could say why.",
+              "title" : "Back then: one look back"
+            },
+            {
+              "body" : "\"Don't\" can stand for a verb you just said, so you don't repeat it: babies with oil don't = babies with oil don't get ill.",
+              "example" : "But babies with oil don't.",
+              "title" : "Don't for the whole verb: babies with oil don't"
+            },
+            {
+              "body" : "To give a friend advice, English uses the base verb with no subject: eat oily fish, ask your doctor. It sounds friendly, not rude.",
+              "example" : "So eat oily fish and eggs, and ask your doctor or pharmacist.",
+              "title" : "Imperative for advice: eat, ask"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's 1919, and the scientist Harriette Chick is in Vienna. Many babies there are ill, because their bones are soft. Back then, nobody could say why.",
+            "So her team gives some babies fish oil every day. In winter, many babies without oil get ill. But babies with oil don't.",
+            "Then summer comes, and no baby gets ill, even without oil. So the sun does the same job!",
+            "In the sun, your skin makes vitamin D for your bones. But the winter sun is weak. So eat oily fish and eggs, and ask your doctor or pharmacist. In winter, the sun can come in a spoon."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The past simple tells finished events: regular verbs add -ed (believe → believed), many common verbs have their own form (go → went, give → gave, get → got).",
+              "example" : "So her team gave some babies cod-liver oil every day.",
+              "title" : "Past simple: went, gave, got"
+            },
+            {
+              "body" : "The negative past uses didn't + the base verb, never a past form after it: they didn't believe, not they didn't believed.",
+              "example" : "Doctors there didn't believe her idea about food.",
+              "title" : "Didn't + base verb"
+            },
+            {
+              "body" : "\"Too\" before an adjective means more (or less) than is needed for something: the sun is too weak to make enough vitamin D.",
+              "example" : "But in winter, the sun is too weak.",
+              "title" : "Too + adjective: too weak"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "In 1919, Harriette Chick, a British scientist, went to a children's clinic in Vienna. Many babies there had rickets: soft, bent bones.",
+            "Doctors there didn't believe her idea about food. So her team gave some babies cod-liver oil every day. In winter, many babies without it got rickets, but those on oil didn't.",
+            "Then summer came, and no baby got rickets, even without oil. Sick babies got better in the sun, too. So the sun did the same job!",
+            "In the sun, your skin makes vitamin D for your bones. But in winter, the sun is too weak. So eat oily fish and eggs, and ask your doctor or pharmacist.",
+            "In winter, the sun can come in a spoon."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"While\" can join two facts that differ, like \"whereas\": many got rickets, while those on oil stayed well.",
+              "example" : "In winter, many without it got rickets, while those on oil stayed well.",
+              "title" : "While for a contrast"
+            },
+            {
+              "body" : "After a comma, \"which\" adds information about the thing just named, here vitamin D: your skin makes vitamin D, which keeps bones healthy.",
+              "example" : "In sunlight, your skin makes vitamin D, which keeps bones healthy.",
+              "title" : "Which after a comma: extra information"
+            },
+            {
+              "body" : "\"Suggest\" is followed by a verb in -ing, never by \"to\": it suggests thinking about, not it suggests to think about.",
+              "example" : "But from October to early March, the sun isn't strong enough, so Britain's health service suggests thinking about 10 micrograms a day.",
+              "title" : "Suggest + -ing"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "In 1919, a British scientist, Harriette Chick, went to a children's clinic in Vienna. Many babies there had rickets: soft, bent bones.",
+            "Even the clinic's head, Clemens von Pirquet, thought rickets was an infection. So her team gave some babies cod-liver oil every day. In winter, many without it got rickets, while those on oil stayed well.",
+            "Then summer came, and no baby got rickets, oil or not. Sick babies got better in the sun, too.",
+            "In sunlight, your skin makes vitamin D, which keeps bones healthy. But from October to early March, the sun isn't strong enough, so Britain's health service suggests thinking about 10 micrograms a day. Oily fish and eggs help. Ask your doctor or pharmacist what's right for you.",
+            "Harriette Chick lived to 102. In winter, the sun can still come in a spoon."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Even\" in front of a noun says that this person is the one you'd least expect: not only other doctors, even the clinic's head.",
+              "example" : "Even the clinic's head, Clemens von Pirquet, thought rickets was an infection, so her team ran a test.",
+              "title" : "Even for something surprising"
+            },
+            {
+              "body" : "\"By\" + a date means \"not later than\": by 1922 the name was there, maybe a little earlier, at the latest then.",
+              "example" : "Sick babies healed in the sun, too, and by 1922 the oil's secret had a name: vitamin D.",
+              "title" : "By + a time: by 1922"
+            },
+            {
+              "body" : "After \"suggest\", English can use a subject and the bare verb, with no -s: suggests everyone consider, not everyone considers.",
+              "example" : "From October to early March, the sun's too weak, so Britain's health service suggests everyone consider 10 micrograms a day, but more isn't better.",
+              "title" : "Suggest that someone do: everyone consider"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "In 1919, a British scientist, Harriette Chick, went to a children's clinic in Vienna. It was full of babies with rickets: soft, bent bones.",
+            "Even the clinic's head, Clemens von Pirquet, thought rickets was an infection, so her team ran a test. In winter, more than half the babies without daily cod-liver oil developed rickets, while those on it stayed healthy.",
+            "Then summer came, and no baby got rickets, oil or no oil. Sick babies healed in the sun, too, and by 1922 the oil's secret had a name: vitamin D.",
+            "Your skin still makes it in sunlight, and it keeps bones healthy. From October to early March, the sun's too weak, so Britain's health service suggests everyone consider 10 micrograms a day, but more isn't better. Oily fish and egg yolks help. Ask your doctor or pharmacist what's right for you.",
+            "Harriette Chick lived to 102. On a grey December day, the sun can still come in a spoon."
+          ]
+        }
+      ],
+      "summary" : "In 1919, Harriette Chick went to a children's clinic in Vienna and found out that summer sun and fish oil do the same job for growing bones.",
+      "title" : "Sun in a Spoon",
+      "translationGroup" : "sun-in-a-spoon"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-02",
+      "id" : "sun-in-a-spoon-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "« À l'époque » (back then) opens one short look at the past, so the verb goes into the imparfait for one sentence: personne ne peut → personne ne pouvait. The rest of the story stays in the present.",
+              "example" : "À l'époque, personne ne pouvait dire pourquoi.",
+              "title" : "À l'époque: one look back"
+            },
+            {
+              "body" : "French can answer a whole sentence with non instead of repeating the verb: les autres, non = the others don't (get ill).",
+              "example" : "Mais les autres, non.",
+              "title" : "Non for the whole verb: les autres, non"
+            },
+            {
+              "body" : "The tu imperative drops the tu, and -er verbs also drop the final -s: tu manges → mange, tu demandes → demande.",
+              "example" : "Alors mange du poisson gras et des œufs.",
+              "title" : "Mange, demande: advice to a friend"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Nous sommes en 1919, et la scientifique Harriette Chick est à Vienne. Beaucoup de bébés sont malades, parce que leurs os sont mous. À l'époque, personne ne pouvait dire pourquoi.",
+            "Alors son équipe donne de l'huile de poisson à certains bébés. Ils en prennent chaque jour. En hiver, beaucoup de bébés sans huile tombent malades. Mais les autres, non.",
+            "Puis l'été arrive, et aucun bébé ne tombe malade, même sans huile. Donc le soleil agit comme l'huile.",
+            "Au soleil, ta peau fabrique de la vitamine D pour tes os. Mais le soleil d'hiver est faible. Alors mange du poisson gras et des œufs. Demande conseil à ton médecin ou à ton pharmacien. En hiver, le soleil peut tenir dans une cuillère."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Aller takes être in the passé composé, and the participle agrees with the subject: Harriette Chick is a woman, so est allée, with an extra -e.",
+              "example" : "En 1919, la scientifique britannique Harriette Chick est allée dans une clinique pour enfants à Vienne.",
+              "title" : "Passé composé with être: est allée"
+            },
+            {
+              "body" : "A repeated action takes the imparfait (donnait, chaque jour), while a single event takes the passé composé (ont eu, est allée).",
+              "example" : "Alors, chaque jour, son équipe donnait de l'huile de foie de morue à certains bébés.",
+              "title" : "Imparfait for what happened every day"
+            },
+            {
+              "body" : "Trop before an adjective means more (or less) than is needed: le soleil est trop faible = too weak to do the job.",
+              "example" : "Mais en hiver, le soleil est trop faible.",
+              "title" : "Trop + adjective: trop faible"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1919, la scientifique britannique Harriette Chick est allée dans une clinique pour enfants à Vienne. Beaucoup de bébés avaient le rachitisme : des os mous et tordus.",
+            "Mais les médecins ne croyaient pas à son idée sur l'alimentation. Alors, chaque jour, son équipe donnait de l'huile de foie de morue à certains bébés. En hiver, beaucoup de bébés sans huile ont eu le rachitisme, les autres, non.",
+            "En été, aucun bébé n'a eu le rachitisme, même sans huile. Au soleil, les bébés malades allaient mieux. Donc le soleil agissait comme l'huile.",
+            "Au soleil, ta peau fabrique de la vitamine D pour tes os. Mais en hiver, le soleil est trop faible. Alors mange du poisson gras et des œufs. Demande conseil à ton médecin ou à ton pharmacien.",
+            "En hiver, le soleil peut tenir dans une cuillère."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Alors que joins two facts that differ, like « whereas »: beaucoup ont eu le rachitisme, alors que les autres, non. Here it doesn't mean « so ».",
+              "example" : "En hiver, beaucoup de bébés sans huile ont eu le rachitisme, alors que les autres, non.",
+              "title" : "Alors que for a contrast"
+            },
+            {
+              "body" : "An opinion someone held in the past takes the imparfait, and so does what they thought: il pensait que c'était une infection (he thought it was an infection).",
+              "example" : "Même le directeur, Clemens von Pirquet, pensait que c'était une infection.",
+              "title" : "Pensait que c'était: a past opinion"
+            },
+            {
+              "body" : "Suggérer, like conseiller, takes de before an infinitive, shortened to d' before a vowel: suggère d'envisager, never suggère envisager.",
+              "example" : "D'octobre à début mars, le soleil est trop faible, alors le service de santé britannique suggère d'envisager 10 microgrammes par jour.",
+              "title" : "Suggérer de + infinitive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1919, la scientifique britannique Harriette Chick est allée dans une clinique pour enfants, à Vienne. Beaucoup de bébés avaient le rachitisme : des os mous et déformés.",
+            "Même le directeur, Clemens von Pirquet, pensait que c'était une infection. Donc elle et son équipe donnaient chaque jour de l'huile de foie de morue à certains bébés. En hiver, beaucoup de bébés sans huile ont eu le rachitisme, alors que les autres, non.",
+            "En été, aucun bébé n'a eu le rachitisme, huile ou pas. Les malades allaient mieux au soleil.",
+            "Au soleil, ta peau fabrique de la vitamine D, qui rend les os solides. D'octobre à début mars, le soleil est trop faible, alors le service de santé britannique suggère d'envisager 10 microgrammes par jour. Le poisson gras et les œufs aident aussi. Demande à ton médecin ou à ton pharmacien ce qui te convient.",
+            "Harriette Chick a vécu jusqu'à 102 ans. En hiver, le soleil peut encore tenir dans une cuillère."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken French often says faire + the illness for « to get » or « to develop » it: faire du rachitisme, faire une grippe. After a negative, du becomes de: n'a pas fait de rachitisme.",
+              "example" : "En été, plus aucun bébé n'a fait de rachitisme, huile ou pas.",
+              "title" : "Faire du rachitisme: faire + an illness"
+            },
+            {
+              "body" : "Dès + a date means « already by, as early as »: dès 1922 the name was there, and it stayed.",
+              "example" : "Les malades ont même guéri au soleil, et dès 1922, le secret de l'huile avait un nom : la vitamine D.",
+              "title" : "Dès + a date: dès 1922"
+            },
+            {
+              "body" : "When suggérer is followed by que and a new subject, the verb goes into the subjunctive: suggère que chacun envisage. For -er verbs it looks like the present here.",
+              "example" : "D'octobre à début mars, le soleil est trop faible, alors le service de santé britannique suggère que chacun envisage 10 microgrammes par jour, mais plus, ce n'est pas mieux.",
+              "title" : "Suggérer que + subjunctive"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1919, la scientifique britannique Harriette Chick est allée dans une clinique pour enfants, à Vienne. La clinique était pleine de bébés rachitiques, aux os mous et déformés.",
+            "Même le directeur, Clemens von Pirquet, y voyait une infection, alors elle et son équipe ont fait un test. En hiver, la majorité des bébés sans huile de foie de morue ont fait du rachitisme, tandis que les autres allaient bien.",
+            "En été, plus aucun bébé n'a fait de rachitisme, huile ou pas. Les malades ont même guéri au soleil, et dès 1922, le secret de l'huile avait un nom : la vitamine D.",
+            "Ta peau en fabrique toujours au soleil, et tes os en ont besoin. D'octobre à début mars, le soleil est trop faible, alors le service de santé britannique suggère que chacun envisage 10 microgrammes par jour, mais plus, ce n'est pas mieux. Le poisson gras et les jaunes d'œuf aident. Demande à ton médecin ou ton pharmacien ce qui te convient.",
+            "Harriette Chick a vécu jusqu'à 102 ans. Un jour gris de décembre, le soleil peut encore tenir dans une cuillère."
+          ]
+        }
+      ],
+      "summary" : "En 1919, dans une clinique pour enfants de Vienne, Harriette Chick a découvert que le soleil d'été et l'huile de poisson ont le même effet sur les os qui grandissent.",
+      "title" : "Le soleil dans une cuillère",
+      "translationGroup" : "sun-in-a-spoon"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-02",
+      "id" : "sun-in-a-spoon-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "„Damals“ (back then) opens a short look at the past, so one verb changes: niemand kann → niemand konnte. The rest of the story stays in the present.",
+              "example" : "Damals konnte niemand sagen, warum.",
+              "title" : "Damals: one look back"
+            },
+            {
+              "body" : "„Denn“ (because) joins two main clauses, so the word order does not change after it: denn ihre Knochen sind weich. After „weil“ the verb would go to the end.",
+              "example" : "Viele Babys dort sind krank, denn ihre Knochen sind weich.",
+              "title" : "Denn: the verb stays in second place"
+            },
+            {
+              "body" : "To give a friend advice, German uses the du-imperative with no subject: iss (from essen), frag (from fragen). It sounds friendly, not rude.",
+              "example" : "Also iss fetten Fisch und Eier, und frag deinen Arzt oder Apotheker.",
+              "title" : "Imperative for advice: iss, frag"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es ist 1919, und die Wissenschaftlerin Harriette Chick ist in Wien. Viele Babys dort sind krank, denn ihre Knochen sind weich. Damals konnte niemand sagen, warum.",
+            "Also gibt ihr Team einigen Babys jeden Tag Fischöl. Im Winter werden viele Babys ohne Öl krank, aber die anderen nicht.",
+            "Im Sommer wird dann kein Baby krank, auch ohne Öl nicht. Die Sonne macht also dasselbe!",
+            "In der Sonne macht deine Haut Vitamin D für deine Knochen. Aber im Winter ist die Sonne schwach. Also iss fetten Fisch und Eier, und frag deinen Arzt oder Apotheker. Im Winter kann die Sonne aus dem Löffel kommen."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells finished events in the Perfekt. Most verbs take „haben“ (hat gegeben, haben bekommen); verbs of movement or change take „sein“ (ist gegangen, sind geworden).",
+              "example" : "Kranke Babys sind in der Sonne auch gesund geworden.",
+              "title" : "Perfekt with haben or sein"
+            },
+            {
+              "body" : "In the Perfekt, „nicht“ comes before the phrase it negates and the participle stays at the end: haben nicht an ihre Idee geglaubt.",
+              "example" : "Die Ärzte dort haben nicht an ihre Idee mit dem Essen geglaubt.",
+              "title" : "Nicht before the part it negates"
+            },
+            {
+              "body" : "„Zu“ before an adjective means more (or less) than is good for something: zu schwach = too weak to make enough vitamin D.",
+              "example" : "Aber im Winter ist die Sonne zu schwach.",
+              "title" : "Zu + adjective: zu schwach"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "1919 ist die britische Wissenschaftlerin Harriette Chick an eine Wiener Kinderklinik gegangen. Viele Babys dort hatten Rachitis: weiche, krumme Knochen.",
+            "Die Ärzte dort haben nicht an ihre Idee mit dem Essen geglaubt. Also hat ihr Team einigen Babys täglich Lebertran gegeben. Im Winter haben viele ohne Lebertran Rachitis bekommen, aber die anderen nicht.",
+            "Im Sommer hat dann kein Baby Rachitis bekommen, auch ohne Lebertran nicht. Kranke Babys sind in der Sonne auch gesund geworden. Die Sonne hat also dasselbe gemacht!",
+            "In der Sonne macht deine Haut Vitamin D für deine Knochen. Aber im Winter ist die Sonne zu schwach. Also iss fetten Fisch und Eier, und frag deinen Arzt oder Apotheker.",
+            "Im Winter kann die Sonne aus dem Löffel kommen."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Während“ can mean „whereas“: it joins two facts that differ, and it sends the verb to the end: während die mit Öl gesund geblieben sind.",
+              "example" : "Im Winter haben viele ohne Lebertran Rachitis bekommen, während die mit Öl gesund geblieben sind.",
+              "title" : "Während for a contrast"
+            },
+            {
+              "body" : "„Das“ after a comma can mean „which“ and refers back to das Vitamin D; the verb of the relative clause goes to the end: das Knochen gesund hält.",
+              "example" : "In der Sonne bildet deine Haut Vitamin D, das Knochen gesund hält.",
+              "title" : "Relative clause: das … hält"
+            },
+            {
+              "body" : "After „raten“ (to advise) the advice follows as a zu-infinitive at the end; with a separable verb the „zu“ goes inside it: nachdenken → nachzudenken. „Raten“ changes its vowel: er/sie/es rät.",
+              "example" : "Deshalb rät der britische Gesundheitsdienst, über 10 Mikrogramm am Tag nachzudenken.",
+              "title" : "Raten + zu-infinitive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "1919 ist die britische Wissenschaftlerin Harriette Chick an eine Wiener Kinderklinik gegangen. Viele Babys dort hatten Rachitis: weiche, krumme Knochen.",
+            "Sogar der Klinikchef, Clemens von Pirquet, hat Rachitis für eine Infektion gehalten. Also hat ihr Team einigen Babys täglich Lebertran gegeben. Im Winter haben viele ohne Lebertran Rachitis bekommen, während die mit Öl gesund geblieben sind.",
+            "Im Sommer hat kein Baby Rachitis bekommen, mit oder ohne Öl. Kranke Babys sind in der Sonne auch gesund geworden.",
+            "In der Sonne bildet deine Haut Vitamin D, das Knochen gesund hält. Von Oktober bis Anfang März ist die Sonne zu schwach. Deshalb rät der britische Gesundheitsdienst, über 10 Mikrogramm am Tag nachzudenken. Fetter Fisch und Eier helfen. Frag deinen Arzt oder Apotheker, was für dich richtig ist.",
+            "Harriette Chick ist 102 geworden. Im Winter kann die Sonne immer noch aus dem Löffel kommen."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Sogar“ (even) in front of a noun says this is the person you'd least expect: not only other doctors, sogar der Klinikchef.",
+              "example" : "Sogar der Klinikchef, Clemens von Pirquet, hat Rachitis für eine Infektion gehalten, also hat ihr Team einen Test gemacht.",
+              "title" : "Sogar for something surprising"
+            },
+            {
+              "body" : "„Spätestens“ means „at the latest“ and is how German says English „by“ with a date: spätestens 1922, maybe a little earlier, but not later.",
+              "example" : "Kranke Babys sind in der Sonne auch geheilt, und spätestens 1922 hatte das Geheimnis des Öls einen Namen: Vitamin D.",
+              "title" : "Spätestens + a time: spätestens 1922"
+            },
+            {
+              "body" : "German links two nouns with the genitive: das Geheimnis des Öls = the oil's secret. Masculine and neuter nouns add -s or -es: das Öl → des Öls.",
+              "example" : "Kranke Babys sind in der Sonne auch geheilt, und spätestens 1922 hatte das Geheimnis des Öls einen Namen: Vitamin D.",
+              "title" : "Genitive after a noun: des Öls"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "1919 ist die britische Wissenschaftlerin Harriette Chick an eine Wiener Kinderklinik gegangen. Die war voller Babys mit Rachitis: weiche, krumme Knochen.",
+            "Sogar der Klinikchef, Clemens von Pirquet, hat Rachitis für eine Infektion gehalten, also hat ihr Team einen Test gemacht. Im Winter hat über die Hälfte der Babys ohne täglichen Lebertran Rachitis bekommen, während die anderen gesund geblieben sind.",
+            "Im Sommer hat kein Baby Rachitis bekommen, mit Öl oder ohne. Kranke Babys sind in der Sonne auch geheilt, und spätestens 1922 hatte das Geheimnis des Öls einen Namen: Vitamin D.",
+            "Deine Haut bildet es noch heute im Sonnenlicht, für gesunde Knochen. Von Oktober bis Anfang März ist die Sonne zu schwach, deshalb rät der britische Gesundheitsdienst allen, über 10 Mikrogramm am Tag nachzudenken, aber viel hilft nicht viel. Fetter Fisch und Eigelb helfen. Frag deinen Arzt oder Apotheker, was für dich richtig ist.",
+            "Harriette Chick ist 102 geworden. An grauen Dezembertagen kann die Sonne immer noch aus dem Löffel kommen."
+          ]
+        }
+      ],
+      "summary" : "1919 ist Harriette Chick nach Wien gegangen, an eine Kinderklinik, und hat dort herausgefunden: Sommersonne und Fischöl tun für wachsende Knochen genau dasselbe.",
+      "title" : "Sonne aus dem Löffel",
+      "translationGroup" : "sun-in-a-spoon"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-02",
+      "id" : "sun-in-a-spoon-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "«En aquella época» (back then) opens a short look at the past, so the verb moves to the imperfect for one sentence: nadie puede → nadie podía. The rest of the story stays in the present.",
+              "example" : "En aquella época, nadie podía explicar por qué.",
+              "title" : "Podía: one look back"
+            },
+            {
+              "body" : "Spanish doesn't repeat the verb you just said: «los otros no» = the others don't get ill. The «no» alone stands for the whole verb.",
+              "example" : "En invierno, muchos sin aceite se ponen enfermos, pero los otros no.",
+              "title" : "Pero los otros no: no instead of the verb"
+            },
+            {
+              "body" : "The tú imperative of a regular verb looks like the él/ella present: comer → come, preguntar → pregunta. In speech the person you ask is added at the end: pregúntale a tu médico. It is how you give one friend advice.",
+              "example" : "Por eso, come pescado azul y huevos.",
+              "title" : "Come, pregúntale: advice to a friend"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Estamos en 1919, y la científica Harriette Chick está en Viena. Allí muchos bebés están enfermos, porque tienen los huesos blandos. En aquella época, nadie podía explicar por qué.",
+            "Así que unos bebés toman aceite de pescado cada día. En invierno, muchos sin aceite se ponen enfermos, pero los otros no.",
+            "Luego llega el verano. Y ningún bebé se pone enfermo, con aceite o sin él. ¡Así que el sol hace lo mismo!",
+            "Al sol, tu piel fabrica vitamina D para tus huesos. Pero el sol de invierno es débil. Por eso, come pescado azul y huevos. Y pregúntale a tu médico o farmacéutico. En invierno, el sol puede venir en una cuchara."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The pretérito indefinido tells finished events: ir → fue, llegar → llegó, tener → tuvo. A habit, a state or a description takes the imperfect: les daba aceite cada día, tenían raquitismo, no creían.",
+              "example" : "Luego llegó el verano, y ningún bebé tuvo raquitismo, con aceite o sin él.",
+              "title" : "Pretérito for events: fue, llegó, tuvo"
+            },
+            {
+              "body" : "To believe in an idea is «creer en»; the imperfect «no creían» describes what the doctors thought all along, not one moment.",
+              "example" : "Los médicos de allí no creían en su idea sobre la comida.",
+              "title" : "Creer en: to believe in an idea"
+            },
+            {
+              "body" : "«Demasiado» before an adjective means too, more than is good: demasiado débil = too weak to do the job. It doesn't change for gender here.",
+              "example" : "Pero en invierno el sol es demasiado débil.",
+              "title" : "Demasiado + adjective: too weak"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1919, Harriette Chick, una científica británica, fue a una clínica infantil de Viena. Allí muchos bebés tenían raquitismo: huesos blandos que se torcían.",
+            "Los médicos de allí no creían en su idea sobre la comida. Así que su equipo les daba aceite de hígado de bacalao a algunos bebés cada día. En invierno, muchos bebés sin el aceite tuvieron raquitismo, pero los otros no.",
+            "Luego llegó el verano, y ningún bebé tuvo raquitismo, con aceite o sin él. Y los bebés enfermos también mejoraron con el sol. ¡Así que el sol hizo lo mismo!",
+            "Al sol, tu piel fabrica vitamina D para tus huesos. Pero en invierno el sol es demasiado débil. Así que come pescado azul y huevos, y pregúntale a tu médico o farmacéutico.",
+            "En invierno, el sol puede venir en una cuchara."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "«Mientras que» joins two facts that differ, like «whereas»: many got rickets, while those on oil stayed well. Without «que», «mientras» usually means «while» in time.",
+              "example" : "En invierno, muchos de los que no lo tomaban tuvieron raquitismo, mientras que los demás siguieron sanos.",
+              "title" : "Mientras que for a contrast"
+            },
+            {
+              "body" : "After a comma, «que» adds information about the thing just named, here la vitamina D: tu piel fabrica vitamina D, que mantiene los huesos sanos.",
+              "example" : "Al sol, tu piel fabrica vitamina D, que mantiene los huesos sanos.",
+              "title" : "Que after a comma: extra information"
+            },
+            {
+              "body" : "When no person is named, «sugerir» takes an infinitive straight after it: sugiere plantearse tomar = it suggests thinking about taking. «Plantearse» is to consider something for yourself.",
+              "example" : "De octubre a principios de marzo, el sol es demasiado débil, así que la sanidad británica sugiere plantearse tomar 10 microgramos al día.",
+              "title" : "Sugerir + infinitive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1919, una científica británica, Harriette Chick, fue a una clínica infantil de Viena. Allí muchos bebés tenían raquitismo: huesos blandos y torcidos.",
+            "Hasta el director de la clínica, Clemens von Pirquet, creía que el raquitismo era una infección. Así que su equipo daba aceite de hígado de bacalao a algunos bebés cada día. En invierno, muchos de los que no lo tomaban tuvieron raquitismo, mientras que los demás siguieron sanos.",
+            "Luego llegó el verano, y ningún bebé tuvo raquitismo, con aceite o sin él. Los bebés enfermos también mejoraron al sol.",
+            "Al sol, tu piel fabrica vitamina D, que mantiene los huesos sanos. De octubre a principios de marzo, el sol es demasiado débil, así que la sanidad británica sugiere plantearse tomar 10 microgramos al día. El pescado azul y los huevos ayudan. Pregúntale a tu médico o farmacéutico qué te conviene.",
+            "Harriette Chick vivió hasta los 102 años. En invierno, el sol todavía puede venir en una cuchara."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "«Hasta» in front of a noun means even: the person you'd least expect, not just other doctors but even the clinic's head.",
+              "example" : "Hasta el director de la clínica, Clemens von Pirquet, pensaba que era una infección, así que su equipo hizo una prueba.",
+              "title" : "Hasta for something surprising"
+            },
+            {
+              "body" : "«Para» + a date means not later than: para 1922 ya tenía nombre = by 1922 it had a name, maybe a little earlier, at the latest then.",
+              "example" : "Los enfermos también se curaron al sol, y para 1922 el secreto del aceite ya tenía nombre: vitamina D.",
+              "title" : "Para + a date: by 1922"
+            },
+            {
+              "body" : "When «sugerir» names who should act, the next verb goes into the subjunctive: sugiere que todos se planteen, not se plantean.",
+              "example" : "Por eso, la sanidad británica sugiere que todos se planteen tomar 10 microgramos al día, pero tomar más no es mejor.",
+              "title" : "Sugerir que + subjunctive"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1919, una científica británica, Harriette Chick, fue a una clínica infantil de Viena. Estaba llena de bebés con raquitismo: huesos blandos y torcidos.",
+            "Hasta el director de la clínica, Clemens von Pirquet, pensaba que era una infección, así que su equipo hizo una prueba. En invierno, más de la mitad de los bebés que no tomaban aceite de hígado de bacalao desarrollaron raquitismo, mientras los demás seguían sanos.",
+            "Llegó el verano, y ningún bebé tuvo raquitismo, con o sin aceite. Los enfermos también se curaron al sol, y para 1922 el secreto del aceite ya tenía nombre: vitamina D.",
+            "Tu piel la sigue fabricando al sol, y es buena para los huesos. De octubre a principios de marzo, el sol es demasiado débil. Por eso, la sanidad británica sugiere que todos se planteen tomar 10 microgramos al día, pero tomar más no es mejor. El pescado azul y las yemas de huevo ayudan. Pregúntale a tu médico o farmacéutico qué te conviene.",
+            "Harriette Chick vivió hasta los 102 años. En un día gris de diciembre, el sol todavía puede venir en una cuchara."
+          ]
+        }
+      ],
+      "summary" : "En 1919, Harriette Chick fue a una clínica infantil de Viena y vio que el sol del verano y el aceite de pescado hacen lo mismo por los huesos de los bebés.",
+      "title" : "El sol en una cuchara",
+      "translationGroup" : "sun-in-a-spoon"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-02",
+      "id" : "sun-in-a-spoon-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"A quei tempi\" (back then) opens a short look at the past, so the verb changes for one sentence: nessuno può → nessuno poteva. The rest of the story stays in the present.",
+              "example" : "Ma a quei tempi nessuno poteva spiegare perché.",
+              "title" : "A quei tempi + imperfect: one look back"
+            },
+            {
+              "body" : "Italian can replace a verb you just said with \"no\", so you don't repeat it: ma gli altri no = but the others don't (get ill).",
+              "example" : "D'inverno tanti bambini senza olio si ammalano, ma gli altri no.",
+              "title" : "Gli altri no: no instead of the whole verb"
+            },
+            {
+              "body" : "To give a friend advice, Italian uses the tu imperative: -are verbs end in -a (mangia), -ere and -ire verbs in -i (chiedi). It sounds friendly, not bossy.",
+              "example" : "Allora mangia pesce azzurro e uova.",
+              "title" : "Tu imperative for advice: mangia, chiedi"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo nel 1919, e la scienziata Harriette Chick è a Vienna. Lì tanti bambini piccoli sono malati, perché hanno le ossa molli. Ma a quei tempi nessuno poteva spiegare perché.",
+            "Il suo gruppo dà olio di pesce ad alcuni bambini, ogni giorno. D'inverno tanti bambini senza olio si ammalano, ma gli altri no.",
+            "Poi arriva l'estate. E nessun bambino si ammala, neanche quelli senza olio. Quindi il sole funziona proprio come l'olio!",
+            "Al sole, la pelle produce la vitamina D per le ossa. Ma d'inverno il sole è debole. Allora mangia pesce azzurro e uova. E chiedi consiglio al tuo medico o al farmacista. D'inverno, il sole può arrivare in un cucchiaio."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Verbs of movement like andare and arrivare take essere, and the participle agrees with the subject: Harriette è andata, l'estate è arrivata (feminine).",
+              "example" : "Nel 1919 Harriette Chick, una scienziata britannica, è andata in una clinica pediatrica a Vienna.",
+              "title" : "Passato prossimo with essere: è andata"
+            },
+            {
+              "body" : "Ammalarsi (to get ill) is reflexive, so the past uses essere and keeps the pronoun in front: si ammalano → si sono ammalati, si ammala → si è ammalato.",
+              "example" : "D'inverno molti bambini senza olio si sono ammalati di rachitismo, ma gli altri no.",
+              "title" : "Reflexive verbs in the past: si sono ammalati"
+            },
+            {
+              "body" : "\"Troppo\" before an adjective means more (or less) than is needed: the winter sun is too weak to make enough vitamin D. Here troppo never changes.",
+              "example" : "Ma d'inverno, purtroppo, il sole è troppo debole.",
+              "title" : "Troppo + adjective: troppo debole"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Nel 1919 Harriette Chick, una scienziata britannica, è andata in una clinica pediatrica a Vienna. Lì molti bambini piccoli avevano il rachitismo: ossa molli che si piegavano.",
+            "I medici della clinica non credevano alla sua idea sul cibo. Così il suo gruppo dava ogni giorno olio di fegato di merluzzo ad alcuni bambini. D'inverno molti bambini senza olio si sono ammalati di rachitismo, ma gli altri no.",
+            "Poi è arrivata l'estate, e nessun bambino si è ammalato, neanche quelli senza olio. Al sole, anche i malati sono migliorati. Quindi il sole funzionava proprio come l'olio!",
+            "Al sole, la pelle produce la vitamina D per le ossa. Ma d'inverno, purtroppo, il sole è troppo debole. Allora mangia pesce azzurro e uova, e chiedi consiglio al tuo medico o al farmacista.",
+            "D'inverno, il sole può arrivare in un cucchiaio."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After \"pensare che\" (to think that) Italian uses the subjunctive; with a past main verb it is the imperfect subjunctive: pensava che fosse, not pensava che era.",
+              "example" : "Perfino il direttore della clinica, Clemens von Pirquet, pensava che fosse un'infezione.",
+              "title" : "Pensare che + subjunctive: fosse"
+            },
+            {
+              "body" : "\"Mentre\" usually means \"while\" in time, but it can also join two facts that differ, like \"whereas\": molti si sono ammalati, mentre gli altri sono rimasti sani.",
+              "example" : "D'inverno molti senza olio si sono ammalati, mentre chi lo prendeva è rimasto sano.",
+              "title" : "Mentre for a contrast"
+            },
+            {
+              "body" : "When no person is named, \"suggerire\" takes di + the infinitive: suggerisce di pensare a = it suggests thinking about. Never suggerire a pensare.",
+              "example" : "Quindi il servizio sanitario britannico suggerisce di pensare a 10 microgrammi al giorno.",
+              "title" : "Suggerire di + infinitive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Nel 1919 una scienziata britannica, Harriette Chick, è andata in una clinica pediatrica di Vienna. Lì molti bambini avevano il rachitismo: ossa molli e storte.",
+            "Perfino il direttore della clinica, Clemens von Pirquet, pensava che fosse un'infezione. Così il gruppo di Harriette dava ogni giorno olio di fegato di merluzzo ad alcuni bambini. D'inverno molti senza olio si sono ammalati, mentre chi lo prendeva è rimasto sano.",
+            "Poi è arrivata l'estate: nessun bambino si è ammalato, olio o non olio. Anche i malati sono migliorati al sole.",
+            "Al sole la pelle produce la vitamina D, che mantiene sane le ossa. Ma da ottobre a inizio marzo il sole non è abbastanza forte. Quindi il servizio sanitario britannico suggerisce di pensare a 10 microgrammi al giorno. Pesce azzurro e uova aiutano. Chiedi al tuo medico o al farmacista cosa va bene per te.",
+            "Harriette Chick è vissuta fino a 102 anni. D'inverno, il sole può ancora arrivare in un cucchiaio."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Perfino\" (or \"persino\") in front of a noun says this is the person you'd least expect: not only other doctors, even the head of the clinic.",
+              "example" : "Perfino il direttore, Clemens von Pirquet, pensava che fosse un'infezione, quindi il suo gruppo ha fatto un esperimento.",
+              "title" : "Perfino for something surprising"
+            },
+            {
+              "body" : "When \"suggerire\" names who should act, it takes che + the present subjunctive: suggerisce che tutti pensino, not che tutti pensano.",
+              "example" : "Da ottobre a inizio marzo il sole è troppo debole, quindi il servizio sanitario britannico suggerisce che tutti pensino a 10 microgrammi al giorno, ma più non vuol dire meglio.",
+              "title" : "Suggerire che + subjunctive: tutti pensino"
+            },
+            {
+              "body" : "\"Essere + subject + a + infinitive\" stresses who or what does something, like English \"it's … that\": è la vitamina D a tenere sane le ossa = it's vitamin D that keeps bones healthy.",
+              "example" : "La pelle la produce ancora al sole, ed è la vitamina D a tenere sane le ossa.",
+              "title" : "È … a + infinitive: putting the stress on who"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Nel 1919 una scienziata britannica, Harriette Chick, è andata a Vienna, in una clinica pediatrica piena di bambini con il rachitismo: ossa molli e storte.",
+            "Perfino il direttore, Clemens von Pirquet, pensava che fosse un'infezione, quindi il suo gruppo ha fatto un esperimento. D'inverno più della metà dei bambini senza l'olio di fegato di merluzzo si è ammalata, mentre chi lo prendeva ogni giorno no.",
+            "Poi è arrivata l'estate: nessun bambino si è ammalato, con o senza olio. Anche i malati sono guariti al sole, e nel 1922 il segreto dell'olio aveva già un nome: vitamina D.",
+            "La pelle la produce ancora al sole, ed è la vitamina D a tenere sane le ossa. Da ottobre a inizio marzo il sole è troppo debole, quindi il servizio sanitario britannico suggerisce che tutti pensino a 10 microgrammi al giorno, ma più non vuol dire meglio. Pesce azzurro e tuorli aiutano. Chiedi al tuo medico o al farmacista cosa va bene per te.",
+            "Harriette Chick è vissuta fino a 102 anni. In una giornata grigia di dicembre, il sole può ancora arrivare in un cucchiaio."
+          ]
+        }
+      ],
+      "summary" : "Nel 1919, in una clinica per bambini di Vienna, Harriette Chick ha scoperto che il sole d'estate e l'olio di pesce aiutano allo stesso modo le ossa che crescono.",
+      "title" : "Il sole in un cucchiaio",
+      "translationGroup" : "sun-in-a-spoon"
     }
   ]
 }

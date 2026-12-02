@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 50,
-  "generatedAt" : "2026-12-01",
+  "contentVersion" : 51,
+  "generatedAt" : "2026-12-02",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-02",
+      "titles" : {
+        "english" : "Sun in a Spoon",
+        "french" : "Le soleil dans une cuillère",
+        "german" : "Sonne aus dem Löffel",
+        "italian" : "Il sole in un cucchiaio",
+        "spanish" : "El sol en una cuchara"
+      },
+      "translationGroup" : "sun-in-a-spoon"
+    },
     {
       "category" : "lifeLessons",
       "dateAdded" : "2026-12-01",
@@ -28,44 +40,8 @@
         "spanish" : "El recuento silencioso de Kruger"
       },
       "translationGroup" : "counting-kruger-from-the-sky"
-    },
-    {
-      "category" : "conversations",
-      "dateAdded" : "2026-11-29",
-      "titles" : {
-        "english" : "The Christmas Mug",
-        "french" : "La tasse de Noël",
-        "german" : "Pfand fürs Häferl",
-        "italian" : "La tazza di Natale",
-        "spanish" : "La taza de Navidad"
-      },
-      "translationGroup" : "the-christmas-mug"
-    },
-    {
-      "category" : "travel",
-      "dateAdded" : "2026-11-29",
-      "titles" : {
-        "english" : "Hamburg: The First Advent Wreath",
-        "french" : "Hambourg : la première couronne de l'Avent",
-        "german" : "Hamburg: Der erste Adventskranz",
-        "italian" : "Amburgo: la prima corona dell'Avvento",
-        "spanish" : "Hamburgo: la primera corona de Adviento"
-      },
-      "translationGroup" : "hamburg"
-    },
-    {
-      "category" : "recipes",
-      "dateAdded" : "2026-11-29",
-      "titles" : {
-        "english" : "Two Words and a Pie",
-        "french" : "Deux mots et une tarte",
-        "german" : "Zwei Wörter und ein Kürbiskuchen",
-        "italian" : "Due parole e una torta",
-        "spanish" : "Dos palabras y una tarta"
-      },
-      "translationGroup" : "the-first-pumpkin-pie"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "a338012ca1cc9a8991619f10c70ce0cafc2d44752a4b172c17515563eee0fb7f"
+  "sha256" : "fefa237dadc9aff78e161c89da53ce1651b1efd7bb123440d52625c0c4cd8262"
 }
