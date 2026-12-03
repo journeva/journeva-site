@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 51,
-  "generatedAt" : "2026-12-02",
+  "contentVersion" : 52,
+  "generatedAt" : "2026-12-03",
   "glossary" : {
     "english" : [
       {
@@ -2181,7 +2181,8 @@
       },
       {
         "forms" : [
-          "essay"
+          "essay",
+          "essays"
         ],
         "note" : "As in a school essay.",
         "pos" : "noun",
@@ -8842,7 +8843,8 @@
         "forms" : [
           "choose",
           "chooses",
-          "choosing"
+          "choosing",
+          "chosen"
         ],
         "note" : "Past tense is \"chose.\"",
         "pos" : "verb",
@@ -34807,6 +34809,161 @@
         "note" : "The winter sun is weak = it is not strong enough to make much vitamin D in your skin.",
         "pos" : "adjective",
         "translation" : "not strong"
+      },
+      {
+        "forms" : [
+          "1850"
+        ],
+        "note" : "A year, read \"eighteen fifty\".",
+        "pos" : "number",
+        "translation" : "1850"
+      },
+      {
+        "forms" : [
+          "44"
+        ],
+        "note" : "Read \"forty-four\"; at 44 = when he was 44 years old.",
+        "pos" : "number",
+        "translation" : "44"
+      },
+      {
+        "forms" : [
+          "coffin"
+        ],
+        "note" : "They carried his coffin = they carried the box with his body in it.",
+        "pos" : "noun",
+        "translation" : "the long box a dead person is buried in"
+      },
+      {
+        "forms" : [
+          "dogged"
+        ],
+        "note" : "Past of the verb \"dog\": coughs and fevers had dogged him = they kept coming back to him; nothing to do with the animal.",
+        "pos" : "verb",
+        "translation" : "followed and troubled for a long time"
+      },
+      {
+        "forms" : [
+          "dorado"
+        ],
+        "note" : "El Dorado is Spanish for \"the golden one\": an old legend of a land of gold, and the title of Stevenson's essay.",
+        "pos" : "other",
+        "translation" : "Dorado (part of the name El Dorado)"
+      },
+      {
+        "forms" : [
+          "edinburgh"
+        ],
+        "note" : "The capital of Scotland, said \"ED-in-bruh\".",
+        "pos" : "noun",
+        "translation" : "Edinburgh"
+      },
+      {
+        "forms" : [
+          "el"
+        ],
+        "note" : "Spanish for \"the\"; in English it only appears inside names like El Dorado.",
+        "pos" : "other",
+        "translation" : "El (part of the name El Dorado)"
+      },
+      {
+        "forms" : [
+          "fever",
+          "fevers"
+        ],
+        "note" : "\"Fevers\" is the plural: coughs and fevers = times of being ill with a cough and a high temperature.",
+        "pos" : "noun",
+        "translation" : "a body temperature that is higher than normal, when you are ill"
+      },
+      {
+        "forms" : [
+          "hopefully"
+        ],
+        "note" : "In Stevenson's line, to travel hopefully = to travel full of hope; in everyday talk \"hopefully\" usually means \"I hope that\".",
+        "pos" : "adverb",
+        "translation" : "full of hope"
+      },
+      {
+        "forms" : [
+          "louis"
+        ],
+        "note" : "Middle name of Robert Louis Stevenson (1850–1894), the Scottish writer.",
+        "pos" : "other",
+        "translation" : "Louis (a first name)"
+      },
+      {
+        "forms" : [
+          "mount"
+        ],
+        "note" : "Used before a name, like Mount Vaea or Mount Everest; on its own, people say \"mountain\".",
+        "pos" : "noun",
+        "translation" : "mountain (in names)"
+      },
+      {
+        "forms" : [
+          "robert"
+        ],
+        "note" : "First name of Robert Louis Stevenson (1850–1894), the Scottish writer.",
+        "pos" : "other",
+        "translation" : "Robert (a first name)"
+      },
+      {
+        "forms" : [
+          "samoa"
+        ],
+        "note" : "A country of islands in the Pacific Ocean, where Stevenson spent his last years.",
+        "pos" : "noun",
+        "translation" : "Samoa"
+      },
+      {
+        "forms" : [
+          "samoan",
+          "samoans"
+        ],
+        "note" : "\"Samoans\" is the plural; \"Samoan\" is also the adjective and the language.",
+        "pos" : "noun",
+        "translation" : "a person from Samoa"
+      },
+      {
+        "forms" : [
+          "spire",
+          "spires"
+        ],
+        "note" : "\"Spires\" is the plural: you see a town's spires from far away before you see the town.",
+        "pos" : "noun",
+        "translation" : "the tall pointed tops of towers, often on churches"
+      },
+      {
+        "forms" : [
+          "steep"
+        ],
+        "note" : "A steep hill or path goes up fast, so walking up is hard work.",
+        "pos" : "adjective",
+        "translation" : "going up very sharply, hard to climb"
+      },
+      {
+        "forms" : [
+          "stevenson"
+        ],
+        "note" : "Surname of Robert Louis Stevenson (1850–1894), the Scottish writer of \"Treasure Island\".",
+        "pos" : "other",
+        "translation" : "Stevenson (a surname)"
+      },
+      {
+        "forms" : [
+          "trim"
+        ],
+        "note" : "People trim it to … = they say a shorter version of it.",
+        "pos" : "verb",
+        "translation" : "to cut a little off something to make it shorter or neater"
+      },
+      {
+        "forms" : [
+          "vaea"
+        ],
+        "note" : "Mount Vaea is a 472-metre mountain on Upolu, Samoa, where Stevenson is buried.",
+        "pos" : "noun",
+        "translation" : "Vaea (a mountain in Samoa)"
       }
     ],
     "french" : [
@@ -35782,7 +35939,8 @@
       },
       {
         "forms" : [
-          "atteint"
+          "atteint",
+          "n'atteint"
         ],
         "note" : "From atteindre (to reach).",
         "pos" : "verb",
@@ -37226,7 +37384,8 @@
         "forms" : [
           "existait",
           "existe",
-          "exister"
+          "exister",
+          "n'existe"
         ],
         "note" : "Exister (to exist), \"il/elle\" form.",
         "pos" : "verb",
@@ -40060,7 +40219,8 @@
       },
       {
         "forms" : [
-          "texte"
+          "texte",
+          "textes"
         ],
         "gender" : "masculine",
         "note" : "Written text.",
@@ -42080,7 +42240,8 @@
       },
       {
         "forms" : [
-          "enfance"
+          "enfance",
+          "l'enfance"
         ],
         "gender" : "feminine",
         "note" : "The period of being a child.",
@@ -51550,6 +51711,7 @@
         "forms" : [
           "voyageant",
           "voyagent",
+          "voyager",
           "voyagé"
         ],
         "note" : "Voyager; voyagé is the past participle.",
@@ -60318,6 +60480,7 @@
       {
         "forms" : [
           "connaissaient",
+          "connaissent",
           "connaître",
           "connut"
         ],
@@ -66303,7 +66466,8 @@
       },
       {
         "forms" : [
-          "porter"
+          "porter",
+          "porté"
         ],
         "note" : "Infinitive; « porter un nom » = to bear a name: « porter leur nom » = to carry their name.",
         "pos" : "verb",
@@ -81783,6 +81947,227 @@
         "note" : "Agir, said of a medicine or a remedy: le soleil agit comme l'huile = the sun works like the oil; agissait is the imparfait.",
         "pos" : "verb",
         "translation" : "acts, works (on something); was acting"
+      },
+      {
+        "forms" : [
+          "1850"
+        ],
+        "note" : "Read « mille huit cent cinquante »; with a place, né à Édimbourg en 1850.",
+        "pos" : "number",
+        "translation" : "1850"
+      },
+      {
+        "forms" : [
+          "44"
+        ],
+        "note" : "Read « quarante-quatre »; for an age French says à 44 ans, with ans.",
+        "pos" : "number",
+        "translation" : "44"
+      },
+      {
+        "forms" : [
+          "robert"
+        ],
+        "note" : "First name of the Scottish writer Robert Louis Stevenson; said the French way, « ro-BÈR ».",
+        "pos" : "other",
+        "translation" : "Robert (first name)"
+      },
+      {
+        "forms" : [
+          "louis"
+        ],
+        "note" : "Second first name of Robert Louis Stevenson; in his name it is said the English way, « LOU-i ».",
+        "pos" : "other",
+        "translation" : "Louis (middle name)"
+      },
+      {
+        "forms" : [
+          "stevenson"
+        ],
+        "note" : "Robert Louis Stevenson (1850-1894), Scottish writer of novels, essays and poems.",
+        "pos" : "other",
+        "translation" : "Stevenson (surname)"
+      },
+      {
+        "forms" : [
+          "d'el",
+          "el"
+        ],
+        "note" : "Spanish article kept in the name El Dorado, « the golden one », a legendary city of gold. D'El = de + El (of El Dorado).",
+        "pos" : "other",
+        "translation" : "the (part of the name El Dorado)"
+      },
+      {
+        "forms" : [
+          "dorado"
+        ],
+        "note" : "Spanish for « golden »; El Dorado is a legendary place of gold that explorers never found.",
+        "pos" : "other",
+        "translation" : "golden (part of the name El Dorado)"
+      },
+      {
+        "forms" : [
+          "samoa"
+        ],
+        "note" : "Islands in the South Pacific; French usually says les Samoa, so in Samoa = aux Samoa.",
+        "pos" : "noun",
+        "translation" : "Samoa"
+      },
+      {
+        "forms" : [
+          "samoans"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of Samoan; written with a capital letter as a noun (des Samoans), small as an adjective.",
+        "pos" : "noun",
+        "translation" : "Samoans, people from Samoa"
+      },
+      {
+        "forms" : [
+          "vaea"
+        ],
+        "note" : "Le mont Vaea, a mountain above Apia, on the island of Upolu in Samoa.",
+        "pos" : "other",
+        "translation" : "Vaea (a mountain in Samoa)"
+      },
+      {
+        "forms" : [
+          "édimbourg"
+        ],
+        "note" : "The French name of Scotland's capital; cities take à: né à Édimbourg.",
+        "pos" : "noun",
+        "translation" : "Edinburgh"
+      },
+      {
+        "forms" : [
+          "mont"
+        ],
+        "gender" : "masculine",
+        "note" : "Used before a name with a small letter, le mont Vaea, le mont Blanc; not the verb monte (goes up).",
+        "pos" : "noun",
+        "translation" : "mount (before a mountain's name)"
+      },
+      {
+        "forms" : [
+          "d'espérer",
+          "espère",
+          "espérer"
+        ],
+        "note" : "Espérer changes é to è when the ending is silent: j'espère, on espère; espérer + infinitive needs no de, but continuer d'espérer does.",
+        "pos" : "verb",
+        "translation" : "to hope; espère = hopes"
+      },
+      {
+        "forms" : [
+          "qu'arriver"
+        ],
+        "note" : "Que (than) + the infinitive arriver, shortened to qu' before a vowel: vaut mieux qu'arriver = is better than arriving.",
+        "pos" : "other",
+        "translation" : "than to arrive"
+      },
+      {
+        "forms" : [
+          "raide"
+        ],
+        "note" : "For a slope or a path, raide = steep: une colline très raide; for a body or a cloth it means stiff.",
+        "pos" : "adjective",
+        "translation" : "steep; stiff"
+      },
+      {
+        "forms" : [
+          "bronches"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine plural, les bronches: the tubes into the lungs; avoir les bronches fragiles is the everyday way to say a weak chest.",
+        "pos" : "noun",
+        "translation" : "bronchial tubes; (avoir les bronches fragiles) to have a weak chest"
+      },
+      {
+        "forms" : [
+          "fragiles"
+        ],
+        "note" : "Plural of fragile, the same for masculine and feminine: des bronches fragiles, une santé fragile.",
+        "pos" : "adjective",
+        "translation" : "fragile, weak, delicate"
+      },
+      {
+        "forms" : [
+          "flèches"
+        ],
+        "gender" : "feminine",
+        "note" : "Une flèche is first an arrow; on a church or a city's skyline it is the spire: les flèches d'une ville.",
+        "pos" : "noun",
+        "translation" : "arrows; here: spires, the pointed tops of church towers"
+      },
+      {
+        "forms" : [
+          "recueil"
+        ],
+        "gender" : "masculine",
+        "note" : "Un recueil is a book that gathers short pieces: un recueil de poèmes, un recueil de textes.",
+        "pos" : "noun",
+        "translation" : "collection (of texts)"
+      },
+      {
+        "forms" : [
+          "fièvre"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: la fièvre, avoir de la fièvre = to have a temperature.",
+        "pos" : "noun",
+        "translation" : "fever"
+      },
+      {
+        "forms" : [
+          "lâchaient"
+        ],
+        "note" : "Imparfait of lâcher, ils/elles form; ne pas lâcher quelqu'un = to keep after someone, to give them no rest.",
+        "pos" : "verb",
+        "translation" : "let go of; (ne le lâchaient pas) wouldn't leave him alone"
+      },
+      {
+        "forms" : [
+          "l'apprentissage"
+        ],
+        "gender" : "masculine",
+        "note" : "L'apprentissage d'une langue = learning a language; also an apprenticeship in a trade.",
+        "pos" : "noun",
+        "translation" : "the learning (of a skill)"
+      },
+      {
+        "forms" : [
+          "s'imaginait"
+        ],
+        "note" : "Imparfait of s'imaginer + infinitive, il/elle form: l'homme qui s'imaginait voir El Dorado = the man who pictured himself seeing El Dorado.",
+        "pos" : "verb",
+        "translation" : "pictured himself, imagined"
+      },
+      {
+        "forms" : [
+          "cercueil"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: un cercueil, porter le cercueil = to carry the coffin at a funeral.",
+        "pos" : "noun",
+        "translation" : "coffin"
+      },
+      {
+        "forms" : [
+          "sentier"
+        ],
+        "gender" : "masculine",
+        "note" : "A narrow path on foot, in the country or on a hill; un chemin is wider, a way or road.",
+        "pos" : "noun",
+        "translation" : "path, trail"
+      },
+      {
+        "forms" : [
+          "anglophones"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of anglophone, someone whose language is English; the same idea as francophone for French.",
+        "pos" : "noun",
+        "translation" : "English speakers"
       }
     ],
     "german" : [
@@ -95866,9 +96251,14 @@
         "forms" : [
           "kommen"
         ],
-        "note" : "Infinitive. Separable: … zurück = zurückkommen, to come back; … dazu = dazukommen, to be added (in a recipe); „Honig und Zimt kommen dazu“ = honey and cinnamon go in.",
+        "note" : "Infinitive. Separable: … zurück = zurückkommen, to come back; … dazu = dazukommen, to be added (in a recipe); „Honig und Zimt kommen dazu“ = honey and cinnamon go in; … an = ankommen, to arrive; „Wir kommen nie an“ = we never get there.",
         "pos" : "verb",
         "separable" : [
+          {
+            "particle" : "an",
+            "translation" : "to arrive",
+            "verb" : "ankommen"
+          },
           {
             "particle" : "dazu",
             "translation" : "to be added",
@@ -131310,6 +131700,255 @@
         "note" : "Der Test, plural die Tests; „einen Test machen“ = to run a test.",
         "pos" : "noun",
         "translation" : "test"
+      },
+      {
+        "forms" : [
+          "robert"
+        ],
+        "note" : "A man's first name, said the German way „Róbert“; here Robert Louis Stevenson.",
+        "pos" : "other",
+        "translation" : "Robert (a first name)"
+      },
+      {
+        "forms" : [
+          "louis"
+        ],
+        "note" : "A French man's first name, said „Lui“; Robert Louis Stevenson's middle name.",
+        "pos" : "other",
+        "translation" : "Louis (a first name)"
+      },
+      {
+        "forms" : [
+          "stevenson"
+        ],
+        "note" : "Robert Louis Stevenson (1850–1894), a writer from Scotland.",
+        "pos" : "other",
+        "translation" : "Stevenson (a surname)"
+      },
+      {
+        "forms" : [
+          "el"
+        ],
+        "note" : "Spanish for „der“: El Dorado = „der Goldene“, the golden one, a dreamed-of land of gold.",
+        "pos" : "other",
+        "translation" : "El (part of the name El Dorado)"
+      },
+      {
+        "forms" : [
+          "dorado"
+        ],
+        "note" : "Spanish for „golden“: El Dorado is the far land of gold that people looked for and never found.",
+        "pos" : "other",
+        "translation" : "Dorado (part of the name El Dorado)"
+      },
+      {
+        "forms" : [
+          "essay",
+          "essays"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Essay (also das Essay), plural die Essays: a short piece of writing with a personal view.",
+        "pos" : "noun",
+        "translation" : "essay"
+      },
+      {
+        "forms" : [
+          "essayband"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Essayband: Essay + Band (volume), a book that collects several essays.",
+        "pos" : "noun",
+        "translation" : "book of essays"
+      },
+      {
+        "forms" : [
+          "fernen"
+        ],
+        "note" : "Declined form of fern: „an einen fernen Ort“ = to a place far away.",
+        "pos" : "adjective",
+        "translation" : "far, distant"
+      },
+      {
+        "forms" : [
+          "hoffen"
+        ],
+        "note" : "Infinitive, also the wir/sie form: „wir hoffen“ = we hope; as a noun, „das Hoffen“ = hoping. Separable: … weiter = weiterhoffen, to keep hoping; „wir hoffen weiter“ = we keep hoping.",
+        "pos" : "verb",
+        "separable" : [
+          {
+            "particle" : "weiter",
+            "translation" : "to keep hoping",
+            "verb" : "weiterhoffen"
+          }
+        ],
+        "translation" : "to hope"
+      },
+      {
+        "forms" : [
+          "hoffnungsvoll"
+        ],
+        "note" : "Hoffnung (hope) + voll (full): „hoffnungsvoll reisen“ = to travel full of hope, not the English „hopefully“ meaning „I hope that“.",
+        "pos" : "adjective",
+        "translation" : "full of hope, hopefully"
+      },
+      {
+        "forms" : [
+          "samoa"
+        ],
+        "note" : "Islands in the South Pacific; no article: „in Samoa“.",
+        "pos" : "other",
+        "translation" : "Samoa"
+      },
+      {
+        "forms" : [
+          "samoaner"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Samoaner, plural die Samoaner (same form); a woman is die Samoanerin.",
+        "pos" : "noun",
+        "translation" : "Samoans, people from Samoa"
+      },
+      {
+        "forms" : [
+          "steilen"
+        ],
+        "note" : "Declined form of steil: „einen steilen Hügel“, „einen steilen Weg“ = a steep hill, a steep path.",
+        "pos" : "adjective",
+        "translation" : "steep"
+      },
+      {
+        "forms" : [
+          "44"
+        ],
+        "note" : "Said „vierundvierzig“: the units come before the tens; „mit 44“ = at 44, aged 44.",
+        "pos" : "number",
+        "translation" : "44"
+      },
+      {
+        "forms" : [
+          "1850"
+        ],
+        "note" : "Said „achtzehnhundertfünfzig“: German says years in hundreds; „1850 geboren“ needs no „im“.",
+        "pos" : "number",
+        "translation" : "1850"
+      },
+      {
+        "forms" : [
+          "edinburgh"
+        ],
+        "note" : "The capital of Scotland; German keeps the English spelling and says „Édinburg“.",
+        "pos" : "other",
+        "translation" : "Edinburgh"
+      },
+      {
+        "forms" : [
+          "schwache"
+        ],
+        "note" : "Declined form of schwach: „eine schwache Lunge“ = weak lungs, a weak chest.",
+        "pos" : "adjective",
+        "translation" : "weak"
+      },
+      {
+        "forms" : [
+          "lunge"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Lunge: German says the lungs in the singular; „eine schwache Lunge haben“ = to have a weak chest.",
+        "pos" : "noun",
+        "translation" : "lungs, chest"
+      },
+      {
+        "forms" : [
+          "weitergeschrieben"
+        ],
+        "note" : "Partizip II of weiterschreiben (weiter + schreiben, to keep writing): „er hat weitergeschrieben“ = he kept writing.",
+        "pos" : "verb",
+        "translation" : "kept writing"
+      },
+      {
+        "forms" : [
+          "turmspitzen"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Turmspitze: Turm (tower) + Spitze (point), the pointed top of a church tower.",
+        "pos" : "noun",
+        "translation" : "spires, tops of towers"
+      },
+      {
+        "forms" : [
+          "vaea"
+        ],
+        "note" : "Der Berg Vaea: a mountain above Apia, on the Samoan island of Upolu.",
+        "pos" : "other",
+        "translation" : "Vaea (a mountain in Samoa)"
+      },
+      {
+        "forms" : [
+          "jahrgang"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Jahrgang: everyone born in one year; „Jahrgang 1850“ after a name = born in 1850, an everyday way to say it.",
+        "pos" : "noun",
+        "translation" : "born in (a year); year group"
+      },
+      {
+        "forms" : [
+          "fieber"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Fieber, no plural in everyday use: „Husten und Fieber“ = coughs and fevers.",
+        "pos" : "noun",
+        "translation" : "fever"
+      },
+      {
+        "forms" : [
+          "geplagt"
+        ],
+        "note" : "Partizip II of plagen (to trouble, to torment): „hatten ihn geplagt“ = had troubled him, Plusquamperfekt.",
+        "pos" : "verb",
+        "translation" : "troubled, plagued"
+      },
+      {
+        "forms" : [
+          "tags"
+        ],
+        "note" : "An old genitive of Tag that lives on in set phrases: „tags darauf“ = the day after, „tagsüber“ = during the day.",
+        "pos" : "adverb",
+        "translation" : "by day; (tags darauf) the next day"
+      },
+      {
+        "forms" : [
+          "sprachenlernen"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Sprachenlernen: Sprachen (languages) + lernen, the verb used as a noun; „mitten im Sprachenlernen stecken“ = to be in the middle of learning a language.",
+        "pos" : "noun",
+        "translation" : "learning languages"
+      },
+      {
+        "forms" : [
+          "sarg"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Sarg, plural die Särge.",
+        "pos" : "noun",
+        "translation" : "coffin"
+      },
+      {
+        "forms" : [
+          "hinaufgetragen"
+        ],
+        "note" : "Partizip II of hinauftragen (hinauf + tragen, to carry up): „einen steilen Weg hinaufgetragen“ = carried up a steep path.",
+        "pos" : "verb",
+        "translation" : "carried up"
+      },
+      {
+        "forms" : [
+          "wandern"
+        ],
+        "note" : "Wir-form and infinitive: to go a long way on foot; „wir wandern nach El Dorado“ = we walk towards El Dorado, the journey, not the arrival.",
+        "pos" : "verb",
+        "translation" : "to walk, to hike"
       }
     ],
     "italian" : [
@@ -132275,6 +132914,7 @@
           "arrivato",
           "arrivava",
           "arriveranno",
+          "arriviamo",
           "arrivò"
         ],
         "note" : "From arrivare, a regular -are verb.",
@@ -133082,7 +133722,8 @@
           "cammina",
           "camminare",
           "camminasse",
-          "camminava"
+          "camminava",
+          "camminiamo"
         ],
         "note" : "From camminare.",
         "pos" : "verb",
@@ -134037,7 +134678,8 @@
           "continuato",
           "continuava",
           "continuavano",
-          "continuavi"
+          "continuavi",
+          "continuiamo"
         ],
         "note" : "From continuare.",
         "pos" : "verb",
@@ -147730,6 +148372,7 @@
           "vederla",
           "vederle",
           "vederli",
+          "vederlo",
           "vedi",
           "vedono"
         ],
@@ -151120,7 +151763,8 @@
       },
       {
         "forms" : [
-          "raggiungere"
+          "raggiungere",
+          "raggiungiamo"
         ],
         "note" : "Infinitive of raggiungere.",
         "pos" : "verb",
@@ -153496,6 +154140,7 @@
       },
       {
         "forms" : [
+          "testi",
           "testo"
         ],
         "gender" : "masculine",
@@ -173171,7 +173816,8 @@
       },
       {
         "forms" : [
-          "debole"
+          "debole",
+          "deboli"
         ],
         "note" : "The same for masculine and feminine: il sole è debole = the sun is weak; troppo debole = too weak.",
         "pos" : "adjective",
@@ -173185,6 +173831,197 @@
         "note" : "L'esperimento: fare un esperimento = to run a test, to do an experiment.",
         "pos" : "noun",
         "translation" : "experiment, test"
+      },
+      {
+        "forms" : [
+          "1850"
+        ],
+        "note" : "A year, read \"milleottocentocinquanta\": nel 1850 = in 1850.",
+        "pos" : "number",
+        "translation" : "1850"
+      },
+      {
+        "forms" : [
+          "44"
+        ],
+        "note" : "Quarantaquattro, written as one word: a 44 anni = at 44 (years old).",
+        "pos" : "number",
+        "translation" : "44"
+      },
+      {
+        "forms" : [
+          "robert"
+        ],
+        "gender" : "masculine",
+        "note" : "A first name, part of Robert Louis Stevenson; in Italian it is sometimes written Roberto.",
+        "pos" : "noun",
+        "translation" : "Robert"
+      },
+      {
+        "forms" : [
+          "louis"
+        ],
+        "gender" : "masculine",
+        "note" : "A middle name, part of Robert Louis Stevenson; read the French way, \"luì\".",
+        "pos" : "noun",
+        "translation" : "Louis"
+      },
+      {
+        "forms" : [
+          "stevenson"
+        ],
+        "gender" : "masculine",
+        "note" : "Robert Louis Stevenson (1850–1894), a writer from Scotland.",
+        "pos" : "noun",
+        "translation" : "Stevenson"
+      },
+      {
+        "forms" : [
+          "el"
+        ],
+        "note" : "Spanish for \"the\", kept in the name El Dorado (\"the golden one\"); Italian would say il.",
+        "pos" : "other",
+        "translation" : "El (part of the name El Dorado)"
+      },
+      {
+        "forms" : [
+          "dorado"
+        ],
+        "note" : "Spanish for \"golden\": El Dorado is a legendary golden city, a place you dream of but never reach.",
+        "pos" : "other",
+        "translation" : "Dorado (part of the name El Dorado)"
+      },
+      {
+        "forms" : [
+          "samoa"
+        ],
+        "gender" : "feminine",
+        "note" : "Islands in the Pacific Ocean: a Samoa = in Samoa.",
+        "pos" : "noun",
+        "translation" : "Samoa"
+      },
+      {
+        "forms" : [
+          "samoani"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of samoano, a person from Samoa: dei samoani = some Samoans; also an adjective.",
+        "pos" : "noun",
+        "translation" : "Samoans"
+      },
+      {
+        "forms" : [
+          "edimburgo"
+        ],
+        "gender" : "feminine",
+        "note" : "The Italian name of the Scottish capital: a Edimburgo = in Edinburgh.",
+        "pos" : "noun",
+        "translation" : "Edinburgh"
+      },
+      {
+        "forms" : [
+          "vaea"
+        ],
+        "gender" : "masculine",
+        "note" : "A mountain on the island of Upolu, in Samoa: il monte Vaea = Mount Vaea.",
+        "pos" : "noun",
+        "translation" : "Vaea"
+      },
+      {
+        "forms" : [
+          "monte"
+        ],
+        "gender" : "masculine",
+        "note" : "Il monte; before a name it means Mount: il monte Vaea = Mount Vaea.",
+        "pos" : "noun",
+        "translation" : "mount, mountain"
+      },
+      {
+        "forms" : [
+          "sperare",
+          "speriamo"
+        ],
+        "note" : "Sperare di + infinitive = to hope to: speriamo di vederlo = we hope to see it.",
+        "pos" : "verb",
+        "translation" : "to hope; speriamo = we hope"
+      },
+      {
+        "forms" : [
+          "vederne"
+        ],
+        "note" : "Vedere + ne (of it) joined at the end: vederne le guglie = to see its spires.",
+        "pos" : "verb",
+        "translation" : "to see (some) of it"
+      },
+      {
+        "forms" : [
+          "viaggiare"
+        ],
+        "note" : "The infinitive, here used as a subject: viaggiare è meglio che arrivare = travelling is better than arriving.",
+        "pos" : "verb",
+        "translation" : "to travel"
+      },
+      {
+        "forms" : [
+          "cima"
+        ],
+        "gender" : "feminine",
+        "note" : "La cima: in cima a una collina = on top of a hill.",
+        "pos" : "noun",
+        "translation" : "top, summit"
+      },
+      {
+        "forms" : [
+          "ripida",
+          "ripido"
+        ],
+        "note" : "Ripido, ripida: una collina ripida = a steep hill; un sentiero ripido = a steep path.",
+        "pos" : "adjective",
+        "translation" : "steep"
+      },
+      {
+        "forms" : [
+          "guglie"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of guglia, the pointed top of a church tower: le guglie di una città = a city's spires.",
+        "pos" : "noun",
+        "translation" : "spires"
+      },
+      {
+        "forms" : [
+          "polmoni"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of polmone: aveva i polmoni deboli = he had a weak chest.",
+        "pos" : "noun",
+        "translation" : "lungs"
+      },
+      {
+        "forms" : [
+          "febbri"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of febbre (feminine): tosse e febbri = coughs and fevers.",
+        "pos" : "noun",
+        "translation" : "fevers"
+      },
+      {
+        "forms" : [
+          "perseguitavano"
+        ],
+        "note" : "Imperfect plural of perseguitare, to pursue or torment again and again: lo perseguitavano = they dogged him.",
+        "pos" : "verb",
+        "translation" : "dogged, hounded"
+      },
+      {
+        "forms" : [
+          "bara"
+        ],
+        "gender" : "feminine",
+        "note" : "La bara: hanno portato la sua bara = they carried his coffin.",
+        "pos" : "noun",
+        "translation" : "coffin"
       }
     ],
     "spanish" : [
@@ -173810,6 +174647,7 @@
         "forms" : [
           "camina",
           "caminaba",
+          "caminamos",
           "caminando",
           "caminar",
           "caminó"
@@ -179437,7 +180275,8 @@
       },
       {
         "forms" : [
-          "ensayo"
+          "ensayo",
+          "ensayos"
         ],
         "gender" : "masculine",
         "note" : "A piece of writing.",
@@ -179554,6 +180393,7 @@
       {
         "forms" : [
           "esperado",
+          "esperamos",
           "esperar"
         ],
         "note" : "Infinitive of esperar.",
@@ -180188,6 +181028,7 @@
       },
       {
         "forms" : [
+          "llegamos",
           "llegar",
           "llegara",
           "llegue",
@@ -181310,6 +182151,7 @@
       },
       {
         "forms" : [
+          "seguimos",
           "seguir",
           "seguirá"
         ],
@@ -187583,6 +188425,7 @@
           "viajado",
           "viajan",
           "viajando",
+          "viajar",
           "viajaron",
           "viajó"
         ],
@@ -192426,6 +193269,7 @@
       },
       {
         "forms" : [
+          "alcanzamos",
           "alcanzar",
           "alcanzarlo",
           "alcanzó"
@@ -211580,6 +212424,7 @@
       },
       {
         "forms" : [
+          "enterrado",
           "enterraron",
           "entierran"
         ],
@@ -211742,7 +212587,8 @@
       },
       {
         "forms" : [
-          "tos"
+          "tos",
+          "toses"
         ],
         "gender" : "feminine",
         "note" : "The noun is feminine: la tos; the verb is toser.",
@@ -216492,6 +217338,125 @@
         "note" : "La sanidad = a country's public health care, how people in Spain name it: la sanidad británica = Britain's health service.",
         "pos" : "noun",
         "translation" : "health service, public health care"
+      },
+      {
+        "forms" : [
+          "1850"
+        ],
+        "note" : "Read «mil ochocientos cincuenta»: «nacido en 1850» = born in 1850.",
+        "pos" : "number",
+        "translation" : "1850"
+      },
+      {
+        "forms" : [
+          "44"
+        ],
+        "note" : "Read «cuarenta y cuatro»: «a los 44 años» = at 44, aged 44 (Spanish gives an age with a los … años).",
+        "pos" : "number",
+        "translation" : "44"
+      },
+      {
+        "forms" : [
+          "ataúd"
+        ],
+        "gender" : "masculine",
+        "note" : "El ataúd, plural ataúdes: «llevaron su ataúd» = they carried his coffin.",
+        "pos" : "noun",
+        "translation" : "coffin"
+      },
+      {
+        "forms" : [
+          "cima"
+        ],
+        "gender" : "feminine",
+        "note" : "La cima de una colina = the top of a hill; in speech people also say lo alto de una colina.",
+        "pos" : "noun",
+        "translation" : "top, summit (of a hill or mountain)"
+      },
+      {
+        "forms" : [
+          "edimburgo"
+        ],
+        "note" : "The capital of Scotland; Spanish gives it its own spelling: nació en Edimburgo = he was born in Edinburgh.",
+        "pos" : "noun",
+        "translation" : "Edinburgh"
+      },
+      {
+        "forms" : [
+          "empinada",
+          "empinado"
+        ],
+        "note" : "Agrees with its noun: una colina empinada, un camino empinado.",
+        "pos" : "adjective",
+        "translation" : "steep"
+      },
+      {
+        "forms" : [
+          "fiebre",
+          "fiebres"
+        ],
+        "gender" : "feminine",
+        "note" : "La fiebre, plural las fiebres: «las toses y las fiebres» = the coughs and fevers, illness that keeps coming back.",
+        "pos" : "noun",
+        "translation" : "fever"
+      },
+      {
+        "forms" : [
+          "louis"
+        ],
+        "note" : "Part of the name Robert Louis Stevenson; read as in English, «Lui».",
+        "pos" : "noun",
+        "translation" : "Louis (first name)"
+      },
+      {
+        "forms" : [
+          "robert"
+        ],
+        "note" : "Part of the name Robert Louis Stevenson; in Spanish the same name is Roberto.",
+        "pos" : "noun",
+        "translation" : "Robert (first name)"
+      },
+      {
+        "forms" : [
+          "samoa"
+        ],
+        "note" : "A group of islands in the South Pacific, used without an article: «muere en Samoa» = he dies in Samoa.",
+        "pos" : "noun",
+        "translation" : "Samoa (islands in the Pacific)"
+      },
+      {
+        "forms" : [
+          "samoano",
+          "samoanos"
+        ],
+        "gender" : "masculine",
+        "note" : "Nationalities take a small letter in Spanish: unos samoanos = some Samoans.",
+        "pos" : "noun",
+        "translation" : "Samoan(s), people from Samoa"
+      },
+      {
+        "forms" : [
+          "stevenson"
+        ],
+        "note" : "Robert Louis Stevenson (1850–1894), the Scottish writer of this story.",
+        "pos" : "noun",
+        "translation" : "Stevenson (surname)"
+      },
+      {
+        "forms" : [
+          "termines"
+        ],
+        "note" : "Subjunctive of terminar, used for a negative tú command: no termines nunca nada = never finish anything.",
+        "pos" : "verb",
+        "translation" : "(don't) finish"
+      },
+      {
+        "forms" : [
+          "vaea"
+        ],
+        "note" : "El monte Vaea = Mount Vaea, the mountain above Stevenson's house on the island of Upolu.",
+        "pos" : "noun",
+        "translation" : "Vaea (a mountain in Samoa)"
       }
     ]
   },
@@ -218513,6 +219478,107 @@
           "es" : "¿Cuántos años tiene Malala cuando recibe el Nobel?",
           "fr" : "Quel âge a Malala quand elle reçoit le prix Nobel ?",
           "it" : "Quanti anni ha Malala quando vince il Nobel?"
+        }
+      }
+    ],
+    "to-travel-hopefully" : [
+      {
+        "answers" : [
+          {
+            "de" : "Das Geld",
+            "en" : "The money",
+            "es" : "El dinero",
+            "fr" : "L'argent",
+            "it" : "I soldi"
+          },
+          {
+            "de" : "Der Weg",
+            "en" : "The road",
+            "es" : "El camino",
+            "fr" : "Le chemin",
+            "it" : "La strada"
+          },
+          {
+            "de" : "Der Preis",
+            "en" : "The prize",
+            "es" : "El premio",
+            "fr" : "La récompense",
+            "it" : "Il premio"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Was ist für Stevenson besser als das Ende?",
+          "en" : "What does Stevenson say is better than the end?",
+          "es" : "¿Qué es mejor que el final, según Stevenson?",
+          "fr" : "Selon Stevenson, qu'est-ce qui est mieux que la fin ?",
+          "it" : "Secondo Stevenson, che cosa è meglio della fine?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "In Paris",
+            "en" : "In Paris",
+            "es" : "En París",
+            "fr" : "À Paris",
+            "it" : "A Parigi"
+          },
+          {
+            "de" : "In New York",
+            "en" : "In New York",
+            "es" : "En Nueva York",
+            "fr" : "À New York",
+            "it" : "A New York"
+          },
+          {
+            "de" : "In Samoa",
+            "en" : "In Samoa",
+            "es" : "En Samoa",
+            "fr" : "Aux Samoa",
+            "it" : "A Samoa"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Wo ist Stevenson im Dezember 1894?",
+          "en" : "Where is Stevenson in December 1894?",
+          "es" : "¿Dónde está Stevenson en diciembre de 1894?",
+          "fr" : "Où est Stevenson en décembre 1894 ?",
+          "it" : "Dov'è Stevenson nel dicembre del 1894?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Auf einen Hügel",
+            "en" : "Up a hill",
+            "es" : "A una colina",
+            "fr" : "En haut d'une colline",
+            "it" : "Su una collina"
+          },
+          {
+            "de" : "Auf ein Schiff",
+            "en" : "Onto a ship",
+            "es" : "A un barco",
+            "fr" : "Sur un bateau",
+            "it" : "Su una nave"
+          },
+          {
+            "de" : "In eine Kirche",
+            "en" : "Into a church",
+            "es" : "A una iglesia",
+            "fr" : "Dans une église",
+            "it" : "In una chiesa"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Wohin tragen ihn die Leute am nächsten Tag?",
+          "en" : "Where do people carry him the next day?",
+          "es" : "¿Adónde lo llevan al día siguiente?",
+          "fr" : "Le lendemain, où est-ce que les gens le portent ?",
+          "it" : "Dove lo porta la gente il giorno dopo?"
         }
       }
     ],
@@ -285058,6 +286124,596 @@
       "summary" : "Nel 1919, in una clinica per bambini di Vienna, Harriette Chick ha scoperto che il sole d'estate e l'olio di pesce aiutano allo stesso modo le ossa che crescono.",
       "title" : "Il sole in un cucchiaio",
       "translationGroup" : "sun-in-a-spoon"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-03",
+      "id" : "to-travel-hopefully",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"As a child\" opens a short look at the past, so the verb changes for one sentence: he is → he was. The rest of the story stays in the present.",
+              "example" : "As a child, he was often ill, and he still is.",
+              "title" : "As a child: one look back"
+            },
+            {
+              "body" : "To compare two things, English uses \"better than\": the road is better than the end. \"Better\" is the comparative of \"good\", never \"more good\".",
+              "example" : "So, in simple words: the road is better than the end.",
+              "title" : "Better than: comparing two things"
+            },
+            {
+              "body" : "In the present, \"not\" with he, she or it is doesn't + the base verb, with no -s: he doesn't say, not he doesn't says.",
+              "example" : "He doesn't say: never finish anything.",
+              "title" : "Doesn't + base verb"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "In 1881, Robert Louis Stevenson has a new book. As a child, he was often ill, and he still is. But he writes a lot.",
+            "In one text, we walk towards El Dorado, a place far away. We hope to see it from a hill. So, in simple words: the road is better than the end.",
+            "He doesn't say: never finish anything. For him, hoping and working are the good part. You know this, because you're learning a language!",
+            "In December 1894, he dies in Samoa. The next day, people carry him up a hill. Now he rests on a hill, like in his text."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The past simple tells finished events: regular verbs add -ed (carry → carried, die → died), many common verbs have their own form (come → came, write → wrote).",
+              "example" : "In 1881, a book by Robert Louis Stevenson came out in London.",
+              "title" : "Past simple: came, wrote, died"
+            },
+            {
+              "body" : "The negative past uses didn't + the base verb, never a past form after it: he didn't mean, not he didn't meant.",
+              "example" : "He didn't mean: never finish anything.",
+              "title" : "Didn't + base verb"
+            },
+            {
+              "body" : "\"Even\" pushes a statement one step further than you'd expect: often ill, even as a child = ill a lot, and already when he was small.",
+              "example" : "He was a writer from Scotland, often ill, even as a child.",
+              "title" : "Even: even as a child"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "In 1881, a book by Robert Louis Stevenson came out in London. He was a writer from Scotland, often ill, even as a child. But he wrote a lot.",
+            "One essay, \"El Dorado\", was about a place far away. We never get there, but we hope to see it from a hill. It ends: \"to travel hopefully is a better thing than to arrive.\"",
+            "He didn't mean: never finish anything. He meant: the hoping and the working are the good part. Anyone learning a language knows this!",
+            "He died at home in Samoa in December 1894, at 44. The next day, Samoans carried him up a steep hill.",
+            "Now he rests on a hilltop, like in his essay."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "He'd chosen = he had chosen: the choice came before the day they carried him up, so English takes one more step back into the past.",
+              "example" : "The next day, Samoans carried him up Mount Vaea, the place he'd chosen.",
+              "title" : "Past perfect: the place he'd chosen"
+            },
+            {
+              "body" : "\"Keep\" + a verb in -ing means to go on doing something, again and again or for a long time: we keep hoping = we don't stop hoping.",
+              "example" : "In one essay, \"El Dorado\", we never reach the goal but keep hoping to see its spires from a hilltop.",
+              "title" : "Keep + -ing: keep hoping"
+            },
+            {
+              "body" : "\"Who\" after a noun says which person you mean: the man who wrote about a hilltop = the man that wrote about it. For things, English uses \"which\" or \"that\".",
+              "example" : "The man who wrote about a hilltop rests on one.",
+              "title" : "Who for a person"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "In 1881, a book by Robert Louis Stevenson came out in London. He was born in Edinburgh in 1850 and had a weak chest from childhood, but he kept writing.",
+            "In one essay, \"El Dorado\", we never reach the goal but keep hoping to see its spires from a hilltop. It ends: \"to travel hopefully is a better thing than to arrive.\"",
+            "People often quote it as \"it is better to travel hopefully than to arrive\". It doesn't mean goals don't matter. It means hoping and working are the good part, and there's always another hill.",
+            "Every language learner knows this.",
+            "Stevenson spent his last years in Samoa and died at home in December 1894, aged 44. The next day, Samoans carried him up Mount Vaea, the place he'd chosen. The man who wrote about a hilltop rests on one."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Stevenson's line compares two infinitives: to travel hopefully is better than to arrive. Everyday English would more often say \"travelling is better than arriving\" or \"it is better to travel\".",
+              "example" : "It ends: \"to travel hopefully is a better thing than to arrive.\"",
+              "title" : "To + verb as the subject"
+            },
+            {
+              "body" : "\"And still\" at the start of a clause means \"in spite of that\": he was often ill, and still he wrote. Put before the subject, \"still\" sounds stronger than \"but he still wrote\".",
+              "example" : "Coughs and fevers had dogged him since childhood, and still he wrote.",
+              "title" : "And still: in spite of that"
+            },
+            {
+              "body" : "\"Past\" can be a preposition meaning \"beyond, on the other side of\": past every hill there's another = when you get over one hill, you see the next.",
+              "example" : "Either way, he's not against goals: the hoping and working are the good part, and past every hill there's another.",
+              "title" : "Past as a preposition: past every hill"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "In 1881, Robert Louis Stevenson, a Scot born in 1850, published a book of essays in London. Coughs and fevers had dogged him since childhood, and still he wrote.",
+            "In one, \"El Dorado\", we never reach the goal. There's probably no such place, but we keep hoping to see its spires from the next hilltop. It ends: \"to travel hopefully is a better thing than to arrive.\"",
+            "People usually quote it as \"it is better to travel hopefully than to arrive\". Either way, he's not against goals: the hoping and working are the good part, and past every hill there's another.",
+            "Anyone halfway through learning a language knows the feeling.",
+            "He spent his last years in Samoa and died at home in December 1894, aged 44. The next day, Samoans carried his coffin up a steep path to the place he'd chosen on Mount Vaea. The man who wrote about seeing El Dorado from a hilltop is buried on one."
+          ]
+        }
+      ],
+      "summary" : "In 1881, a Scottish writer who was often ill put one line about the road and the end into a book, and every learner halfway up the hill still knows it.",
+      "title" : "To Travel Hopefully",
+      "translationGroup" : "to-travel-hopefully"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-03",
+      "id" : "to-travel-hopefully-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "« Enfant » (as a child) opens one short look at the past, so the verb goes into the imparfait: il est → il était. Maintenant aussi (now too) brings the story straight back to the present.",
+              "example" : "Enfant, il était souvent malade, et maintenant aussi.",
+              "title" : "Enfant, il était: one look back"
+            },
+            {
+              "body" : "Mieux que compares two things: le chemin, c'est mieux que la fin. After c'est, spoken French says mieux, the comparative of bien, where English says « better ».",
+              "example" : "Alors, pour faire simple : le chemin, c'est mieux que la fin.",
+              "title" : "Mieux que: comparing two things"
+            },
+            {
+              "body" : "French can stack negative words after one ne: ne finis jamais rien = never finish anything. Finis is the tu imperative of finir, without tu.",
+              "example" : "Il ne dit pas : ne finis jamais rien.",
+              "title" : "Ne … jamais rien: two negative words"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "En 1881, Robert Louis Stevenson a un nouveau livre. Enfant, il était souvent malade, et maintenant aussi. Mais il écrit quand même beaucoup.",
+            "Dans un texte, on marche vers El Dorado, un endroit lointain. Et on espère le voir du haut d'une colline. Alors, pour faire simple : le chemin, c'est mieux que la fin.",
+            "Il ne dit pas : ne finis jamais rien. Pour lui, le meilleur, c'est d'espérer et de travailler. Tu connais ça, parce que tu apprends une langue !",
+            "En décembre 1894, il meurt aux Samoa. Le lendemain, des gens le portent en haut d'une colline. Et aujourd'hui, il repose sur une colline, comme dans son texte."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Verbs of coming, going and dying, like sortir and mourir, take être in the passé composé: un livre est sorti, il est mort.",
+              "example" : "En 1881, un livre de Robert Louis Stevenson est sorti à Londres.",
+              "title" : "Passé composé with être: est sorti, est mort"
+            },
+            {
+              "body" : "What someone did again and again takes the imparfait (il écrivait beaucoup), while a single event takes the passé composé (il est mort).",
+              "example" : "Mais il écrivait beaucoup.",
+              "title" : "Imparfait for a habit: il écrivait"
+            },
+            {
+              "body" : "Vouloir dire is the everyday way to say « to mean »: il voulait dire = he meant. In the past it is almost always in the imparfait.",
+              "example" : "Il ne voulait pas dire : ne finis jamais rien.",
+              "title" : "Vouloir dire: to mean"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1881, un livre de Robert Louis Stevenson est sorti à Londres. C'était un écrivain écossais, souvent malade, déjà quand il était enfant. Mais il écrivait beaucoup.",
+            "Un de ses textes, « El Dorado », parlait d'un endroit lointain. On n'y arrive jamais, mais on espère le voir du haut d'une colline. Il se termine comme ça : « voyager plein d'espoir vaut mieux qu'arriver ».",
+            "Il ne voulait pas dire : ne finis jamais rien. Il voulait dire : le meilleur, c'est d'espérer et de travailler. Quand on apprend une langue, on le sait bien !",
+            "Il est mort chez lui, aux Samoa, en décembre 1894, à 44 ans. Le lendemain, des Samoans l'ont porté en haut d'une colline très raide.",
+            "Aujourd'hui, il repose en haut d'une colline, comme dans son texte."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Avait choisi (had chosen) is the plus-que-parfait: the choice came before the day they carried him up, so French takes one more step back into the past.",
+              "example" : "Le lendemain, des Samoans l'ont porté sur le mont Vaea, l'endroit qu'il avait choisi.",
+              "title" : "Plus-que-parfait: qu'il avait choisi"
+            },
+            {
+              "body" : "Continuer à or continuer de + infinitive means to go on doing something; both are correct, and de becomes d' before a vowel: on continue d'espérer.",
+              "example" : "Dans un texte, « El Dorado », on n'atteint jamais le but, mais on continue d'espérer voir les flèches d'El Dorado du haut d'une colline.",
+              "title" : "Continuer à / de + infinitive"
+            },
+            {
+              "body" : "Ça (ne) veut (pas) dire que introduces what a sentence means or doesn't mean; the verb after que stays in the indicative: que les buts ne comptent pas.",
+              "example" : "Ça ne veut pas dire que les buts ne comptent pas.",
+              "title" : "Ça veut dire que: what something means"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1881, un livre de Robert Louis Stevenson est sorti à Londres. Stevenson est né à Édimbourg en 1850 et avait les bronches fragiles depuis l'enfance, mais il a continué à écrire.",
+            "Dans un texte, « El Dorado », on n'atteint jamais le but, mais on continue d'espérer voir les flèches d'El Dorado du haut d'une colline. Il se termine ainsi : « voyager plein d'espoir vaut mieux qu'arriver ».",
+            "Les anglophones le citent souvent ainsi : « mieux vaut voyager plein d'espoir qu'arriver ». Ça ne veut pas dire que les buts ne comptent pas. Le meilleur, c'est d'espérer et de travailler, et il y a toujours une autre colline.",
+            "Tous ceux qui apprennent une langue connaissent ça.",
+            "Stevenson a passé ses dernières années aux Samoa et est mort chez lui en décembre 1894, à 44 ans. Le lendemain, des Samoans l'ont porté sur le mont Vaea, l'endroit qu'il avait choisi. L'homme qui parlait d'une colline repose sur une colline."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Stevenson's line compares two infinitives used as nouns: voyager plein d'espoir vaut mieux qu'arriver. Que becomes qu' before the vowel of arriver.",
+              "example" : "Il se termine ainsi : « voyager plein d'espoir vaut mieux qu'arriver ».",
+              "title" : "The infinitive as the subject"
+            },
+            {
+              "body" : "Mieux vaut + infinitive (better to …) puts the verb after mieux, a set phrase from older French; the plain order is il vaut mieux voyager.",
+              "example" : "Les anglophones le citent plutôt ainsi : « mieux vaut voyager plein d'espoir qu'arriver ».",
+              "title" : "Mieux vaut: a fixed phrase with the verb second"
+            },
+            {
+              "body" : "En stands for a noun already named, here colline: il y en a une autre = there is another one (of them). French cannot drop it the way English drops « one ».",
+              "example" : "De toute façon, il n'est pas contre les objectifs : le meilleur, c'est espérer et travailler, et derrière chaque colline, il y en a une autre.",
+              "title" : "Il y en a une autre: en for « of them »"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1881, Robert Louis Stevenson, un Écossais né en 1850, a publié un recueil de textes à Londres. Depuis l'enfance, la toux et la fièvre ne le lâchaient pas. Pourtant, il écrivait.",
+            "Dans l'un d'eux, « El Dorado », on n'atteint jamais le but. Cet endroit n'existe sans doute pas, mais on espère toujours voir ses flèches du haut de la prochaine colline. Il se termine ainsi : « voyager plein d'espoir vaut mieux qu'arriver ».",
+            "Les anglophones le citent plutôt ainsi : « mieux vaut voyager plein d'espoir qu'arriver ». De toute façon, il n'est pas contre les objectifs : le meilleur, c'est espérer et travailler, et derrière chaque colline, il y en a une autre.",
+            "Quand on est à mi-chemin dans l'apprentissage d'une langue, on connaît ça.",
+            "Il a passé ses dernières années aux Samoa et est mort chez lui en décembre 1894, à 44 ans. Le lendemain, des Samoans ont porté son cercueil par un sentier raide jusqu'à l'endroit qu'il avait choisi, sur le mont Vaea. L'homme qui s'imaginait voir El Dorado du haut d'une colline est enterré sur une colline."
+          ]
+        }
+      ],
+      "summary" : "En 1881, un écrivain écossais souvent malade a mis dans un livre une phrase sur le chemin et l'arrivée, et quand on apprend une langue, on voit très bien de quoi il parle.",
+      "title" : "Voyager plein d'espoir",
+      "translationGroup" : "to-travel-hopefully"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-03",
+      "id" : "to-travel-hopefully-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "„Als Kind“ (as a child) opens a short look at the past, so the verb changes for one sentence: er ist → er war. The rest of the story stays in the present.",
+              "example" : "Als Kind war er oft krank, und er ist es immer noch.",
+              "title" : "Als Kind: one look back"
+            },
+            {
+              "body" : "To compare two things, German puts „als“ after the comparative: besser als das Ende. „Besser“ is the comparative of „gut“, never „mehr gut“.",
+              "example" : "Also einfach gesagt: Der Weg ist besser als das Ende.",
+              "title" : "Besser als: comparing two things"
+            },
+            {
+              "body" : "When „nicht“ negates the whole statement in a short present sentence, it comes right after the verb: er sagt nicht.",
+              "example" : "Er sagt nicht: Bring nie etwas zu Ende.",
+              "title" : "Nicht right after the verb"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "1881 hat Robert Louis Stevenson ein neues Buch. Als Kind war er oft krank, und er ist es immer noch. Aber er schreibt viel.",
+            "In einem Text wandern wir nach El Dorado, an einen fernen Ort. Wir hoffen, wir sehen ihn von einem Hügel. Also einfach gesagt: Der Weg ist besser als das Ende.",
+            "Er sagt nicht: Bring nie etwas zu Ende. Für ihn sind Hoffen und Arbeiten das Schöne daran. Das kennst du, denn du lernst eine Sprache!",
+            "Im Dezember 1894 stirbt er in Samoa. Am nächsten Tag tragen ihn die Leute auf einen Hügel. Jetzt ruht er dort oben, wie im Text."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells finished events in the Perfekt. Most verbs take „haben“ (hat geschrieben, haben getragen); verbs of change take „sein“ (ist erschienen, ist gestorben).",
+              "example" : "Er ist im Dezember 1894 zu Hause in Samoa gestorben, mit 44.",
+              "title" : "Perfekt with haben or sein"
+            },
+            {
+              "body" : "„Ankommen“ (to arrive) splits in a main clause: the verb stands second and „an“ goes to the end of the clause: wir kommen nie an.",
+              "example" : "Wir kommen nie an, aber wir hoffen, ihn von einem Hügel zu sehen.",
+              "title" : "Separable verb: wir kommen … an"
+            },
+            {
+              "body" : "„Schon“ before a time says something started early: schon als Kind = already when he was a child, where English says „even as a child“.",
+              "example" : "Er war ein Schriftsteller aus Schottland und schon als Kind oft krank.",
+              "title" : "Schon als Kind: already as a child"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "1881 ist in London ein Buch von Robert Louis Stevenson erschienen. Er war ein Schriftsteller aus Schottland und schon als Kind oft krank. Aber er hat viel geschrieben.",
+            "Sein Essay „El Dorado“ handelt von einem fernen Ort. Wir kommen nie an, aber wir hoffen, ihn von einem Hügel zu sehen. Am Ende steht: „hoffnungsvoll zu reisen ist besser als anzukommen“.",
+            "Er hat nicht gemeint: Bring nie etwas zu Ende. Er hat gemeint: Hoffen und Arbeiten sind das Schöne daran. Das kennt jeder, der eine Sprache lernt!",
+            "Er ist im Dezember 1894 zu Hause in Samoa gestorben, mit 44. Am nächsten Tag haben ihn Samoaner auf einen steilen Hügel getragen.",
+            "Jetzt ruht er oben auf dem Hügel, wie in seinem Essay."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The choice came before the day they carried him up, so German steps one further back: hatte + participle. In the relative clause the verb goes to the end.",
+              "example" : "Tags darauf haben ihn Samoaner auf den Berg Vaea getragen, den er sich ausgesucht hatte.",
+              "title" : "Plusquamperfekt: den er sich ausgesucht hatte"
+            },
+            {
+              "body" : "„Weiter“ with a verb means to keep doing it: wir hoffen weiter = we keep hoping. As one word in the Perfekt: er hat weitergeschrieben = he kept writing.",
+              "example" : "Im Essay „El Dorado“ kommen wir nie ans Ziel, aber wir hoffen weiter, seine Turmspitzen von einem Hügel zu sehen.",
+              "title" : "Weiter + verb: wir hoffen weiter"
+            },
+            {
+              "body" : "„Der“ after a comma can mean „who“ and refers back to der Mann; the verb of the relative clause goes to the end: der … geschrieben hat.",
+              "example" : "Der Mann, der über einen Hügel geschrieben hat, ruht auf einem.",
+              "title" : "Relative clause: der Mann, der …"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "1881 ist in London ein Buch von Robert Louis Stevenson erschienen. Er ist 1850 in Edinburgh geboren und hatte von klein auf eine schwache Lunge. Trotzdem hat er weitergeschrieben.",
+            "Im Essay „El Dorado“ kommen wir nie ans Ziel, aber wir hoffen weiter, seine Turmspitzen von einem Hügel zu sehen. Am Ende steht: „hoffnungsvoll zu reisen ist besser als anzukommen“.",
+            "Auf Englisch heißt es oft: „Es ist besser, hoffnungsvoll zu reisen, als anzukommen.“ Ziele sind ihm nicht egal. Hoffen und Arbeiten sind das Schöne, und es gibt immer einen nächsten Hügel.",
+            "Wer eine Sprache lernt, kennt das.",
+            "Stevenson hat seine letzten Jahre in Samoa verbracht und ist im Dezember 1894 zu Hause gestorben, mit 44. Tags darauf haben ihn Samoaner auf den Berg Vaea getragen, den er sich ausgesucht hatte. Der Mann, der über einen Hügel geschrieben hat, ruht auf einem."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A zu-infinitive can be the subject of a sentence: hoffnungsvoll zu reisen = travelling full of hope. With a separable verb the „zu“ goes inside it: ankommen → anzukommen.",
+              "example" : "Am Ende steht: „hoffnungsvoll zu reisen ist besser als anzukommen“.",
+              "title" : "Zu-infinitive as the subject"
+            },
+            {
+              "body" : "„Trotzdem“ (in spite of that) is an adverb, so it takes the first place in its clause and the verb follows straight away: trotzdem hat er geschrieben.",
+              "example" : "Seit seiner Kindheit hatten ihn Husten und Fieber geplagt, trotzdem hat er geschrieben.",
+              "title" : "Trotzdem: in spite of that"
+            },
+            {
+              "body" : "„Hinter“ takes the dative when it says where something is (hinter jedem Hügel) and the accusative for a movement to a place (hinter den Hügel).",
+              "example" : "So oder so ist er nicht gegen Ziele: Hoffen und Arbeiten sind das Schöne, und hinter jedem Hügel wartet der nächste.",
+              "title" : "Hinter + dative: hinter jedem Hügel"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "1881 hat der Schotte Robert Louis Stevenson, Jahrgang 1850, in London einen Essayband herausgebracht. Seit seiner Kindheit hatten ihn Husten und Fieber geplagt, trotzdem hat er geschrieben.",
+            "In „El Dorado“ kommen wir nie ans Ziel. Den Ort gibt es wohl nicht, aber wir hoffen weiter, seine Turmspitzen vom nächsten Hügel zu sehen. Am Ende steht: „hoffnungsvoll zu reisen ist besser als anzukommen“.",
+            "Auf Englisch heißt es meist: „Es ist besser, hoffnungsvoll zu reisen, als anzukommen.“ So oder so ist er nicht gegen Ziele: Hoffen und Arbeiten sind das Schöne, und hinter jedem Hügel wartet der nächste.",
+            "Wer mitten im Sprachenlernen steckt, kennt das Gefühl.",
+            "Er hat seine letzten Jahre in Samoa verbracht und ist im Dezember 1894 zu Hause gestorben, mit 44. Tags darauf haben Samoaner seinen Sarg einen steilen Weg auf den Berg Vaea hinaufgetragen, zum Platz, den er sich ausgesucht hatte. Der Mann, der über den Blick vom Hügel auf El Dorado geschrieben hat, liegt auf einem begraben."
+          ]
+        }
+      ],
+      "summary" : "1881 hat ein oft kranker Schriftsteller aus Schottland einen Satz über den Weg und das Ende in ein Buch geschrieben, und wer gerade eine Sprache lernt, versteht ihn sofort.",
+      "title" : "Hoffnungsvoll reisen",
+      "translationGroup" : "to-travel-hopefully"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-03",
+      "id" : "to-travel-hopefully-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "«De niño» (as a child) opens a short look at the past, so the verb moves to the imperfect for one sentence: tiene → tenía. The rest of the story stays in the present.",
+              "example" : "De niño, tenía mala salud, y todavía la tiene.",
+              "title" : "De niño: one look back"
+            },
+            {
+              "body" : "To compare two things, Spanish uses «mejor que»: el camino es mejor que el final. «Mejor» is the comparative of «bueno», so you don't say «más bueno» here.",
+              "example" : "Así que, en palabras sencillas: el camino es mejor que el final.",
+              "title" : "Mejor que: comparing two things"
+            },
+            {
+              "body" : "A negative command to a friend uses the subjunctive: termina → no termines. Spanish also stacks negatives: no termines nunca nada = never finish anything.",
+              "example" : "Pero no dice: no termines nunca nada.",
+              "title" : "No termines: a negative tú command"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "En 1881, Robert Louis Stevenson tiene un libro nuevo. De niño, tenía mala salud, y todavía la tiene. Pero escribe mucho.",
+            "En un texto suyo, caminamos hacia El Dorado, un lugar lejano. Y esperamos verlo desde una colina. Así que, en palabras sencillas: el camino es mejor que el final.",
+            "Pero no dice: no termines nunca nada. Para él, lo bueno es esperar y trabajar. ¡Tú lo sabes muy bien, porque estás aprendiendo un idioma!",
+            "En diciembre de 1894, Stevenson muere en Samoa. Al día siguiente, lo llevan a lo alto de una colina. Y ahora descansa en una colina, como en su texto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The pretérito indefinido tells finished events: salir → salió, morir → murió, llevar → llevaron. A state or a habit takes the imperfect: era, estaba, escribía.",
+              "example" : "Stevenson murió en su casa de Samoa en diciembre de 1894, a los 44 años.",
+              "title" : "Pretérito for events: salió, murió, llevaron"
+            },
+            {
+              "body" : "«Ya» pushes a fact further back than you'd expect: ya de niño estaba enfermo a menudo = he was often ill, already when he was small.",
+              "example" : "Era un escritor de Escocia, y ya de niño estaba enfermo a menudo.",
+              "title" : "Ya de niño: already as a child"
+            },
+            {
+              "body" : "«Querer decir» is how Spanish says to mean. For what someone meant, it usually goes in the imperfect: quería decir, no quería decir.",
+              "example" : "No quería decir: no termines nunca nada.",
+              "title" : "Querer decir: to mean"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1881, salió en Londres un libro de Robert Louis Stevenson. Era un escritor de Escocia, y ya de niño estaba enfermo a menudo. Pero escribía mucho.",
+            "Uno de sus ensayos, «El Dorado», hablaba de un lugar lejano. Nunca llegamos allí, pero esperamos verlo desde una colina. Termina así: «viajar con esperanza es mejor que llegar».",
+            "No quería decir: no termines nunca nada. Quería decir: lo bueno es esperar y trabajar. ¡Quien aprende un idioma lo sabe bien!",
+            "Stevenson murió en su casa de Samoa en diciembre de 1894, a los 44 años. Al día siguiente, unos samoanos lo llevaron a lo alto de una colina empinada.",
+            "Ahora descansa en lo alto de una colina, como en su ensayo."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Había elegido = he had chosen: the choice came before the day they carried him up, so Spanish takes one more step back with haber in the imperfect + participle.",
+              "example" : "Al día siguiente, unos samoanos lo llevaron a lo alto del monte Vaea, el lugar que había elegido.",
+              "title" : "Había elegido: one more step back"
+            },
+            {
+              "body" : "«Soler» + infinitive says what usually happens; with «se», nobody in particular does it: se suele citar así = people usually quote it like this.",
+              "example" : "En inglés, se suele citar así: «es mejor viajar con esperanza que llegar».",
+              "title" : "Se suele: what people usually do"
+            },
+            {
+              "body" : "After a denied «quiere decir que», the next verb goes into the subjunctive: no quiere decir que las metas no importen, not no importan.",
+              "example" : "No quiere decir que las metas no importen.",
+              "title" : "No quiere decir que + subjunctive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1881, salió en Londres un libro de Robert Louis Stevenson. Nació en Edimburgo en 1850 y estaba delicado del pecho desde niño, pero siguió escribiendo.",
+            "En un ensayo, «El Dorado», nunca alcanzamos la meta, pero seguimos con la esperanza de ver sus torres desde lo alto de una colina. Termina así: «viajar con esperanza es mejor que llegar».",
+            "En inglés, se suele citar así: «es mejor viajar con esperanza que llegar». No quiere decir que las metas no importen. Quiere decir que lo bueno es esperar y trabajar, y que siempre hay otra colina.",
+            "Todo el que aprende un idioma lo sabe.",
+            "Stevenson pasó sus últimos años en Samoa y murió en su casa en diciembre de 1894, a los 44 años. Al día siguiente, unos samoanos lo llevaron a lo alto del monte Vaea, el lugar que había elegido. El hombre que escribió sobre ver El Dorado desde una colina descansa en una."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Stevenson's line compares two infinitives used as nouns: viajar con esperanza es mejor que llegar. Spanish uses the bare infinitive here, never a gerund (not «viajando es mejor»).",
+              "example" : "Termina así: «viajar con esperanza es mejor que llegar».",
+              "title" : "An infinitive as the subject: viajar es mejor"
+            },
+            {
+              "body" : "«Aun así» means even so, in spite of that: he was always ill, and even so he wrote. Without an accent, «aun» here means even.",
+              "example" : "Las toses y las fiebres no lo dejaban en paz desde niño, y aun así escribía.",
+              "title" : "Aun así: in spite of that"
+            },
+            {
+              "body" : "«Cualquiera que» (anyone who) speaks of no one in particular, so its verb goes into the subjunctive: cualquiera que esté, not está.",
+              "example" : "Cualquiera que esté a medio camino de aprender un idioma conoce esa sensación.",
+              "title" : "Cualquiera que + subjunctive"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1881, Robert Louis Stevenson, un escocés nacido en 1850, publicó en Londres un libro de ensayos. Las toses y las fiebres no lo dejaban en paz desde niño, y aun así escribía.",
+            "En uno de ellos, «El Dorado», nunca alcanzamos la meta. Seguramente ese lugar ni existe, pero seguimos con la esperanza de ver sus torres desde lo alto de la próxima colina. Termina así: «viajar con esperanza es mejor que llegar».",
+            "En inglés, normalmente lo citan así: «es mejor viajar con esperanza que llegar». Sea como sea, no está en contra de las metas: lo bueno es esperar y trabajar, y detrás de cada colina hay otra.",
+            "Cualquiera que esté a medio camino de aprender un idioma conoce esa sensación.",
+            "Stevenson pasó sus últimos años en Samoa y murió en su casa en diciembre de 1894, a los 44 años. Al día siguiente, unos samoanos llevaron su ataúd por un camino empinado hasta el lugar que había elegido en el monte Vaea. El hombre que escribió sobre ver El Dorado desde lo alto de una colina está enterrado en una."
+          ]
+        }
+      ],
+      "summary" : "En 1881, un escritor escocés con mala salud puso en un libro una frase sobre el camino y el final, y quien está aprendiendo algo sabe muy bien de qué habla.",
+      "title" : "Viajar con esperanza",
+      "translationGroup" : "to-travel-hopefully"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-03",
+      "id" : "to-travel-hopefully-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Da bambino\" (as a child) opens a short look at the past, so the verb changes for one sentence: è → era. The rest of the story stays in the present.",
+              "example" : "Da bambino era spesso malato, e lo è ancora.",
+              "title" : "Da bambino + imperfect: one look back"
+            },
+            {
+              "body" : "To say one thing is better than another, Italian puts di after meglio: la strada è meglio della fine (di + la = della). In speech meglio is common after è; migliore is the adjective.",
+              "example" : "Quindi, in parole semplici: la strada è meglio della fine.",
+              "title" : "Meglio di: comparing two things"
+            },
+            {
+              "body" : "A negative order to one friend is non + the infinitive: finisci → non finire. Mai and niente can stack after it: in Italian two negatives don't cancel out.",
+              "example" : "Ma lui non dice: non finire mai niente.",
+              "title" : "Non + infinitive: telling a friend not to"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo nel 1881, e Robert Louis Stevenson ha un libro nuovo. Da bambino era spesso malato, e lo è ancora. Ma scrive tanto lo stesso.",
+            "In un suo testo, camminiamo verso El Dorado, un posto lontano. E speriamo di vederlo da una collina. Quindi, in parole semplici: la strada è meglio della fine.",
+            "Ma lui non dice: non finire mai niente. Per lui, sperare e lavorare sono la parte bella. Lo sai anche tu, perché stai imparando una lingua!",
+            "Nel dicembre del 1894 muore a Samoa. Il giorno dopo, la gente lo porta su una collina. E adesso riposa su una collina, proprio come nel suo testo."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Verbs of coming, going and changing state take essere, and the participle agrees with the subject: un libro è uscito, Stevenson è morto.",
+              "example" : "Nel 1881 è uscito a Londra un libro di Robert Louis Stevenson.",
+              "title" : "Passato prossimo with essere: è uscito, è morto"
+            },
+            {
+              "body" : "Descriptions and habits take the imperfetto (era uno scrittore, scriveva tanto); single events take the passato prossimo (è morto, l'hanno portato).",
+              "example" : "Ma scriveva tanto lo stesso.",
+              "title" : "Imperfetto for background: era, scriveva"
+            },
+            {
+              "body" : "\"Ci\" stands for a place you have just named, like English \"there\", and goes before the verb: non ci arriviamo mai = we never get there.",
+              "example" : "Non ci arriviamo mai, ma speriamo di vederlo da una collina.",
+              "title" : "Ci for a place: non ci arriviamo"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Nel 1881 è uscito a Londra un libro di Robert Louis Stevenson. Era uno scrittore scozzese, spesso malato, anche da bambino. Ma scriveva tanto lo stesso.",
+            "Un suo testo, «El Dorado», parlava di un posto lontano. Non ci arriviamo mai, ma speriamo di vederlo da una collina. Finisce così: «viaggiare pieni di speranza è meglio che arrivare».",
+            "Non voleva dire: non finire mai niente. Voleva dire: sperare e lavorare sono la parte bella. Chi impara una lingua lo sa bene!",
+            "È morto a casa sua, a Samoa, nel dicembre del 1894, a 44 anni. Il giorno dopo, dei samoani l'hanno portato su una collina ripida.",
+            "Adesso riposa in cima a una collina, proprio come nel suo testo."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Aveva scelto = he had chosen: the choice came before the day they carried him up, so Italian takes one more step back with avere in the imperfetto + the participle.",
+              "example" : "Il giorno dopo, dei samoani l'hanno portato sul monte Vaea, il posto che aveva scelto.",
+              "title" : "Trapassato prossimo: aveva scelto"
+            },
+            {
+              "body" : "\"Continuare a\" + an infinitive means to keep doing something: continuiamo a sperare = we keep hoping. Always a, never di.",
+              "example" : "In «El Dorado», un suo testo, non arriviamo mai alla meta, ma continuiamo a sperare di vederne le guglie da una collina.",
+              "title" : "Continuare a + infinitive"
+            },
+            {
+              "body" : "After a negative \"non vuol dire che\" (it doesn't mean that), Italian prefers the subjunctive: gli obiettivi contano → non vuol dire che non contino.",
+              "example" : "Non vuol dire che gli obiettivi non contino.",
+              "title" : "Non vuol dire che + subjunctive"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Nel 1881 è uscito a Londra un libro di Robert Louis Stevenson. Era nato a Edimburgo nel 1850 e fin da bambino aveva i polmoni deboli, ma ha continuato a scrivere.",
+            "In «El Dorado», un suo testo, non arriviamo mai alla meta, ma continuiamo a sperare di vederne le guglie da una collina. Finisce così: «viaggiare pieni di speranza è meglio che arrivare».",
+            "In inglese lo si cita spesso così: «è meglio viaggiare pieni di speranza che arrivare». Non vuol dire che gli obiettivi non contino. Vuol dire che sperare e lavorare sono la parte bella, e che c'è sempre un'altra collina.",
+            "Chi studia una lingua lo sa bene.",
+            "Stevenson ha passato gli ultimi anni a Samoa ed è morto a casa sua nel dicembre del 1894, a 44 anni. Il giorno dopo, dei samoani l'hanno portato sul monte Vaea, il posto che aveva scelto. L'uomo che ha scritto di una collina ora riposa in cima a una collina."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Stevenson's line compares two infinitives. Between two verbs Italian says meglio che, not meglio di: viaggiare è meglio che arrivare.",
+              "example" : "Finisce così: «viaggiare pieni di speranza è meglio che arrivare».",
+              "title" : "Infinitive as the subject: viaggiare è meglio"
+            },
+            {
+              "body" : "\"Eppure\" opens a clause that goes against what you'd expect: he was often ill, and yet he kept writing. It is stronger than ma and very common in speech.",
+              "example" : "Tosse e febbri lo perseguitavano fin da bambino, eppure continuava a scrivere.",
+              "title" : "Eppure: and yet"
+            },
+            {
+              "body" : "\"Ne\" stands for something already named, here a hill: ce n'è un'altra = there's another one. Before ne, ci becomes ce.",
+              "example" : "Comunque sia, non ha niente contro gli obiettivi: sperare e lavorare sono la parte bella, e oltre ogni collina ce n'è un'altra.",
+              "title" : "Ce n'è un'altra: ne for one more of them"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Nel 1881 Robert Louis Stevenson, uno scozzese nato nel 1850, ha pubblicato a Londra un libro di testi brevi. Tosse e febbri lo perseguitavano fin da bambino, eppure continuava a scrivere.",
+            "In uno di questi, «El Dorado», non raggiungiamo mai la meta. Probabilmente quel posto non esiste nemmeno, ma continuiamo a sperare di vederne le guglie dalla prossima collina. Finisce così: «viaggiare pieni di speranza è meglio che arrivare».",
+            "In inglese di solito lo citano così: «è meglio viaggiare pieni di speranza che arrivare». Comunque sia, non ha niente contro gli obiettivi: sperare e lavorare sono la parte bella, e oltre ogni collina ce n'è un'altra.",
+            "Chi è a metà strada con una lingua conosce bene questa sensazione.",
+            "Ha passato gli ultimi anni a Samoa ed è morto a casa sua nel dicembre del 1894, a 44 anni. Il giorno dopo, dei samoani hanno portato la sua bara su per un sentiero ripido, fino al posto che aveva scelto sul monte Vaea. L'uomo che ha scritto di vedere El Dorado dalla cima di una collina è sepolto proprio in cima a una collina."
+          ]
+        }
+      ],
+      "summary" : "Nel 1881 uno scrittore scozzese, spesso malato, ha messo in un libro una frase sulla strada e sulla meta, e chi sta imparando una lingua, a metà salita, la capisce ancora oggi.",
+      "title" : "Viaggiare pieni di speranza",
+      "translationGroup" : "to-travel-hopefully"
     }
   ]
 }
