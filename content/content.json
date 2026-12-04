@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 52,
-  "generatedAt" : "2026-12-03",
+  "contentVersion" : 53,
+  "generatedAt" : "2026-12-04",
   "glossary" : {
     "english" : [
       {
@@ -810,7 +810,8 @@
       },
       {
         "forms" : [
-          "bread"
+          "bread",
+          "bread's"
         ],
         "note" : "Used to make toast.",
         "pos" : "noun",
@@ -9580,7 +9581,8 @@
       },
       {
         "forms" : [
-          "favorite"
+          "favorite",
+          "favourite"
         ],
         "note" : "British English spells it \"favourite.\"",
         "pos" : "adjective",
@@ -12328,6 +12330,7 @@
       },
       {
         "forms" : [
+          "allow",
           "allowed",
           "allowing",
           "allows"
@@ -15637,7 +15640,8 @@
       },
       {
         "forms" : [
-          "saturday"
+          "saturday",
+          "saturday's"
         ],
         "note" : "Day name.",
         "pos" : "noun",
@@ -17756,6 +17760,7 @@
       {
         "forms" : [
           "melt",
+          "melted",
           "melts"
         ],
         "note" : "As in \"will melt together.\"",
@@ -26509,7 +26514,9 @@
       },
       {
         "forms" : [
-          "mention"
+          "mention",
+          "mentioned",
+          "mentions"
         ],
         "note" : "\"No book will mention him\" = no book will say anything about him.",
         "pos" : "verb",
@@ -29471,7 +29478,8 @@
       },
       {
         "forms" : [
-          "almond"
+          "almond",
+          "almonds"
         ],
         "note" : "Almond granita is one of the classic Sicilian flavours, made with almond milk.",
         "pos" : "noun",
@@ -31285,7 +31293,8 @@
       },
       {
         "forms" : [
-          "teaspoon"
+          "teaspoon",
+          "teaspoons"
         ],
         "note" : "In recipes, \"1 teaspoon\" is a measure, smaller than a tablespoon.",
         "pos" : "noun",
@@ -34964,6 +34973,217 @@
         "note" : "Mount Vaea is a 472-metre mountain on Upolu, Samoa, where Stevenson is buried.",
         "pos" : "noun",
         "translation" : "Vaea (a mountain in Samoa)"
+      },
+      {
+        "forms" : [
+          "1474"
+        ],
+        "note" : "Said \"fourteen seventy-four\": the year a hospital bill in Dresden first names Stollen.",
+        "pos" : "number",
+        "translation" : "1474"
+      },
+      {
+        "forms" : [
+          "1490"
+        ],
+        "note" : "Said \"fourteen ninety\": \"around 1490\" means a year or so either side.",
+        "pos" : "number",
+        "translation" : "1490"
+      },
+      {
+        "forms" : [
+          "175"
+        ],
+        "note" : "Said \"a hundred and seventy-five\": here an oven temperature in degrees Celsius.",
+        "pos" : "number",
+        "translation" : "175"
+      },
+      {
+        "forms" : [
+          "250"
+        ],
+        "note" : "Said \"two hundred and fifty\": 250 g flour = two hundred and fifty grams.",
+        "pos" : "number",
+        "translation" : "250"
+      },
+      {
+        "forms" : [
+          "albrecht"
+        ],
+        "note" : "Duke Albrecht of Saxony (1443–1500), brother of Elector Ernst.",
+        "pos" : "other",
+        "translation" : "Albrecht (a German first name)"
+      },
+      {
+        "forms" : [
+          "ernst"
+        ],
+        "note" : "Elector Ernst of Saxony (1441–1486), who ruled Saxony with his brother Albrecht.",
+        "pos" : "other",
+        "translation" : "Ernst (a German first name)"
+      },
+      {
+        "forms" : [
+          "baking"
+        ],
+        "note" : "Baking powder is a white powder that makes a cake rise without yeast.",
+        "pos" : "noun",
+        "translation" : "cooking bread and cakes in an oven"
+      },
+      {
+        "forms" : [
+          "bill"
+        ],
+        "note" : "A hospital bill = a list of what the hospital paid for or must be paid for.",
+        "pos" : "noun",
+        "translation" : "a paper that shows how much you must pay"
+      },
+      {
+        "forms" : [
+          "dresden",
+          "dresden's"
+        ],
+        "note" : "Capital of Saxony, famous for its Stollen; Dresden's = belonging to Dresden.",
+        "pos" : "noun",
+        "translation" : "Dresden (a city in eastern Germany)"
+      },
+      {
+        "forms" : [
+          "fasted",
+          "fasting"
+        ],
+        "note" : "Not \"fast\" = quick: to fast is to go without some food; the weeks of fasting = weeks when butter and milk were not allowed.",
+        "pos" : "verb",
+        "translation" : "eating little or no food, or no rich food, for a time"
+      },
+      {
+        "forms" : [
+          "giant"
+        ],
+        "note" : "A giant one = a very big one; also a noun for a huge person in stories.",
+        "pos" : "adjective",
+        "translation" : "very, very big"
+      },
+      {
+        "forms" : [
+          "icing"
+        ],
+        "note" : "Icing sugar is very fine white sugar, like powder (US: powdered sugar).",
+        "pos" : "noun",
+        "translation" : "a sweet covering for cakes"
+      },
+      {
+        "forms" : [
+          "knead"
+        ],
+        "note" : "Knead in = work something into the dough with your hands.",
+        "pos" : "verb",
+        "translation" : "to press and fold dough with your hands"
+      },
+      {
+        "forms" : [
+          "lengthwise"
+        ],
+        "note" : "Fold it lengthwise = fold it from one long side to the other.",
+        "pos" : "adverb",
+        "translation" : "along the long side"
+      },
+      {
+        "forms" : [
+          "margarine"
+        ],
+        "note" : "Dresden's Stollen rules forbid margarine: only real butter.",
+        "pos" : "noun",
+        "translation" : "a soft fat made from plant oils, used like butter"
+      },
+      {
+        "forms" : [
+          "off-limits"
+        ],
+        "note" : "Informal: butter was off-limits = you weren't allowed to have it.",
+        "pos" : "adjective",
+        "translation" : "not allowed"
+      },
+      {
+        "forms" : [
+          "oval"
+        ],
+        "note" : "Shape an oval = make the dough into a long, round shape.",
+        "pos" : "noun",
+        "translation" : "a shape like an egg, longer than it is wide"
+      },
+      {
+        "forms" : [
+          "parade"
+        ],
+        "note" : "\"On parade\" = taking part in a parade, being shown to the crowd.",
+        "pos" : "noun",
+        "translation" : "a festive procession through the streets"
+      },
+      {
+        "forms" : [
+          "parades"
+        ],
+        "note" : "He/she/it form of \"to parade\": Dresden parades a giant Stollen through the old town.",
+        "pos" : "verb",
+        "translation" : "carries or shows something through the streets in a parade"
+      },
+      {
+        "forms" : [
+          "pope"
+        ],
+        "note" : "Written with a capital P before a name or for one person: the Pope.",
+        "pos" : "noun",
+        "translation" : "the head of the Catholic Church"
+      },
+      {
+        "forms" : [
+          "powder"
+        ],
+        "note" : "Baking powder makes dough rise in the oven.",
+        "pos" : "noun",
+        "translation" : "a dry substance made of very small grains"
+      },
+      {
+        "forms" : [
+          "quark"
+        ],
+        "note" : "Common in Germany for baking; thick Greek yoghurt or curd cheese can stand in.",
+        "pos" : "noun",
+        "translation" : "a soft, fresh white cheese, like thick yoghurt"
+      },
+      {
+        "forms" : [
+          "rulers"
+        ],
+        "note" : "Plural of \"ruler\": Saxony's rulers = the men who governed Saxony.",
+        "pos" : "noun",
+        "translation" : "people who rule a country"
+      },
+      {
+        "forms" : [
+          "saxony",
+          "saxony's"
+        ],
+        "note" : "Dresden is its capital; Saxony's = belonging to Saxony.",
+        "pos" : "noun",
+        "translation" : "Saxony (a region in eastern Germany)"
+      },
+      {
+        "forms" : [
+          "stollen"
+        ],
+        "note" : "A German word kept in English; today's Stollen is rich, but in 1474 it was plain bread.",
+        "pos" : "noun",
+        "translation" : "Stollen (a German loaf with dried fruit, eaten at Christmas)"
+      },
+      {
+        "forms" : [
+          "zest"
+        ],
+        "note" : "Lemon zest gives a fresh smell; grate only the yellow part.",
+        "pos" : "noun",
+        "translation" : "the thin, coloured outside of a lemon or orange, grated"
       }
     ],
     "french" : [
@@ -42145,6 +42365,7 @@
       },
       {
         "forms" : [
+          "défile",
           "défilent",
           "défiler",
           "défilé"
@@ -50472,6 +50693,7 @@
       },
       {
         "forms" : [
+          "replie",
           "replier",
           "repliez"
         ],
@@ -54068,7 +54290,7 @@
           "levure"
         ],
         "gender" : "feminine",
-        "note" : "A baking ingredient.",
+        "note" : "A baking ingredient. « Levure chimique » = baking powder (not yeast).",
         "pos" : "noun",
         "translation" : "yeast"
       },
@@ -74239,7 +74461,7 @@
           "glace"
         ],
         "gender" : "feminine",
-        "note" : "Feminine: « la glace » = ice; it also means ice cream and, in some uses, a mirror.",
+        "note" : "Feminine: « la glace » = ice; it also means ice cream and, in some uses, a mirror. « Sucre glace » = icing sugar.",
         "pos" : "noun",
         "translation" : "ice"
       },
@@ -75233,6 +75455,8 @@
       },
       {
         "forms" : [
+          "amandes",
+          "d'amandes",
           "l'amande"
         ],
         "gender" : "feminine",
@@ -82168,6 +82392,269 @@
         "note" : "Plural of anglophone, someone whose language is English; the same idea as francophone for French.",
         "pos" : "noun",
         "translation" : "English speakers"
+      },
+      {
+        "forms" : [
+          "1474"
+        ],
+        "note" : "Read « mille quatre cent soixante-quatorze »; a year takes en: en 1474.",
+        "pos" : "number",
+        "translation" : "1474"
+      },
+      {
+        "forms" : [
+          "1490"
+        ],
+        "note" : "Read « mille quatre cent quatre-vingt-dix »; vers 1490 = around 1490.",
+        "pos" : "number",
+        "translation" : "1490"
+      },
+      {
+        "forms" : [
+          "175"
+        ],
+        "note" : "Read « cent soixante-quinze »; à 175 degrés = at 175 degrees (oven temperature).",
+        "pos" : "number",
+        "translation" : "175"
+      },
+      {
+        "forms" : [
+          "250"
+        ],
+        "note" : "Read « deux cent cinquante », with no s on cent when a number follows: 250 g de farine.",
+        "pos" : "number",
+        "translation" : "250"
+      },
+      {
+        "forms" : [
+          "stollen"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine in French: le Stollen, a German loaf with dried fruit, white with sugar, baked for Christmas; the name stays German.",
+        "pos" : "noun",
+        "translation" : "Stollen (a German fruit bread)"
+      },
+      {
+        "forms" : [
+          "dresde"
+        ],
+        "gender" : "feminine",
+        "note" : "French name of Dresden, the capital of Saxony in eastern Germany; à Dresde = in Dresden.",
+        "pos" : "noun",
+        "translation" : "Dresden"
+      },
+      {
+        "forms" : [
+          "saxe"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: la Saxe, the German region around Dresden; les souverains de Saxe = Saxony's rulers.",
+        "pos" : "noun",
+        "translation" : "Saxony"
+      },
+      {
+        "forms" : [
+          "ernst"
+        ],
+        "note" : "A German first name, here one of the two rulers of Saxony who asked the Pope about butter.",
+        "pos" : "other",
+        "translation" : "Ernst (a first name)"
+      },
+      {
+        "forms" : [
+          "albrecht"
+        ],
+        "note" : "A German first name, here Ernst's co-ruler of Saxony.",
+        "pos" : "other",
+        "translation" : "Albrecht (a first name)"
+      },
+      {
+        "forms" : [
+          "facture"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: une facture, the paper that says what you owe; une facture d'hôpital = a hospital bill.",
+        "pos" : "noun",
+        "translation" : "bill, invoice"
+      },
+      {
+        "forms" : [
+          "jeûne"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: le jeûne, a time of going without some foods; not the adjective jeune (young), which has no circumflex.",
+        "pos" : "noun",
+        "translation" : "fasting, a fast"
+      },
+      {
+        "forms" : [
+          "souverains"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of souverain (masculine), a king, a prince or a duke who rules a land; une souveraine for a woman.",
+        "pos" : "noun",
+        "translation" : "rulers, sovereigns"
+      },
+      {
+        "forms" : [
+          "pape"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: le pape, the head of the Catholic Church; French writes it with a small p.",
+        "pos" : "noun",
+        "translation" : "Pope"
+      },
+      {
+        "forms" : [
+          "allez"
+        ],
+        "note" : "Literally « you go » (aller), but at the start of a sentence it cheers a friend on: allez, on fait un gâteau = come on, let's make a cake.",
+        "pos" : "interjection",
+        "translation" : "come on, go on (to start something)"
+      },
+      {
+        "forms" : [
+          "coque"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: la coque, a hard shell; les fruits à coque = nuts (almonds, walnuts, hazelnuts), the words used for nut allergies.",
+        "pos" : "noun",
+        "translation" : "shell"
+      },
+      {
+        "forms" : [
+          "géant"
+        ],
+        "note" : "Masculine adjective, after the noun: un Stollen géant = a giant Stollen; feminine géante; also a noun, un géant = a giant.",
+        "pos" : "adjective",
+        "translation" : "giant"
+      },
+      {
+        "forms" : [
+          "interdisent"
+        ],
+        "note" : "Present of interdire (to forbid), ils/elles form: les règles interdisent la margarine = the rules forbid margarine.",
+        "pos" : "verb",
+        "translation" : "forbid, ban"
+      },
+      {
+        "forms" : [
+          "interdit",
+          "interdits"
+        ],
+        "note" : "Past participle of interdire used as an adjective: le beurre était interdit; plural interdits, feminine interdite. Also the present il interdit (he forbids).",
+        "pos" : "adjective",
+        "translation" : "forbidden, not allowed"
+      },
+      {
+        "forms" : [
+          "l'interdiction"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: une interdiction, a rule saying no; lever l'interdiction = to lift the ban.",
+        "pos" : "noun",
+        "translation" : "the ban"
+      },
+      {
+        "forms" : [
+          "chimique"
+        ],
+        "note" : "Levure chimique = baking powder, the raising powder for cakes, not yeast: levure alone is yeast (levure de boulanger).",
+        "pos" : "adjective",
+        "translation" : "chemical; (levure chimique) baking powder"
+      },
+      {
+        "forms" : [
+          "badigeonne-la",
+          "badigeonne-le"
+        ],
+        "note" : "Tu imperative of badigeonner (to brush a liquid onto something) + la/le: badigeonne-le de beurre fondu = brush it with melted butter.",
+        "pos" : "verb",
+        "translation" : "brush it (with)"
+      },
+      {
+        "forms" : [
+          "noie-le"
+        ],
+        "note" : "Tu imperative of noyer (to drown) + le; in the kitchen, playfully: noie-le sous le sucre glace = cover it in a thick layer of icing sugar.",
+        "pos" : "verb",
+        "translation" : "drown it, cover it thickly"
+      },
+      {
+        "forms" : [
+          "contentaient"
+        ],
+        "note" : "Imparfait of se contenter de, ils form: ils se contentaient d'huile = they made do with oil, a habit in the past.",
+        "pos" : "verb",
+        "translation" : "made do with, settled for"
+      },
+      {
+        "forms" : [
+          "d'autoriser"
+        ],
+        "note" : "Infinitive autoriser after de: demander à quelqu'un d'autoriser quelque chose = to ask someone to allow something.",
+        "pos" : "verb",
+        "translation" : "to allow"
+      },
+      {
+        "forms" : [
+          "mentionné"
+        ],
+        "note" : "Past participle of mentionner (to mention); passé composé: une facture a mentionné un pain = a bill mentioned a bread.",
+        "pos" : "verb",
+        "translation" : "mentioned"
+      },
+      {
+        "forms" : [
+          "plie"
+        ],
+        "note" : "Tu imperative of plier (to fold): plie la pâte = fold the dough. The -er verb drops the s of tu plies.",
+        "pos" : "verb",
+        "translation" : "fold"
+      },
+      {
+        "forms" : [
+          "plie-le"
+        ],
+        "note" : "Tu imperative of plier + le (it): plie-le dans la longueur = fold it lengthwise; the pronoun comes after the verb, with a hyphen.",
+        "pos" : "verb",
+        "translation" : "fold it"
+      },
+      {
+        "forms" : [
+          "parade"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: une parade, a show that moves through the streets; en parade = on parade. Un défilé says the same.",
+        "pos" : "noun",
+        "translation" : "parade"
+      },
+      {
+        "forms" : [
+          "longueur"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine: la longueur; dans la longueur = lengthwise, along the long side.",
+        "pos" : "noun",
+        "translation" : "length"
+      },
+      {
+        "forms" : [
+          "ovale"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine as a noun: un ovale, an egg-like shape; forme un ovale = shape an oval. Also an adjective: une table ovale.",
+        "pos" : "noun",
+        "translation" : "oval"
+      },
+      {
+        "forms" : [
+          "zeste"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: le zeste, the thin coloured outer skin of a lemon or an orange, grated into a dough: du zeste de citron.",
+        "pos" : "noun",
+        "translation" : "zest"
       }
     ],
     "german" : [
@@ -87973,9 +88460,14 @@
           "arbeite",
           "arbeiten"
         ],
-        "note" : "Infinitive or plural present of arbeiten. Separable: … zusammen = zusammenarbeiten, to work together; „Sie arbeiten nicht zusammen“ = they don't work together.",
+        "note" : "Infinitive or plural present of arbeiten. Separable: … zusammen = zusammenarbeiten, to work together; „Sie arbeiten nicht zusammen“ = they don't work together; … ein = einarbeiten, to work in (an ingredient); „Arbeite 125 g weiche Butter … ein“ = work in 125 g of soft butter.",
         "pos" : "verb",
         "separable" : [
+          {
+            "particle" : "ein",
+            "translation" : "to work in (an ingredient)",
+            "verb" : "einarbeiten"
+          },
           {
             "particle" : "zusammen",
             "translation" : "to work together",
@@ -89942,7 +90434,7 @@
           "lass",
           "lassen"
         ],
-        "note" : "Forms of lassen; „lass!“ is the du imperative, and with an infinitive at the end it means let: „Lass 50 g Butter schmelzen“ = let 50 g of butter melt. Separable: … nieder = sich niederlassen, to settle down; … rein = reinlassen, to let in; „lass die Luft rein“ = let the air in; … aus = auslassen, to render (melt the fat out); „Lass 100 g Guanciale langsam aus“ = render 100 g of guanciale slowly.",
+        "note" : "Forms of lassen; „lass!“ is the du imperative, and with an infinitive at the end it means let: „Lass 50 g Butter schmelzen“ = let 50 g of butter melt. Separable: … nieder = sich niederlassen, to settle down; … rein = reinlassen, to let in; „lass die Luft rein“ = let the air in; … aus = auslassen, to render (melt the fat out); „Lass 100 g Guanciale langsam aus“ = render 100 g of guanciale slowly; … weg = weglassen, to leave out; „Lass die Mandeln weg“ = leave out the almonds.",
         "pos" : "verb",
         "separable" : [
           {
@@ -89959,6 +90451,11 @@
             "particle" : "rein",
             "translation" : "to let in",
             "verb" : "reinlassen"
+          },
+          {
+            "particle" : "weg",
+            "translation" : "to leave out",
+            "verb" : "weglassen"
           }
         ],
         "translation" : "to let, leave"
@@ -90664,7 +91161,8 @@
       {
         "forms" : [
           "schlicht",
-          "schlichte"
+          "schlichte",
+          "schlichtes"
         ],
         "note" : "Case-inflected forms of schlicht.",
         "pos" : "adjective",
@@ -95028,6 +95526,7 @@
       },
       {
         "forms" : [
+          "forme",
           "formen",
           "formst",
           "formt"
@@ -131949,6 +132448,338 @@
         "note" : "Wir-form and infinitive: to go a long way on foot; „wir wandern nach El Dorado“ = we walk towards El Dorado, the journey, not the arrival.",
         "pos" : "verb",
         "translation" : "to walk, to hike"
+      },
+      {
+        "forms" : [
+          "1474"
+        ],
+        "note" : "Read „vierzehnhundertvierundsiebzig“; a year alone needs no „im“: „1474 nennt eine Rechnung …“ = in 1474, a bill names …",
+        "pos" : "number",
+        "translation" : "1474"
+      },
+      {
+        "forms" : [
+          "1490"
+        ],
+        "note" : "Read „vierzehnhundertneunzig“: „um 1490“ = around 1490.",
+        "pos" : "number",
+        "translation" : "1490"
+      },
+      {
+        "forms" : [
+          "175"
+        ],
+        "note" : "Read „hundertfünfundsiebzig“: „bei 175 Grad“ = at 175 degrees.",
+        "pos" : "number",
+        "translation" : "175, a hundred and seventy-five"
+      },
+      {
+        "forms" : [
+          "rechnung"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Rechnung, plural die Rechnungen: the paper that says what you must pay; „eine Rechnung von einem Krankenhaus“ = a bill from a hospital.",
+        "pos" : "noun",
+        "translation" : "bill, invoice"
+      },
+      {
+        "forms" : [
+          "krankenhausrechnung"
+        ],
+        "gender" : "feminine",
+        "note" : "Krankenhaus (hospital) + Rechnung (bill); a compound takes the gender of its last part: die Krankenhausrechnung.",
+        "pos" : "noun",
+        "translation" : "hospital bill"
+      },
+      {
+        "forms" : [
+          "dresden",
+          "dresdens"
+        ],
+        "gender" : "neuter",
+        "note" : "The capital of Saxony, in the east of Germany; „Dresdens Altstadt“ = Dresden's old town, with the genitive -s.",
+        "pos" : "noun",
+        "translation" : "Dresden"
+      },
+      {
+        "forms" : [
+          "stollen"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Stollen, the same in the plural; today a rich loaf with butter, raisins and icing sugar, but in 1474 just flour and water. (Der Stollen is also a mine tunnel.)",
+        "pos" : "noun",
+        "translation" : "Stollen (a long German loaf, today a Christmas bake)"
+      },
+      {
+        "forms" : [
+          "quarkstollen"
+        ],
+        "gender" : "masculine",
+        "note" : "Quark + Stollen: a quick Stollen made with quark and baking powder instead of yeast; one word in German.",
+        "pos" : "noun",
+        "translation" : "quark Stollen"
+      },
+      {
+        "forms" : [
+          "riesenstollen"
+        ],
+        "gender" : "masculine",
+        "note" : "Riesen- (giant) + Stollen; „Riesen-“ in front of a noun makes it huge: der Riesenstollen.",
+        "pos" : "noun",
+        "translation" : "giant Stollen"
+      },
+      {
+        "forms" : [
+          "stollen-regeln"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Stollen-Regeln (plural of die Regel): here the rules for Stollen in Dresden, which forbid margarine; the hyphen joins a name to a common noun.",
+        "pos" : "noun",
+        "translation" : "Stollen rules"
+      },
+      {
+        "forms" : [
+          "fastenwochen"
+        ],
+        "gender" : "feminine",
+        "note" : "Fasten (fasting: going without some foods for a time, not „fast“ = quick) + Wochen (weeks): die Fastenwochen, plural of die Fastenwoche.",
+        "pos" : "noun",
+        "translation" : "weeks of fasting"
+      },
+      {
+        "forms" : [
+          "fasten"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Fasten: going without some foods for a time; „beim Fasten“ = when people fast, while fasting. Also the verb fasten (to fast).",
+        "pos" : "noun",
+        "translation" : "fasting; to fast"
+      },
+      {
+        "forms" : [
+          "sachsens"
+        ],
+        "gender" : "neuter",
+        "note" : "Genitive of Sachsen (Saxony), a region in the east of Germany: „Sachsens Herrscher“ = Saxony's rulers; a name takes -s and goes before the noun.",
+        "pos" : "noun",
+        "translation" : "Saxony's"
+      },
+      {
+        "forms" : [
+          "herrscher"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Herrscher, the same in the plural: someone who rules a land; from herrschen (to rule).",
+        "pos" : "noun",
+        "translation" : "ruler, rulers"
+      },
+      {
+        "forms" : [
+          "papst"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Papst, accusative den Papst: the head of the Catholic Church in Rome.",
+        "pos" : "noun",
+        "translation" : "the Pope"
+      },
+      {
+        "forms" : [
+          "verbieten"
+        ],
+        "note" : "Verbieten, plural present: „die Regeln verbieten Margarine“ = the rules forbid margarine; the participle is verboten.",
+        "pos" : "verb",
+        "translation" : "to forbid; (they) forbid"
+      },
+      {
+        "forms" : [
+          "erlauben"
+        ],
+        "note" : "Erlauben, infinitive and plural present: „die Regeln erlauben keine Margarine“ = the rules don't allow margarine; „Butter zu erlauben“ = to allow butter.",
+        "pos" : "verb",
+        "translation" : "to allow; (they) allow"
+      },
+      {
+        "forms" : [
+          "quark"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Quark: a soft fresh cheese, like a thick plain yoghurt; colloquially also „nonsense“ („Red keinen Quark!“ = don't talk nonsense).",
+        "pos" : "noun",
+        "translation" : "quark (a soft fresh cheese)"
+      },
+      {
+        "forms" : [
+          "mandeln"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Mandel (almond); „Lass die Mandeln weg“ = leave out the almonds.",
+        "pos" : "noun",
+        "translation" : "almonds"
+      },
+      {
+        "forms" : [
+          "puderzucker"
+        ],
+        "gender" : "masculine",
+        "note" : "Puder (powder) + Zucker (sugar): der Puderzucker, the fine white sugar on top of a Stollen.",
+        "pos" : "noun",
+        "translation" : "icing sugar, powdered sugar"
+      },
+      {
+        "forms" : [
+          "klapp"
+        ],
+        "note" : "Du imperative of klappen. Separable: … um = umklappen, to fold over; „Klapp den Teig um“ = fold the dough over; „klapp es längs um“ = fold it over lengthwise.",
+        "pos" : "verb",
+        "separable" : [
+          {
+            "particle" : "um",
+            "translation" : "to fold over",
+            "verb" : "umklappen"
+          }
+        ],
+        "translation" : "fold; (… um) fold over"
+      },
+      {
+        "forms" : [
+          "backpulver"
+        ],
+        "gender" : "neuter",
+        "note" : "Backen (to bake) + Pulver (powder): das Backpulver makes a cake rise without yeast.",
+        "pos" : "noun",
+        "translation" : "baking powder"
+      },
+      {
+        "forms" : [
+          "bestreich"
+        ],
+        "note" : "Du imperative of bestreichen (to brush or spread a surface with something): „Bestreich ihn mit zerlassener Butter“ = brush it with melted butter.",
+        "pos" : "verb",
+        "translation" : "brush, spread (with)"
+      },
+      {
+        "forms" : [
+          "zerlassener"
+        ],
+        "note" : "From zerlassen (to melt butter or fat); -er after „mit“ with a feminine noun and no article: „mit zerlassener Butter“ = with melted butter.",
+        "pos" : "adjective",
+        "translation" : "melted"
+      },
+      {
+        "forms" : [
+          "erwähnt"
+        ],
+        "note" : "Partizip II of erwähnen (to mention): „hat … erwähnt“ = mentioned; also the er/sie/es present: „Der Butterbrief erwähnt kein Brot“ = the Butter Letter mentions no bread.",
+        "pos" : "verb",
+        "translation" : "mentioned; mentions"
+      },
+      {
+        "forms" : [
+          "zitronenschale"
+        ],
+        "gender" : "feminine",
+        "note" : "Zitrone (lemon) + Schale (peel, skin): die Zitronenschale; in a recipe, the grated yellow outside of the lemon.",
+        "pos" : "noun",
+        "translation" : "lemon zest, lemon peel"
+      },
+      {
+        "forms" : [
+          "knete"
+        ],
+        "note" : "Du imperative of kneten (to knead). Separable: … unter = unterkneten, to knead in; „Knete 125 g weiche Butter … unter“ = knead in 125 g of soft butter.",
+        "pos" : "verb",
+        "separable" : [
+          {
+            "particle" : "unter",
+            "translation" : "to knead in",
+            "verb" : "unterkneten"
+          }
+        ],
+        "translation" : "knead; (… unter) knead in"
+      },
+      {
+        "forms" : [
+          "oval"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Oval, plural die Ovale: an egg shape; the stress is on the second syllable, „o-VAL“.",
+        "pos" : "noun",
+        "translation" : "oval"
+      },
+      {
+        "forms" : [
+          "längs"
+        ],
+        "note" : "Along the long side: „klapp es längs um“ = fold it over lengthwise; the same as „der Länge nach“.",
+        "pos" : "adverb",
+        "translation" : "lengthwise, along"
+      },
+      {
+        "forms" : [
+          "begrab"
+        ],
+        "note" : "Du imperative of begraben (to bury); in the kitchen, to cover something completely: „begrab es unter Puderzucker“ = bury it under icing sugar.",
+        "pos" : "verb",
+        "translation" : "bury"
+      },
+      {
+        "forms" : [
+          "tabu"
+        ],
+        "note" : "Not allowed, not to be touched; it never changes its ending: „Butter und Milch waren tabu“ = butter and milk were off-limits.",
+        "pos" : "adjective",
+        "translation" : "off-limits, taboo"
+      },
+      {
+        "forms" : [
+          "auskommen"
+        ],
+        "note" : "Auskommen (aus + kommen) after a modal stays in one piece at the end: „mussten mit Öl auskommen“ = had to make do with oil; „mit etwas auskommen“ = to manage with something.",
+        "pos" : "verb",
+        "translation" : "to manage, to make do"
+      },
+      {
+        "forms" : [
+          "aufzuheben"
+        ],
+        "note" : "Zu-infinitive of aufheben (auf + heben); with a separable verb the „zu“ goes inside: „das Verbot aufzuheben“ = to lift the ban.",
+        "pos" : "verb",
+        "translation" : "to lift (a ban), to cancel"
+      },
+      {
+        "forms" : [
+          "albrecht"
+        ],
+        "note" : "A man's first name; here Albrecht, who ruled Saxony together with his brother Ernst.",
+        "pos" : "other",
+        "translation" : "Albrecht (a first name)"
+      },
+      {
+        "forms" : [
+          "butterbrief"
+        ],
+        "gender" : "masculine",
+        "note" : "Butter + Brief (letter): der Butterbrief, the old name for the Pope's letter that allowed butter in times of fasting; it says nothing about bread.",
+        "pos" : "noun",
+        "translation" : "Butter Letter"
+      },
+      {
+        "forms" : [
+          "lieblingsgeschichte"
+        ],
+        "gender" : "feminine",
+        "note" : "Lieblings- (favourite) + Geschichte (story); „Lieblings-“ in front of any noun makes it your favourite: Lieblingsessen, Lieblingslied.",
+        "pos" : "noun",
+        "translation" : "favourite story"
+      },
+      {
+        "forms" : [
+          "brots"
+        ],
+        "gender" : "neuter",
+        "note" : "Genitive of das Brot: „die Lieblingsgeschichte dieses Brots“ = this bread's favourite story; Brotes is the longer form.",
+        "pos" : "noun",
+        "translation" : "of the bread, the bread's"
       }
     ],
     "italian" : [
@@ -141268,6 +142099,7 @@
       {
         "forms" : [
           "ripiega",
+          "ripiegalo",
           "ripiegare"
         ],
         "note" : "From ripiegare.",
@@ -146359,7 +147191,7 @@
           "lievitato",
           "lievito"
         ],
-        "note" : "Il lievito (masculine) = yeast; \"lievito di birra\" = baker's yeast, \"lievito madre\" = sourdough starter. Lievitato = risen (dough), the past participle of lievitare.",
+        "note" : "Il lievito (masculine) = yeast; \"lievito di birra\" = baker's yeast, \"lievito madre\" = sourdough starter, \"lievito per dolci\" = baking powder. Lievitato = risen (dough), the past participle of lievitare.",
         "pos" : "noun",
         "translation" : "yeast; (lievitato) risen (dough)"
       },
@@ -146694,6 +147526,7 @@
       },
       {
         "forms" : [
+          "nomina",
           "nominare"
         ],
         "note" : "Infinitive.",
@@ -149819,6 +150652,7 @@
       },
       {
         "forms" : [
+          "d'ospedale",
           "ospedale"
         ],
         "gender" : "masculine",
@@ -151661,6 +152495,7 @@
       },
       {
         "forms" : [
+          "permessi",
           "permesso",
           "permette",
           "permettere"
@@ -158496,7 +159331,8 @@
       },
       {
         "forms" : [
-          "vieta"
+          "vieta",
+          "vietano"
         ],
         "note" : "Present of vietare (lui/lei); vietato = forbidden, as on signs.",
         "pos" : "verb",
@@ -167548,7 +168384,8 @@
       },
       {
         "forms" : [
-          "mandorla"
+          "mandorla",
+          "mandorle"
         ],
         "gender" : "feminine",
         "note" : "La mandorla; « granita di mandorla » = almond granita.",
@@ -169020,6 +169857,7 @@
       {
         "forms" : [
           "sepolto",
+          "seppelliscilo",
           "seppelliscono"
         ],
         "note" : "From seppellire: lo seppelliscono = they bury him; the past participle is irregular, sepolto (è stato sepolto = he was buried).",
@@ -169588,6 +170426,7 @@
       },
       {
         "forms" : [
+          "cucchiaini",
           "cucchiaino"
         ],
         "gender" : "masculine",
@@ -174022,6 +174861,253 @@
         "note" : "La bara: hanno portato la sua bara = they carried his coffin.",
         "pos" : "noun",
         "translation" : "coffin"
+      },
+      {
+        "forms" : [
+          "1474"
+        ],
+        "note" : "A year, read \"millequattrocentosettantaquattro\": nel 1474 = in 1474.",
+        "pos" : "number",
+        "translation" : "1474"
+      },
+      {
+        "forms" : [
+          "1490"
+        ],
+        "note" : "A year, read \"millequattrocentonovanta\": intorno al 1490 = around 1490.",
+        "pos" : "number",
+        "translation" : "1490"
+      },
+      {
+        "forms" : [
+          "175"
+        ],
+        "note" : "Centosettantacinque, written as one word: a 175 gradi = at 175 degrees.",
+        "pos" : "number",
+        "translation" : "175"
+      },
+      {
+        "forms" : [
+          "250"
+        ],
+        "note" : "Duecentocinquanta, written as one word: 250 g di farina = 250 g of flour.",
+        "pos" : "number",
+        "translation" : "250"
+      },
+      {
+        "forms" : [
+          "80"
+        ],
+        "note" : "Ottanta: 80 g di zucchero = 80 g of sugar.",
+        "pos" : "number",
+        "translation" : "80"
+      },
+      {
+        "forms" : [
+          "stollen"
+        ],
+        "gender" : "masculine",
+        "note" : "A German Christmas loaf; Italian keeps the German name and says lo Stollen (lo before st-).",
+        "pos" : "noun",
+        "translation" : "Stollen"
+      },
+      {
+        "forms" : [
+          "dresda"
+        ],
+        "gender" : "feminine",
+        "note" : "The Italian name of the city in eastern Germany: a Dresda = in Dresden.",
+        "pos" : "noun",
+        "translation" : "Dresden"
+      },
+      {
+        "forms" : [
+          "sassonia"
+        ],
+        "gender" : "feminine",
+        "note" : "The region of Germany around Dresden: i sovrani della Sassonia = Saxony's rulers.",
+        "pos" : "noun",
+        "translation" : "Saxony"
+      },
+      {
+        "forms" : [
+          "ernst"
+        ],
+        "gender" : "masculine",
+        "note" : "Ernst, one of the two brothers who ruled Saxony in the 15th century.",
+        "pos" : "noun",
+        "translation" : "Ernst"
+      },
+      {
+        "forms" : [
+          "albrecht"
+        ],
+        "gender" : "masculine",
+        "note" : "Albrecht, Ernst's brother, who ruled Saxony with him.",
+        "pos" : "noun",
+        "translation" : "Albrecht"
+      },
+      {
+        "forms" : [
+          "sovrani"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il sovrano, a ruler (a king, prince or duke): i sovrani della Sassonia = Saxony's rulers.",
+        "pos" : "noun",
+        "translation" : "rulers"
+      },
+      {
+        "forms" : [
+          "papa"
+        ],
+        "gender" : "masculine",
+        "note" : "Il Papa = the Pope, head of the Catholic Church; not papà (dad), which has an accent.",
+        "pos" : "noun",
+        "translation" : "the Pope"
+      },
+      {
+        "forms" : [
+          "digiuno"
+        ],
+        "gender" : "masculine",
+        "note" : "Il digiuno = going without some foods for a time (not \"fast\" = quick): le settimane di digiuno = the weeks of fasting.",
+        "pos" : "noun",
+        "translation" : "fasting"
+      },
+      {
+        "forms" : [
+          "vietati",
+          "vietato"
+        ],
+        "note" : "Past participle of vietare used as an adjective: il burro è vietato = butter isn't allowed; burro e latte erano vietati = were off-limits.",
+        "pos" : "adjective",
+        "translation" : "forbidden, not allowed"
+      },
+      {
+        "forms" : [
+          "menzionato"
+        ],
+        "note" : "Past participle of menzionare: ha menzionato un pane = it mentioned a bread.",
+        "pos" : "verb",
+        "translation" : "mentioned"
+      },
+      {
+        "forms" : [
+          "quark"
+        ],
+        "gender" : "masculine",
+        "note" : "Il quark: a soft, mild fresh cheese from German cooking; Italian keeps the German name.",
+        "pos" : "noun",
+        "translation" : "quark (a soft fresh cheese)"
+      },
+      {
+        "forms" : [
+          "mescolalo"
+        ],
+        "note" : "Mescolare, tu imperative + lo: mescola + lo = mescolalo; here lo is il burro.",
+        "pos" : "verb",
+        "translation" : "mix it!"
+      },
+      {
+        "forms" : [
+          "piegalo"
+        ],
+        "note" : "Piegare, tu imperative + lo: piegalo per il lungo = fold it lengthwise.",
+        "pos" : "verb",
+        "translation" : "fold it!"
+      },
+      {
+        "forms" : [
+          "spennellalo"
+        ],
+        "note" : "Spennellare (to brush with a pastry brush), tu imperative + lo: spennellalo con burro fuso = brush it with melted butter.",
+        "pos" : "verb",
+        "translation" : "brush it!"
+      },
+      {
+        "forms" : [
+          "fuso"
+        ],
+        "note" : "Past participle of fondere used as an adjective: burro fuso = melted butter.",
+        "pos" : "adjective",
+        "translation" : "melted"
+      },
+      {
+        "forms" : [
+          "velo"
+        ],
+        "gender" : "masculine",
+        "note" : "Il velo = a veil; zucchero a velo = icing sugar, fine as a veil.",
+        "pos" : "noun",
+        "translation" : "veil; (zucchero a velo) icing sugar"
+      },
+      {
+        "forms" : [
+          "scorza"
+        ],
+        "gender" : "feminine",
+        "note" : "La scorza: scorza di limone = lemon zest, the grated yellow skin.",
+        "pos" : "noun",
+        "translation" : "zest, peel"
+      },
+      {
+        "forms" : [
+          "ovale"
+        ],
+        "gender" : "masculine",
+        "note" : "Un ovale = an oval shape: forma un ovale = shape an oval.",
+        "pos" : "noun",
+        "translation" : "oval"
+      },
+      {
+        "forms" : [
+          "gigante"
+        ],
+        "note" : "Gigante after the noun works as an adjective: uno Stollen gigante = a giant Stollen.",
+        "pos" : "adjective",
+        "translation" : "giant"
+      },
+      {
+        "forms" : [
+          "sfilare"
+        ],
+        "note" : "Sfilare = to march past in a procession; fa sfilare = has it paraded: ne fa sfilare uno gigante = parades a giant one.",
+        "pos" : "verb",
+        "translation" : "to parade"
+      },
+      {
+        "forms" : [
+          "parata"
+        ],
+        "gender" : "feminine",
+        "note" : "La parata: in parata = on parade.",
+        "pos" : "noun",
+        "translation" : "parade"
+      },
+      {
+        "forms" : [
+          "divieto"
+        ],
+        "gender" : "masculine",
+        "note" : "Il divieto: togliere il divieto = to lift the ban.",
+        "pos" : "noun",
+        "translation" : "ban"
+      },
+      {
+        "forms" : [
+          "arrangiavano"
+        ],
+        "note" : "Imperfect of arrangiarsi, they form: si arrangiavano con l'olio = they made do with oil (again and again).",
+        "pos" : "verb",
+        "translation" : "made do, got by"
+      },
+      {
+        "forms" : [
+          "raccomando"
+        ],
+        "note" : "Mi raccomando = please, don't forget: a friendly, very spoken way to stress advice.",
+        "pos" : "verb",
+        "translation" : "(mi raccomando) please, mind"
       }
     ],
     "spanish" : [
@@ -183024,7 +184110,8 @@
         "forms" : [
           "hacemos",
           "hacen",
-          "haces"
+          "haces",
+          "hagamos"
         ],
         "note" : "Hacer: \"haces\" is tú, \"hacen\" is ellos/ellas.",
         "pos" : "verb",
@@ -185062,7 +186149,8 @@
         "forms" : [
           "dobla",
           "doblar",
-          "doble"
+          "doble",
+          "dóblalo"
         ],
         "note" : "Doblar is the infinitive; doble can be an adjective.",
         "pos" : "verb",
@@ -186562,6 +187650,7 @@
       },
       {
         "forms" : [
+          "mézclala",
           "mézclalo"
         ],
         "note" : "Mezclar, tú imperative + lo.",
@@ -190625,7 +191714,7 @@
           "levadura"
         ],
         "gender" : "feminine",
-        "note" : "A baking ingredient.",
+        "note" : "A baking ingredient. «Levadura química» = baking powder (not yeast).",
         "pos" : "noun",
         "translation" : "yeast"
       },
@@ -194861,6 +195950,7 @@
         "forms" : [
           "levantada",
           "levantar",
+          "levantara",
           "levantó"
         ],
         "note" : "Infinitive and preterite; « se levantó para hablar » = she stood up to speak.",
@@ -210983,7 +212073,8 @@
       },
       {
         "forms" : [
-          "almendra"
+          "almendra",
+          "almendras"
         ],
         "gender" : "feminine",
         "note" : "La almendra; « granita de almendra » = almond granita (de + flavour).",
@@ -212426,7 +213517,8 @@
         "forms" : [
           "enterrado",
           "enterraron",
-          "entierran"
+          "entierran",
+          "entiérralo"
         ],
         "note" : "Enterrar (e→ie in the stressed syllable): «lo entierran» = they bury him, «lo enterraron» = they buried him, the ellos form for people in general.",
         "pos" : "verb",
@@ -213014,7 +214106,8 @@
       },
       {
         "forms" : [
-          "cucharadita"
+          "cucharadita",
+          "cucharaditas"
         ],
         "gender" : "feminine",
         "note" : "A small cucharada; «una cucharadita» is the usual recipe measure, about 2 g of tea leaves.",
@@ -217457,6 +218550,243 @@
         "note" : "El monte Vaea = Mount Vaea, the mountain above Stevenson's house on the island of Upolu.",
         "pos" : "noun",
         "translation" : "Vaea (a mountain in Samoa)"
+      },
+      {
+        "forms" : [
+          "1474"
+        ],
+        "note" : "Read «mil cuatrocientos setenta y cuatro»: «en 1474» = in 1474.",
+        "pos" : "number",
+        "translation" : "1474"
+      },
+      {
+        "forms" : [
+          "1490"
+        ],
+        "note" : "Read «mil cuatrocientos noventa»: «hacia 1490» = around 1490.",
+        "pos" : "number",
+        "translation" : "1490"
+      },
+      {
+        "forms" : [
+          "175"
+        ],
+        "note" : "Read «ciento setenta y cinco»: «a 175 grados» = at 175 degrees.",
+        "pos" : "number",
+        "translation" : "175"
+      },
+      {
+        "forms" : [
+          "stollen"
+        ],
+        "gender" : "masculine",
+        "note" : "A German name kept as it is, with a capital S: «el Stollen», masculine like «el pan».",
+        "pos" : "noun",
+        "translation" : "Stollen (a German fruit bread)"
+      },
+      {
+        "forms" : [
+          "dresde"
+        ],
+        "gender" : "feminine",
+        "note" : "Dresden, a city in eastern Germany; Spanish spells it Dresde: «en Dresde» = in Dresden.",
+        "pos" : "noun",
+        "translation" : "Dresden"
+      },
+      {
+        "forms" : [
+          "sajonia"
+        ],
+        "gender" : "feminine",
+        "note" : "Saxony, the German region around Dresden: «los gobernantes de Sajonia» = Saxony's rulers.",
+        "pos" : "noun",
+        "translation" : "Saxony"
+      },
+      {
+        "forms" : [
+          "ernst"
+        ],
+        "note" : "A German first name: Ernst, one of the two rulers of Saxony.",
+        "pos" : "noun",
+        "translation" : "Ernst (a name)"
+      },
+      {
+        "forms" : [
+          "albrecht"
+        ],
+        "note" : "A German first name: Albrecht, Ernst's co-ruler in Saxony.",
+        "pos" : "noun",
+        "translation" : "Albrecht (a name)"
+      },
+      {
+        "forms" : [
+          "factura"
+        ],
+        "gender" : "feminine",
+        "note" : "«Una factura de hospital» = a hospital bill; the bill you get for a service, not «la cuenta» at a restaurant.",
+        "pos" : "noun",
+        "translation" : "bill, invoice"
+      },
+      {
+        "forms" : [
+          "menciona",
+          "mencionó"
+        ],
+        "note" : "Mencionar = to mention or name in a text: «menciona un pan» (present), «mencionó» (pretérito).",
+        "pos" : "verb",
+        "translation" : "mentions; mencionó = mentioned"
+      },
+      {
+        "forms" : [
+          "ayuno"
+        ],
+        "gender" : "masculine",
+        "note" : "Going without some foods for a time, often for religious reasons: «las semanas de ayuno» = the weeks of fasting (not «rápido», quick).",
+        "pos" : "noun",
+        "translation" : "fasting"
+      },
+      {
+        "forms" : [
+          "ayunaba"
+        ],
+        "note" : "Imperfect of ayunar (to fast, to go without some foods): «cuando la gente ayunaba» = when people fasted.",
+        "pos" : "verb",
+        "translation" : "fasted, used to fast"
+      },
+      {
+        "forms" : [
+          "prohibida",
+          "prohibidas"
+        ],
+        "note" : "Participle of prohibir used as an adjective; it agrees with the noun: «la mantequilla está prohibida».",
+        "pos" : "adjective",
+        "translation" : "forbidden, not allowed"
+      },
+      {
+        "forms" : [
+          "prohíben"
+        ],
+        "note" : "Present of prohibir, ellos form: «las reglas prohíben la margarina» = the rules forbid margarine. The í keeps o and i apart.",
+        "pos" : "verb",
+        "translation" : "(they) forbid"
+      },
+      {
+        "forms" : [
+          "permiten"
+        ],
+        "note" : "Present of permitir, ellos form: «las reglas no permiten margarina» = the rules don't allow margarine.",
+        "pos" : "verb",
+        "translation" : "(they) allow"
+      },
+      {
+        "forms" : [
+          "gobernantes"
+        ],
+        "gender" : "masculine",
+        "note" : "Los gobernantes = the people who rule a land: «los gobernantes de Sajonia» = Saxony's rulers.",
+        "pos" : "noun",
+        "translation" : "rulers"
+      },
+      {
+        "forms" : [
+          "papa"
+        ],
+        "gender" : "masculine",
+        "note" : "«El Papa» = the Pope, the head of the Catholic Church (often with a capital P); not «la papa» (potato in Latin America) or «papá» (dad).",
+        "pos" : "noun",
+        "translation" : "the Pope"
+      },
+      {
+        "forms" : [
+          "requesón"
+        ],
+        "gender" : "masculine",
+        "note" : "A soft, fresh, slightly sour cheese, used for quark in recipes: «un Stollen de requesón» = a quark Stollen.",
+        "pos" : "noun",
+        "translation" : "quark, soft fresh cheese"
+      },
+      {
+        "forms" : [
+          "glas"
+        ],
+        "note" : "Only in «azúcar glas» = icing sugar, the fine white powdered sugar; the word does not change.",
+        "pos" : "adjective",
+        "translation" : "icing (in «azúcar glas»)"
+      },
+      {
+        "forms" : [
+          "química"
+        ],
+        "note" : "«Levadura química» = baking powder, a raising powder, not yeast (yeast is levadura on its own or «levadura de panadería»).",
+        "pos" : "adjective",
+        "translation" : "chemical; (levadura química) baking powder"
+      },
+      {
+        "forms" : [
+          "derretida"
+        ],
+        "note" : "Participle of derretir (to melt), agreeing with la mantequilla: «mantequilla derretida» = melted butter.",
+        "pos" : "adjective",
+        "translation" : "melted"
+      },
+      {
+        "forms" : [
+          "píntala",
+          "píntalo"
+        ],
+        "note" : "Pintar, tú imperative + la/lo: in cooking, pintar con mantequilla = to brush with butter.",
+        "pos" : "verb",
+        "translation" : "brush it! (la/lo = it)"
+      },
+      {
+        "forms" : [
+          "gigante"
+        ],
+        "note" : "Same form for masculine and feminine: «un Stollen gigante» = a giant Stollen.",
+        "pos" : "adjective",
+        "translation" : "giant"
+      },
+      {
+        "forms" : [
+          "pasea"
+        ],
+        "note" : "Pasear algo por un sitio = to take it around a place: «Dresde pasea un Stollen gigante por el casco antiguo».",
+        "pos" : "verb",
+        "translation" : "walks, parades (something) around"
+      },
+      {
+        "forms" : [
+          "ralladura"
+        ],
+        "gender" : "feminine",
+        "note" : "«Ralladura de limón» = lemon zest, the grated yellow skin of a lemon.",
+        "pos" : "noun",
+        "translation" : "zest, grated peel"
+      },
+      {
+        "forms" : [
+          "óvalo"
+        ],
+        "gender" : "masculine",
+        "note" : "An oval shape: «forma un óvalo» = shape an oval.",
+        "pos" : "noun",
+        "translation" : "oval"
+      },
+      {
+        "forms" : [
+          "apañaban"
+        ],
+        "note" : "Imperfect of apañarse: «se apañaban con aceite» = they made do with oil, a spoken way to say you manage with less.",
+        "pos" : "verb",
+        "translation" : "made do, managed"
+      },
+      {
+        "forms" : [
+          "desfila"
+        ],
+        "note" : "Desfilar = to parade, to march past: «el Stollen gigante que el sábado desfila por el casco antiguo» = the giant Stollen that parades through the old town on Saturday.",
+        "pos" : "verb",
+        "translation" : "parades, marches past"
       }
     ]
   },
@@ -218872,6 +220202,107 @@
           "es" : "¿Qué te dice la historia que comas?",
           "fr" : "Qu'est-ce que l'histoire te dit de manger ?",
           "it" : "Che cosa ti dice di mangiare la storia?"
+        }
+      }
+    ],
+    "the-butter-letter" : [
+      {
+        "answers" : [
+          {
+            "de" : "Mehl",
+            "en" : "Flour",
+            "es" : "La harina",
+            "fr" : "La farine",
+            "it" : "La farina"
+          },
+          {
+            "de" : "Butter",
+            "en" : "Butter",
+            "es" : "La mantequilla",
+            "fr" : "Le beurre",
+            "it" : "Il burro"
+          },
+          {
+            "de" : "Wasser",
+            "en" : "Water",
+            "es" : "El agua",
+            "fr" : "L'eau",
+            "it" : "L'acqua"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Was ist in den Fastenwochen verboten?",
+          "en" : "What isn't allowed in the weeks of fasting?",
+          "es" : "¿Qué está prohibido en las semanas de ayuno?",
+          "fr" : "Qu'est-ce qui est interdit pendant les semaines de jeûne ?",
+          "it" : "Che cosa è vietato nelle settimane di digiuno?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "In Dresden",
+            "en" : "In Dresden",
+            "es" : "En Dresde",
+            "fr" : "À Dresde",
+            "it" : "A Dresda"
+          },
+          {
+            "de" : "In München",
+            "en" : "In Munich",
+            "es" : "En Múnich",
+            "fr" : "À Munich",
+            "it" : "A Monaco"
+          },
+          {
+            "de" : "In Wien",
+            "en" : "In Vienna",
+            "es" : "En Viena",
+            "fr" : "À Vienne",
+            "it" : "A Vienna"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "In welcher Stadt ist das Krankenhaus?",
+          "en" : "In which city is the hospital?",
+          "es" : "¿En qué ciudad está el hospital?",
+          "fr" : "Dans quelle ville est l'hôpital ?",
+          "it" : "In quale città è l'ospedale?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Schokolade",
+            "en" : "Chocolate",
+            "es" : "Chocolate",
+            "fr" : "Du chocolat",
+            "it" : "Il cioccolato"
+          },
+          {
+            "de" : "Salz und Pfeffer",
+            "en" : "Salt and pepper",
+            "es" : "Sal y pimienta",
+            "fr" : "Du sel et du poivre",
+            "it" : "Sale e pepe"
+          },
+          {
+            "de" : "Puderzucker",
+            "en" : "Icing sugar",
+            "es" : "Azúcar glas",
+            "fr" : "Du sucre glace",
+            "it" : "Lo zucchero a velo"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Was kommt am Ende auf den Stollen?",
+          "en" : "What goes on top at the end?",
+          "es" : "¿Qué se pone encima al final?",
+          "fr" : "Qu'est-ce qu'on met dessus à la fin ?",
+          "it" : "Che cosa ci va sopra alla fine?"
         }
       }
     ],
@@ -286714,6 +288145,586 @@
       "summary" : "Nel 1881 uno scrittore scozzese, spesso malato, ha messo in un libro una frase sulla strada e sulla meta, e chi sta imparando una lingua, a metà salita, la capisce ancora oggi.",
       "title" : "Viaggiare pieni di speranza",
       "translationGroup" : "to-travel-hopefully"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-12-04",
+      "id" : "the-butter-letter",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Let's\" (= let us) + the base verb invites your friend to do something with you: let's bake, let's go.",
+              "example" : "Let's bake a simple quark Stollen.",
+              "title" : "Let's + verb: doing it together"
+            },
+            {
+              "body" : "Recipe steps use the base verb with no subject: use, mix, leave out, fold, bake, add. It sounds friendly, not rude.",
+              "example" : "Leave out the almonds if someone can't eat nuts.",
+              "title" : "The imperative in a recipe"
+            },
+            {
+              "body" : "The story is in the present, but \"back then\" opens a short look at the past, so has → had for one sentence.",
+              "example" : "Back then, Stollen had no butter at all.",
+              "title" : "Back then + had: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "In 1474, a hospital bill in Dresden names a bread: Stollen. It's just flour and water.",
+            "In the weeks of fasting, butter isn't allowed. So Saxony's rulers ask the Pope about butter. Around 1490, his letter says yes.",
+            "Let's bake a simple quark Stollen. Use real butter, because Dresden's Stollen rules say no margarine. Mix it with quark, an egg, flour, sugar, lemon, raisins and almonds. Leave out the almonds if someone can't eat nuts. Fold it and bake at 175 degrees. Then add icing sugar, white like snow.",
+            "Back then, Stollen had no butter at all. On Saturday, a giant one goes through Dresden."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the past simple: regular verbs add -ed (name → named, ask → asked), some have their own form (say → said).",
+              "example" : "Saxony's rulers asked the Pope about butter, and around 1490, his letter said yes.",
+              "title" : "The past simple: named, asked, said"
+            },
+            {
+              "body" : "\"Be allowed\" says a rule lets you do something; in the past it is was/wasn't allowed. \"So\" then gives the result.",
+              "example" : "In fasting weeks, butter wasn't allowed, so bakers used oil.",
+              "title" : "Wasn't allowed: a rule in the past"
+            },
+            {
+              "body" : "The story is in the past, but Dresden's Stollen rules are true today, so they take the present: the rules don't allow margarine.",
+              "example" : "For a simple quark Stollen, use real butter: Dresden's Stollen rules don't allow margarine.",
+              "title" : "Don't allow: a rule that is still true"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "In 1474, a hospital bill in Dresden named a bread: Stollen. It was just flour and water.",
+            "In fasting weeks, butter wasn't allowed, so bakers used oil. Saxony's rulers asked the Pope about butter, and around 1490, his letter said yes.",
+            "For a simple quark Stollen, use real butter: Dresden's Stollen rules don't allow margarine. Mix it with quark, an egg, flour, baking powder, sugar, lemon, raisins and almonds. Leave out the almonds if someone can't eat nuts.",
+            "Fold it over and bake at 175 degrees for 45 to 50 minutes. Brush it with melted butter, then add icing sugar, like snow.",
+            "Once, Stollen had no butter at all. On Saturday, Dresden parades a giant one through the old town."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"A bread called Stollen\" is short for \"a bread that was called Stollen\": the past participle \"called\" gives the name.",
+              "example" : "In 1474, a hospital bill in Dresden mentioned a bread called Stollen: just flour and water.",
+              "title" : "Called: naming something"
+            },
+            {
+              "body" : "\"Ask\" + a person + to + base verb says what you want them to do: they asked the Pope to allow butter.",
+              "example" : "Saxony's rulers asked the Pope to allow butter, and around 1490 his letter said yes.",
+              "title" : "Ask someone to do something"
+            },
+            {
+              "body" : "\"Still\" before the verb says something hasn't changed: the Stollen rules forbade margarine before, and they forbid it today.",
+              "example" : "For a simple quark Stollen, use real butter: Dresden's Stollen rules still forbid margarine.",
+              "title" : "Still: true then and true now"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "In 1474, a hospital bill in Dresden mentioned a bread called Stollen: just flour and water.",
+            "When people fasted, butter and milk weren't allowed, so bakers used oil. Saxony's rulers asked the Pope to allow butter, and around 1490 his letter said yes.",
+            "For a simple quark Stollen, use real butter: Dresden's Stollen rules still forbid margarine. Mix 250 g flour, 2 teaspoons of baking powder, 80 g sugar and lemon zest. Knead in 125 g soft butter, 125 g quark, an egg, raisins and almonds. Leave out the almonds if someone can't eat nuts. Shape an oval, fold it lengthwise and bake at 175 degrees for 45 to 50 minutes. Brush it with melted butter, then add icing sugar like snow.",
+            "Stollen once had no butter at all; on Saturday, Dresden parades a giant one through the old town."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Had died\" puts Ernst's death before the answer: two past events, and the past perfect marks the earlier one.",
+              "example" : "The answer came only after Ernst had died: yes.",
+              "title" : "Only after + past perfect"
+            },
+            {
+              "body" : "\"Make do with\" something means you use it because you can't have what you really want: no butter, so oil had to do.",
+              "example" : "In fasting weeks, butter and milk were off-limits, so bakers made do with oil.",
+              "title" : "Make do with: managing with less"
+            },
+            {
+              "body" : "\"Yet\" joins two clauses like \"but\", with a note of surprise: the letter says nothing about bread, and still Dresden tells it as the bread's story.",
+              "example" : "The letter never mentions bread, yet Dresden made it the bread's favourite story.",
+              "title" : "Yet: but, with a surprise"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "In 1474, a hospital bill in Dresden named Stollen, then a plain bread of flour and water.",
+            "In fasting weeks, butter and milk were off-limits, so bakers made do with oil. Saxony's rulers, Ernst and Albrecht, asked the Pope to lift the ban. The answer came only after Ernst had died: yes. The letter never mentions bread, yet Dresden made it the bread's favourite story.",
+            "For a simple quark Stollen, mix 250 g flour, 2 teaspoons of baking powder, 80 g sugar and lemon zest. Work in 125 g soft butter, 125 g quark, an egg, raisins and almonds. Real butter, please: Dresden's Stollen rules still forbid margarine. Leave out the almonds if someone can't eat nuts. Shape an oval, fold it lengthwise and bake at 175 degrees for 45 to 50 minutes. Brush it with melted butter and bury it under icing sugar.",
+            "From a bread without butter to Saturday's giant one, on parade in the old town."
+          ]
+        }
+      ],
+      "summary" : "In 1474, Stollen in Dresden was just flour and water; today it's soft with butter, white with sugar, and big enough for a parade.",
+      "title" : "The Butter Letter",
+      "translationGroup" : "the-butter-letter"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-12-04",
+      "id" : "the-butter-letter-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken French invites a friend with on + the present, often after allez: on fait = let's make. The written form faisons says the same, but it sounds stiffer.",
+              "example" : "Allez, on fait un Stollen tout simple au fromage blanc.",
+              "title" : "Allez, on fait: let's do it together"
+            },
+            {
+              "body" : "Recipe steps talk to one friend with the tu form and no tu. Verbs in -er drop the -s (tu plies → plie, tu enfournes → enfourne); mettre stays mets.",
+              "example" : "Plie la pâte et enfourne à 175 degrés.",
+              "title" : "The tu imperative in a recipe"
+            },
+            {
+              "body" : "The story is in the present, but à l'époque (back then) opens one short look at the past, so il a → il avait. The next sentence is back in the present.",
+              "example" : "À l'époque, le Stollen n'avait pas de beurre du tout.",
+              "title" : "À l'époque + avait: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "En 1474, une facture d'hôpital de Dresde cite un pain, le Stollen. C'est juste de la farine et de l'eau.",
+            "Pendant les semaines de jeûne, on n'a pas droit au beurre. Alors les souverains de Saxe demandent au pape. Vers 1490, sa lettre dit oui.",
+            "Allez, on fait un Stollen tout simple au fromage blanc. Prends du vrai beurre. À Dresde, les règles du Stollen interdisent la margarine. Mélange le beurre avec du fromage blanc et un œuf. Ajoute farine, sucre, citron, raisins secs et amandes. Pas d'amandes si quelqu'un ne peut pas manger de fruits à coque. Plie la pâte et enfourne à 175 degrés. Puis mets du sucre glace, blanc comme la neige.",
+            "À l'époque, le Stollen n'avait pas de beurre du tout. Samedi, un Stollen géant traverse Dresde."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A finished event takes the passé composé, avoir + past participle: ils ont demandé, sa lettre a dit; demander → demandé, dire → dit.",
+              "example" : "Les souverains de Saxe ont demandé au pape.",
+              "title" : "Passé composé for events: ont demandé, a dit"
+            },
+            {
+              "body" : "A rule of the time and a habit take the imparfait: le beurre était interdit, les boulangers utilisaient de l'huile (bakers used oil, again and again).",
+              "example" : "Pendant le jeûne, le beurre était interdit, alors les boulangers utilisaient de l'huile.",
+              "title" : "Imparfait for a rule and a habit"
+            },
+            {
+              "body" : "The story is in the past, but the Stollen rules in Dresden hold today, so they stay in the present: les règles interdisent (the rules forbid).",
+              "example" : "À Dresde, les règles du Stollen interdisent la margarine.",
+              "title" : "The present for a rule that is still true"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1474, une facture d'hôpital de Dresde a cité un pain, le Stollen. C'était juste de la farine et de l'eau.",
+            "Pendant le jeûne, le beurre était interdit, alors les boulangers utilisaient de l'huile. Les souverains de Saxe ont demandé au pape. Vers 1490, sa lettre a dit oui.",
+            "Pour un Stollen simple au fromage blanc, prends du vrai beurre. À Dresde, les règles du Stollen interdisent la margarine. Mélange le beurre avec du fromage blanc et un œuf. Ajoute farine, levure chimique, sucre, citron, raisins secs et amandes. Pas d'amandes si quelqu'un ne peut pas manger de fruits à coque.",
+            "Replie la pâte et enfourne 45 à 50 minutes à 175 degrés. Badigeonne-la de beurre fondu, puis mets du sucre glace.",
+            "Autrefois, le Stollen n'avait pas de beurre. Samedi, un Stollen géant défile dans la vieille ville."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Appelé (called) is the past participle of appeler and works like an adjective after the noun: un pain appelé Stollen. With a feminine noun it becomes appelée.",
+              "example" : "En 1474, une facture d'hôpital de Dresde a mentionné un pain appelé Stollen, juste de la farine et de l'eau.",
+              "title" : "Appelé: giving a name"
+            },
+            {
+              "body" : "To ask someone to do something, French says demander à + the person + de + infinitive: ils ont demandé au pape d'autoriser le beurre. À + le becomes au.",
+              "example" : "Les souverains de Saxe ont demandé au pape d'autoriser le beurre.",
+              "title" : "Demander à quelqu'un de + infinitive"
+            },
+            {
+              "body" : "Toujours means always, but after a verb in the present it often means still: the rules forbade margarine before and still forbid it today.",
+              "example" : "À Dresde, les règles du Stollen interdisent toujours la margarine.",
+              "title" : "Toujours: still, not only always"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1474, une facture d'hôpital de Dresde a mentionné un pain appelé Stollen, juste de la farine et de l'eau.",
+            "Pendant le jeûne, beurre et lait étaient interdits, alors les boulangers utilisaient de l'huile. Les souverains de Saxe ont demandé au pape d'autoriser le beurre. Vers 1490, sa lettre a dit oui.",
+            "Pour un Stollen simple au fromage blanc, prends du vrai beurre. À Dresde, les règles du Stollen interdisent toujours la margarine. Mélange 250 g de farine, 2 cuillères à café de levure chimique, 80 g de sucre et du zeste de citron. Incorpore 125 g de beurre mou, autant de fromage blanc, un œuf, raisins secs et amandes. Pas d'amandes si quelqu'un ne peut pas manger de fruits à coque. Forme un ovale, plie-le dans la longueur, enfourne 45 à 50 minutes à 175 degrés. Badigeonne-le de beurre fondu, puis ajoute du sucre glace.",
+            "Autrefois, le Stollen était sans beurre. Samedi, un Stollen géant défile dans la vieille ville."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Être or avoir in the imparfait + past participle puts one past event before another: Ernst had died before the yes arrived. Mourir takes être, so il était mort; déjà (already) makes the order plain.",
+              "example" : "Ernst était déjà mort quand le oui est arrivé.",
+              "title" : "Plus-que-parfait: était mort"
+            },
+            {
+              "body" : "Se contenter de means to make do with something because you can't have what you really want: no butter, so the bakers had to settle for oil.",
+              "example" : "Pendant le jeûne, beurre et lait étaient interdits, alors les boulangers se contentaient d'huile.",
+              "title" : "Se contenter de: making do with less"
+            },
+            {
+              "body" : "Pourtant joins two facts like mais, with a note of surprise: the letter says nothing about bread, and still Dresden tells it as the Stollen's story. En stands for de la lettre: en faire = make it into.",
+              "example" : "La lettre ne parle jamais de pain, pourtant Dresde en a fait l'histoire préférée du Stollen.",
+              "title" : "Pourtant: and yet"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1474, une facture d'hôpital de Dresde a mentionné le Stollen, alors un simple pain de farine et d'eau.",
+            "Pendant le jeûne, beurre et lait étaient interdits, alors les boulangers se contentaient d'huile. Les souverains de Saxe, Ernst et Albrecht, ont demandé au pape de lever l'interdiction. Ernst était déjà mort quand le oui est arrivé. La lettre ne parle jamais de pain, pourtant Dresde en a fait l'histoire préférée du Stollen.",
+            "Pour un Stollen simple au fromage blanc, mélange 250 g de farine, 2 cuillères à café de levure chimique, 80 g de sucre et du zeste de citron. Incorpore 125 g de beurre mou, autant de fromage blanc, un œuf, des raisins secs et des amandes. Du vrai beurre, surtout. À Dresde, les règles du Stollen interdisent toujours la margarine. Pas d'amandes si quelqu'un ne peut pas manger de fruits à coque. Forme un ovale, plie-le dans la longueur, enfourne 45 à 50 minutes à 175 degrés. Badigeonne-le de beurre fondu et noie-le sous le sucre glace.",
+            "D'un pain sans beurre au Stollen géant de samedi, en parade dans la vieille ville."
+          ]
+        }
+      ],
+      "summary" : "En 1474, le Stollen, à Dresde, c'était juste de la farine et de l'eau ; aujourd'hui, il est moelleux grâce au beurre, blanc de sucre et assez grand pour une parade.",
+      "title" : "La lettre du beurre",
+      "translationGroup" : "the-butter-letter"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-12-04",
+      "id" : "the-butter-letter-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "The wir-form with the verb in first place makes an invitation: „Backen wir!“ = let's bake! The subject „wir“ comes straight after the verb.",
+              "example" : "Backen wir einen einfachen Quarkstollen!",
+              "title" : "Backen wir …: let's do it together"
+            },
+            {
+              "body" : "Recipe steps speak to a friend with the du imperative: nimm, gib, klapp, back. A separable verb sends its particle to the end: weglassen → lass … weg.",
+              "example" : "Lass die Mandeln weg, wenn jemand keine Nüsse essen kann.",
+              "title" : "The du imperative in a recipe"
+            },
+            {
+              "body" : "The story is in the present, but „damals“ (back then) opens a short look at the past, so hat → hatte for one sentence.",
+              "example" : "Damals hatte der Stollen gar keine Butter.",
+              "title" : "Damals + hatte: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "1474 nennt eine Rechnung von einem Krankenhaus in Dresden ein Brot: Stollen. Er ist nur Mehl und Wasser.",
+            "In den Fastenwochen ist Butter verboten. Also fragen Sachsens Herrscher den Papst wegen der Butter. Um 1490 schreibt er: Ja.",
+            "Backen wir einen einfachen Quarkstollen! Nimm echte Butter, denn in Dresden verbieten die Stollen-Regeln Margarine. Gib Quark, ein Ei, Mehl, Zucker, Zitrone, Rosinen und Mandeln dazu. Lass die Mandeln weg, wenn jemand keine Nüsse essen kann. Klapp den Teig um, back ihn bei 175 Grad. Dann kommt Puderzucker drauf, weiß wie Schnee.",
+            "Damals hatte der Stollen gar keine Butter. Am Samstag zieht ein riesiger Stollen durch Dresden."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells finished events in the Perfekt: a form of „haben“ in second place and the participle at the end: haben … gefragt, hat … geschrieben.",
+              "example" : "Sachsens Herrscher haben den Papst wegen der Butter gefragt.",
+              "title" : "Das Perfekt: haben + participle at the end"
+            },
+            {
+              "body" : "„Erlaubt sein“ says a rule lets you do something; in the past it is „war (nicht) erlaubt“. „Also“ then gives the result, with the verb right after it.",
+              "example" : "In den Fastenwochen war Butter nicht erlaubt, also haben die Bäcker Öl benutzt.",
+              "title" : "War nicht erlaubt: a rule in the past"
+            },
+            {
+              "body" : "The story is in the past, but the Stollen rules in Dresden are true today, so they take the present: die Regeln erlauben keine Margarine.",
+              "example" : "Für einen einfachen Quarkstollen nimm echte Butter: In Dresden erlauben die Stollen-Regeln keine Margarine.",
+              "title" : "Erlauben keine: a rule that is still true"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "1474 hat eine Krankenhausrechnung in Dresden ein Brot genannt: Stollen, nur Mehl und Wasser.",
+            "In den Fastenwochen war Butter nicht erlaubt, also haben die Bäcker Öl benutzt. Sachsens Herrscher haben den Papst wegen der Butter gefragt. Um 1490 hat er Ja geschrieben.",
+            "Für einen einfachen Quarkstollen nimm echte Butter: In Dresden erlauben die Stollen-Regeln keine Margarine. Misch sie mit Quark, einem Ei, Mehl, Backpulver, Zucker, Zitrone, Rosinen und Mandeln. Lass die Mandeln weg, wenn jemand keine Nüsse essen kann.",
+            "Klapp den Teig um und back ihn 45 bis 50 Minuten bei 175 Grad. Bestreich ihn mit zerlassener Butter, dann kommt Puderzucker drauf, wie Schnee.",
+            "Früher hatte der Stollen gar keine Butter. Am Samstag zieht ein Riesenstollen durch Dresdens Altstadt."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Namens“ (called, by the name of) goes straight before the name: ein Brot namens Stollen = a bread called Stollen. It needs no article and no comma.",
+              "example" : "1474 hat eine Krankenhausrechnung in Dresden ein Brot namens Stollen erwähnt: nur Mehl und Wasser.",
+              "title" : "Namens: naming something"
+            },
+            {
+              "body" : "„Bitten“ + a person in the accusative + a zu-infinitive after a comma says what you want them to do: den Papst bitten, Butter zu erlauben.",
+              "example" : "Sachsens Herrscher haben den Papst gebeten, Butter zu erlauben, und um 1490 hat er per Brief Ja gesagt.",
+              "title" : "Jemanden bitten, … zu: ask someone to do something"
+            },
+            {
+              "body" : "„Immer noch“ says something hasn't changed: the Stollen rules forbade margarine before, and they still forbid it today.",
+              "example" : "Für einen einfachen Quarkstollen nimm echte Butter: In Dresden verbieten die Stollen-Regeln immer noch Margarine.",
+              "title" : "Immer noch: true then and true now"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "1474 hat eine Krankenhausrechnung in Dresden ein Brot namens Stollen erwähnt: nur Mehl und Wasser.",
+            "Beim Fasten waren Butter und Milch verboten, also haben die Bäcker Öl benutzt. Sachsens Herrscher haben den Papst gebeten, Butter zu erlauben, und um 1490 hat er per Brief Ja gesagt.",
+            "Für einen einfachen Quarkstollen nimm echte Butter: In Dresden verbieten die Stollen-Regeln immer noch Margarine. Misch 250 g Mehl, 2 Teelöffel Backpulver, 80 g Zucker und Zitronenschale. Knete 125 g weiche Butter, 125 g Quark, ein Ei, Rosinen und Mandeln unter. Lass die Mandeln weg, wenn jemand keine Nüsse essen kann. Forme ein Oval, klapp es längs um und back es 45 bis 50 Minuten bei 175 Grad. Bestreich es mit zerlassener Butter, dann kommt Puderzucker drauf wie Schnee.",
+            "Früher hatte der Stollen gar keine Butter; am Samstag zieht ein Riesenstollen durch Dresdens Altstadt."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Gestorben war“ puts Ernst's death before the answer: of two past events, the later one takes the simple past (kam) and the earlier one war/hatte + participle; „erst“ stresses how late the answer came.",
+              "example" : "Die Antwort kam erst, nachdem Ernst gestorben war: Ja.",
+              "title" : "Erst, nachdem + Plusquamperfekt"
+            },
+            {
+              "body" : "„Mit etwas auskommen“ means you manage with it because you can't have what you really want; with „müssen“ the verb stays whole at the end: mussten … auskommen.",
+              "example" : "In den Fastenwochen waren Butter und Milch tabu, also mussten die Bäcker mit Öl auskommen.",
+              "title" : "Mit etwas auskommen: managing with less"
+            },
+            {
+              "body" : "„Und doch“ joins two clauses like „aber“, with a note of surprise: the letter says nothing about bread, and still Dresden tells it as the bread's story.",
+              "example" : "Der Butterbrief erwähnt kein Brot, und doch hat Dresden daraus die Lieblingsgeschichte dieses Brots gemacht.",
+              "title" : "Und doch: but, with a surprise"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "1474 hat eine Krankenhausrechnung in Dresden den Stollen erwähnt, damals ein schlichtes Brot aus Mehl und Wasser.",
+            "In den Fastenwochen waren Butter und Milch tabu, also mussten die Bäcker mit Öl auskommen. Sachsens Herrscher, Ernst und Albrecht, haben den Papst gebeten, das Verbot aufzuheben. Die Antwort kam erst, nachdem Ernst gestorben war: Ja. Der Butterbrief erwähnt kein Brot, und doch hat Dresden daraus die Lieblingsgeschichte dieses Brots gemacht.",
+            "Für einen einfachen Quarkstollen misch 250 g Mehl, 2 Teelöffel Backpulver, 80 g Zucker und Zitronenschale. Arbeite 125 g weiche Butter, 125 g Quark, ein Ei, Rosinen und Mandeln ein. Echte Butter, bitte: In Dresden verbieten die Stollen-Regeln immer noch Margarine. Lass die Mandeln weg, wenn jemand keine Nüsse essen kann. Forme ein Oval, klapp es längs um und back es 45 bis 50 Minuten bei 175 Grad. Bestreich es mit zerlassener Butter und begrab es unter Puderzucker.",
+            "Vom Brot ohne Butter zum Riesenstollen, der am Samstag durch die Altstadt zieht."
+          ]
+        }
+      ],
+      "summary" : "1474 war der Stollen in Dresden nur Mehl und Wasser; heute ist er voller Butter, weiß vom Zucker und groß genug für einen Festumzug.",
+      "title" : "Der Butterbrief",
+      "translationGroup" : "the-butter-letter"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-12-04",
+      "id" : "the-butter-letter-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "«Hagamos» (from hacer) is the nosotros form of the present subjunctive; on its own it invites a friend to do something with you: hagamos, probemos.",
+              "example" : "Hagamos un Stollen sencillo de requesón.",
+              "title" : "Hagamos: let's do it together"
+            },
+            {
+              "body" : "Recipe steps talk to one friend with the tú imperative, which for regular verbs looks like the él/ella present: usa, quita, dobla, añade.",
+              "example" : "Quita las almendras si alguien no puede comer frutos secos.",
+              "title" : "The tú imperative in a recipe"
+            },
+            {
+              "body" : "The story is in the present, but «en aquel entonces» (back then) opens a short look at the past, so tiene → tenía for one sentence.",
+              "example" : "En aquel entonces, el Stollen no tenía nada de mantequilla.",
+              "title" : "En aquel entonces + tenía: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "En 1474, una factura de hospital en Dresde menciona un pan: el Stollen. Es solo harina y agua.",
+            "En las semanas de ayuno, la mantequilla está prohibida. Así que los gobernantes de Sajonia preguntan al Papa por la mantequilla. Hacia 1490, la carta del Papa dice que sí.",
+            "Hagamos un Stollen sencillo de requesón. En Dresde, las reglas del Stollen prohíben la margarina. Por eso, usa mantequilla de verdad. Mézclala con requesón, un huevo, harina, azúcar, limón, pasas y almendras. Quita las almendras si alguien no puede comer frutos secos. Dobla la masa y hornéala a 175 grados. Luego añade azúcar glas, blanco como la nieve.",
+            "En aquel entonces, el Stollen no tenía nada de mantequilla. Y el sábado, un Stollen gigante recorre Dresde."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the pretérito indefinido: mencionar → mencionó, preguntar → preguntaron, and decir has its own form, dijo.",
+              "example" : "Hacia 1490, la carta del Papa dijo que sí.",
+              "title" : "Mencionó, preguntaron, dijo: the pretérito"
+            },
+            {
+              "body" : "«Se permite» says something is allowed, with nobody in particular doing it; a rule that held for a long time takes the imperfect: no se permitía.",
+              "example" : "En las semanas de ayuno no se permitía la mantequilla, así que los panaderos usaban aceite.",
+              "title" : "No se permitía: a rule in the past"
+            },
+            {
+              "body" : "The story is in the past, but Dresden's Stollen rules are true today, so the verb stays in the present: no permiten.",
+              "example" : "En Dresde, las reglas del Stollen no permiten margarina.",
+              "title" : "No permiten: a rule that is still true"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1474, una factura de hospital en Dresde mencionó un pan: el Stollen. Era solo harina y agua.",
+            "En las semanas de ayuno no se permitía la mantequilla, así que los panaderos usaban aceite. Los gobernantes de Sajonia preguntaron al Papa por la mantequilla. Hacia 1490, la carta del Papa dijo que sí.",
+            "Para un Stollen sencillo de requesón, usa mantequilla de verdad. En Dresde, las reglas del Stollen no permiten margarina. Mezcla la mantequilla con requesón, un huevo, harina, levadura química, azúcar, limón, pasas y almendras. Quita las almendras si alguien no puede comer frutos secos.",
+            "Dobla la masa y hornéala a 175 grados entre 45 y 50 minutos. Píntala con mantequilla derretida y añade azúcar glas, como nieve.",
+            "Antes, el Stollen no tenía nada de mantequilla. El sábado, Dresde pasea uno gigante por el casco antiguo."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The participle «llamado» gives a thing its name and agrees with the noun: un pan llamado, una ciudad llamada.",
+              "example" : "En 1474, una factura de hospital en Dresde mencionó un pan llamado Stollen: solo harina y agua.",
+              "title" : "Un pan llamado Stollen: naming something"
+            },
+            {
+              "body" : "To ask someone to do something, Spanish says pedir que + subjunctive; after a past verb it is the imperfect subjunctive: pidieron que permitiera.",
+              "example" : "Los gobernantes de Sajonia pidieron al Papa que permitiera la mantequilla.",
+              "title" : "Pedir que + imperfect subjunctive"
+            },
+            {
+              "body" : "«Todavía» (still) before the verb says nothing has changed: the rules forbade margarine before, and they still do.",
+              "example" : "Para un Stollen sencillo de requesón, usa mantequilla de verdad: en Dresde, las reglas del Stollen todavía prohíben la margarina.",
+              "title" : "Todavía: true then and true now"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1474, una factura de hospital en Dresde mencionó un pan llamado Stollen: solo harina y agua.",
+            "Cuando la gente ayunaba, no se permitía mantequilla ni leche, así que los panaderos usaban aceite. Los gobernantes de Sajonia pidieron al Papa que permitiera la mantequilla. Hacia 1490, la carta del Papa dijo que sí.",
+            "Para un Stollen sencillo de requesón, usa mantequilla de verdad: en Dresde, las reglas del Stollen todavía prohíben la margarina. Mezcla 250 g de harina, 2 cucharaditas de levadura química, 80 g de azúcar y ralladura de limón. Incorpora 125 g de mantequilla blanda, 125 g de requesón, un huevo, pasas y almendras. Quita las almendras si alguien no puede comer frutos secos. Forma un óvalo, dóblalo a lo largo y hornéalo a 175 grados entre 45 y 50 minutos. Píntalo con mantequilla derretida y añade azúcar glas, como nieve.",
+            "Antes, el Stollen no tenía nada de mantequilla; el sábado, Dresde pasea uno gigante por el casco antiguo."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Haber in the imperfect + participle puts Ernst's death before the answer; «ya» (already) stresses that he was gone by then.",
+              "example" : "La respuesta llegó cuando Ernst ya había muerto: sí.",
+              "title" : "Ya había muerto: the pluperfect"
+            },
+            {
+              "body" : "«Apañarse con algo» means to manage with what you have because the real thing isn't there: no butter, so oil had to do.",
+              "example" : "Durante el ayuno, la mantequilla y la leche estaban prohibidas, así que los panaderos se apañaban con aceite.",
+              "title" : "Apañarse con: making do with less"
+            },
+            {
+              "body" : "«Convertir algo en» means to make something into something else: Dresde la convirtió en su historia = Dresden turned it into its story.",
+              "example" : "La carta nunca habla de pan, pero Dresde la convirtió en la historia favorita de este pan.",
+              "title" : "Convertir algo en: to turn it into"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1474, una factura de hospital en Dresde mencionó el Stollen, entonces un simple pan de harina y agua.",
+            "Durante el ayuno, la mantequilla y la leche estaban prohibidas, así que los panaderos se apañaban con aceite. Los gobernantes de Sajonia, Ernst y Albrecht, le pidieron al Papa que levantara la prohibición. La respuesta llegó cuando Ernst ya había muerto: sí. La carta nunca habla de pan, pero Dresde la convirtió en la historia favorita de este pan.",
+            "Para un Stollen sencillo de requesón, mezcla 250 g de harina, 2 cucharaditas de levadura química, 80 g de azúcar y ralladura de limón. Incorpora 125 g de mantequilla blanda, 125 g de requesón, un huevo, pasas y almendras. Mantequilla de verdad, por favor: en Dresde, las reglas del Stollen todavía prohíben la margarina. Quita las almendras si alguien no puede comer frutos secos. Forma un óvalo, dóblalo a lo largo y hornéalo a 175 grados entre 45 y 50 minutos. Píntalo con mantequilla derretida y entiérralo en azúcar glas.",
+            "De un pan sin mantequilla al Stollen gigante que el sábado desfila por el casco antiguo."
+          ]
+        }
+      ],
+      "summary" : "En 1474, el Stollen en Dresde era solo harina y agua; hoy es tierno gracias a la mantequilla, blanco de azúcar y lo bastante grande para un desfile.",
+      "title" : "La carta de la mantequilla",
+      "translationGroup" : "the-butter-letter"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-12-04",
+      "id" : "the-butter-letter-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Facciamo is the noi form of fare (to make, to do); said to a friend, it works like English \"let's\": facciamo uno Stollen = let's make a Stollen.",
+              "example" : "Facciamo uno Stollen semplice al quark!",
+              "title" : "Facciamo: let's do it together"
+            },
+            {
+              "body" : "A recipe speaks to you as tu: usa, mescola, togli, ripiega, inforna, aggiungi. For -are verbs the tu imperative ends in -a (usa, ripiega); for the others it ends in -i (togli, aggiungi).",
+              "example" : "Togli le mandorle se qualcuno non può mangiare frutta secca.",
+              "title" : "The imperative in a recipe"
+            },
+            {
+              "body" : "The story is in the present, but \"a quei tempi\" (back then) opens a short look at the past, so c'è → c'era for one sentence.",
+              "example" : "A quei tempi, nello Stollen non c'era proprio burro.",
+              "title" : "A quei tempi + c'era: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo nel 1474, a Dresda. Il conto di un ospedale nomina un pane: lo Stollen. Ma è solo farina e acqua.",
+            "Nelle settimane di digiuno il burro è vietato. Quindi i sovrani della Sassonia chiedono il permesso al Papa. Intorno al 1490, la sua lettera dice di sì al burro.",
+            "Facciamo uno Stollen semplice al quark! Usa burro vero: a Dresda le regole dello Stollen vietano la margarina. Mescolalo con quark, un uovo, farina, zucchero, limone, uvetta e mandorle. Togli le mandorle se qualcuno non può mangiare frutta secca. Ripiega l'impasto e inforna a 175 gradi. Poi aggiungi zucchero a velo, bianco come la neve.",
+            "A quei tempi, nello Stollen non c'era proprio burro. E sabato uno Stollen gigante attraversa Dresda."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A finished event takes avere + the past participle. Regular -are verbs end in -ato (nominare → nominato); some verbs have their own form (chiedere → chiesto, dire → detto).",
+              "example" : "I sovrani della Sassonia hanno chiesto al Papa il permesso per il burro.",
+              "title" : "Passato prossimo: ha nominato, hanno chiesto"
+            },
+            {
+              "body" : "A rule of the time (non era permesso) and what bakers did again and again (usavano l'olio) take the imperfetto, not the passato prossimo. Quindi then gives the result.",
+              "example" : "Durante il digiuno il burro non era permesso, quindi i fornai usavano l'olio.",
+              "title" : "Imperfetto for a rule and a habit: era, usavano"
+            },
+            {
+              "body" : "The story is in the past, but the Stollen rules in Dresden are true today, so they take the present: le regole vietano la margarina.",
+              "example" : "Per uno Stollen semplice al quark, usa burro vero: a Dresda le regole dello Stollen vietano la margarina.",
+              "title" : "Vietano: a rule that is still true"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Nel 1474, a Dresda, il conto di un ospedale ha nominato un pane: lo Stollen. Era solo farina e acqua.",
+            "Durante il digiuno il burro non era permesso, quindi i fornai usavano l'olio. I sovrani della Sassonia hanno chiesto al Papa il permesso per il burro. Intorno al 1490, la sua lettera ha detto di sì.",
+            "Per uno Stollen semplice al quark, usa burro vero: a Dresda le regole dello Stollen vietano la margarina. Mescolalo con quark, un uovo, farina, lievito per dolci, zucchero, limone, uvetta e mandorle. Togli le mandorle se qualcuno non può mangiare frutta secca.",
+            "Ripiegalo e inforna a 175 gradi per 45 o 50 minuti. Spennellalo con burro fuso, poi aggiungi zucchero a velo, come neve.",
+            "Prima lo Stollen era senza burro. Sabato Dresda ne fa sfilare uno gigante nel centro storico."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Un pane chiamato Stollen\" is short for \"un pane che si chiamava Stollen\": the past participle chiamato gives the name and agrees with the noun (una torta chiamata…).",
+              "example" : "Nel 1474 un conto d'ospedale di Dresda ha menzionato un pane chiamato Stollen: solo farina e acqua.",
+              "title" : "Chiamato: giving a name"
+            },
+            {
+              "body" : "To ask someone to do something, Italian says chiedere a + the person + di + the infinitive: hanno chiesto al Papa di permettere il burro.",
+              "example" : "I sovrani della Sassonia hanno chiesto al Papa di permettere il burro.",
+              "title" : "Chiedere a qualcuno di + infinitive"
+            },
+            {
+              "body" : "Ancora after the verb means still: the Stollen rules forbade margarine before, and they forbid it today (vietano ancora).",
+              "example" : "Per uno Stollen semplice al quark, usa burro vero: a Dresda le regole dello Stollen vietano ancora la margarina.",
+              "title" : "Ancora: true then and true now"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Nel 1474 un conto d'ospedale di Dresda ha menzionato un pane chiamato Stollen: solo farina e acqua.",
+            "Durante il digiuno burro e latte erano vietati, quindi i fornai usavano l'olio. I sovrani della Sassonia hanno chiesto al Papa di permettere il burro. Intorno al 1490 la sua lettera ha detto di sì.",
+            "Per uno Stollen semplice al quark, usa burro vero: a Dresda le regole dello Stollen vietano ancora la margarina. Mescola 250 g di farina e 2 cucchiaini di lievito per dolci, poi 80 g di zucchero e scorza di limone. Incorpora 125 g di burro morbido, 125 g di quark, un uovo, uvetta e mandorle. Togli le mandorle se qualcuno non può mangiare frutta secca. Forma un ovale, piegalo per il lungo e inforna a 175 gradi per 45 o 50 minuti. Spennellalo con burro fuso, poi aggiungi zucchero a velo come neve.",
+            "Prima lo Stollen era senza burro; sabato Dresda ne fa sfilare uno gigante nel centro storico."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Era morto (he had died) puts Ernst's death before the answer: two past events, and the trapassato prossimo (essere/avere in the imperfetto + participle) marks the earlier one.",
+              "example" : "La risposta è arrivata solo dopo che Ernst era morto: sì.",
+              "title" : "Dopo che + trapassato prossimo: era morto"
+            },
+            {
+              "body" : "Arrangiarsi con qualcosa means to get by with it because you can't have what you really want: no butter, so oil had to do.",
+              "example" : "Durante il digiuno burro e latte erano vietati, così i fornai si arrangiavano con l'olio.",
+              "title" : "Arrangiarsi con: making do with less"
+            },
+            {
+              "body" : "Eppure joins two clauses like ma, with a note of surprise: the letter says nothing about bread, and still Dresden made it the Stollen's favourite story (ne ha fatto = made of it).",
+              "example" : "La lettera non parla mai di pane, eppure Dresda ne ha fatto la storia preferita dello Stollen.",
+              "title" : "Eppure: and yet, with a surprise"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Nel 1474 un conto d'ospedale di Dresda ha nominato lo Stollen, allora un semplice pane d'acqua e farina.",
+            "Durante il digiuno burro e latte erano vietati, così i fornai si arrangiavano con l'olio. I sovrani della Sassonia, Ernst e Albrecht, hanno chiesto al Papa di togliere il divieto. La risposta è arrivata solo dopo che Ernst era morto: sì. La lettera non parla mai di pane, eppure Dresda ne ha fatto la storia preferita dello Stollen.",
+            "Ecco uno Stollen semplice al quark. Mescola 250 g di farina, 2 cucchiaini di lievito per dolci, 80 g di zucchero e scorza di limone. Incorpora 125 g di burro morbido, 125 g di quark, un uovo, uvetta e mandorle. Burro vero, mi raccomando: a Dresda le regole dello Stollen vietano ancora la margarina. Togli le mandorle se qualcuno non può mangiare frutta secca. Forma un ovale, piegalo per il lungo e inforna a 175 gradi per 45 o 50 minuti. Spennellalo con burro fuso e seppelliscilo sotto lo zucchero a velo.",
+            "Da un pane senza burro allo Stollen gigante di sabato, in parata nel centro storico."
+          ]
+        }
+      ],
+      "summary" : "Nel 1474 lo Stollen, a Dresda, era solo farina e acqua; oggi è morbido grazie al burro, bianco di zucchero e così grande da sfilare in parata.",
+      "title" : "La lettera del burro",
+      "translationGroup" : "the-butter-letter"
     }
   ]
 }

@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 52,
-  "generatedAt" : "2026-12-03",
+  "contentVersion" : 53,
+  "generatedAt" : "2026-12-04",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-12-04",
+      "titles" : {
+        "english" : "The Butter Letter",
+        "french" : "La lettre du beurre",
+        "german" : "Der Butterbrief",
+        "italian" : "La lettera del burro",
+        "spanish" : "La carta de la mantequilla"
+      },
+      "translationGroup" : "the-butter-letter"
+    },
     {
       "category" : "bookQuotes",
       "dateAdded" : "2026-12-03",
@@ -28,20 +40,8 @@
         "spanish" : "El sol en una cuchara"
       },
       "translationGroup" : "sun-in-a-spoon"
-    },
-    {
-      "category" : "lifeLessons",
-      "dateAdded" : "2026-12-01",
-      "titles" : {
-        "english" : "The Ice for Everyone",
-        "french" : "La glace pour tous",
-        "german" : "Das Eis für alle",
-        "italian" : "Il ghiaccio per tutti",
-        "spanish" : "Hielo para todos"
-      },
-      "translationGroup" : "the-ice-for-everyone"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "e7557180ba8e3a6656020a08732208002ef32775ca842f1386fe6613dcad7a29"
+  "sha256" : "8433c956539339e72a00be5ef292916bf8fdf88c575d91982f4e3fcced5a05e9"
 }
