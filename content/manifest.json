@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 53,
-  "generatedAt" : "2026-12-04",
+  "contentVersion" : 54,
+  "generatedAt" : "2026-12-05",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-05",
+      "titles" : {
+        "english" : "Strasbourg: The Christ Child's Market",
+        "french" : "Strasbourg : le marché de l'Enfant Jésus",
+        "german" : "Straßburg: Der Markt des Christkinds",
+        "italian" : "Strasburgo: il mercatino di Gesù Bambino",
+        "spanish" : "Estrasburgo: el mercado del Niño Jesús"
+      },
+      "translationGroup" : "strasbourg"
+    },
     {
       "category" : "recipes",
       "dateAdded" : "2026-12-04",
@@ -28,20 +40,8 @@
         "spanish" : "Viajar con esperanza"
       },
       "translationGroup" : "to-travel-hopefully"
-    },
-    {
-      "category" : "health",
-      "dateAdded" : "2026-12-02",
-      "titles" : {
-        "english" : "Sun in a Spoon",
-        "french" : "Le soleil dans une cuillère",
-        "german" : "Sonne aus dem Löffel",
-        "italian" : "Il sole in un cucchiaio",
-        "spanish" : "El sol en una cuchara"
-      },
-      "translationGroup" : "sun-in-a-spoon"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "8433c956539339e72a00be5ef292916bf8fdf88c575d91982f4e3fcced5a05e9"
+  "sha256" : "3c84d5cabb1399e5b2ada130b5467866f0028f0e58ea52ba9a5fb203f36388f5"
 }

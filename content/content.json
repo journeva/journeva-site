@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 53,
-  "generatedAt" : "2026-12-04",
+  "contentVersion" : 54,
+  "generatedAt" : "2026-12-05",
   "glossary" : {
     "english" : [
       {
@@ -162,7 +162,8 @@
       },
       {
         "forms" : [
-          "age"
+          "age",
+          "ages"
         ],
         "note" : "How old someone is; with a capital, a time in history: \"the Viking Age\".",
         "pos" : "noun",
@@ -7208,9 +7209,9 @@
         "forms" : [
           "weight"
         ],
-        "note" : "As in \"the real weight of her words.\"",
+        "note" : "As in \"the real weight of her words.\" \"That's a weight off my mind\" = I don't need to worry about it any more.",
         "pos" : "noun",
-        "translation" : "how heavy something is"
+        "translation" : "how heavy something is; (a weight off my mind) a relief"
       },
       {
         "forms" : [
@@ -8886,6 +8887,7 @@
       {
         "forms" : [
           "clock",
+          "clock's",
           "clocks"
         ],
         "note" : "\"The body clock\" is a figure of speech.",
@@ -9143,9 +9145,9 @@
         "forms" : [
           "damage"
         ],
-        "note" : "\"Reversing the damage\" = fixing the harm.",
+        "note" : "\"Reversing the damage\" = fixing the harm. \"What's the damage?\" is a joking British way to ask the price.",
         "pos" : "noun",
-        "translation" : "harm done to something"
+        "translation" : "harm done to something; (what's the damage?) how much is it?"
       },
       {
         "forms" : [
@@ -17171,7 +17173,8 @@
       },
       {
         "forms" : [
-          "tall"
+          "tall",
+          "tallest"
         ],
         "note" : "As in \"a tall sail.\"",
         "pos" : "adjective",
@@ -24502,7 +24505,8 @@
       },
       {
         "forms" : [
-          "europe"
+          "europe",
+          "europe's"
         ],
         "note" : "The continent; \"all over Europe\" = in every part of it.",
         "pos" : "noun",
@@ -25263,7 +25267,8 @@
       },
       {
         "forms" : [
-          "strasbourg"
+          "strasbourg",
+          "strasbourg's"
         ],
         "note" : "A city in north-east France, near the German border, with a football club of the same name.",
         "pos" : "noun",
@@ -29366,7 +29371,8 @@
       },
       {
         "forms" : [
-          "register"
+          "register",
+          "registering"
         ],
         "note" : "In Germany you register your address at the local office within two weeks of moving in.",
         "pos" : "verb",
@@ -29543,7 +29549,8 @@
       },
       {
         "forms" : [
-          "cathedral"
+          "cathedral",
+          "cathedral's"
         ],
         "note" : "Monreale's cathedral, begun in 1174, is famous for its gold mosaics.",
         "pos" : "noun",
@@ -29767,7 +29774,8 @@
       },
       {
         "forms" : [
-          "weekday"
+          "weekday",
+          "weekdays"
         ],
         "note" : "Used like an adjective: a weekday morning = a morning that is not Sunday; Monreale opens only in the afternoon on Sundays.",
         "pos" : "noun",
@@ -34220,7 +34228,8 @@
       },
       {
         "forms" : [
-          "market"
+          "market",
+          "markets"
         ],
         "note" : "At a Christmas market you can buy food, drinks and presents.",
         "pos" : "noun",
@@ -35116,9 +35125,9 @@
         "forms" : [
           "parade"
         ],
-        "note" : "\"On parade\" = taking part in a parade, being shown to the crowd.",
+        "note" : "\"On parade\" = taking part in a parade, being shown to the crowd. As a verb: \"the apostles parade at 12:30\" = the figures move past in a line.",
         "pos" : "noun",
-        "translation" : "a festive procession through the streets"
+        "translation" : "a festive procession through the streets; (to parade) to walk in a procession"
       },
       {
         "forms" : [
@@ -35184,6 +35193,310 @@
         "note" : "Lemon zest gives a fresh smell; grate only the yellow part.",
         "pos" : "noun",
         "translation" : "the thin, coloured outside of a lemon or orange, grated"
+      },
+      {
+        "forms" : [
+          "brilliant"
+        ],
+        "note" : "In British speech \"Brilliant!\" is an everyday way to say \"great!\", not only \"very clever\".",
+        "pos" : "adjective",
+        "translation" : "great, excellent"
+      },
+      {
+        "forms" : [
+          "contact"
+        ],
+        "note" : "An emergency contact is the person a surgery or school can call if something happens to you.",
+        "pos" : "noun",
+        "translation" : "a person someone can call or reach"
+      },
+      {
+        "forms" : [
+          "emergency"
+        ],
+        "note" : "Used before another noun too: an emergency contact, an emergency exit.",
+        "pos" : "noun",
+        "translation" : "a sudden, serious situation that needs help quickly"
+      },
+      {
+        "forms" : [
+          "fuss"
+        ],
+        "note" : "\"No fuss\" means it is simple and easy, with no complications.",
+        "pos" : "noun",
+        "translation" : "extra trouble or worry about something small"
+      },
+      {
+        "forms" : [
+          "gp"
+        ],
+        "note" : "In the UK you see a GP at a local GP surgery first, for most health questions.",
+        "pos" : "noun",
+        "translation" : "GP, general practitioner: a family doctor"
+      },
+      {
+        "forms" : [
+          "hi"
+        ],
+        "note" : "A relaxed \"hello\"; fine with friends and in most everyday shops and offices.",
+        "pos" : "interjection",
+        "translation" : "hello (informal)"
+      },
+      {
+        "forms" : [
+          "immigration"
+        ],
+        "note" : "Proof of immigration status = papers that show you are allowed to live in a country.",
+        "pos" : "noun",
+        "translation" : "coming to live in another country"
+      },
+      {
+        "forms" : [
+          "nhs"
+        ],
+        "note" : "Said letter by letter, \"N-H-S\"; an NHS number is a person's number in that system.",
+        "pos" : "noun",
+        "translation" : "NHS, the National Health Service: the UK's public health service"
+      },
+      {
+        "forms" : [
+          "status"
+        ],
+        "note" : "Immigration status = whether, and how, you are allowed to live in a country.",
+        "pos" : "noun",
+        "translation" : "your official position or situation"
+      },
+      {
+        "forms" : [
+          "suppose"
+        ],
+        "note" : "\"I don't suppose you…?\" is a very polite British way to ask for something.",
+        "pos" : "verb",
+        "translation" : "to think something is probably true"
+      },
+      {
+        "forms" : [
+          "1570"
+        ],
+        "note" : "Years are read in pairs: fifteen seventy.",
+        "pos" : "number",
+        "translation" : "fifteen seventy"
+      },
+      {
+        "forms" : [
+          "1647"
+        ],
+        "note" : "Years are read in pairs: sixteen forty-seven.",
+        "pos" : "number",
+        "translation" : "sixteen forty-seven"
+      },
+      {
+        "forms" : [
+          "1874"
+        ],
+        "note" : "Years are read in pairs: eighteen seventy-four.",
+        "pos" : "number",
+        "translation" : "eighteen seventy-four"
+      },
+      {
+        "forms" : [
+          "1439"
+        ],
+        "note" : "Years are read in pairs: fourteen thirty-nine.",
+        "pos" : "number",
+        "translation" : "fourteen thirty-nine"
+      },
+      {
+        "forms" : [
+          "450"
+        ],
+        "note" : "British English says \"and\" after the hundreds: four hundred and fifty.",
+        "pos" : "number",
+        "translation" : "four hundred and fifty"
+      },
+      {
+        "forms" : [
+          "66"
+        ],
+        "note" : "Written with a hyphen in words: sixty-six.",
+        "pos" : "number",
+        "translation" : "sixty-six"
+      },
+      {
+        "forms" : [
+          "11:30"
+        ],
+        "note" : "Said \"eleven thirty\" or \"half past eleven\"; British English writes the time with a colon or a full stop (11.30).",
+        "pos" : "number",
+        "translation" : "half past eleven in the morning"
+      },
+      {
+        "forms" : [
+          "12:30"
+        ],
+        "note" : "Said \"twelve thirty\" or \"half past twelve\"; 12:30 without a.m. or p.m. usually means midday.",
+        "pos" : "number",
+        "translation" : "half past twelve, just after midday"
+      },
+      {
+        "forms" : [
+          "alsatian"
+        ],
+        "note" : "Also the name of the local dialect, a kind of German: in Alsatian.",
+        "pos" : "adjective",
+        "translation" : "from Alsace, the region of France around Strasbourg"
+      },
+      {
+        "forms" : [
+          "apostles"
+        ],
+        "note" : "Singular \"apostle\"; the t is silent: a-POSS-ul.",
+        "pos" : "noun",
+        "translation" : "the twelve followers of Jesus in the Bible"
+      },
+      {
+        "forms" : [
+          "astronomical"
+        ],
+        "note" : "An astronomical clock also shows the moon, the planets and the calendar; in speech \"astronomical\" can mean \"huge\" (astronomical prices).",
+        "pos" : "adjective",
+        "translation" : "about the stars, the sun and the planets"
+      },
+      {
+        "forms" : [
+          "biscuits"
+        ],
+        "note" : "British English says biscuits where American English says cookies.",
+        "pos" : "noun",
+        "translation" : "small, flat, sweet baked things, like cookies"
+      },
+      {
+        "forms" : [
+          "bredle"
+        ],
+        "note" : "An Alsatian word, the same in every language; Strasbourg writes it \"bredle\" (Butterbredle are the butter ones).",
+        "pos" : "other",
+        "translation" : "small Alsatian Christmas biscuits"
+      },
+      {
+        "forms" : [
+          "christendom"
+        ],
+        "note" : "An old word, heard today mostly in set phrases like \"the highest in Christendom\".",
+        "pos" : "noun",
+        "translation" : "all the Christian countries and people of the world"
+      },
+      {
+        "forms" : [
+          "christkindelsmärik"
+        ],
+        "note" : "Alsatian dialect: Christkindel = the Christ Child, märik = market; the name stays the same in every language.",
+        "pos" : "other",
+        "translation" : "the Christ Child's market, Strasbourg's historic Christmas market"
+      },
+      {
+        "forms" : [
+          "dialect"
+        ],
+        "note" : "\"In dialect\" = in the local way of speaking; stress on the first syllable: DIE-a-lect.",
+        "pos" : "noun",
+        "translation" : "the way a language is spoken in one region"
+      },
+      {
+        "forms" : [
+          "dress"
+        ],
+        "note" : "\"Dress warmly\" = wear warm clothes; as a noun, a dress is a piece of women's clothing.",
+        "pos" : "verb",
+        "translation" : "to put on clothes"
+      },
+      {
+        "forms" : [
+          "dusk"
+        ],
+        "note" : "\"At dusk\" is the opposite of \"at dawn\".",
+        "pos" : "noun",
+        "translation" : "the time in the evening when it starts to get dark"
+      },
+      {
+        "forms" : [
+          "highest"
+        ],
+        "note" : "Superlative of \"high\": high, higher, the highest.",
+        "pos" : "adjective",
+        "translation" : "higher than all the others"
+      },
+      {
+        "forms" : [
+          "kléber"
+        ],
+        "note" : "\"Place\" is French for a town square; the name keeps its French accent: klay-BAIR.",
+        "pos" : "other",
+        "translation" : "Kléber, as in Place Kléber, a large square in the centre of Strasbourg"
+      },
+      {
+        "forms" : [
+          "pink"
+        ],
+        "note" : "Between red and white; pink stone is common in old buildings in Alsace.",
+        "pos" : "adjective",
+        "translation" : "a pale red colour"
+      },
+      {
+        "forms" : [
+          "sandstone"
+        ],
+        "note" : "A compound: sand + stone; it is soft enough to carve and comes in red, pink or yellow.",
+        "pos" : "noun",
+        "translation" : "a stone made of sand pressed together over a very long time"
+      },
+      {
+        "forms" : [
+          "shaped"
+        ],
+        "note" : "\"Shaped like\" + a thing = in the form of it: biscuits shaped like stars.",
+        "pos" : "adjective",
+        "translation" : "having a certain form"
+      },
+      {
+        "forms" : [
+          "stalls"
+        ],
+        "note" : "Singular \"stall\"; a market stall is often a little wooden hut at a Christmas market.",
+        "pos" : "noun",
+        "translation" : "small open shops or tables at a market"
+      },
+      {
+        "forms" : [
+          "stars"
+        ],
+        "note" : "Cinnamon stars are star-shaped biscuits; a star is also a famous person.",
+        "pos" : "noun",
+        "translation" : "the small lights in the night sky; shapes with five or more points"
+      },
+      {
+        "forms" : [
+          "steps"
+        ],
+        "note" : "\"Climb 300 steps\" = go up 300 stairs; a step is also one movement of the foot.",
+        "pos" : "noun",
+        "translation" : "the single stairs you climb, one after another"
+      },
+      {
+        "forms" : [
+          "treat"
+        ],
+        "note" : "\"A market treat\" = a sweet thing you buy at the market; as a verb, \"treat\" means to act towards someone or to pay for them.",
+        "pos" : "noun",
+        "translation" : "something nice to eat, or a small pleasure"
+      },
+      {
+        "forms" : [
+          "viewing"
+        ],
+        "note" : "A viewing platform is a high place built so people can look out over the city.",
+        "pos" : "adjective",
+        "translation" : "made for looking at a view"
       }
     ],
     "french" : [
@@ -38596,13 +38909,14 @@
           "marcher",
           "marches"
         ],
-        "note" : "\"Marcher\" is the infinitive.",
+        "note" : "\"Marcher\" is the infinitive. The noun « une marche » is a step of a staircase: « plus de 300 marches » = more than 300 steps.",
         "pos" : "verb",
-        "translation" : "to walk; works, suits (elle marche pour toutes les saisons)"
+        "translation" : "to walk; works, suits (elle marche pour toutes les saisons); (une marche, des marches) step(s), stair(s)"
       },
       {
         "forms" : [
-          "marché"
+          "marché",
+          "marchés"
         ],
         "note" : "Can be the noun \"market\" or the past participle of marcher (walked).",
         "pos" : "noun",
@@ -60880,9 +61194,9 @@
           "dois",
           "doivent"
         ],
-        "note" : "Présent de « devoir ».",
+        "note" : "Présent de « devoir ». « Je vous dois combien ? » = how much do I owe you?",
         "pos" : "verb",
-        "translation" : "must (I / they)"
+        "translation" : "must (I / they); (je vous dois) I owe you"
       },
       {
         "forms" : [
@@ -71113,7 +71427,8 @@
       {
         "forms" : [
           "découper",
-          "découpez"
+          "découpez",
+          "découpés"
         ],
         "note" : "Découper = to cut into pieces; « découpez » is the vous imperative.",
         "pos" : "verb",
@@ -72390,6 +72705,7 @@
       },
       {
         "forms" : [
+          "lance",
           "lancer"
         ],
         "note" : "Lancer une balle = to throw a ball; se lancer = to take the plunge.",
@@ -82655,6 +82971,408 @@
         "note" : "Masculine: le zeste, the thin coloured outer skin of a lemon or an orange, grated into a dough: du zeste de citron.",
         "pos" : "noun",
         "translation" : "zest"
+      },
+      {
+        "forms" : [
+          "contact"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: un contact; un contact en cas d'urgence = an emergency contact, the person to call if something happens.",
+        "pos" : "noun",
+        "translation" : "contact"
+      },
+      {
+        "forms" : [
+          "d'urgence"
+        ],
+        "gender" : "feminine",
+        "note" : "De + urgence, shortened before the vowel: en cas d'urgence = in case of emergency.",
+        "pos" : "noun",
+        "translation" : "of emergency"
+      },
+      {
+        "forms" : [
+          "d'emménager"
+        ],
+        "note" : "De + emménager (to move into a new home), shortened before the vowel: je viens d'emménager = I've just moved in.",
+        "pos" : "verb",
+        "translation" : "to move in"
+      },
+      {
+        "forms" : [
+          "faudra"
+        ],
+        "note" : "Falloir in the future: il faudra + infinitive = you'll need to; il faudra juste vous inscrire = you'll just need to register.",
+        "pos" : "verb",
+        "translation" : "will be necessary"
+      },
+      {
+        "forms" : [
+          "génial"
+        ],
+        "note" : "Spoken: Génial ! = Brilliant! Great!; plural géniaux.",
+        "pos" : "adjective",
+        "translation" : "great, brilliant"
+      },
+      {
+        "forms" : [
+          "généraliste"
+        ],
+        "note" : "Un or une généraliste, short for médecin généraliste: the family doctor you see first.",
+        "pos" : "noun",
+        "translation" : "GP, general practitioner"
+      },
+      {
+        "forms" : [
+          "j'aurai"
+        ],
+        "note" : "Je + aurai, avoir in the future, shortened before the vowel: j'aurai une réponse = I'll hear back.",
+        "pos" : "verb",
+        "translation" : "I will have"
+      },
+      {
+        "forms" : [
+          "j'imagine"
+        ],
+        "note" : "Je + imagine, shortened before the vowel; tagged on at the end, j'imagine ? softens a guess: I suppose?",
+        "pos" : "verb",
+        "translation" : "I imagine, I suppose"
+      },
+      {
+        "forms" : [
+          "nhs"
+        ],
+        "note" : "Kept as the English letters in French: un numéro NHS = an NHS number.",
+        "pos" : "noun",
+        "translation" : "NHS (the UK's National Health Service)"
+      },
+      {
+        "forms" : [
+          "plais"
+        ],
+        "note" : "From plaire; je me plais ici = I like it here, I feel at home here.",
+        "pos" : "verb",
+        "translation" : "(I) like it, (I) am happy"
+      },
+      {
+        "forms" : [
+          "pourrais"
+        ],
+        "note" : "Pouvoir, conditional, je/tu form: est-ce que je pourrais … ? = could I …?, a polite request.",
+        "pos" : "verb",
+        "translation" : "could"
+      },
+      {
+        "forms" : [
+          "pourriez-vous"
+        ],
+        "note" : "Pourriez + vous, inverted: a polite request, pourriez-vous me dire … ? = could you tell me …?",
+        "pos" : "verb",
+        "translation" : "could you"
+      },
+      {
+        "forms" : [
+          "rassure"
+        ],
+        "note" : "From rassurer; ça me rassure ! = that's a relief!, literally that reassures me.",
+        "pos" : "verb",
+        "translation" : "reassures"
+      },
+      {
+        "forms" : [
+          "soulage"
+        ],
+        "note" : "From soulager; ça me soulage = that's a weight off my mind.",
+        "pos" : "verb",
+        "translation" : "relieves"
+      },
+      {
+        "forms" : [
+          "séjour"
+        ],
+        "gender" : "masculine",
+        "note" : "Masculine: un séjour, a stay; un titre de séjour = a residence permit, the paper that shows your right to live in a country.",
+        "pos" : "noun",
+        "translation" : "stay"
+      },
+      {
+        "forms" : [
+          "1570"
+        ],
+        "note" : "Read « mille cinq cent soixante-dix »; French says soixante-dix (sixty-ten) for 70.",
+        "pos" : "number",
+        "translation" : "1570"
+      },
+      {
+        "forms" : [
+          "1647"
+        ],
+        "note" : "Read « mille six cent quarante-sept »; de 1647 à 1874 = from 1647 to 1874.",
+        "pos" : "number",
+        "translation" : "1647"
+      },
+      {
+        "forms" : [
+          "1874"
+        ],
+        "note" : "Read « mille huit cent soixante-quatorze »: 74 is soixante-quatorze (sixty-fourteen).",
+        "pos" : "number",
+        "translation" : "1874"
+      },
+      {
+        "forms" : [
+          "1439"
+        ],
+        "note" : "Read « mille quatre cent trente-neuf »; years take en: achevée en 1439.",
+        "pos" : "number",
+        "translation" : "1439"
+      },
+      {
+        "forms" : [
+          "450"
+        ],
+        "note" : "Read « quatre cent cinquante »; cent takes no -s when another number follows.",
+        "pos" : "number",
+        "translation" : "450"
+      },
+      {
+        "forms" : [
+          "66"
+        ],
+        "note" : "Read « soixante-six »; à 66 mètres = 66 metres up.",
+        "pos" : "number",
+        "translation" : "66"
+      },
+      {
+        "forms" : [
+          "11:30"
+        ],
+        "note" : "Read « onze heures et demie » or « onze heures trente »; French often writes 11 h 30.",
+        "pos" : "number",
+        "translation" : "11:30 (half past eleven)"
+      },
+      {
+        "forms" : [
+          "12:30"
+        ],
+        "note" : "Read « midi et demi » or « douze heures trente »; midi is masculine, so et demi has no -e.",
+        "pos" : "number",
+        "translation" : "12:30 (half past twelve)"
+      },
+      {
+        "forms" : [
+          "admirer"
+        ],
+        "note" : "Infinitive after pour: pour admirer la vue = to take in the view.",
+        "pos" : "verb",
+        "translation" : "to admire, to enjoy looking at"
+      },
+      {
+        "forms" : [
+          "alsacien"
+        ],
+        "gender" : "masculine",
+        "note" : "Languages are masculine and lower-case in French: en alsacien = in Alsatian.",
+        "pos" : "noun",
+        "translation" : "Alsatian (the dialect of Alsace)"
+      },
+      {
+        "forms" : [
+          "apôtres"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of apôtre; the circumflex marks an s that old French spelling had (apostre).",
+        "pos" : "noun",
+        "translation" : "apostles"
+      },
+      {
+        "forms" : [
+          "astronomique"
+        ],
+        "note" : "Same form for masculine and feminine; it comes after the noun: l'horloge astronomique.",
+        "pos" : "adjective",
+        "translation" : "astronomical"
+      },
+      {
+        "forms" : [
+          "biscuits"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of biscuit; des biscuits au beurre = butter biscuits (au = made with).",
+        "pos" : "noun",
+        "translation" : "biscuits, cookies"
+      },
+      {
+        "forms" : [
+          "bredle"
+        ],
+        "note" : "An Alsatian word, spelled bredle by the city of Strasbourg; bredele is a common variant.",
+        "pos" : "other",
+        "translation" : "bredle (small Alsatian Christmas biscuits)"
+      },
+      {
+        "forms" : [
+          "bâtiment"
+        ],
+        "gender" : "masculine",
+        "note" : "The everyday word for a building; le plus haut bâtiment du monde = the tallest building in the world.",
+        "pos" : "noun",
+        "translation" : "building"
+      },
+      {
+        "forms" : [
+          "chaudement"
+        ],
+        "note" : "From chaud (warm) + -ment, the ending that makes adverbs: habille-toi chaudement = dress warmly.",
+        "pos" : "adverb",
+        "translation" : "warmly"
+      },
+      {
+        "forms" : [
+          "christkindelsmärik"
+        ],
+        "note" : "The Alsatian name of Strasbourg's Christmas market, kept as it is in every language.",
+        "pos" : "other",
+        "translation" : "Christkindelsmärik (the Christ Child's market, in Alsatian)"
+      },
+      {
+        "forms" : [
+          "chrétienté"
+        ],
+        "gender" : "feminine",
+        "note" : "All Christian lands taken together; la plus haute de la chrétienté = the highest in Christendom.",
+        "pos" : "noun",
+        "translation" : "Christendom"
+      },
+      {
+        "forms" : [
+          "crépuscule"
+        ],
+        "gender" : "masculine",
+        "note" : "The time when the light fades after sunset; au crépuscule = at dusk.",
+        "pos" : "noun",
+        "translation" : "dusk, twilight"
+      },
+      {
+        "forms" : [
+          "d'étoiles",
+          "étoiles"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of étoile; de becomes d' before the vowel: en forme d'étoiles = star-shaped. Étoiles à la cannelle = cinnamon stars.",
+        "pos" : "noun",
+        "translation" : "stars"
+      },
+      {
+        "forms" : [
+          "flèche"
+        ],
+        "gender" : "feminine",
+        "note" : "On a church, la flèche is the pointed top of the tower, its spire; elsewhere it is an arrow.",
+        "pos" : "noun",
+        "translation" : "spire; also arrow"
+      },
+      {
+        "forms" : [
+          "gourmandise"
+        ],
+        "gender" : "feminine",
+        "note" : "Something tasty eaten for pleasure; it can also mean greed for food.",
+        "pos" : "noun",
+        "translation" : "treat, sweet thing"
+      },
+      {
+        "forms" : [
+          "grès"
+        ],
+        "gender" : "masculine",
+        "note" : "A stone made of pressed sand; the s is silent, and en grès rose = in pink sandstone.",
+        "pos" : "noun",
+        "translation" : "sandstone"
+      },
+      {
+        "forms" : [
+          "habille-toi"
+        ],
+        "note" : "Tu imperative of s'habiller, with the pronoun after a hyphen: tu t'habilles → habille-toi.",
+        "pos" : "verb",
+        "translation" : "get dressed, dress"
+      },
+      {
+        "forms" : [
+          "kléber"
+        ],
+        "note" : "A square named after a general from Strasbourg; place before a name means square: place Kléber.",
+        "pos" : "other",
+        "translation" : "Kléber (place Kléber, Strasbourg's main square)"
+      },
+      {
+        "forms" : [
+          "normalement"
+        ],
+        "note" : "From normal + -ment; it hints that today is different: normalement… mais.",
+        "pos" : "adverb",
+        "translation" : "normally, usually"
+      },
+      {
+        "forms" : [
+          "panoramique"
+        ],
+        "note" : "Same form for masculine and feminine; une plateforme panoramique = a viewing platform.",
+        "pos" : "adjective",
+        "translation" : "panoramic, with a view all around"
+      },
+      {
+        "forms" : [
+          "plateforme"
+        ],
+        "gender" : "feminine",
+        "note" : "Also spelled plate-forme; here the viewing platform high up on the cathedral.",
+        "pos" : "noun",
+        "translation" : "platform"
+      },
+      {
+        "forms" : [
+          "s'animent"
+        ],
+        "note" : "Present of s'animer, ils/elles form: the figures of a clock s'animent when they start to move.",
+        "pos" : "verb",
+        "translation" : "come to life, start moving"
+      },
+      {
+        "forms" : [
+          "s'illumine"
+        ],
+        "note" : "Present of s'illuminer, il/elle form; the reflexive se shows the tree lights up by itself.",
+        "pos" : "verb",
+        "translation" : "lights up"
+      },
+      {
+        "forms" : [
+          "sapin",
+          "sapins"
+        ],
+        "gender" : "masculine",
+        "note" : "Un sapin de Noël = a Christmas tree; in French, sapin alone often means the Christmas tree.",
+        "pos" : "noun",
+        "translation" : "fir tree; Christmas tree"
+      },
+      {
+        "forms" : [
+          "spectacle"
+        ],
+        "gender" : "masculine",
+        "note" : "Any show people watch; le spectacle fait une pause = the show takes a break.",
+        "pos" : "noun",
+        "translation" : "show"
+      },
+      {
+        "forms" : [
+          "vas-y"
+        ],
+        "note" : "Tu imperative of aller with y (there): va gets its -s back before y, joined by a hyphen.",
+        "pos" : "verb",
+        "translation" : "go (there)"
       }
     ],
     "german" : [
@@ -84190,14 +84908,20 @@
       {
         "forms" : [
           "füll",
+          "fülle",
           "füllen",
           "füllt",
           "füllte",
           "füllten"
         ],
-        "note" : "Forms of füllen across tenses. Separable: … um = umfüllen, to pour into another container.",
+        "note" : "Forms of füllen across tenses. Separable: … um = umfüllen, to pour into another container; … aus = ausfüllen, to fill in (a form); „Füllen Sie einfach dieses Formular aus“ = just fill in this form; „Ich fülle es gleich aus“ = I'll fill it in right away.",
         "pos" : "verb",
         "separable" : [
+          {
+            "particle" : "aus",
+            "translation" : "to fill in (a form)",
+            "verb" : "ausfüllen"
+          },
           {
             "particle" : "um",
             "translation" : "to pour into another container",
@@ -84325,8 +85049,15 @@
         "forms" : [
           "geh"
         ],
-        "note" : "Gehen (to go), imperative (command) form.",
+        "note" : "Gehen (to go), imperative (command) form. Separable: … hin = hingehen, to go there; „also geh dann hin“ = so go then.",
         "pos" : "verb",
+        "separable" : [
+          {
+            "particle" : "hin",
+            "translation" : "to go there",
+            "verb" : "hingehen"
+          }
+        ],
         "translation" : "go"
       },
       {
@@ -88030,7 +88761,7 @@
         "forms" : [
           "zieht"
         ],
-        "note" : "Ziehen (to pull/move), \"er/sie/es\" form — \"zieht weiter\" (moves on). Separable: … auf = aufziehen, to gather, to roll in (of a storm); „Im Sommer zieht ein Sturm auf“ = in summer a storm rolls in.",
+        "note" : "Ziehen (to pull/move), \"er/sie/es\" form — \"zieht weiter\" (moves on); „rundherum zieht sich ein Markt“ = a market runs all the way around it. Separable: … auf = aufziehen, to gather, to roll in (of a storm); „Im Sommer zieht ein Sturm auf“ = in summer a storm rolls in.",
         "pos" : "verb",
         "separable" : [
           {
@@ -88039,7 +88770,7 @@
             "verb" : "aufziehen"
           }
         ],
-        "translation" : "moves, pulls"
+        "translation" : "moves, pulls; (sich ziehen) runs, stretches (around something)"
       },
       {
         "forms" : [
@@ -88668,6 +89399,7 @@
       },
       {
         "forms" : [
+          "bekomme",
           "bekommen"
         ],
         "note" : "Infinitive of bekommen. Separable: … wieder = wiederbekommen, to get back; „bekommen Sie das Geld wieder“ = you get the money back.",
@@ -90253,6 +90985,7 @@
       },
       {
         "forms" : [
+          "kommst",
           "kommt"
         ],
         "note" : "Present tense of kommen. Separable: … heraus = herauskommen, to come out; … hinein = hineinkommen, to go in; … wieder = wiederkommen, to come back; … zurück = zurückkommen, to come back; „die Energie kommt zurück“ = the energy comes back; … an = ankommen, to arrive; „Diesmal kommt der Brief an“ = this time the letter arrives; … dazu = dazukommen, to be added; „Das Salz kommt am Ende dazu“ = the salt goes in at the end.",
@@ -90755,9 +91488,14 @@
         "forms" : [
           "nehmen"
         ],
-        "note" : "Infinitive of nehmen. Separable: … heraus = herausnehmen, to take out.",
+        "note" : "Infinitive of nehmen. Separable: … heraus = herausnehmen, to take out; … auf = aufnehmen, to take on, accept (new patients); „Sie nehmen nicht zufällig neue Patienten auf?“ = you're not taking on new patients, by any chance?.",
         "pos" : "verb",
         "separable" : [
+          {
+            "particle" : "auf",
+            "translation" : "to take on, accept",
+            "verb" : "aufnehmen"
+          },
           {
             "particle" : "heraus",
             "translation" : "to take out",
@@ -92257,9 +92995,9 @@
         "forms" : [
           "wohl"
         ],
-        "note" : "Expresses likelihood.",
+        "note" : "Expresses likelihood. „Ich fühle mich hier wohl“ = I feel at home here.",
         "pos" : "adverb",
-        "translation" : "probably, well"
+        "translation" : "probably, well; (sich wohl fühlen) to feel at home, feel good"
       },
       {
         "forms" : [
@@ -97881,6 +98619,8 @@
       },
       {
         "forms" : [
+          "riesige",
+          "riesigen",
           "riesiger",
           "riesiges"
         ],
@@ -102001,7 +102741,8 @@
       },
       {
         "forms" : [
-          "meter"
+          "meter",
+          "metern"
         ],
         "gender" : "masculine",
         "note" : "Units of length.",
@@ -103633,9 +104374,14 @@
           "zieh",
           "ziehen"
         ],
-        "note" : "As in \"sich in den Fels ziehen\"; „Kinder ziehen durch die Straßen“ = children march through the streets. Separable: … aus = ausziehen, to take off; „Zieh die Schuhe aus“ = take your shoes off.",
+        "note" : "As in \"sich in den Fels ziehen\"; „Kinder ziehen durch die Straßen“ = children march through the streets. Separable: … aus = ausziehen, to take off; „Zieh die Schuhe aus“ = take your shoes off; … an = sich anziehen, to get dressed; „Zieh dich warm an!“ = dress warmly!.",
         "pos" : "verb",
         "separable" : [
+          {
+            "particle" : "an",
+            "translation" : "to put on (clothes); sich anziehen = to get dressed",
+            "verb" : "anziehen"
+          },
           {
             "particle" : "aus",
             "translation" : "to take off (shoes, clothes)",
@@ -109148,9 +109894,9 @@
         "forms" : [
           "rosa"
         ],
-        "note" : "Die Krankenschwester bei der Blutspende.",
-        "pos" : "other",
-        "translation" : "Rosa (a woman's name)"
+        "note" : "Rosa = pink; it takes no ending: „eine rosa Kirche“, „sein rosa Sandstein“. As a name: Rosa, the nurse at the blood donation.",
+        "pos" : "adjective",
+        "translation" : "pink; Rosa (a woman's name)"
       },
       {
         "forms" : [
@@ -123983,6 +124729,7 @@
       },
       {
         "forms" : [
+          "angemeldet",
           "anmelden"
         ],
         "note" : "Sich anmelden = to register (your address); separable: „Ich melde mich an“, but in a weil- or dass-clause it stays together at the end: „weil Sie sich anmelden“.",
@@ -125057,11 +125804,19 @@
       },
       {
         "forms" : [
+          "steig",
           "steigen",
           "steigt"
         ],
-        "note" : "„Drachen steigen lassen“ = to fly kites, literally to let kites rise.",
+        "note" : "„Drachen steigen lassen“ = to fly kites, literally to let kites rise. Separable: … hinauf = hinaufsteigen, to climb up; „Steig also mehr als 300 Stufen hinauf“ = so climb more than 300 steps up.",
         "pos" : "verb",
+        "separable" : [
+          {
+            "particle" : "hinauf",
+            "translation" : "to climb up",
+            "verb" : "hinaufsteigen"
+          }
+        ],
         "translation" : "to rise, go up"
       },
       {
@@ -128942,7 +129697,8 @@
       },
       {
         "forms" : [
-          "glühen"
+          "glühen",
+          "glüht"
         ],
         "note" : "Glühen, the plural form: „die Ahornbäume glühen“ = the maples glow (bright red), like embers.",
         "pos" : "verb",
@@ -131039,7 +131795,8 @@
       },
       {
         "forms" : [
-          "markt"
+          "markt",
+          "markts"
         ],
         "gender" : "masculine",
         "note" : "Der Markt; „am Markt“ = at the market (Austrian; Germany says auf dem Markt).",
@@ -132780,6 +133537,516 @@
         "note" : "Genitive of das Brot: „die Lieblingsgeschichte dieses Brots“ = this bread's favourite story; Brotes is the longer form.",
         "pos" : "noun",
         "translation" : "of the bread, the bread's"
+      },
+      {
+        "forms" : [
+          "hallo"
+        ],
+        "note" : "The everyday greeting at any time of day; friendly, and fine with Sie too.",
+        "pos" : "interjection",
+        "translation" : "hello, hi"
+      },
+      {
+        "forms" : [
+          "oh"
+        ],
+        "note" : "Shows surprise or relief, as in English: „Oh, da bin ich erleichtert!“",
+        "pos" : "interjection",
+        "translation" : "oh"
+      },
+      {
+        "forms" : [
+          "geburtsdatum"
+        ],
+        "gender" : "neuter",
+        "note" : "Geburt (birth) + Datum (date): das Geburtsdatum, one of the first lines on any form.",
+        "pos" : "noun",
+        "translation" : "date of birth"
+      },
+      {
+        "forms" : [
+          "nhs-nummer"
+        ],
+        "gender" : "feminine",
+        "note" : "NHS (the UK's National Health Service, said as letters) + Nummer (number): die NHS-Nummer, your number in the NHS; you don't need one to register.",
+        "pos" : "noun",
+        "translation" : "NHS number"
+      },
+      {
+        "forms" : [
+          "hausarztpraxis"
+        ],
+        "gender" : "feminine",
+        "note" : "Hausarzt (GP, family doctor) + Praxis (practice): die Hausarztpraxis, where you go first when you're ill; „bei einer Hausarztpraxis anmelden“ = to register with a GP.",
+        "pos" : "noun",
+        "translation" : "GP surgery, family doctor's practice"
+      },
+      {
+        "forms" : [
+          "notfallkontakt"
+        ],
+        "gender" : "masculine",
+        "note" : "Notfall (emergency) + Kontakt (contact): der Notfallkontakt, the person to call if something happens to you.",
+        "pos" : "noun",
+        "translation" : "emergency contact"
+      },
+      {
+        "forms" : [
+          "wohnnachweis"
+        ],
+        "gender" : "masculine",
+        "note" : "Wohnen (to live) + Nachweis (proof): der Wohnnachweis, a paper that shows where you live; also Adressnachweis.",
+        "pos" : "noun",
+        "translation" : "proof of address"
+      },
+      {
+        "forms" : [
+          "ausweis"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Ausweis is any official ID; in Germany it usually means the Personalausweis, the ID card.",
+        "pos" : "noun",
+        "translation" : "ID card, ID"
+      },
+      {
+        "forms" : [
+          "aufenthaltsstatus"
+        ],
+        "gender" : "masculine",
+        "note" : "Aufenthalt (stay) + Status: der Aufenthaltsstatus, your legal right to live in a country; „ein Nachweis über den Aufenthaltsstatus“ = proof of immigration status.",
+        "pos" : "noun",
+        "translation" : "immigration status, residence status"
+      },
+      {
+        "forms" : [
+          "papierformular"
+        ],
+        "gender" : "neuter",
+        "note" : "Papier (paper) + Formular (form): das Papierformular, a form you fill in by hand, not online.",
+        "pos" : "noun",
+        "translation" : "paper form"
+      },
+      {
+        "forms" : [
+          "spaß"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Spaß = fun; „Was kostet der Spaß?“ is a joking way to ask how much something costs.",
+        "pos" : "noun",
+        "translation" : "fun"
+      },
+      {
+        "forms" : [
+          "aufwand"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Aufwand = the time and work something takes; „kein Aufwand“ = no fuss.",
+        "pos" : "noun",
+        "translation" : "effort, fuss"
+      },
+      {
+        "forms" : [
+          "1570"
+        ],
+        "note" : "Fünfzehnhundertsiebzig: the year Strasbourg's Christ Child market began; „Es ist 1570“ = it's 1570.",
+        "pos" : "number",
+        "translation" : "1570"
+      },
+      {
+        "forms" : [
+          "1647"
+        ],
+        "note" : "Sechzehnhundertsiebenundvierzig: from this year the cathedral was the tallest building in the world.",
+        "pos" : "number",
+        "translation" : "1647"
+      },
+      {
+        "forms" : [
+          "1874"
+        ],
+        "note" : "Achtzehnhundertvierundsiebzig: the year the cathedral lost its world record.",
+        "pos" : "number",
+        "translation" : "1874"
+      },
+      {
+        "forms" : [
+          "1439"
+        ],
+        "note" : "Vierzehnhundertneununddreißig: the year the cathedral's spire was finished.",
+        "pos" : "number",
+        "translation" : "1439"
+      },
+      {
+        "forms" : [
+          "450"
+        ],
+        "note" : "Vierhundertfünfzig; „über 450 Jahre alt“ = over 450 years old.",
+        "pos" : "number",
+        "translation" : "450"
+      },
+      {
+        "forms" : [
+          "66"
+        ],
+        "note" : "Sechsundsechzig; „in 66 Metern Höhe“ = 66 metres up.",
+        "pos" : "number",
+        "translation" : "66"
+      },
+      {
+        "forms" : [
+          "11:30"
+        ],
+        "note" : "Said „elf Uhr dreißig“ or „halb zwölf“ (German counts half towards the next hour).",
+        "pos" : "number",
+        "translation" : "11:30, half past eleven"
+      },
+      {
+        "forms" : [
+          "12:30"
+        ],
+        "note" : "Said „zwölf Uhr dreißig“ or „halb eins“ (German counts half towards the next hour).",
+        "pos" : "number",
+        "translation" : "12:30, half past twelve"
+      },
+      {
+        "forms" : [
+          "christkinds"
+        ],
+        "gender" : "neuter",
+        "note" : "Genitive of das Christkind, the Christ Child, who brings the presents in southern Germany and Alsace: „der Markt des Christkinds“ = the Christ Child's market.",
+        "pos" : "noun",
+        "translation" : "of the Christ Child"
+      },
+      {
+        "forms" : [
+          "christkindelsmärik"
+        ],
+        "note" : "Alsatian dialect for Christkindlmarkt, the name of Strasbourg's Christmas market.",
+        "pos" : "other",
+        "translation" : "Christkindelsmärik, the Christ Child's market"
+      },
+      {
+        "forms" : [
+          "münster",
+          "münsters"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Münster is a big old church, here Strasbourg's cathedral; genitive „des Münsters“. Not the same as Münster, the German city.",
+        "pos" : "noun",
+        "translation" : "cathedral, minster"
+      },
+      {
+        "forms" : [
+          "kléber"
+        ],
+        "note" : "Place Kléber, Strasbourg's main square, named after a French general; Place = square in French, and German keeps the name: „auf der Place Kléber“.",
+        "pos" : "other",
+        "translation" : "Kléber"
+      },
+      {
+        "forms" : [
+          "place"
+        ],
+        "note" : "French for a town square, kept in names: „die Place Kléber“ (feminine, like der Platz is not: think „die Place“).",
+        "pos" : "other",
+        "translation" : "square (French)"
+      },
+      {
+        "forms" : [
+          "wochentags"
+        ],
+        "note" : "Wochentags = from Monday to Friday; the -s makes a time adverb, like samstags, abends.",
+        "pos" : "adverb",
+        "translation" : "on weekdays"
+      },
+      {
+        "forms" : [
+          "samstags"
+        ],
+        "note" : "Samstag + -s: a time adverb for any Saturday; „samstags kommst du am besten um 11:30“ = on a Saturday, it's best to come at 11:30.",
+        "pos" : "adverb",
+        "translation" : "on Saturdays, on a Saturday"
+      },
+      {
+        "forms" : [
+          "aussicht"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Aussicht = what you see from up high; „für die Aussicht“ = for the view.",
+        "pos" : "noun",
+        "translation" : "view"
+      },
+      {
+        "forms" : [
+          "stufen"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Stufe, one step of a staircase: „mehr als 300 Stufen“.",
+        "pos" : "noun",
+        "translation" : "steps, stairs"
+      },
+      {
+        "forms" : [
+          "bredle"
+        ],
+        "note" : "Alsatian word (Strasbourg spells it -bredle, also seen as Bredele) for the small butter biscuits baked for Advent; written with a capital in German.",
+        "pos" : "other",
+        "translation" : "bredle, small Alsatian Christmas biscuits"
+      },
+      {
+        "forms" : [
+          "weihnachtsplätzchen"
+        ],
+        "gender" : "neuter",
+        "note" : "Weihnachten (Christmas) + Plätzchen (small biscuits); das Plätzchen, plural the same.",
+        "pos" : "noun",
+        "translation" : "Christmas biscuits, Christmas cookies"
+      },
+      {
+        "forms" : [
+          "sterne",
+          "sternen"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Stern (dative „Sternen“): „in Form von Sternen“ = in the shape of stars; „als Sterne ausgestochen“ = cut out as stars.",
+        "pos" : "noun",
+        "translation" : "stars"
+      },
+      {
+        "forms" : [
+          "tannenbäume",
+          "tannenbäumen"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Tannenbaum (fir tree, dative „Tannenbäumen“), also the everyday word for a Christmas tree: „in Form von Tannenbäumen“ = shaped like Christmas trees.",
+        "pos" : "noun",
+        "translation" : "fir trees, Christmas trees"
+      },
+      {
+        "forms" : [
+          "weihnachtsbaum"
+        ],
+        "gender" : "masculine",
+        "note" : "Weihnachten (Christmas) + Baum (tree): der Weihnachtsbaum.",
+        "pos" : "noun",
+        "translation" : "Christmas tree"
+      },
+      {
+        "forms" : [
+          "buden"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Bude, a small wooden stall at a market; on a Christmas market people say „die Buden“.",
+        "pos" : "noun",
+        "translation" : "stalls"
+      },
+      {
+        "forms" : [
+          "daneben"
+        ],
+        "note" : "Da + neben: next to the thing just named; „direkt daneben“ = right beside it.",
+        "pos" : "adverb",
+        "translation" : "next to it"
+      },
+      {
+        "forms" : [
+          "elsässisch"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Elsässisch, the German dialect of Alsace; „auf Elsässisch“ = in Alsatian.",
+        "pos" : "noun",
+        "translation" : "Alsatian (the dialect)"
+      },
+      {
+        "forms" : [
+          "weihnachtsmärkte"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Weihnachtsmarkt; „einer der ältesten Weihnachtsmärkte Europas“ = one of Europe's oldest Christmas markets.",
+        "pos" : "noun",
+        "translation" : "Christmas markets"
+      },
+      {
+        "forms" : [
+          "sandstein"
+        ],
+        "gender" : "masculine",
+        "note" : "Sand + Stein (stone): der Sandstein; „aus rosa Sandstein“ = made of pink sandstone.",
+        "pos" : "noun",
+        "translation" : "sandstone"
+      },
+      {
+        "forms" : [
+          "apostel"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Apostel, plural die Apostel: Jesus's twelve followers, here figures of the astronomical clock.",
+        "pos" : "noun",
+        "translation" : "apostles"
+      },
+      {
+        "forms" : [
+          "astronomischen"
+        ],
+        "note" : "Astronomisch with -en after „der“ in the genitive: „die Apostel der astronomischen Uhr“ = the astronomical clock's apostles.",
+        "pos" : "adjective",
+        "translation" : "astronomical"
+      },
+      {
+        "forms" : [
+          "show"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Show, from English; „die Show macht Pause“ = the show takes a break.",
+        "pos" : "noun",
+        "translation" : "show"
+      },
+      {
+        "forms" : [
+          "hinauf"
+        ],
+        "note" : "Hinauf = up, away from the speaker. After a verb, as in „Steig … hinauf zur Aussichtsplattform“, it is the detached half of hinaufsteigen (to climb up): the meaning is on the verb's card.",
+        "pos" : "adverb",
+        "translation" : "up"
+      },
+      {
+        "forms" : [
+          "aussichtsplattform"
+        ],
+        "gender" : "feminine",
+        "note" : "Aussicht (view) + Plattform: die Aussichtsplattform, a platform high up for the view.",
+        "pos" : "noun",
+        "translation" : "viewing platform"
+      },
+      {
+        "forms" : [
+          "höhe"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Höhe; „in 66 Metern Höhe“ = at a height of 66 metres.",
+        "pos" : "noun",
+        "translation" : "height"
+      },
+      {
+        "forms" : [
+          "butterplätzchen"
+        ],
+        "gender" : "neuter",
+        "note" : "Butter + Plätzchen (small biscuits): das Butterplätzchen, plural the same.",
+        "pos" : "noun",
+        "translation" : "butter biscuits"
+      },
+      {
+        "forms" : [
+          "ausgestochen"
+        ],
+        "note" : "Partizip II of ausstechen, to cut shapes out of dough with a cutter: „als Sterne ausgestochen“ = cut into stars.",
+        "pos" : "verb",
+        "translation" : "cut out (with a cutter)"
+      },
+      {
+        "forms" : [
+          "zimtsterne",
+          "zimtsternen"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of der Zimtstern, a star-shaped Christmas biscuit with cinnamon and almonds; „riecht nach Zimtsternen“ = smells of cinnamon stars.",
+        "pos" : "noun",
+        "translation" : "cinnamon stars"
+      },
+      {
+        "forms" : [
+          "viereinhalb"
+        ],
+        "note" : "Vier + einhalb: „viereinhalb Jahrhunderte“ = four and a half centuries.",
+        "pos" : "number",
+        "translation" : "four and a half"
+      },
+      {
+        "forms" : [
+          "rundherum"
+        ],
+        "note" : "Rund (round) + herum: all the way around something; „rundherum zieht sich ein Markt“ = a market runs all around it.",
+        "pos" : "adverb",
+        "translation" : "all around"
+      },
+      {
+        "forms" : [
+          "marschieren"
+        ],
+        "note" : "Marschieren = to walk in step, in a line; „die Apostel marschieren um 12:30“ = the apostles parade at 12:30.",
+        "pos" : "verb",
+        "translation" : "to march, parade"
+      },
+      {
+        "forms" : [
+          "zimtduft"
+        ],
+        "gender" : "masculine",
+        "note" : "Zimt (cinnamon) + Duft (pleasant smell): der Zimtduft.",
+        "pos" : "noun",
+        "translation" : "smell of cinnamon"
+      },
+      {
+        "forms" : [
+          "leckerei"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Leckerei, from lecker (tasty): something sweet and good to eat.",
+        "pos" : "noun",
+        "translation" : "treat"
+      },
+      {
+        "forms" : [
+          "mittelalter"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Mittelalter, roughly 500 to 1500; „seit dem Mittelalter“ = since the Middle Ages.",
+        "pos" : "noun",
+        "translation" : "Middle Ages"
+      },
+      {
+        "forms" : [
+          "dämmerung"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Dämmerung, the half-light when day turns to night; „in der Dämmerung“ = at dusk.",
+        "pos" : "noun",
+        "translation" : "dusk, twilight"
+      },
+      {
+        "forms" : [
+          "erstrahlt"
+        ],
+        "note" : "Er/sie/es form of erstrahlen, to light up brightly (inseparable: er- stays on): „der Baum erstrahlt“ = the tree lights up.",
+        "pos" : "verb",
+        "translation" : "lights up, shines"
+      },
+      {
+        "forms" : [
+          "turmspitze"
+        ],
+        "gender" : "feminine",
+        "note" : "Turm (tower) + Spitze (tip): die Turmspitze, the pointed top of a tower.",
+        "pos" : "noun",
+        "translation" : "spire"
+      },
+      {
+        "forms" : [
+          "vollendet"
+        ],
+        "note" : "Partizip II of vollenden, to complete (inseparable, so no ge-): „1439 vollendet“ = finished in 1439.",
+        "pos" : "verb",
+        "translation" : "completed, finished"
+      },
+      {
+        "forms" : [
+          "christenheit"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Christenheit = all Christians, the Christian world; „die höchste der Christenheit“ = the highest in Christendom.",
+        "pos" : "noun",
+        "translation" : "Christendom"
       }
     ],
     "italian" : [
@@ -136411,6 +137678,7 @@
           "dir",
           "dire",
           "dirgli",
+          "dirmi",
           "dirti"
         ],
         "note" : "\"Dir\" is the truncated form of dire before a consonant.",
@@ -140986,6 +142254,7 @@
           "poteva",
           "potrebbe",
           "potrebbero",
+          "potrei",
           "potresti",
           "potuto"
         ],
@@ -144187,6 +145456,7 @@
           "tornati",
           "tornato",
           "tornava",
+          "torni",
           "torniamo"
         ],
         "note" : "From tornare.",
@@ -145495,7 +146765,8 @@
       {
         "forms" : [
           "avrai",
-          "avrà"
+          "avrà",
+          "avrò"
         ],
         "note" : "Future of \"avere.\"",
         "pos" : "verb",
@@ -147981,6 +149252,7 @@
       },
       {
         "forms" : [
+          "prendete",
           "prendono"
         ],
         "note" : "From \"prendere.\"",
@@ -150906,9 +152178,9 @@
           "scherzo"
         ],
         "gender" : "masculine",
-        "note" : "As in 'sembra uno scherzo,' it seems like a joke.",
+        "note" : "As in 'sembra uno scherzo,' it seems like a joke. „Quanto mi costa lo scherzo?“ is a joking way to ask the price.",
         "pos" : "noun",
-        "translation" : "joke"
+        "translation" : "joke; (quanto costa lo scherzo?) how much will it set me back?"
       },
       {
         "forms" : [
@@ -167786,11 +169058,14 @@
       },
       {
         "forms" : [
-          "compilato"
+          "compilare",
+          "compilato",
+          "compili",
+          "compilo"
         ],
-        "note" : "Past participle of compilare (to fill in a form): „il modulo compilato“.",
+        "note" : "Compilare un modulo = to fill in a form: „il modulo compilato“ = the filled-in form; „Compili solo questo modulo“ = just fill in this form (polite Lei); lo compilo = I fill it in.",
         "pos" : "verb",
-        "translation" : "filled in"
+        "translation" : "to fill in (a form); compilato = filled in; compili! = fill it in (Lei)"
       },
       {
         "forms" : [
@@ -171621,7 +172896,8 @@
       },
       {
         "forms" : [
-          "fantastica"
+          "fantastica",
+          "fantastico"
         ],
         "note" : "Feminine of fantastico, agreeing with settimana: una settimana fantastica = a great week.",
         "pos" : "adjective",
@@ -172219,6 +173495,7 @@
       },
       {
         "forms" : [
+          "iscriva",
           "iscriverla",
           "iscrivermi",
           "iscriversi"
@@ -173945,6 +175222,7 @@
       },
       {
         "forms" : [
+          "mercatini",
           "mercatino"
         ],
         "gender" : "masculine",
@@ -175069,6 +176347,7 @@
       },
       {
         "forms" : [
+          "sfilano",
           "sfilare"
         ],
         "note" : "Sfilare = to march past in a procession; fa sfilare = has it paraded: ne fa sfilare uno gigante = parades a giant one.",
@@ -175108,6 +176387,411 @@
         "note" : "Mi raccomando = please, don't forget: a friendly, very spoken way to stress advice.",
         "pos" : "verb",
         "translation" : "(mi raccomando) please, mind"
+      },
+      {
+        "forms" : [
+          "cartaceo"
+        ],
+        "note" : "From carta: un modulo cartaceo = a paper form, as opposed to one online.",
+        "pos" : "adjective",
+        "translation" : "paper (made of paper)"
+      },
+      {
+        "forms" : [
+          "complicazioni"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la complicazione; niente complicazioni = no fuss.",
+        "pos" : "noun",
+        "translation" : "complications, fuss"
+      },
+      {
+        "forms" : [
+          "contatto"
+        ],
+        "gender" : "masculine",
+        "note" : "Il contatto; un contatto di emergenza = an emergency contact, someone to call if something happens.",
+        "pos" : "noun",
+        "translation" : "contact"
+      },
+      {
+        "forms" : [
+          "emergenza"
+        ],
+        "gender" : "feminine",
+        "note" : "L'emergenza; di emergenza = for emergencies: un contatto di emergenza = an emergency contact.",
+        "pos" : "noun",
+        "translation" : "emergency"
+      },
+      {
+        "forms" : [
+          "migratorio"
+        ],
+        "note" : "From migrare: lo status migratorio = immigration status.",
+        "pos" : "adjective",
+        "translation" : "migratory, immigration (adj.)"
+      },
+      {
+        "forms" : [
+          "nhs"
+        ],
+        "note" : "Kept as the English letters in Italian, said \"enne-acca-esse\" or the English way: un numero NHS = an NHS number.",
+        "pos" : "other",
+        "translation" : "NHS (the UK's National Health Service)"
+      },
+      {
+        "forms" : [
+          "oh"
+        ],
+        "note" : "A small sound of surprise or relief: oh, che sollievo! = oh, what a relief!",
+        "pos" : "interjection",
+        "translation" : "oh"
+      },
+      {
+        "forms" : [
+          "salve"
+        ],
+        "note" : "A friendly hello that works with strangers too, neither too formal nor too casual.",
+        "pos" : "interjection",
+        "translation" : "hello, hi"
+      },
+      {
+        "forms" : [
+          "status"
+        ],
+        "gender" : "masculine",
+        "note" : "Lo status, from Latin and invariable: lo status migratorio = immigration status.",
+        "pos" : "noun",
+        "translation" : "status"
+      },
+      {
+        "forms" : [
+          "1570"
+        ],
+        "note" : "Said millecinquecentosettanta; nel 1570 = in 1570.",
+        "pos" : "number",
+        "translation" : "1570"
+      },
+      {
+        "forms" : [
+          "1647"
+        ],
+        "note" : "Said milleseicentoquarantasette; dal 1647 = from 1647.",
+        "pos" : "number",
+        "translation" : "1647"
+      },
+      {
+        "forms" : [
+          "1874"
+        ],
+        "note" : "Said milleottocentosettantaquattro; al 1874 = to 1874.",
+        "pos" : "number",
+        "translation" : "1874"
+      },
+      {
+        "forms" : [
+          "1439"
+        ],
+        "note" : "Said millequattrocentotrentanove; nel 1439 = in 1439.",
+        "pos" : "number",
+        "translation" : "1439"
+      },
+      {
+        "forms" : [
+          "450"
+        ],
+        "note" : "Said quattrocentocinquanta; ha più di 450 anni = it's over 450 years old.",
+        "pos" : "number",
+        "translation" : "450"
+      },
+      {
+        "forms" : [
+          "66"
+        ],
+        "note" : "Said sessantasei; a 66 metri d'altezza = 66 metres up.",
+        "pos" : "number",
+        "translation" : "66"
+      },
+      {
+        "forms" : [
+          "11:30"
+        ],
+        "note" : "Said le undici e mezza; alle 11:30 = at 11:30.",
+        "pos" : "number",
+        "translation" : "11:30 (half past eleven)"
+      },
+      {
+        "forms" : [
+          "12:30"
+        ],
+        "note" : "Said le dodici e mezza or mezzogiorno e mezza; alle 12:30 = at 12:30.",
+        "pos" : "number",
+        "translation" : "12:30 (half past twelve)"
+      },
+      {
+        "forms" : [
+          "christkindelsmärik"
+        ],
+        "note" : "The Alsatian name of Strasbourg's oldest Christmas market; it is never translated.",
+        "pos" : "other",
+        "translation" : "Christkindelsmärik (the Christ Child's market, in Alsatian)"
+      },
+      {
+        "forms" : [
+          "bredle"
+        ],
+        "gender" : "masculine",
+        "note" : "An Alsatian word, the same in the plural: i bredle = Christmas butter biscuits.",
+        "pos" : "noun",
+        "translation" : "bredle (small Alsatian Christmas biscuits)"
+      },
+      {
+        "forms" : [
+          "kléber"
+        ],
+        "note" : "Place Kléber is a square in Strasbourg; Place is French for piazza, and Italians keep the French name.",
+        "pos" : "other",
+        "translation" : "Kléber (a name)"
+      },
+      {
+        "forms" : [
+          "place"
+        ],
+        "gender" : "feminine",
+        "note" : "French for piazza, kept in the name of a square: Place Kléber.",
+        "pos" : "noun",
+        "translation" : "square (French)"
+      },
+      {
+        "forms" : [
+          "cattedrale"
+        ],
+        "gender" : "feminine",
+        "note" : "La cattedrale, the main church of a city; plural le cattedrali.",
+        "pos" : "noun",
+        "translation" : "cathedral"
+      },
+      {
+        "forms" : [
+          "biscottini"
+        ],
+        "gender" : "masculine",
+        "note" : "Diminutive plural of biscotto: biscottini di Natale = small Christmas biscuits.",
+        "pos" : "noun",
+        "translation" : "small biscuits, cookies"
+      },
+      {
+        "forms" : [
+          "biscotti"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il biscotto; biscotti al burro = butter biscuits.",
+        "pos" : "noun",
+        "translation" : "biscuits, cookies"
+      },
+      {
+        "forms" : [
+          "stelle"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la stella; stelle alla cannella = cinnamon stars, a Christmas biscuit.",
+        "pos" : "noun",
+        "translation" : "stars"
+      },
+      {
+        "forms" : [
+          "gradini"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il gradino, one step of a staircase.",
+        "pos" : "noun",
+        "translation" : "steps, stairs"
+      },
+      {
+        "forms" : [
+          "panorama"
+        ],
+        "gender" : "masculine",
+        "note" : "Il panorama, masculine though it ends in -a: per il panorama = for the view.",
+        "pos" : "noun",
+        "translation" : "view"
+      },
+      {
+        "forms" : [
+          "panoramica"
+        ],
+        "note" : "Feminine of panoramico: la terrazza panoramica = the viewing platform.",
+        "pos" : "adjective",
+        "translation" : "with a view, panoramic"
+      },
+      {
+        "forms" : [
+          "bancarelle"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la bancarella, a market stall.",
+        "pos" : "noun",
+        "translation" : "stalls"
+      },
+      {
+        "forms" : [
+          "un'enorme"
+        ],
+        "note" : "Un' + enorme: una drops its a before a vowel, so una enorme chiesa → un'enorme chiesa.",
+        "pos" : "other",
+        "translation" : "a huge"
+      },
+      {
+        "forms" : [
+          "alsaziano"
+        ],
+        "note" : "From Alsace (l'Alsazia); in alsaziano = in Alsatian, the local dialect.",
+        "pos" : "adjective",
+        "translation" : "Alsatian"
+      },
+      {
+        "forms" : [
+          "dialetto"
+        ],
+        "gender" : "masculine",
+        "note" : "Il dialetto, a local way of speaking: in dialetto alsaziano = in Alsatian dialect.",
+        "pos" : "noun",
+        "translation" : "dialect"
+      },
+      {
+        "forms" : [
+          "d'europa"
+        ],
+        "note" : "Di + Europa: di drops its i before a vowel; più antichi d'Europa = oldest in Europe.",
+        "pos" : "other",
+        "translation" : "of Europe, in Europe"
+      },
+      {
+        "forms" : [
+          "arenaria"
+        ],
+        "gender" : "feminine",
+        "note" : "L'arenaria, a stone made of sand; arenaria rosa = pink sandstone.",
+        "pos" : "noun",
+        "translation" : "sandstone"
+      },
+      {
+        "forms" : [
+          "dell'orologio"
+        ],
+        "note" : "Dello + orologio: dello drops its o before a vowel.",
+        "pos" : "other",
+        "translation" : "of the clock"
+      },
+      {
+        "forms" : [
+          "astronomico"
+        ],
+        "note" : "L'orologio astronomico shows the sun, the moon and the planets as well as the time.",
+        "pos" : "adjective",
+        "translation" : "astronomical"
+      },
+      {
+        "forms" : [
+          "apostoli"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of l'apostolo, one of the twelve followers of Jesus.",
+        "pos" : "noun",
+        "translation" : "apostles"
+      },
+      {
+        "forms" : [
+          "normalmente"
+        ],
+        "note" : "Normale + -mente: adjectives in -le drop the e before -mente.",
+        "pos" : "adverb",
+        "translation" : "normally, usually"
+      },
+      {
+        "forms" : [
+          "muovono"
+        ],
+        "note" : "Present of muovere; si muovono = they move (reflexive).",
+        "pos" : "verb",
+        "translation" : "(they) move"
+      },
+      {
+        "forms" : [
+          "spettacolo"
+        ],
+        "gender" : "masculine",
+        "note" : "Lo spettacolo, a show or performance.",
+        "pos" : "noun",
+        "translation" : "show"
+      },
+      {
+        "forms" : [
+          "d'altezza"
+        ],
+        "note" : "Di + altezza: a 66 metri d'altezza = 66 metres up.",
+        "pos" : "other",
+        "translation" : "high, in height"
+      },
+      {
+        "forms" : [
+          "golosità"
+        ],
+        "gender" : "feminine",
+        "note" : "La golosità, something sweet and tempting; the same in the plural.",
+        "pos" : "noun",
+        "translation" : "treat, delicacy"
+      },
+      {
+        "forms" : [
+          "medioevo"
+        ],
+        "gender" : "masculine",
+        "note" : "Il Medioevo, usually with a capital M; fin dal Medioevo = ever since the Middle Ages.",
+        "pos" : "noun",
+        "translation" : "the Middle Ages"
+      },
+      {
+        "forms" : [
+          "all'imbrunire"
+        ],
+        "note" : "All' + imbrunire (to grow dark): the moment the sky turns dark.",
+        "pos" : "other",
+        "translation" : "at dusk"
+      },
+      {
+        "forms" : [
+          "l'albero"
+        ],
+        "note" : "L' + albero: lo becomes l' before a vowel.",
+        "pos" : "other",
+        "translation" : "the tree"
+      },
+      {
+        "forms" : [
+          "guglia"
+        ],
+        "gender" : "feminine",
+        "note" : "La guglia, the pointed top of a church tower.",
+        "pos" : "noun",
+        "translation" : "spire"
+      },
+      {
+        "forms" : [
+          "cristianità"
+        ],
+        "gender" : "feminine",
+        "note" : "La cristianità, all the Christian world; the same in the plural.",
+        "pos" : "noun",
+        "translation" : "Christendom"
+      },
+      {
+        "forms" : [
+          "l'edificio"
+        ],
+        "note" : "L' + edificio: lo becomes l' before a vowel; l'edificio più alto = the tallest building.",
+        "pos" : "other",
+        "translation" : "the building"
       }
     ],
     "spanish" : [
@@ -179769,9 +181453,9 @@
         "forms" : [
           "va"
         ],
-        "note" : "Ir (to go), \"él/ella\" form.",
+        "note" : "Ir (to go), \"él/ella\" form. «Qué va» = not at all, a friendly no.",
         "pos" : "verb",
-        "translation" : "goes; (no va de) isn't about; (os va bien) suits you, works for you"
+        "translation" : "goes; (no va de) isn't about; (os va bien) suits you, works for you; (¡qué va!) not at all, no way"
       },
       {
         "forms" : [
@@ -183467,6 +185151,7 @@
       },
       {
         "forms" : [
+          "terminada",
           "terminado"
         ],
         "note" : "Past participle of terminar.",
@@ -183680,7 +185365,8 @@
       },
       {
         "forms" : [
-          "vista"
+          "vista",
+          "vistas"
         ],
         "gender" : "feminine",
         "note" : "As in \"a primera vista\" (at first sight).",
@@ -193972,7 +195658,8 @@
       },
       {
         "forms" : [
-          "sábado"
+          "sábado",
+          "sábados"
         ],
         "gender" : "masculine",
         "note" : "The day of the week.",
@@ -195289,9 +196976,9 @@
           "dirección"
         ],
         "gender" : "feminine",
-        "note" : "\"La dirección está clara\" (the direction is clear).",
+        "note" : "\"La dirección está clara\" (the direction is clear). On a form, la dirección is your address: «nombre, fecha de nacimiento y dirección».",
         "pos" : "noun",
-        "translation" : "direction"
+        "translation" : "direction; address"
       },
       {
         "forms" : [
@@ -197518,9 +199205,9 @@
           "aguja"
         ],
         "gender" : "feminine",
-        "note" : "«La aguja».",
+        "note" : "«La aguja»: a needle, or the pointed top of a church tower, its spire.",
         "pos" : "noun",
-        "translation" : "needle"
+        "translation" : "needle; (of a church) spire"
       },
       {
         "forms" : [
@@ -199481,6 +201168,7 @@
           "movía",
           "mueva",
           "mueve",
+          "mueven",
           "muévela"
         ],
         "note" : "Present of mover, o→ue: \"ningún cepillo lo mueve\".",
@@ -208848,6 +210536,7 @@
           "acabar",
           "acabaron",
           "acabarse",
+          "acabo",
           "acabó"
         ],
         "note" : "Acabar + adjective = to end up (acabó reunido); acabarse = to come to an end; acabar con = to ruin (acabó con su salud).",
@@ -212135,7 +213824,8 @@
       {
         "forms" : [
           "brilla",
-          "brillan"
+          "brillan",
+          "brillando"
         ],
         "note" : "Present of brillar, él/ella form: « brilla con más de 6.000 metros cuadrados de mosaico ».",
         "pos" : "verb",
@@ -214499,6 +216189,7 @@
       },
       {
         "forms" : [
+          "sube",
           "suben",
           "subiendo",
           "subir"
@@ -217415,6 +219106,7 @@
       },
       {
         "forms" : [
+          "típicas",
           "típico"
         ],
         "note" : "«Típico de Hamburgo» = typical of Hamburg.",
@@ -217533,7 +219225,8 @@
       },
       {
         "forms" : [
-          "mercado"
+          "mercado",
+          "mercados"
         ],
         "gender" : "masculine",
         "note" : "«El mercado navideño» = the Christmas market.",
@@ -217542,7 +219235,8 @@
       },
       {
         "forms" : [
-          "navideño"
+          "navideño",
+          "navideños"
         ],
         "note" : "From Navidad: «el mercado navideño» = the Christmas market.",
         "pos" : "adjective",
@@ -218782,11 +220476,394 @@
       },
       {
         "forms" : [
-          "desfila"
+          "desfila",
+          "desfilan"
         ],
         "note" : "Desfilar = to parade, to march past: «el Stollen gigante que el sábado desfila por el casco antiguo» = the giant Stollen that parades through the old town on Saturday.",
         "pos" : "verb",
         "translation" : "parades, marches past"
+      },
+      {
+        "forms" : [
+          "mudar"
+        ],
+        "note" : "Mudarse is reflexive when you move to a new home: «me acabo de mudar a Manchester» = I've just moved to Manchester.",
+        "pos" : "verb",
+        "translation" : "(mudarse) to move house"
+      },
+      {
+        "forms" : [
+          "inscribirse",
+          "inscrita"
+        ],
+        "note" : "Inscribirse = to sign up for something, such as a doctor's list; «¿está inscrita aquí?» = are you registered here? (inscrita agrees with a woman).",
+        "pos" : "verb",
+        "translation" : "to register, sign up; inscrita = registered"
+      },
+      {
+        "forms" : [
+          "rellenar",
+          "rellenarlo"
+        ],
+        "note" : "Rellenar un formulario = to fill in a form; with food rellenar means to stuff, but at a counter it is always paperwork.",
+        "pos" : "verb",
+        "translation" : "to fill in (a form); rellenarlo = to fill it in"
+      },
+      {
+        "forms" : [
+          "nhs"
+        ],
+        "gender" : "masculine",
+        "note" : "Kept in English in Spanish too: «un número del NHS» = an NHS number.",
+        "pos" : "noun",
+        "translation" : "NHS, the UK's public health service"
+      },
+      {
+        "forms" : [
+          "ay"
+        ],
+        "note" : "A small spoken sound of surprise, relief or pain: «¡Ay, qué alivio!» = oh, what a relief!",
+        "pos" : "interjection",
+        "translation" : "oh!"
+      },
+      {
+        "forms" : [
+          "cabecera"
+        ],
+        "gender" : "feminine",
+        "note" : "La cabecera is the head of a bed; un médico de cabecera is your regular family doctor, the GP.",
+        "pos" : "noun",
+        "translation" : "(médico de cabecera) GP, family doctor"
+      },
+      {
+        "forms" : [
+          "contacto"
+        ],
+        "gender" : "masculine",
+        "note" : "Un contacto de emergencia = an emergency contact, a person to call if something happens.",
+        "pos" : "noun",
+        "translation" : "contact"
+      },
+      {
+        "forms" : [
+          "emergencia"
+        ],
+        "gender" : "feminine",
+        "note" : "«Un contacto de emergencia» = an emergency contact.",
+        "pos" : "noun",
+        "translation" : "emergency"
+      },
+      {
+        "forms" : [
+          "domicilio"
+        ],
+        "gender" : "masculine",
+        "note" : "The official word for where you live: un justificante de domicilio = proof of address.",
+        "pos" : "noun",
+        "translation" : "home address, residence"
+      },
+      {
+        "forms" : [
+          "justificante"
+        ],
+        "gender" : "masculine",
+        "note" : "A paper that proves something: un justificante de domicilio = proof of address.",
+        "pos" : "noun",
+        "translation" : "proof, supporting document"
+      },
+      {
+        "forms" : [
+          "migratoria",
+          "migratorio"
+        ],
+        "note" : "«La situación migratoria» = your immigration status; migratoria agrees with situación.",
+        "pos" : "adjective",
+        "translation" : "immigration (adjective), migratory"
+      },
+      {
+        "forms" : [
+          "decirme"
+        ],
+        "note" : "Decir + me joined to the infinitive: «¿podría decirme si…?» = could you tell me whether…?",
+        "pos" : "verb",
+        "translation" : "to tell me"
+      },
+      {
+        "forms" : [
+          "aceptando"
+        ],
+        "note" : "Gerund of aceptar: «¿no estarán aceptando pacientes nuevos?» = you wouldn't be taking new patients, would you?",
+        "pos" : "verb",
+        "translation" : "accepting, taking (on)"
+      },
+      {
+        "forms" : [
+          "tendrá"
+        ],
+        "note" : "Future of tener, usted form: «tendrá que inscribirse» = you'll have to register.",
+        "pos" : "verb",
+        "translation" : "will have (to)"
+      },
+      {
+        "forms" : [
+          "imagino"
+        ],
+        "note" : "Imaginar(se), yo form: «me imagino que…» = I imagine that…, a soft way to guess.",
+        "pos" : "verb",
+        "translation" : "I imagine, I suppose"
+      },
+      {
+        "forms" : [
+          "querrán"
+        ],
+        "note" : "Irregular future of querer: «querrán mi pasaporte» = you'll want my passport.",
+        "pos" : "verb",
+        "translation" : "(they / you all) will want"
+      },
+      {
+        "forms" : [
+          "quito"
+        ],
+        "note" : "Quitarse, yo form: «me quito un peso de encima» = that's a weight off my mind.",
+        "pos" : "verb",
+        "translation" : "(me quito) I take off, I get rid of"
+      },
+      {
+        "forms" : [
+          "costar"
+        ],
+        "note" : "«¿Cuánto me va a costar?» = how much is it going to cost me?, a relaxed way to ask the price.",
+        "pos" : "verb",
+        "translation" : "to cost"
+      },
+      {
+        "forms" : [
+          "llevarse"
+        ],
+        "note" : "Llevarse = to take something away with you: «puede llevarse un formulario» = you can take a form.",
+        "pos" : "verb",
+        "translation" : "to take (with you)"
+      },
+      {
+        "forms" : [
+          "dirán"
+        ],
+        "note" : "Irregular future of decir: «¿cuándo me dirán algo?» = when will I hear back?",
+        "pos" : "verb",
+        "translation" : "(they) will tell"
+      },
+      {
+        "forms" : [
+          "lío",
+          "líos"
+        ],
+        "gender" : "masculine",
+        "note" : "Spoken word: «sin líos» = no fuss, no hassle; «¡qué lío!» = what a mess!",
+        "pos" : "noun",
+        "translation" : "fuss, mess, hassle"
+      },
+      {
+        "forms" : [
+          "1570"
+        ],
+        "note" : "Read «mil quinientos setenta»: «estamos en 1570» = it's 1570.",
+        "pos" : "number",
+        "translation" : "1570"
+      },
+      {
+        "forms" : [
+          "1647"
+        ],
+        "note" : "Read «mil seiscientos cuarenta y siete»: «de 1647 a 1874» = from 1647 to 1874.",
+        "pos" : "number",
+        "translation" : "1647"
+      },
+      {
+        "forms" : [
+          "1874"
+        ],
+        "note" : "Read «mil ochocientos setenta y cuatro»: «de 1647 a 1874» = from 1647 to 1874.",
+        "pos" : "number",
+        "translation" : "1874"
+      },
+      {
+        "forms" : [
+          "1439"
+        ],
+        "note" : "Read «mil cuatrocientos treinta y nueve»: «terminada en 1439» = finished in 1439.",
+        "pos" : "number",
+        "translation" : "1439"
+      },
+      {
+        "forms" : [
+          "450"
+        ],
+        "note" : "Read «cuatrocientos cincuenta»: «tiene más de 450 años» = it is over 450 years old (Spanish uses tener for age).",
+        "pos" : "number",
+        "translation" : "450"
+      },
+      {
+        "forms" : [
+          "66"
+        ],
+        "note" : "Read «sesenta y seis»: «a 66 metros de altura» = 66 metres up.",
+        "pos" : "number",
+        "translation" : "66"
+      },
+      {
+        "forms" : [
+          "11:30"
+        ],
+        "note" : "Read «las once y media»: «ven a las 11:30» = come at half past eleven.",
+        "pos" : "number",
+        "translation" : "11:30"
+      },
+      {
+        "forms" : [
+          "12:30"
+        ],
+        "note" : "Read «las doce y media»: «a las 12:30» = at half past twelve.",
+        "pos" : "number",
+        "translation" : "12:30"
+      },
+      {
+        "forms" : [
+          "christkindelsmärik"
+        ],
+        "note" : "Alsatian dialect for «el mercado del Niño Jesús», the old Christmas market of Strasbourg; the name is never translated.",
+        "pos" : "other",
+        "translation" : "Christ Child market (Alsatian name)"
+      },
+      {
+        "forms" : [
+          "bredle"
+        ],
+        "note" : "An Alsatian word, written as Strasbourg writes it: small butter biscuits baked for Christmas; «los bredle», with no Spanish plural ending.",
+        "pos" : "other",
+        "translation" : "bredle (small Alsatian Christmas biscuits)"
+      },
+      {
+        "forms" : [
+          "kléber"
+        ],
+        "note" : "«La Place Kléber» is Strasbourg's main square, named after a French general; Place is French for square (Spanish plaza).",
+        "pos" : "other",
+        "translation" : "Kléber (a name)"
+      },
+      {
+        "forms" : [
+          "place"
+        ],
+        "note" : "French for «plaza»: the Strasbourg square keeps its French name, «la Place Kléber».",
+        "pos" : "other",
+        "translation" : "square (French)"
+      },
+      {
+        "forms" : [
+          "alsaciano"
+        ],
+        "note" : "From Alsace, the French region of Strasbourg: «en alsaciano» = in Alsatian (the dialect); adjectives of origin take a small letter in Spanish.",
+        "pos" : "adjective",
+        "translation" : "Alsatian"
+      },
+      {
+        "forms" : [
+          "dialecto"
+        ],
+        "gender" : "masculine",
+        "note" : "«En dialecto alsaciano» = in Alsatian dialect; the adjective follows the noun.",
+        "pos" : "noun",
+        "translation" : "dialect"
+      },
+      {
+        "forms" : [
+          "altura"
+        ],
+        "gender" : "feminine",
+        "note" : "«A 66 metros de altura» = 66 metres up, at a height of 66 metres.",
+        "pos" : "noun",
+        "translation" : "height"
+      },
+      {
+        "forms" : [
+          "apóstoles"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of el apóstol: «los apóstoles del reloj» = the clock's apostle figures (the accent moves in the plural).",
+        "pos" : "noun",
+        "translation" : "apostles"
+      },
+      {
+        "forms" : [
+          "arenisca"
+        ],
+        "gender" : "feminine",
+        "note" : "«De arenisca rosa» = of pink sandstone; from arena (sand).",
+        "pos" : "noun",
+        "translation" : "sandstone"
+      },
+      {
+        "forms" : [
+          "astronómico"
+        ],
+        "note" : "«El reloj astronómico» = the astronomical clock, which also shows the sun, the moon and the planets.",
+        "pos" : "adjective",
+        "translation" : "astronomical"
+      },
+      {
+        "forms" : [
+          "cristiandad"
+        ],
+        "gender" : "feminine",
+        "note" : "La cristiandad = the Christian world as a whole: «la más alta de la cristiandad» = the highest in Christendom.",
+        "pos" : "noun",
+        "translation" : "Christendom"
+      },
+      {
+        "forms" : [
+          "escalones"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of el escalón (a single step of a staircase); the accent drops in the plural: «más de 300 escalones».",
+        "pos" : "noun",
+        "translation" : "steps"
+      },
+      {
+        "forms" : [
+          "espectáculo"
+        ],
+        "gender" : "masculine",
+        "note" : "«El espectáculo hace una pausa» = the show takes a break.",
+        "pos" : "noun",
+        "translation" : "show"
+      },
+      {
+        "forms" : [
+          "estrella",
+          "estrellas"
+        ],
+        "gender" : "feminine",
+        "note" : "«Con forma de estrella» = star-shaped; «estrellas de canela» = cinnamon stars, an iced biscuit.",
+        "pos" : "noun",
+        "translation" : "star; stars"
+      },
+      {
+        "forms" : [
+          "galletas"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la galleta: «pequeñas galletas de Navidad» = small Christmas biscuits.",
+        "pos" : "noun",
+        "translation" : "biscuits, cookies"
+      },
+      {
+        "forms" : [
+          "mirador"
+        ],
+        "gender" : "masculine",
+        "note" : "From mirar (to look): a place high up to enjoy the view; «hasta el mirador» = up to the viewing platform.",
+        "pos" : "noun",
+        "translation" : "viewpoint, viewing platform"
       }
     ]
   },
@@ -220101,6 +222178,107 @@
           "es" : "¿Cuánto tiempo están las hojas en el agua?",
           "fr" : "Combien de temps les feuilles restent-elles dans l'eau ?",
           "it" : "Quanto tempo restano le foglie nell'acqua?"
+        }
+      }
+    ],
+    "strasbourg" : [
+      {
+        "answers" : [
+          {
+            "de" : "Das Meer",
+            "en" : "The sea",
+            "es" : "El mar",
+            "fr" : "La mer",
+            "it" : "Il mare"
+          },
+          {
+            "de" : "Das Münster",
+            "en" : "The cathedral",
+            "es" : "La catedral",
+            "fr" : "La cathédrale",
+            "it" : "La cattedrale"
+          },
+          {
+            "de" : "Ein Flughafen",
+            "en" : "An airport",
+            "es" : "Un aeropuerto",
+            "fr" : "Un aéroport",
+            "it" : "Un aeroporto"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Was steht neben dem Markt?",
+          "en" : "What stands next to the market?",
+          "es" : "¿Qué hay junto al mercado?",
+          "fr" : "Qu'est-ce qu'il y a à côté du marché ?",
+          "it" : "Che cosa c'è accanto al mercatino?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Frisches Sushi",
+            "en" : "Fresh sushi",
+            "es" : "Sushi fresco",
+            "fr" : "Des sushis frais",
+            "it" : "Sushi fresco"
+          },
+          {
+            "de" : "Eis",
+            "en" : "Ice cream",
+            "es" : "Helado",
+            "fr" : "De la glace",
+            "it" : "Un gelato"
+          },
+          {
+            "de" : "Kleine Weihnachtsplätzchen",
+            "en" : "Small Christmas biscuits",
+            "es" : "Pequeñas galletas de Navidad",
+            "fr" : "Des petits biscuits de Noël",
+            "it" : "Biscottini di Natale"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Was kannst du auf dem Markt probieren?",
+          "en" : "What can you try at the market?",
+          "es" : "¿Qué puedes probar en el mercado?",
+          "fr" : "Qu'est-ce que tu peux goûter au marché ?",
+          "it" : "Che cosa puoi provare al mercatino?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Im Jahr 1570",
+            "en" : "In 1570",
+            "es" : "En 1570",
+            "fr" : "En 1570",
+            "it" : "Nel 1570"
+          },
+          {
+            "de" : "Im Jahr 1970",
+            "en" : "In 1970",
+            "es" : "En 1970",
+            "fr" : "En 1970",
+            "it" : "Nel 1970"
+          },
+          {
+            "de" : "Im Jahr 2017",
+            "en" : "In 2017",
+            "es" : "En 2017",
+            "fr" : "En 2017",
+            "it" : "Nel 2017"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "In welchem Jahr eröffnet die Stadt den Markt?",
+          "en" : "In what year does the city start the market?",
+          "es" : "¿En qué año abre la ciudad el mercado?",
+          "fr" : "En quelle année est-ce que la ville lance le marché ?",
+          "it" : "In che anno Strasburgo apre il mercatino?"
         }
       }
     ],
@@ -288725,6 +290903,596 @@
       "summary" : "Nel 1474 lo Stollen, a Dresda, era solo farina e acqua; oggi è morbido grazie al burro, bianco di zucchero e così grande da sfilare in parata.",
       "title" : "La lettera del burro",
       "translationGroup" : "the-butter-letter"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-05",
+      "id" : "strasbourg",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A friend can tell an old story in the present: \"It's 1570\" puts you right there, so the verb stays in the present: starts.",
+              "example" : "It's 1570 in Strasbourg, and the city starts a market in December.",
+              "title" : "It's + a year: telling it now"
+            },
+            {
+              "body" : "For a tip, use the base verb with no subject (go, try, climb). \"If you can\" at the end makes it softer, like advice from a friend.",
+              "example" : "Weekdays are usually quieter, so go then if you can.",
+              "title" : "So … if you can: a friendly tip"
+            },
+            {
+              "body" : "The story stays in the present, but one look back at a finished time uses \"was\": from 1647 to 1874, and not today.",
+              "example" : "From 1647 to 1874, it was the tallest building in the world!",
+              "title" : "From … to … + was: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's 1570 in Strasbourg, and the city starts a market in December. It's the market of the Christ Child.",
+            "Today, there's a market by the cathedral, a big pink church. Weekdays are usually quieter, so go then if you can. Dress warmly!",
+            "Then climb more than 300 steps up the cathedral for the view. Try bredle, small Christmas biscuits shaped like stars and trees. The air smells of cinnamon.",
+            "In the evening, a big Christmas tree glows on Place Kléber. And the cathedral? From 1647 to 1874, it was the tallest building in the world! Now the Christ Child's market is over 450 years old."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the past simple. Some verbs have their own form: begin → began, be → was.",
+              "example" : "In 1570, a December market began in Strasbourg: the Christkindelsmärik, the market of the Christ Child.",
+              "title" : "The past simple: began, was"
+            },
+            {
+              "body" : "\"When\" after a time adds what happens at that time: come at 11:30, the moment the stalls open.",
+              "example" : "On a Saturday, come at 11:30, when the stalls open.",
+              "title" : "When: at the moment that"
+            },
+            {
+              "body" : "Short adjectives add -est with \"the\" to say \"more than all the others\": tall → the tallest. \"In the world\" says which group.",
+              "example" : "From 1647 to 1874, it was the tallest building in the world.",
+              "title" : "The superlative: the tallest"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "In 1570, a December market began in Strasbourg: the Christkindelsmärik, the market of the Christ Child.",
+            "Start at the cathedral, a huge pink stone church, with a market next to it. Weekdays are usually quieter, so go then if you can. On a Saturday, come at 11:30, when the stalls open. Dress warmly!",
+            "Then climb more than 300 steps up the cathedral for the view. Back down, try bredle, small Christmas biscuits shaped like stars and trees. The air smells of cinnamon.",
+            "In the evening, the big Christmas tree on Place Kléber glows. And the cathedral? From 1647 to 1874, it was the tallest building in the world.",
+            "More than 450 years later, the Christ Child's market is still here."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "English uses \"be born\" for things too, not just people: a market, an idea or a band \"was born\" in a year. It sounds warmer than \"started\".",
+              "example" : "In 1570, Strasbourg's Christ Child market was born.",
+              "title" : "Was born: how a beginning is told"
+            },
+            {
+              "body" : "\"Instead\" at the end of a sentence means you do this other thing because the first one isn't possible.",
+              "example" : "So climb more than 300 steps to the viewing platform instead, 66 metres up.",
+              "title" : "Instead: in place of something else"
+            },
+            {
+              "body" : "\"Cut into\" + a shape says what shapes the dough becomes: butter biscuits cut into stars = biscuits cut in the shape of stars.",
+              "example" : "Back down, try bredle, butter biscuits cut into stars and trees.",
+              "title" : "Cut into + a shape"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "In 1570, Strasbourg's Christ Child market was born. In Alsatian dialect, it's the Christkindelsmärik, one of Europe's oldest Christmas markets.",
+            "Start at the pink sandstone cathedral, with a market right beside it. Weekdays are usually quieter; on a Saturday, come at 11:30, when the stalls open. And dress warmly.",
+            "Inside, the astronomical clock's apostles normally move at 12:30, but during the market the show takes a break. So climb more than 300 steps to the viewing platform instead, 66 metres up.",
+            "Back down, try bredle, butter biscuits cut into stars and trees. The air smells of cinnamon stars.",
+            "In the evening, the big Christmas tree on Place Kléber glows. And the cathedral? From 1647 to 1874, it was the tallest building in the world. Four and a half centuries on, the Christ Child's market is still here."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A noun followed by an -ing verb, set off by commas, adds a picture without a full clause: its pink sandstone glowing = while its pink sandstone glows.",
+              "example" : "Start at the cathedral, its pink sandstone glowing in the cold, with a market wrapped around it.",
+              "title" : "Noun + -ing: a quick picture"
+            },
+            {
+              "body" : "\"But not\" + a time cuts out a whole clause: \"but not during the market\" = but they don't parade during the market.",
+              "example" : "Inside, the astronomical clock's apostles parade at 12:30, but not during the market.",
+              "title" : "But not: a short exception"
+            },
+            {
+              "body" : "After a length of time, \"on\" means \"later, counting from then\": four and a half centuries on = four and a half centuries later.",
+              "example" : "Four and a half centuries on, the Christ Child's market is still here.",
+              "title" : "A time span + on: later"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "In 1570, Strasbourg's Christ Child market was born. In Alsatian, it's the Christkindelsmärik: one of Europe's oldest Christmas markets, and for a long time the only one in France.",
+            "Start at the cathedral, its pink sandstone glowing in the cold, with a market wrapped around it. Weekdays are usually quieter; on a Saturday, come at 11:30, when the stalls open. Dress warmly.",
+            "Inside, the astronomical clock's apostles parade at 12:30, but not during the market. So climb more than 300 steps to the viewing platform, 66 metres up.",
+            "Back down, try bredle, butter biscuits cut into stars and trees. That smell of cinnamon? Cinnamon stars, a market treat since the Middle Ages.",
+            "At dusk, the giant tree on Place Kléber lights up. The city calls the cathedral's spire, finished in 1439, \"the highest in Christendom\". From 1647 to 1874, the cathedral was even the world's tallest building. Four and a half centuries on, the Christ Child's market is still here."
+          ]
+        }
+      ],
+      "summary" : "Strasbourg's Christ Child market was born in 1570, and today there's even a market by its pink cathedral, once the tallest building in the world.",
+      "title" : "Strasbourg: The Christ Child's Market",
+      "translationGroup" : "strasbourg"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-05",
+      "id" : "strasbourg-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "On est en (we are in) plus a year puts the listener right there, so the story goes on in the present: la ville lance (the city starts).",
+              "example" : "On est en 1570, à Strasbourg.",
+              "title" : "On est en 1570: telling it now"
+            },
+            {
+              "body" : "A tip to a friend uses the tu imperative with no tu: tu vas → va, and before y it keeps its -s: vas-y (go there). Si tu peux (if you can) makes it softer.",
+              "example" : "En semaine, c'est souvent plus calme, alors vas-y si tu peux.",
+              "title" : "Alors … si tu peux: a friendly tip"
+            },
+            {
+              "body" : "The story stays in the present, but one look back at a finished time takes c'était (it was): from 1647 to 1874, and not today.",
+              "example" : "De 1647 à 1874, c'était le plus haut bâtiment du monde !",
+              "title" : "De … à … + c'était: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "On est en 1570, à Strasbourg. Et en décembre, la ville lance un marché. C'est le marché de l'Enfant Jésus.",
+            "Aujourd'hui, il y a un marché à côté de la cathédrale. C'est une grande église rose. En semaine, c'est souvent plus calme, alors vas-y si tu peux. Habille-toi chaudement !",
+            "Puis monte plus de 300 marches dans la cathédrale pour admirer la vue. Goûte des bredle, des petits biscuits de Noël. Ils ont la forme d'étoiles et de sapins. L'air sent la cannelle.",
+            "Le soir, un grand sapin de Noël s'illumine place Kléber. Et la cathédrale ? De 1647 à 1874, c'était le plus haut bâtiment du monde ! Aujourd'hui, le marché de l'Enfant Jésus a plus de 450 ans."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A finished event takes the passé composé, avoir + past participle: commencer → il a commencé (it began).",
+              "example" : "En 1570, un marché de décembre a commencé à Strasbourg : le Christkindelsmärik, le marché de l'Enfant Jésus.",
+              "title" : "Passé composé for an event: a commencé"
+            },
+            {
+              "body" : "Quand after a time adds what happens at that moment: arrive at 11:30, when the stalls open. Le samedi with le means on Saturdays.",
+              "example" : "Le samedi, arrive à 11:30, quand les chalets ouvrent.",
+              "title" : "Quand: at the moment that"
+            },
+            {
+              "body" : "Le plus + adjective means the most, the -est: haut → le plus haut (the tallest). Du monde says which group: in the world.",
+              "example" : "De 1647 à 1874, c'était le plus haut bâtiment du monde.",
+              "title" : "The superlative: le plus haut"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1570, un marché de décembre a commencé à Strasbourg : le Christkindelsmärik, le marché de l'Enfant Jésus.",
+            "Commence par la cathédrale, une immense église en pierre rose, avec un marché à côté. En semaine, c'est souvent plus calme, alors vas-y si tu peux. Le samedi, arrive à 11:30, quand les chalets ouvrent. Habille-toi chaudement !",
+            "Puis monte plus de 300 marches dans la cathédrale pour admirer la vue. De retour en bas, goûte des bredle, des petits biscuits de Noël en forme d'étoiles et de sapins. Et l'air sent la cannelle.",
+            "Le soir, le grand sapin de Noël de la place Kléber s'illumine. Et la cathédrale ? De 1647 à 1874, c'était le plus haut bâtiment du monde.",
+            "Plus de 450 ans plus tard, le marché de l'Enfant Jésus est toujours là."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "French says a market, an idea or a band est né (was born), as for a person. Naître takes être in the passé composé, so the participle agrees: il est né, elle est née.",
+              "example" : "En 1570, à Strasbourg, le marché de l'Enfant Jésus est né.",
+              "title" : "Est né: a beginning told as a birth"
+            },
+            {
+              "body" : "Plutôt after the verb means do this other thing in place of the first one, here because the clock show is off: monte plutôt = climb instead.",
+              "example" : "Alors monte plutôt jusqu'à la plateforme panoramique, à 66 mètres de haut, par plus de 300 marches.",
+              "title" : "Plutôt: instead"
+            },
+            {
+              "body" : "The past participle works like an adjective after the noun and agrees with it: des biscuits découpés (masculine plural). En forme de + noun gives the shape.",
+              "example" : "De retour en bas, goûte des bredle, des biscuits au beurre découpés en forme d'étoiles et de sapins.",
+              "title" : "Découpés en forme de: cut into a shape"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1570, à Strasbourg, le marché de l'Enfant Jésus est né. En alsacien, on l'appelle le Christkindelsmärik, l'un des plus anciens marchés de Noël d'Europe.",
+            "Commence par la cathédrale en grès rose, avec un marché juste à côté. En semaine, c'est souvent plus calme ; le samedi, arrive à 11:30, quand les chalets ouvrent. Et habille-toi chaudement.",
+            "À l'intérieur, les apôtres de l'horloge astronomique s'animent normalement à 12:30, mais pendant le marché, le spectacle fait une pause. Alors monte plutôt jusqu'à la plateforme panoramique, à 66 mètres de haut, par plus de 300 marches.",
+            "De retour en bas, goûte des bredle, des biscuits au beurre découpés en forme d'étoiles et de sapins. L'air sent les étoiles à la cannelle.",
+            "Le soir, le grand sapin de Noël de la place Kléber s'illumine. Et la cathédrale ? De 1647 à 1874, c'était le plus haut bâtiment du monde. Quatre siècles et demi plus tard, le marché de l'Enfant Jésus est toujours là."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Mais pas + a time cuts out a whole clause: mais pas pendant le marché = but they don't parade during the market.",
+              "example" : "À l'intérieur, les apôtres de l'horloge astronomique défilent à 12:30, mais pas pendant le marché.",
+              "title" : "Mais pas: a short exception"
+            },
+            {
+              "body" : "A span with a clear start and end can take the passé composé: a été le plus haut = was the tallest, and no longer is. Même (even) adds the surprise.",
+              "example" : "De 1647 à 1874, la cathédrale a même été le plus haut bâtiment du monde.",
+              "title" : "A été: a closed span in the passé composé"
+            },
+            {
+              "body" : "Et demi after a noun agrees in gender only, never in number: siècles (masculine) → et demi, but une heure et demie.",
+              "example" : "Quatre siècles et demi plus tard, le marché de l'Enfant Jésus est toujours là.",
+              "title" : "Quatre siècles et demi: and a half"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Le marché de l'Enfant Jésus de Strasbourg est né en 1570. En alsacien, c'est le Christkindelsmärik, l'un des plus anciens marchés de Noël d'Europe, et longtemps le seul en France.",
+            "Commence par la cathédrale, avec son grès rose qui brille dans le froid et un marché tout autour. En semaine, c'est souvent plus calme. Le samedi, arrive à 11:30, quand les chalets ouvrent. Habille-toi chaudement.",
+            "À l'intérieur, les apôtres de l'horloge astronomique défilent à 12:30, mais pas pendant le marché. Alors monte plus de 300 marches jusqu'à la plateforme panoramique, à 66 mètres.",
+            "Une fois en bas, goûte des bredle, des biscuits au beurre découpés en étoiles et sapins. Cette odeur de cannelle ? Les étoiles à la cannelle, une gourmandise du marché depuis le Moyen Âge.",
+            "Au crépuscule, place Kléber, le sapin géant s'illumine. Pour la ville, la flèche de la cathédrale, achevée en 1439, est « la plus haute de la chrétienté ». De 1647 à 1874, la cathédrale a même été le plus haut bâtiment du monde. Quatre siècles et demi plus tard, le marché de l'Enfant Jésus est toujours là."
+          ]
+        }
+      ],
+      "summary" : "À Strasbourg, le marché de l'Enfant Jésus est né en 1570, et aujourd'hui, il y a même un marché au pied de la cathédrale rose, autrefois le plus haut bâtiment du monde.",
+      "title" : "Strasbourg : le marché de l'Enfant Jésus",
+      "translationGroup" : "strasbourg"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-05",
+      "id" : "strasbourg-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "An old story can be told in the present: „Es ist Dezember 1570“ (it's December 1570) puts you right there, like „Es ist Winter“, so the verb stays in the present: eröffnet.",
+              "example" : "Es ist Dezember 1570 in Straßburg, und die Stadt eröffnet einen Markt.",
+              "title" : "Es ist Dezember 1570: telling it now"
+            },
+            {
+              "body" : "A tip to a friend uses the du imperative with no du. Anziehen (to put on clothes) is separable, so an goes to the end: zieh dich … an = get dressed.",
+              "example" : "Zieh dich warm an!",
+              "title" : "Zieh dich warm an: anziehen splits"
+            },
+            {
+              "body" : "The story stays in the present, but one look back at a finished time uses war: from 1647 to 1874, and not today.",
+              "example" : "Von 1647 bis 1874 war es das höchste Gebäude der Welt!",
+              "title" : "Von … bis … + war: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es ist Dezember 1570 in Straßburg, und die Stadt eröffnet einen Markt. Es ist der Markt des Christkinds.",
+            "Heute gibt es einen Markt am Münster, einer großen rosa Kirche. Wochentags ist es meist ruhiger, also geh dann hin, wenn du kannst. Zieh dich warm an!",
+            "Dann steig für die Aussicht über 300 Stufen aufs Münster. Probier Bredle, kleine Weihnachtsplätzchen in Form von Sternen und Tannenbäumen. Die Luft riecht nach Zimt.",
+            "Am Abend leuchtet ein großer Weihnachtsbaum auf der Place Kléber. Und das Münster? Von 1647 bis 1874 war es das höchste Gebäude der Welt! Heute ist der Markt des Christkinds über 450 Jahre alt."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells finished events with haben + the past participle at the very end: beginnen → hat … begonnen. War stays the short past of sein.",
+              "example" : "1570 hat in Straßburg im Dezember ein Markt begonnen: der Christkindelsmärik, der Markt des Christkinds.",
+              "title" : "Das Perfekt: hat … begonnen"
+            },
+            {
+              "body" : "Wenn after a time says what happens then, and it sends the verb to the end: wenn die Buden öffnen = when the stalls open.",
+              "example" : "Samstags kommst du am besten um 11:30, wenn die Buden öffnen.",
+              "title" : "Wenn: at the moment that"
+            },
+            {
+              "body" : "Hoch becomes höchst- in the superlative and takes an ending after the article: das höchste Gebäude = the tallest building. Der Welt (of the world) says which group.",
+              "example" : "Von 1647 bis 1874 war es das höchste Gebäude der Welt.",
+              "title" : "The superlative: das höchste"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "1570 hat in Straßburg im Dezember ein Markt begonnen: der Christkindelsmärik, der Markt des Christkinds.",
+            "Fang am Münster an: eine riesige Kirche aus rosa Stein, daneben ein Markt. Wochentags ist es meist ruhiger, also geh dann hin, wenn du kannst. Samstags kommst du am besten um 11:30, wenn die Buden öffnen. Zieh dich warm an!",
+            "Dann steig für die Aussicht über 300 Stufen aufs Münster. Wieder unten probierst du Bredle, kleine Weihnachtsplätzchen in Form von Sternen und Tannenbäumen. Die Luft riecht nach Zimt.",
+            "Am Abend leuchtet der große Weihnachtsbaum auf der Place Kléber. Und das Münster? Von 1647 bis 1874 war es das höchste Gebäude der Welt.",
+            "Mehr als 450 Jahre später ist der Markt des Christkinds immer noch da."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Entstehen (to come into being) is said of things, not people, and builds its Perfekt with sein: der Markt ist entstanden = the market was born.",
+              "example" : "1570 ist in Straßburg der Markt des Christkinds entstanden.",
+              "title" : "Ist … entstanden: how a beginning is told"
+            },
+            {
+              "body" : "Während (during) takes the genitive: der Markt → während des Markts. In speech you also hear the dative, but the genitive is the standard.",
+              "example" : "Drinnen bewegen sich die Apostel der astronomischen Uhr normalerweise um 12:30, aber während des Markts macht die Show Pause.",
+              "title" : "Während + genitive: during"
+            },
+            {
+              "body" : "Stattdessen means you do this other thing because the first one isn't possible; also adds the „so“, and both sit right after the verb.",
+              "example" : "Steig also stattdessen mehr als 300 Stufen hinauf zur Aussichtsplattform, in 66 Metern Höhe.",
+              "title" : "Stattdessen: in place of something else"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "1570 ist in Straßburg der Markt des Christkinds entstanden. Auf Elsässisch heißt er Christkindelsmärik, einer der ältesten Weihnachtsmärkte Europas.",
+            "Fang am Münster aus rosa Sandstein an, mit einem Markt direkt daneben. Wochentags ist es meist ruhiger; samstags kommst du am besten um 11:30, wenn die Buden öffnen. Und zieh dich warm an.",
+            "Drinnen bewegen sich die Apostel der astronomischen Uhr normalerweise um 12:30, aber während des Markts macht die Show Pause. Steig also stattdessen mehr als 300 Stufen hinauf zur Aussichtsplattform, in 66 Metern Höhe.",
+            "Wieder unten probierst du Bredle: Butterplätzchen, als Sterne und Tannenbäume ausgestochen. Die Luft riecht nach Zimtsternen.",
+            "Am Abend leuchtet der große Weihnachtsbaum auf der Place Kléber. Und das Münster? Von 1647 bis 1874 war es das höchste Gebäude der Welt. Viereinhalb Jahrhunderte später ist der Markt des Christkinds immer noch da."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„One of the oldest“ is einer der + superlative + genitive plural: einer der ältesten Weihnachtsmärkte. Einer agrees with the noun it stands for, here der Markt.",
+              "example" : "Auf Elsässisch heißt er Christkindelsmärik: einer der ältesten Weihnachtsmärkte Europas und lange der einzige in Frankreich.",
+              "title" : "Einer der ältesten: one of the …"
+            },
+            {
+              "body" : "Aber nicht + a time cuts out a whole clause: „aber nicht während des Markts“ = but they don't march during the market.",
+              "example" : "Drinnen marschieren die Apostel der astronomischen Uhr um 12:30, aber nicht während des Markts.",
+              "title" : "Aber nicht …: a short exception"
+            },
+            {
+              "body" : "A length of time + später counts forward from the story's start: viereinhalb Jahrhunderte später = four and a half centuries on. Viereinhalb = vier + einhalb, four and a half.",
+              "example" : "Viereinhalb Jahrhunderte später ist der Markt des Christkinds immer noch da.",
+              "title" : "A time span + später: later"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "1570 ist in Straßburg der Markt des Christkinds entstanden. Auf Elsässisch heißt er Christkindelsmärik: einer der ältesten Weihnachtsmärkte Europas und lange der einzige in Frankreich.",
+            "Fang am Münster an: Sein rosa Sandstein glüht in der Kälte, und rundherum zieht sich ein Markt. Wochentags ist es meist ruhiger; samstags kommst du am besten um 11:30, wenn die Buden öffnen. Zieh dich warm an.",
+            "Drinnen marschieren die Apostel der astronomischen Uhr um 12:30, aber nicht während des Markts. Steig also mehr als 300 Stufen hinauf zur Aussichtsplattform, in 66 Metern Höhe.",
+            "Wieder unten probierst du Bredle: Butterplätzchen, als Sterne und Tannenbäume ausgestochen. Dieser Zimtduft? Zimtsterne, seit dem Mittelalter eine Leckerei auf dem Markt.",
+            "In der Dämmerung erstrahlt der riesige Baum auf der Place Kléber. Die Stadt nennt die Turmspitze des Münsters, 1439 vollendet, „die höchste der Christenheit“. Von 1647 bis 1874 war das Münster sogar das höchste Gebäude der Welt. Viereinhalb Jahrhunderte später ist der Markt des Christkinds immer noch da."
+          ]
+        }
+      ],
+      "summary" : "1570 ist in Straßburg der Markt des Christkinds entstanden, und heute gibt es sogar einen Markt am rosa Münster der Stadt, das einst das höchste Gebäude der Welt war.",
+      "title" : "Straßburg: Der Markt des Christkinds",
+      "translationGroup" : "strasbourg"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-05",
+      "id" : "strasbourg-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A friend can tell an old story in the present: «estamos en 1570» puts you right there, so the verb stays in the present: abre.",
+              "example" : "Estamos en 1570 en Estrasburgo, y la ciudad abre un mercado en diciembre.",
+              "title" : "Estamos en + a year: telling it now"
+            },
+            {
+              "body" : "Soler + infinitive says what usually happens: suele haber menos gente = there are usually fewer people. Haber stays singular.",
+              "example" : "Entre semana suele haber menos gente, así que ve si puedes.",
+              "title" : "Suele haber: usually there is"
+            },
+            {
+              "body" : "The story stays in the present, but one look back at a time long gone uses the imperfect era: from 1647 to 1874, not today.",
+              "example" : "¡De 1647 a 1874, era el edificio más alto del mundo!",
+              "title" : "Era: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Estamos en 1570 en Estrasburgo, y la ciudad abre un mercado en diciembre. Es el mercado del Niño Jesús.",
+            "Hoy hay un mercado junto a la catedral, una gran iglesia rosa. Entre semana suele haber menos gente, así que ve si puedes. ¡Abrígate bien!",
+            "Luego sube a la catedral para ver las vistas. Son más de 300 escalones. Prueba también los bredle, pequeñas galletas de Navidad. Tienen forma de estrella y de árbol. El aire huele a canela.",
+            "De noche, en la Place Kléber, brilla un gran árbol de Navidad. ¿Y la catedral? ¡De 1647 a 1874, era el edificio más alto del mundo! Ahora el mercado del Niño Jesús tiene más de 450 años."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A finished event takes the pretérito indefinido: empezar → empezó. A closed period (de 1647 a 1874) takes it too: ser → fue.",
+              "example" : "En 1570 empezó en Estrasburgo un mercado de diciembre: el Christkindelsmärik, el mercado del Niño Jesús.",
+              "title" : "Empezó, fue: the indefinido for finished events"
+            },
+            {
+              "body" : "After a time, cuando adds what happens then: llega a las 11:30, the moment the stalls open.",
+              "example" : "Los sábados, llega a las 11:30, cuando abren los puestos.",
+              "title" : "Cuando: at the moment that"
+            },
+            {
+              "body" : "El/la + más + adjective says \"more than all the others\"; del mundo says which group: el edificio más alto del mundo.",
+              "example" : "De 1647 a 1874, fue el edificio más alto del mundo.",
+              "title" : "El más alto: the superlative"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 1570 empezó en Estrasburgo un mercado de diciembre: el Christkindelsmärik, el mercado del Niño Jesús.",
+            "Empieza por la catedral, una enorme iglesia de piedra rosa, con un mercado al lado. Entre semana suele haber menos gente, así que ve esos días si puedes. Los sábados, llega a las 11:30, cuando abren los puestos. ¡Abrígate bien!",
+            "Luego sube a la catedral para ver las vistas. Son más de 300 escalones. Al bajar, prueba los bredle, pequeñas galletas de Navidad con forma de estrella y de árbol. El aire huele a canela.",
+            "Por la noche, el gran árbol de Navidad de la Place Kléber se ilumina. ¿Y la catedral? De 1647 a 1874, fue el edificio más alto del mundo.",
+            "Más de 450 años después, el mercado del Niño Jesús sigue aquí."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spanish uses nacer for things too, not just people: a market or an idea nació in a year. It sounds warmer than empezó.",
+              "example" : "En 1570 nació el mercado del Niño Jesús de Estrasburgo.",
+              "title" : "Nació: how a beginning is told"
+            },
+            {
+              "body" : "En su lugar means \"in its place\": you do this other thing because the first one isn't possible.",
+              "example" : "Así que, en su lugar, sube más de 300 escalones hasta el mirador, a 66 metros de altura.",
+              "title" : "En su lugar: instead"
+            },
+            {
+              "body" : "A past participle can describe a noun and agrees with it: galletas cortadas (feminine plural) = biscuits cut into shapes.",
+              "example" : "Al bajar, prueba los bredle, galletas de mantequilla cortadas en forma de estrellas y árboles.",
+              "title" : "Cortadas: the participle as an adjective"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En 1570 nació el mercado del Niño Jesús de Estrasburgo. En dialecto alsaciano se llama Christkindelsmärik, y es uno de los mercados navideños más antiguos de Europa.",
+            "Empieza por la catedral de arenisca rosa, con un mercado justo al lado. Entre semana suele haber menos gente; los sábados, llega a las 11:30, cuando abren los puestos. Y abrígate bien.",
+            "Dentro, los apóstoles del reloj astronómico normalmente se mueven a las 12:30, pero durante el mercado el espectáculo hace una pausa. Así que, en su lugar, sube más de 300 escalones hasta el mirador, a 66 metros de altura.",
+            "Al bajar, prueba los bredle, galletas de mantequilla cortadas en forma de estrellas y árboles. El aire huele a estrellas de canela.",
+            "Por la noche, el gran árbol de Navidad de la Place Kléber se ilumina. ¿Y la catedral? De 1647 a 1874, fue el edificio más alto del mundo. Cuatro siglos y medio después, el mercado del Niño Jesús sigue aquí."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Con + a noun + a gerund adds a picture without a full clause: con su arenisca rosa brillando = while its pink sandstone glows.",
+              "example" : "Empieza por la catedral, con su arenisca rosa brillando en el frío y un mercado a su alrededor.",
+              "title" : "Con + noun + gerund: a quick picture"
+            },
+            {
+              "body" : "Pero no + a time cuts out a whole clause: pero no durante el mercado = but they don't parade during the market.",
+              "example" : "Dentro, los apóstoles del reloj astronómico desfilan a las 12:30, pero no durante el mercado.",
+              "title" : "Pero no: a short exception"
+            },
+            {
+              "body" : "Llamar a algo «…» = to call something «…»: with llamar, Spanish puts a before the thing named even when it is not a person, and the name follows directly.",
+              "example" : "La ciudad llama a la aguja de la catedral, terminada en 1439, «la más alta de la cristiandad».",
+              "title" : "Llamar a algo + a name"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En 1570 nació el mercado del Niño Jesús de Estrasburgo. En alsaciano es el Christkindelsmärik: uno de los mercados navideños más antiguos de Europa y, durante mucho tiempo, el único de Francia.",
+            "Empieza por la catedral, con su arenisca rosa brillando en el frío y un mercado a su alrededor. Entre semana suele haber menos gente; los sábados, llega a las 11:30, cuando abren los puestos. Abrígate bien.",
+            "Dentro, los apóstoles del reloj astronómico desfilan a las 12:30, pero no durante el mercado. Así que sube más de 300 escalones hasta el mirador, a 66 metros de altura.",
+            "Al bajar, prueba los bredle, galletas de mantequilla cortadas en forma de estrellas y árboles. ¿Y ese olor a canela? Estrellas de canela, típicas de los mercados desde la Edad Media.",
+            "Al anochecer, el árbol gigante de la Place Kléber se enciende. La ciudad llama a la aguja de la catedral, terminada en 1439, «la más alta de la cristiandad». De 1647 a 1874, la catedral fue incluso el edificio más alto del mundo. Cuatro siglos y medio después, el mercado del Niño Jesús sigue aquí."
+          ]
+        }
+      ],
+      "summary" : "El mercado del Niño Jesús de Estrasburgo nació en 1570, y hoy hay incluso un mercado junto a la catedral rosa de la ciudad, que en su día fue el edificio más alto del mundo.",
+      "title" : "Estrasburgo: el mercado del Niño Jesús",
+      "translationGroup" : "strasbourg"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-05",
+      "id" : "strasbourg-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A friend can tell an old story in the present: \"Siamo nel 1570\" (we're in 1570) puts you right there, so the verb stays in the present: apre.",
+              "example" : "Siamo nel 1570, e a dicembre Strasburgo apre un mercatino.",
+              "title" : "Siamo nel + a year: telling it now"
+            },
+            {
+              "body" : "The tu imperative va' (go; you'll also hear vai) joins ci (there) into one word, and the c doubles: va' + ci → vacci = go there. \"Se puoi\" at the end makes the tip softer.",
+              "example" : "In settimana di solito c'è meno gente, quindi vacci se puoi.",
+              "title" : "Vacci: a tip with ci"
+            },
+            {
+              "body" : "The story stays in the present, but one look back at a finished time uses the imperfetto era: from 1647 to 1874, and not today.",
+              "example" : "Dal 1647 al 1874 era l'edificio più alto del mondo!",
+              "title" : "Dal … al … + era: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo nel 1570, e a dicembre Strasburgo apre un mercatino. È il mercatino di Gesù Bambino.",
+            "Oggi c'è un mercatino accanto alla cattedrale, una grande chiesa rosa. In settimana di solito c'è meno gente, quindi vacci se puoi. Copriti bene!",
+            "Poi sali sulla cattedrale per il panorama: sono più di 300 gradini. Prova i bredle, biscottini di Natale a forma di stelle e alberi. L'aria profuma di cannella.",
+            "La sera, in Place Kléber, si illumina un grande albero di Natale. E la cattedrale? Dal 1647 al 1874 era l'edificio più alto del mondo! Oggi il mercatino di Gesù Bambino ha più di 450 anni."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Cominciare takes essere when something begins by itself: il mercatino è cominciato. The participle agrees with the subject, like an adjective.",
+              "example" : "Nel 1570, a Strasburgo, è cominciato un mercatino di dicembre: il Christkindelsmärik, il mercatino di Gesù Bambino.",
+              "title" : "Passato prossimo with essere: è cominciato"
+            },
+            {
+              "body" : "\"Quando\" after a time says what happens then: come at 11:30, the moment the stalls open. The subject can follow the verb: aprono le bancarelle.",
+              "example" : "Di sabato vieni alle 11:30, quando aprono le bancarelle.",
+              "title" : "Quando: at the moment that"
+            },
+            {
+              "body" : "Italian makes the superlative with the article + più + adjective, and \"del mondo\" says which group: l'edificio più alto del mondo = the tallest building in the world.",
+              "example" : "Dal 1647 al 1874 era l'edificio più alto del mondo.",
+              "title" : "The superlative: il più alto"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Nel 1570, a Strasburgo, è cominciato un mercatino di dicembre: il Christkindelsmärik, il mercatino di Gesù Bambino.",
+            "Parti dalla cattedrale, un'enorme chiesa di pietra rosa, con un mercatino accanto. In settimana di solito c'è meno gente, quindi vacci se puoi. Di sabato vieni alle 11:30, quando aprono le bancarelle. Copriti bene!",
+            "Poi sali sulla cattedrale per il panorama: sono più di 300 gradini. Quando torni giù, prova i bredle, biscottini di Natale a forma di stelle e alberi. L'aria profuma di cannella.",
+            "La sera si illumina il grande albero di Natale in Place Kléber. E la cattedrale? Dal 1647 al 1874 era l'edificio più alto del mondo.",
+            "Più di 450 anni dopo, il mercatino di Gesù Bambino è ancora qui."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Italian uses nascere (to be born) for things too, not just people: a market or an idea \"è nato\" in a year. It sounds warmer than \"è cominciato\".",
+              "example" : "Il mercatino di Gesù Bambino di Strasburgo è nato nel 1570.",
+              "title" : "È nato: how a beginning is told"
+            },
+            {
+              "body" : "\"Prendersi una pausa\" is reflexive: the show takes a break for itself, so it says si prende. It means it stops for a while and comes back.",
+              "example" : "Dentro la cattedrale, gli apostoli dell'orologio astronomico normalmente si muovono alle 12:30, ma durante il mercatino lo spettacolo si prende una pausa.",
+              "title" : "Prendersi una pausa: taking a break"
+            },
+            {
+              "body" : "\"Invece\" means you do this other thing because the first one isn't possible: no clock show, so climb up instead.",
+              "example" : "Allora sali invece fino alla terrazza panoramica: più di 300 gradini, a 66 metri d'altezza.",
+              "title" : "Invece: in place of something else"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Il mercatino di Gesù Bambino di Strasburgo è nato nel 1570. In dialetto alsaziano si chiama Christkindelsmärik, ed è uno dei mercatini di Natale più antichi d'Europa.",
+            "Parti dalla cattedrale di arenaria rosa, con un mercatino proprio lì accanto. In settimana di solito c'è meno gente; di sabato vieni alle 11:30, quando aprono le bancarelle. E copriti bene.",
+            "Dentro la cattedrale, gli apostoli dell'orologio astronomico normalmente si muovono alle 12:30, ma durante il mercatino lo spettacolo si prende una pausa. Allora sali invece fino alla terrazza panoramica: più di 300 gradini, a 66 metri d'altezza.",
+            "Quando torni giù, prova i bredle, biscotti al burro tagliati a forma di stelle e alberi. L'aria profuma di stelle alla cannella.",
+            "La sera si illumina il grande albero di Natale in Place Kléber. E la cattedrale? Dal 1647 al 1874 era l'edificio più alto del mondo. Quattro secoli e mezzo dopo, il mercatino di Gesù Bambino è ancora qui."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Con\" + a noun + a che clause adds a picture to a place without a new sentence: con la sua arenaria rosa che brilla = with its pink sandstone glowing.",
+              "example" : "Parti dalla cattedrale, con la sua arenaria rosa che brilla nel freddo e un mercatino tutto intorno.",
+              "title" : "Con + noun + che: a quick picture"
+            },
+            {
+              "body" : "\"Ma non\" + a time cuts out a whole clause: ma non durante il mercatino = but they don't parade during the market.",
+              "example" : "Dentro la cattedrale, gli apostoli dell'orologio astronomico sfilano alle 12:30, ma non durante il mercatino.",
+              "title" : "Ma non: a short exception"
+            },
+            {
+              "body" : "When dal … al … marks a stretch of time that is over, Italian often uses the passato prossimo: è stata = it was, from start to end. Perfino adds surprise.",
+              "example" : "Dal 1647 al 1874 la cattedrale è stata perfino l'edificio più alto del mondo.",
+              "title" : "Dal … al … + passato prossimo: a closed span"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Il mercatino di Gesù Bambino di Strasburgo è nato nel 1570. In alsaziano si chiama Christkindelsmärik: è uno dei mercatini di Natale più antichi d'Europa, e per molto tempo è stato l'unico in Francia.",
+            "Parti dalla cattedrale, con la sua arenaria rosa che brilla nel freddo e un mercatino tutto intorno. In settimana di solito c'è meno gente; di sabato vieni alle 11:30, quando aprono le bancarelle. Copriti bene.",
+            "Dentro la cattedrale, gli apostoli dell'orologio astronomico sfilano alle 12:30, ma non durante il mercatino. Quindi sali più di 300 gradini fino alla terrazza panoramica, a 66 metri d'altezza.",
+            "Quando torni giù, prova i bredle, biscotti al burro tagliati a forma di stelle e alberi. E quel profumo di cannella? Sono le stelle alla cannella, una golosità da mercatino fin dal Medioevo.",
+            "All'imbrunire si accende l'albero gigante di Place Kléber. La guglia della cattedrale, finita nel 1439, per la città è «la più alta della cristianità». Dal 1647 al 1874 la cattedrale è stata perfino l'edificio più alto del mondo. Quattro secoli e mezzo dopo, il mercatino di Gesù Bambino è ancora qui."
+          ]
+        }
+      ],
+      "summary" : "Il mercatino di Gesù Bambino di Strasburgo è nato nel 1570, e oggi c'è perfino un mercatino accanto alla cattedrale rosa della città, un tempo l'edificio più alto del mondo.",
+      "title" : "Strasburgo: il mercatino di Gesù Bambino",
+      "translationGroup" : "strasbourg"
     }
   ]
 }
