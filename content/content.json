@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 54,
-  "generatedAt" : "2026-12-05",
+  "contentVersion" : 55,
+  "generatedAt" : "2026-12-06",
   "glossary" : {
     "english" : [
       {
@@ -222181,6 +222181,107 @@
         }
       }
     ],
+    "register-with-a-gp" : [
+      {
+        "answers" : [
+          {
+            "de" : "In Dublin",
+            "en" : "In Dublin",
+            "es" : "En Dublín",
+            "fr" : "À Dublin",
+            "it" : "A Dublino"
+          },
+          {
+            "de" : "In Manchester",
+            "en" : "In Manchester",
+            "es" : "En Manchester",
+            "fr" : "À Manchester",
+            "it" : "A Manchester"
+          },
+          {
+            "de" : "In Madrid",
+            "en" : "In Madrid",
+            "es" : "En Madrid",
+            "fr" : "À Madrid",
+            "it" : "A Madrid"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "In welcher Stadt wohnt Otto jetzt?",
+          "en" : "In which city does Otto live now?",
+          "es" : "¿En qué ciudad vive Otto ahora?",
+          "fr" : "Dans quelle ville habite Otto maintenant ?",
+          "it" : "In quale città abita adesso Otto?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Nein, sie braucht keinen",
+            "en" : "No, she doesn't need a passport",
+            "es" : "No, no lo necesita",
+            "fr" : "Non, pas besoin",
+            "it" : "No, non serve"
+          },
+          {
+            "de" : "Ja, immer",
+            "en" : "Yes, always",
+            "es" : "Sí, siempre",
+            "fr" : "Oui, toujours",
+            "it" : "Sì, sempre"
+          },
+          {
+            "de" : "Ja, und ein Foto",
+            "en" : "Yes, and a photo",
+            "es" : "Sí, y una foto",
+            "fr" : "Oui, et d'une photo",
+            "it" : "Sì, e una foto"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Braucht Otto ihren Pass?",
+          "en" : "Does Otto need her passport?",
+          "es" : "¿Necesita Otto el pasaporte?",
+          "fr" : "Est-ce qu'Otto a besoin de son passeport ?",
+          "it" : "A Otto serve il passaporto?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Einen Scheck",
+            "en" : "A cheque",
+            "es" : "Un cheque",
+            "fr" : "Un chèque",
+            "it" : "Un assegno"
+          },
+          {
+            "de" : "Einen Test",
+            "en" : "A test",
+            "es" : "Un examen",
+            "fr" : "Un test",
+            "it" : "Un test"
+          },
+          {
+            "de" : "Ein Formular",
+            "en" : "A form",
+            "es" : "Un formulario",
+            "fr" : "Un formulaire",
+            "it" : "Un modulo"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Was füllt Otto aus?",
+          "en" : "What does Otto fill in?",
+          "es" : "¿Qué rellena Otto?",
+          "fr" : "Qu'est-ce qu'Otto remplit ?",
+          "it" : "Che cosa compila Otto?"
+        }
+      }
+    ],
     "strasbourg" : [
       {
         "answers" : [
@@ -291493,6 +291594,691 @@
       "summary" : "Il mercatino di Gesù Bambino di Strasburgo è nato nel 1570, e oggi c'è perfino un mercatino accanto alla cattedrale rosa della città, un tempo l'edificio più alto del mondo.",
       "title" : "Strasburgo: il mercatino di Gesù Bambino",
       "translationGroup" : "strasbourg"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-06",
+      "id" : "register-with-a-gp",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Can I + verb is a simple, polite way to ask for something. Add please at the end.",
+              "example" : "Can I see a doctor, please?",
+              "title" : "Can I …? to ask politely"
+            },
+            {
+              "body" : "In the present, questions with most verbs start with do: Do I need my passport? The main verb stays in its base form.",
+              "example" : "Do I need my passport?",
+              "title" : "Do I need …? questions with do"
+            },
+            {
+              "body" : "English answers a yes/no question with the helper verb, not the main verb: No, you don't (not No, you don't need).",
+              "example" : "No, you don't.",
+              "title" : "Short answers with the helper verb"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Receptionist: Hello! How can I help? 😊",
+            "Otto: Hello. I live in Manchester now. I have a cough, and it doesn't go away. Can I see a doctor, please?",
+            "Receptionist: Are you new here? Then you need to register first.",
+            "Otto: Do I need my passport? 🤔",
+            "Receptionist: No, you don't. Just fill in this form: your name, date of birth and address.",
+            "Otto: OK. And how much is it?",
+            "Receptionist: Nothing. It's free.",
+            "Otto: Great, thank you very much! 🙏"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Have + just + past participle says something happened a short time ago and still matters now.",
+              "example" : "I've just moved to Manchester.",
+              "title" : "Present perfect with just"
+            },
+            {
+              "body" : "Have to + verb says something is necessary. In questions it takes do: Do I have to …?",
+              "example" : "Do I have to show my passport too?",
+              "title" : "Have to for what is necessary"
+            },
+            {
+              "body" : "Either at the end of a negative sentence means also: you don't need it, and you don't need this either.",
+              "example" : "And you don't need an NHS number either.",
+              "title" : "Not … either"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Receptionist: Good morning! How can I help you? 😊",
+            "Otto: Hi! I've just moved to Manchester. I've got a cough that won't go away. Can I see a doctor?",
+            "Receptionist: Of course. Are you registered with us?",
+            "Otto: No, not yet. Sorry, I'm new here. What do I have to do? 🤔",
+            "Receptionist: You just fill in this form. It asks for your name, date of birth and address.",
+            "Otto: Do I have to show my passport too?",
+            "Receptionist: No, you don't need it. And you don't need an NHS number either.",
+            "Otto: That's a relief! And how much does it cost? 😅",
+            "Receptionist: Nothing at all. It's free for everyone in England.",
+            "Otto: Brilliant, thank you! I'll fill it in now. 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After Could you tell me, the question takes normal word order (whether I need), not question order (do I need). It sounds softer and more polite.",
+              "example" : "Could you tell me whether I need my passport, or proof of address?",
+              "title" : "Indirect questions: Could you tell me whether …?"
+            },
+            {
+              "body" : "That won't go away tells you which cough. Won't go away means it just doesn't stop or get better.",
+              "example" : "I've just moved to Manchester, and I've got a cough that won't go away.",
+              "title" : "Relative clause with that"
+            },
+            {
+              "body" : "An -ing form can be the subject of a sentence: registering = the act of registering.",
+              "example" : "Registering with a GP is free for everyone in England.",
+              "title" : "-ing form as the subject"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Receptionist: Good morning! What can I do for you? 😊",
+            "Otto: Hi! I've just moved to Manchester, and I've got a cough that won't go away. Could I see a doctor?",
+            "Receptionist: Of course. Are you already registered with us?",
+            "Otto: No, not yet. What do I need to do?",
+            "Receptionist: Just fill in this form. It asks for your name, date of birth, address and an emergency contact.",
+            "Otto: Could you tell me whether I need my passport, or proof of address? 🤔",
+            "Receptionist: No, you don't need ID or proof of address, or even an NHS number.",
+            "Otto: Oh, that's a relief! And how much does it cost? 😅",
+            "Receptionist: It doesn't cost anything. Registering with a GP is free for everyone in England. 🙂",
+            "Otto: Good to know. I'll fill it in right now, then. Thanks so much!"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "I don't suppose + statement + question mark is a very polite, low-pressure way to ask: it leaves room for no, though here the answer is yes.",
+              "example" : "I don't suppose you're taking new patients?",
+              "title" : "I don't suppose …? a soft British question"
+            },
+            {
+              "body" : "An informal, friendly way to ask how much something costs. Nothing is broken: damage just means the bill.",
+              "example" : "And what's the damage?",
+              "title" : "What's the damage? asking the price"
+            },
+            {
+              "body" : "After a comma, which adds a comment about the whole idea before it: doing it online takes about fifteen minutes.",
+              "example" : "You can take a paper form now, or do it online, which takes about fifteen minutes.",
+              "title" : "Which adding extra information"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Receptionist: Morning! What can I do for you? 😊",
+            "Otto: Hi! I've just moved to Manchester, and I've got a cough that won't go away. I don't suppose you're taking new patients?",
+            "Receptionist: We are, yes. You'll just need to register first.",
+            "Otto: Right. I imagine you'll want my passport and proof of address, then? 😅",
+            "Receptionist: Not at all. You don't need ID, proof of address or proof of immigration status. The form only asks for your name, date of birth, address and an emergency contact.",
+            "Otto: That's a weight off my mind. And what's the damage?",
+            "Receptionist: Nothing. Registering is free for everyone in England. You can take a paper form now, or do it online, which takes about fifteen minutes.",
+            "Otto: I'll take the paper one, thanks. When will I hear back?",
+            "Receptionist: Usually within five days, though it can take a bit longer. 🙂",
+            "Otto: Brilliant. Free, no passport and no fuss: I like it here already! 😄"
+          ]
+        }
+      ],
+      "summary" : "Otto has just moved to Manchester and wants to see a doctor about a cough that won't go away, but first there's the small matter of signing up.",
+      "title" : "Signing Up at the Surgery",
+      "translationGroup" : "register-with-a-gp"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-06",
+      "id" : "register-with-a-gp-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Je peux + infinitive asks if something is possible. Add s'il vous plaît at the end, and the rising voice makes it a question.",
+              "example" : "Je peux voir un médecin, s'il vous plaît ?",
+              "title" : "Je peux + infinitive: asking politely"
+            },
+            {
+              "body" : "French says to need with avoir besoin de + noun: j'ai besoin de mon passeport. In talk, a rising voice is enough to make it a question.",
+              "example" : "J'ai besoin de mon passeport ?",
+              "title" : "Avoir besoin de: to need"
+            },
+            {
+              "body" : "Il faut + infinitive says what is necessary, and il never changes. S'inscrire is reflexive, so here it becomes vous inscrire, with vous before the verb.",
+              "example" : "Alors il faut d'abord vous inscrire.",
+              "title" : "Il faut + infinitive: you need to"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Réceptionniste : Bonjour ! Je peux vous aider ? 😊",
+            "Otto : Bonjour. J'habite à Manchester maintenant. J'ai une toux, et elle ne passe pas. Je peux voir un médecin, s'il vous plaît ?",
+            "Réceptionniste : Vous êtes nouvelle ici ? Alors il faut d'abord vous inscrire.",
+            "Otto : J'ai besoin de mon passeport ? 🤔",
+            "Réceptionniste : Non, pas besoin. Remplissez juste ce formulaire : nom, date de naissance et adresse.",
+            "Otto : D'accord. Et c'est combien ?",
+            "Réceptionniste : Rien du tout. Vous ne payez rien.",
+            "Otto : Super, merci beaucoup ! 🙏"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Venir de + infinitive says something happened a moment ago: je viens d'emménager = I've just moved in.",
+              "example" : "Je viens d'emménager à Manchester.",
+              "title" : "Venir de + infinitive: just done"
+            },
+            {
+              "body" : "Devoir + infinitive says what is necessary: je dois montrer = I have to show. In talk, the rising voice makes it a question.",
+              "example" : "Je dois montrer mon passeport aussi ?",
+              "title" : "Devoir + infinitive: have to"
+            },
+            {
+              "body" : "Non plus at the end of a negative sentence means either: you don't need this either. After pas, un becomes de.",
+              "example" : "Et vous n'avez pas besoin de numéro NHS non plus.",
+              "title" : "Ne … pas … non plus: not … either"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Réceptionniste : Bonjour madame ! Je peux vous aider ? 😊",
+            "Otto : Bonjour ! Je viens d'emménager à Manchester. J'ai une toux qui ne passe pas. Je peux voir un médecin ?",
+            "Réceptionniste : Bien sûr. Vous êtes inscrite chez nous ?",
+            "Otto : Non, pas encore. Désolée, je suis nouvelle ici. Qu'est-ce que je dois faire ? 🤔",
+            "Réceptionniste : Vous remplissez simplement ce formulaire, avec votre nom, votre date de naissance et votre adresse.",
+            "Otto : Je dois montrer mon passeport aussi ?",
+            "Réceptionniste : Non, ce n'est pas nécessaire. Et vous n'avez pas besoin de numéro NHS non plus.",
+            "Otto : Ouf, ça me rassure ! Et ça coûte combien ? 😅",
+            "Réceptionniste : Rien du tout. C'est gratuit pour tout le monde en Angleterre.",
+            "Otto : Super, merci ! Je le remplis tout de suite. 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After Pourriez-vous me dire, a yes/no question is introduced by si (whether) and keeps normal word order: si j'ai besoin, not ai-je besoin.",
+              "example" : "Pourriez-vous me dire si j'ai besoin de mon passeport ou d'un justificatif de domicile ?",
+              "title" : "Indirect questions with si"
+            },
+            {
+              "body" : "Ni … ni replaces pas to say no to several things at once, and the article drops: ni de pièce d'identité, ni de justificatif.",
+              "example" : "Non, vous n'avez besoin ni de pièce d'identité, ni de justificatif de domicile, ni même de numéro NHS.",
+              "title" : "Ne … ni … ni: neither … nor"
+            },
+            {
+              "body" : "French can use an infinitive as the subject, and in talk c'est picks it up again: s'inscrire, c'est gratuit = registering is free.",
+              "example" : "S'inscrire chez un généraliste, c'est gratuit pour tout le monde en Angleterre.",
+              "title" : "Infinitive as the subject, picked up by c'est"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Réceptionniste : Bonjour ! Qu'est-ce que je peux faire pour vous ? 😊",
+            "Otto : Bonjour ! Je viens d'emménager à Manchester, et j'ai une toux qui ne passe pas. Est-ce que je pourrais voir un médecin ?",
+            "Réceptionniste : Bien sûr. Vous êtes déjà inscrite chez nous ?",
+            "Otto : Non, pas encore. Qu'est-ce que je dois faire ?",
+            "Réceptionniste : Remplissez juste ce formulaire, avec votre nom, votre date de naissance, votre adresse et un contact en cas d'urgence.",
+            "Otto : Pourriez-vous me dire si j'ai besoin de mon passeport ou d'un justificatif de domicile ? 🤔",
+            "Réceptionniste : Non, vous n'avez besoin ni de pièce d'identité, ni de justificatif de domicile, ni même de numéro NHS.",
+            "Otto : Ça me rassure ! Et ça coûte combien ? 😅",
+            "Réceptionniste : Ça ne coûte rien. S'inscrire chez un généraliste, c'est gratuit pour tout le monde en Angleterre. 🙂",
+            "Otto : Bon à savoir. Je le remplis tout de suite, alors. Merci !"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A negative question with par hasard asks gently and leaves room for no. To say yes to a negative question, French uses si, not oui.",
+              "example" : "Vous ne prenez pas de nouveaux patients, par hasard ?",
+              "title" : "Par hasard and si: a soft question, a yes"
+            },
+            {
+              "body" : "Ne … que wraps the verb and means only: the form asks for nothing but these details. It is not a negative, so the articles stay.",
+              "example" : "Le formulaire ne demande que votre nom, votre date de naissance, votre adresse et un contact en cas d'urgence.",
+              "title" : "Ne … que: only"
+            },
+            {
+              "body" : "After a comma, ce qui adds a comment on the whole idea before it: registering online takes about fifteen minutes.",
+              "example" : "Vous pouvez prendre un formulaire papier maintenant, ou vous inscrire en ligne, ce qui prend environ quinze minutes.",
+              "title" : "Ce qui: which, about the whole idea"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Réceptionniste : Bonjour ! Je vous écoute. 😊",
+            "Otto : Bonjour ! Je viens d'emménager à Manchester, et j'ai une toux qui ne passe pas. Vous ne prenez pas de nouveaux patients, par hasard ?",
+            "Réceptionniste : Si, tout à fait. Il faudra juste vous inscrire d'abord.",
+            "Otto : D'accord. Il vous faut mon passeport et un justificatif de domicile, j'imagine ? 😅",
+            "Réceptionniste : Pas du tout. Pas besoin de pièce d'identité, de justificatif de domicile ni de titre de séjour. Le formulaire ne demande que votre nom, votre date de naissance, votre adresse et un contact en cas d'urgence.",
+            "Otto : Ça me soulage. Et je vous dois combien ?",
+            "Réceptionniste : Rien. L'inscription est gratuite pour tout le monde en Angleterre. Vous pouvez prendre un formulaire papier maintenant, ou vous inscrire en ligne, ce qui prend environ quinze minutes.",
+            "Otto : Je prends la version papier, merci. Et j'aurai une réponse quand ?",
+            "Réceptionniste : En général sous cinq jours, parfois un peu plus. 🙂",
+            "Otto : Génial. Gratuit, sans passeport et sans chichis : je me plais déjà ici ! 😄"
+          ]
+        }
+      ],
+      "summary" : "Otto vient d'emménager à Manchester et veut voir un médecin pour une toux qui ne passe pas, mais avant ça, il reste une petite formalité : s'inscrire.",
+      "title" : "Inscription chez le médecin",
+      "translationGroup" : "register-with-a-gp"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-06",
+      "id" : "register-with-a-gp-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Kann ich + bitte is a simple, polite way to ask for something. In speech the verb gehen is often left out: zum Arzt (gehen), to see the doctor; zum = zu dem.",
+              "example" : "Kann ich bitte zum Arzt?",
+              "title" : "Kann ich bitte …? asking politely"
+            },
+            {
+              "body" : "A yes/no question starts with the verb, and the person comes right after it: Brauche ich …? German has no helper like do in English.",
+              "example" : "Brauche ich meinen Pass?",
+              "title" : "Brauche ich …? the verb comes first"
+            },
+            {
+              "body" : "The polite command is the verb + Sie. Ausfüllen (to fill in) is separable, so aus goes to the end of the clause.",
+              "example" : "Füllen Sie einfach dieses Formular aus: Name, Geburtsdatum und Adresse.",
+              "title" : "Füllen Sie … aus: the polite imperative"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Rezeptionistin: Hallo! Wie kann ich Ihnen helfen? 😊",
+            "Otto: Hallo. Ich wohne jetzt in Manchester. Ich habe Husten, und er geht nicht weg. Kann ich bitte zum Arzt?",
+            "Rezeptionistin: Sind Sie neu hier? Dann müssen Sie sich zuerst anmelden.",
+            "Otto: Brauche ich meinen Pass? 🤔",
+            "Rezeptionistin: Nein, Sie brauchen keinen Pass. Füllen Sie einfach dieses Formular aus: Name, Geburtsdatum und Adresse.",
+            "Otto: Gut. Und was kostet das?",
+            "Rezeptionistin: Nichts. Das ist kostenlos.",
+            "Otto: Super, vielen Dank! 🙏"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Verbs of moving from one place to another take sein in the Perfekt: ziehen (to move house) → ich bin gezogen. Gerade means just now.",
+              "example" : "Ich bin gerade nach Manchester gezogen.",
+              "title" : "Perfekt with sein: bin … gezogen"
+            },
+            {
+              "body" : "Müssen says something is necessary. The second verb goes to the very end, also in a question: Muss ich … zeigen?",
+              "example" : "Muss ich auch meinen Pass zeigen?",
+              "title" : "Müssen + a verb at the end"
+            },
+            {
+              "body" : "Auch nicht adds a second no to the first one: you don't need the passport, and you don't need this either.",
+              "example" : "Und eine NHS-Nummer brauchen Sie auch nicht.",
+              "title" : "Auch nicht: not … either"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Rezeptionistin: Guten Morgen! Wie kann ich Ihnen helfen? 😊",
+            "Otto: Hallo! Ich bin gerade nach Manchester gezogen. Ich habe einen Husten, der nicht weggeht. Kann ich zum Arzt?",
+            "Rezeptionistin: Natürlich. Sind Sie bei uns angemeldet?",
+            "Otto: Nein, noch nicht. Entschuldigung, ich bin neu hier. Was muss ich tun? 🤔",
+            "Rezeptionistin: Sie füllen einfach dieses Formular aus. Darauf brauchen wir Ihren Namen, Ihr Geburtsdatum und Ihre Adresse.",
+            "Otto: Muss ich auch meinen Pass zeigen?",
+            "Rezeptionistin: Nein, den brauchen Sie nicht. Und eine NHS-Nummer brauchen Sie auch nicht.",
+            "Otto: Da bin ich erleichtert! Und was kostet das? 😅",
+            "Rezeptionistin: Gar nichts. Für alle in England ist das kostenlos.",
+            "Otto: Super, danke! Ich fülle es gleich aus. 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After Können Sie mir sagen, a yes/no question starts with ob (whether), and the verb goes to the end: ob ich … brauche. It sounds softer and more polite.",
+              "example" : "Können Sie mir sagen, ob ich meinen Pass oder einen Wohnnachweis brauche?",
+              "title" : "Indirect questions with ob"
+            },
+            {
+              "body" : "Der nicht weggeht tells you which cough. In a relative clause the verb goes to the end, and a separable verb joins up again: weggeht.",
+              "example" : "Ich bin gerade nach Manchester gezogen, und ich habe einen Husten, der nicht weggeht.",
+              "title" : "Relative clause with der"
+            },
+            {
+              "body" : "German often turns a verb into a noun with -ung where English uses -ing: sich anmelden → die Anmeldung (registering). Nouns in -ung are always die.",
+              "example" : "Die Anmeldung bei einer Hausarztpraxis ist für alle in England kostenlos.",
+              "title" : "Die Anmeldung: a noun for the action"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Rezeptionistin: Guten Morgen! Was kann ich für Sie tun? 😊",
+            "Otto: Hallo! Ich bin gerade nach Manchester gezogen, und ich habe einen Husten, der nicht weggeht. Könnte ich bitte einen Arzt sprechen?",
+            "Rezeptionistin: Natürlich. Sind Sie schon bei uns angemeldet?",
+            "Otto: Nein, noch nicht. Was muss ich dafür tun?",
+            "Rezeptionistin: Füllen Sie einfach dieses Formular aus. Darauf brauchen wir Ihren Namen, Ihr Geburtsdatum, Ihre Adresse und einen Notfallkontakt.",
+            "Otto: Können Sie mir sagen, ob ich meinen Pass oder einen Wohnnachweis brauche? 🤔",
+            "Rezeptionistin: Nein, Sie brauchen keinen Ausweis und keinen Wohnnachweis, nicht einmal eine NHS-Nummer.",
+            "Otto: Oh, da bin ich erleichtert! Und was kostet das? 😅",
+            "Rezeptionistin: Es kostet gar nichts. Die Anmeldung bei einer Hausarztpraxis ist für alle in England kostenlos. 🙂",
+            "Otto: Gut zu wissen. Dann fülle ich es sofort aus. Vielen Dank!"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A statement with nicht zufällig (by any chance) and a question mark is a polite, low-pressure way to ask. To say yes to a question with nicht, Germans answer doch.",
+              "example" : "Sie nehmen nicht zufällig neue Patienten auf?",
+              "title" : "Nicht zufällig …? a soft, polite question"
+            },
+            {
+              "body" : "Da fällt mir ein Stein vom Herzen (a stone falls from my heart) means what a relief. Was kostet der Spaß? is a joking way to ask the price.",
+              "example" : "Da fällt mir ein Stein vom Herzen.",
+              "title" : "Two idioms: Stein vom Herzen, der Spaß"
+            },
+            {
+              "body" : "After a comma, was can refer to the whole idea before it, not to one noun: signing up online takes about fifteen minutes. The verb goes to the end.",
+              "example" : "Sie können jetzt ein Papierformular mitnehmen oder sich online anmelden, was etwa fünfzehn Minuten dauert.",
+              "title" : "Was adding a comment on the whole idea"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Rezeptionistin: Morgen! Was kann ich für Sie tun? 😊",
+            "Otto: Hallo! Ich bin gerade nach Manchester gezogen, und ich habe einen Husten, der nicht weggeht. Sie nehmen nicht zufällig neue Patienten auf?",
+            "Rezeptionistin: Doch, das tun wir. Sie müssen sich nur vorher anmelden.",
+            "Otto: Gut. Dann wollen Sie bestimmt meinen Pass und einen Wohnnachweis sehen, oder? 😅",
+            "Rezeptionistin: Nein, gar nicht. Sie brauchen keinen Ausweis, keinen Wohnnachweis und keinen Nachweis über Ihren Aufenthaltsstatus. Das Formular fragt nur nach Name, Geburtsdatum, Adresse und Notfallkontakt.",
+            "Otto: Da fällt mir ein Stein vom Herzen. Und was kostet der Spaß?",
+            "Rezeptionistin: Nichts. Die Anmeldung ist für alle in England kostenlos. Sie können jetzt ein Papierformular mitnehmen oder sich online anmelden, was etwa fünfzehn Minuten dauert.",
+            "Otto: Ich nehme das Papierformular, danke. Wann bekomme ich Bescheid?",
+            "Rezeptionistin: Normalerweise innerhalb von fünf Tagen, es kann aber auch etwas länger dauern. 🙂",
+            "Otto: Super. Kostenlos, kein Pass und kein Aufwand: Hier fühle ich mich jetzt schon wohl! 😄"
+          ]
+        }
+      ],
+      "summary" : "Otto ist gerade nach Manchester gezogen und möchte wegen eines Hustens, der einfach nicht weggeht, zum Arzt, doch vorher gibt es noch eine Kleinigkeit zu erledigen.",
+      "title" : "Anmeldung in der Hausarztpraxis",
+      "translationGroup" : "register-with-a-gp"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-06",
+      "id" : "register-with-a-gp-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Puedo + infinitive asks whether you can do something. Add por favor at the end and it is a polite request.",
+              "example" : "¿Puedo ver a un médico, por favor?",
+              "title" : "¿Puedo …? to ask politely"
+            },
+            {
+              "body" : "Tiene que + infinitive says what is necessary; with solo it sounds easy: you only have to do this.",
+              "example" : "Solo tiene que rellenar este formulario: nombre, fecha de nacimiento y dirección.",
+              "title" : "Tener que + infinitive: what you have to do"
+            },
+            {
+              "body" : "The first no answers the question, the second makes the verb negative. Lo stands for el pasaporte and goes before the verb.",
+              "example" : "No, no lo necesita.",
+              "title" : "No, no …: the double no"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Recepcionista: ¡Hola! ¿En qué puedo ayudarle? 😊",
+            "Otto: Hola. Ahora vivo en Manchester. Tengo tos y no se me quita. ¿Puedo ver a un médico, por favor?",
+            "Recepcionista: ¿Es nueva aquí? Entonces primero necesita inscribirse.",
+            "Otto: ¿Necesito el pasaporte? 🤔",
+            "Recepcionista: No, no lo necesita. Solo tiene que rellenar este formulario: nombre, fecha de nacimiento y dirección.",
+            "Otto: Vale. ¿Y cuánto cuesta?",
+            "Recepcionista: Nada. Es gratis.",
+            "Otto: ¡Genial, muchas gracias! 🙏"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Acabar de + infinitive, in the present, says something happened a moment ago: me acabo de mudar = I've just moved.",
+              "example" : "Me acabo de mudar a Manchester.",
+              "title" : "Acabar de + infinitive: just done"
+            },
+            {
+              "body" : "Tampoco is the negative of también. Before the verb it needs no other no: tampoco necesita = you don't need it either.",
+              "example" : "Y tampoco necesita un número del NHS.",
+              "title" : "Tampoco: not … either"
+            },
+            {
+              "body" : "Voy a + infinitive says what you are going to do soon. Lo, for el formulario, joins the end of the infinitive: rellenarlo.",
+              "example" : "Voy a rellenarlo ahora mismo.",
+              "title" : "Ir a + infinitive: what you're about to do"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Recepcionista: ¡Buenos días! ¿En qué puedo ayudarle? 😊",
+            "Otto: ¡Hola! Me acabo de mudar a Manchester. Tengo una tos que no se me quita. ¿Puedo ver a un médico?",
+            "Recepcionista: Claro. ¿Está inscrita aquí?",
+            "Otto: No, todavía no. Perdone, soy nueva aquí. ¿Qué tengo que hacer? 🤔",
+            "Recepcionista: Solo tiene que rellenar este formulario. Le pide el nombre, la fecha de nacimiento y la dirección.",
+            "Otto: ¿Tengo que mostrar también el pasaporte?",
+            "Recepcionista: No, no lo necesita. Y tampoco necesita un número del NHS.",
+            "Otto: ¡Qué alivio! ¿Y cuánto cuesta? 😅",
+            "Recepcionista: Nada de nada. Es gratis para todo el mundo en Inglaterra.",
+            "Otto: ¡Genial, gracias! Voy a rellenarlo ahora mismo. 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After ¿Podría decirme…? a yes/no question is introduced by si (whether) and keeps normal word order. It sounds softer than asking directly.",
+              "example" : "¿Podría decirme si necesito el pasaporte o un justificante de domicilio?",
+              "title" : "Indirect questions with si"
+            },
+            {
+              "body" : "Quitarse = to go away; me shows who it affects. Una tos que no se me quita = a cough I can't get rid of.",
+              "example" : "¡Hola! Me acabo de mudar a Manchester y tengo una tos que no se me quita.",
+              "title" : "No se me quita: it won't go away"
+            },
+            {
+              "body" : "Where English uses an -ing form as the subject, Spanish uses the infinitive: inscribirse = registering.",
+              "example" : "Inscribirse con un médico de cabecera es gratis para todo el mundo en Inglaterra.",
+              "title" : "The infinitive as the subject"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Recepcionista: ¡Buenos días! ¿Qué puedo hacer por usted? 😊",
+            "Otto: ¡Hola! Me acabo de mudar a Manchester y tengo una tos que no se me quita. ¿Podría ver a un médico?",
+            "Recepcionista: Por supuesto. ¿Ya está inscrita en nuestro centro?",
+            "Otto: No, todavía no. ¿Qué tengo que hacer?",
+            "Recepcionista: Solo tiene que rellenar este formulario. Le pide el nombre, la fecha de nacimiento, la dirección y un contacto de emergencia.",
+            "Otto: ¿Podría decirme si necesito el pasaporte o un justificante de domicilio? 🤔",
+            "Recepcionista: No, no hace falta documento de identidad ni justificante de domicilio, ni siquiera un número del NHS.",
+            "Otto: ¡Ay, qué alivio! ¿Y cuánto cuesta? 😅",
+            "Recepcionista: No cuesta nada. Inscribirse con un médico de cabecera es gratis para todo el mundo en Inglaterra. 🙂",
+            "Otto: Es bueno saberlo. Pues lo voy a rellenar ahora mismo. ¡Muchísimas gracias!"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A negative question in the future, plus por casualidad, asks very politely and leaves room for a no; here the answer is yes.",
+              "example" : "¿No estarán aceptando pacientes nuevos, por casualidad?",
+              "title" : "¿No estarán …?: a soft, hopeful question"
+            },
+            {
+              "body" : "Qué va is a spoken, friendly way to say no, not at all, especially when someone expects the opposite.",
+              "example" : "Qué va.",
+              "title" : "Qué va: not at all"
+            },
+            {
+              "body" : "After a comma, lo que refers to everything said before it: doing it online takes about fifteen minutes.",
+              "example" : "Puede llevarse ahora un formulario en papel o hacerlo por internet, lo que lleva unos quince minutos.",
+              "title" : "Lo que commenting on the whole idea"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Recepcionista: ¡Buenas! Dígame. 😊",
+            "Otto: ¡Hola! Me acabo de mudar a Manchester y tengo una tos que no se me quita. ¿No estarán aceptando pacientes nuevos, por casualidad?",
+            "Recepcionista: Pues sí. Solo tendrá que inscribirse primero.",
+            "Otto: Vale. Me imagino que querrán mi pasaporte y un justificante de domicilio, ¿no? 😅",
+            "Recepcionista: Qué va. No necesita documento de identidad ni justificante de domicilio ni de su situación migratoria. El formulario solo pide su nombre, fecha de nacimiento, dirección y un contacto de emergencia.",
+            "Otto: Me quito un peso de encima. ¿Y cuánto me va a costar?",
+            "Recepcionista: Nada. Inscribirse es gratis para todo el mundo en Inglaterra. Puede llevarse ahora un formulario en papel o hacerlo por internet, lo que lleva unos quince minutos.",
+            "Otto: Me llevo el de papel, gracias. ¿Y cuándo me dirán algo?",
+            "Recepcionista: Normalmente en cinco días, aunque puede tardar un poco más. 🙂",
+            "Otto: Genial. Gratis, sin pasaporte y sin líos: ¡ya me gusta este sitio! 😄"
+          ]
+        }
+      ],
+      "summary" : "Otto acaba de mudarse a Manchester y quiere ver a un médico por una tos que no se le quita, pero antes tiene que hacer un pequeño trámite: inscribirse.",
+      "title" : "Inscribirse en el médico",
+      "translationGroup" : "register-with-a-gp"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-06",
+      "id" : "register-with-a-gp-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Posso\" (from potere, can) + the basic verb is a simple, polite way to ask for something. Add per favore at the end.",
+              "example" : "Posso vedere un medico, per favore?",
+              "title" : "Posso + infinitive to ask politely"
+            },
+            {
+              "body" : "With servire the thing you need is the subject and the person comes first as mi, le: mi serve il passaporto = I need the passport (literally, the passport is useful to me).",
+              "example" : "Mi serve il passaporto?",
+              "title" : "Mi serve: I need"
+            },
+            {
+              "body" : "With Lei, a request to do something uses the subjunctive form: compilare becomes compili (fill in). Verbs in -ere and -ire end in -a: prenda, senta.",
+              "example" : "Compili solo questo modulo: nome, data di nascita e indirizzo.",
+              "title" : "Compili: the polite imperative"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Receptionist: Buongiorno! Come posso aiutarla? 😊",
+            "Otto: Buongiorno. Adesso abito a Manchester. Ho la tosse e non passa. Posso vedere un medico, per favore?",
+            "Receptionist: È nuova qui? Allora prima deve iscriversi.",
+            "Otto: Mi serve il passaporto? 🤔",
+            "Receptionist: No, non serve. Compili solo questo modulo: nome, data di nascita e indirizzo.",
+            "Otto: Va bene. E quanto costa?",
+            "Receptionist: Niente. È gratis.",
+            "Otto: Perfetto, grazie mille! 🙏"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Reflexive verbs build the passato prossimo with essere, and the participle agrees with the speaker: Otto says trasferita. Appena (just) goes between the two.",
+              "example" : "Mi sono appena trasferita a Manchester.",
+              "title" : "Passato prossimo with essere: mi sono trasferita"
+            },
+            {
+              "body" : "\"Devo\" (from dovere) + the basic verb says something is necessary: devo mostrare = I have to show.",
+              "example" : "Devo mostrare anche il passaporto?",
+              "title" : "Dovere + infinitive: have to"
+            },
+            {
+              "body" : "Neanche after a verb with non means not … either: you don't need it, and you don't need this either.",
+              "example" : "E non le serve neanche un numero NHS.",
+              "title" : "Non … neanche: not … either"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Receptionist: Buongiorno! Come posso aiutarla? 😊",
+            "Otto: Salve! Mi sono appena trasferita a Manchester. Ho una tosse che non passa. Posso vedere un medico?",
+            "Receptionist: Certo. È iscritta da noi?",
+            "Otto: No, non ancora. Scusi, sono nuova qui. Cosa devo fare? 🤔",
+            "Receptionist: Basta compilare questo modulo. Ci scrive nome, data di nascita e indirizzo.",
+            "Otto: Devo mostrare anche il passaporto?",
+            "Receptionist: No, non le serve. E non le serve neanche un numero NHS.",
+            "Otto: Che sollievo! E quanto costa? 😅",
+            "Receptionist: Proprio niente. È gratis per tutti in Inghilterra.",
+            "Otto: Fantastico, grazie! Lo compilo subito. 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After Potrebbe dirmi (could you tell me), a yes/no question is joined with se (whether) and keeps normal word order. Potrebbe, the conditional, makes it softer.",
+              "example" : "Potrebbe dirmi se mi serve il passaporto o una prova di residenza?",
+              "title" : "Indirect questions with se"
+            },
+            {
+              "body" : "Che joins a clause that tells you which thing: una tosse che non passa = a cough that won't go away.",
+              "example" : "Mi sono appena trasferita a Manchester e ho una tosse che non passa.",
+              "title" : "Relative clause with che"
+            },
+            {
+              "body" : "Where English uses an -ing form as the subject, Italian uses the infinitive: iscriversi = registering.",
+              "example" : "Iscriversi da un medico di base è gratis per tutti in Inghilterra.",
+              "title" : "Infinitive as the subject"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Receptionist: Buongiorno! Cosa posso fare per lei? 😊",
+            "Otto: Salve! Mi sono appena trasferita a Manchester e ho una tosse che non passa. Potrei vedere un medico?",
+            "Receptionist: Certo. È già iscritta da noi?",
+            "Otto: No, non ancora. Cosa devo fare?",
+            "Receptionist: Compili solo questo modulo. Ci scrive nome, data di nascita, indirizzo e un contatto di emergenza.",
+            "Otto: Potrebbe dirmi se mi serve il passaporto o una prova di residenza? 🤔",
+            "Receptionist: No, non le servono né un documento d'identità né una prova di residenza. E neanche un numero NHS.",
+            "Otto: Oh, che sollievo! E quanto costa? 😅",
+            "Receptionist: Non costa niente. Iscriversi da un medico di base è gratis per tutti in Inghilterra. 🙂",
+            "Otto: Buono a sapersi. Allora lo compilo subito. Grazie mille!"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Per caso\" (by any chance) makes a request low-pressure: it leaves room for no, though here the answer is yes.",
+              "example" : "Per caso prendete nuovi pazienti?",
+              "title" : "Per caso …? a soft, polite question"
+            },
+            {
+              "body" : "\"Basta che\" (all it takes is that) is followed by the subjunctive: basta che si iscriva = you just need to register.",
+              "example" : "Basta che prima si iscriva.",
+              "title" : "Basta che + subjunctive"
+            },
+            {
+              "body" : "An informal, joking way to ask how much something costs. Nobody is joking: lo scherzo just means the bill.",
+              "example" : "E quanto mi costa lo scherzo?",
+              "title" : "Quanto mi costa lo scherzo? asking the price"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Receptionist: Buongiorno! Cosa posso fare per lei? 😊",
+            "Otto: Salve! Mi sono appena trasferita a Manchester e ho una tosse che non passa. Per caso prendete nuovi pazienti?",
+            "Receptionist: Sì, certo. Basta che prima si iscriva.",
+            "Otto: Bene. Immagino che vi servano il passaporto e una prova di residenza, allora? 😅",
+            "Receptionist: Per niente. Non le servono né un documento d'identità, né una prova di residenza, né una prova dello status migratorio. Il modulo chiede solo nome, data di nascita, indirizzo e un contatto di emergenza.",
+            "Otto: Mi ha tolto un bel peso. E quanto mi costa lo scherzo?",
+            "Receptionist: Niente. L'iscrizione è gratuita per tutti in Inghilterra. Può prendere un modulo cartaceo adesso, oppure farlo online in circa quindici minuti.",
+            "Otto: Prendo quello cartaceo, grazie. Quando avrò una risposta?",
+            "Receptionist: Di solito entro cinque giorni, anche se a volte ci vuole un po' di più. 🙂",
+            "Otto: Fantastico. Gratis, niente passaporto e niente complicazioni: mi piace già qui! 😄"
+          ]
+        }
+      ],
+      "summary" : "Otto si è appena trasferita a Manchester e vuole farsi vedere da un medico per una tosse che non passa, ma prima c'è una piccola questione da sistemare: l'iscrizione.",
+      "title" : "L'iscrizione dal medico",
+      "translationGroup" : "register-with-a-gp"
     }
   ]
 }

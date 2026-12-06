@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 54,
-  "generatedAt" : "2026-12-05",
+  "contentVersion" : 55,
+  "generatedAt" : "2026-12-06",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-06",
+      "titles" : {
+        "english" : "Signing Up at the Surgery",
+        "french" : "Inscription chez le médecin",
+        "german" : "Anmeldung in der Hausarztpraxis",
+        "italian" : "L'iscrizione dal medico",
+        "spanish" : "Inscribirse en el médico"
+      },
+      "translationGroup" : "register-with-a-gp"
+    },
     {
       "category" : "travel",
       "dateAdded" : "2026-12-05",
@@ -28,20 +40,8 @@
         "spanish" : "La carta de la mantequilla"
       },
       "translationGroup" : "the-butter-letter"
-    },
-    {
-      "category" : "bookQuotes",
-      "dateAdded" : "2026-12-03",
-      "titles" : {
-        "english" : "To Travel Hopefully",
-        "french" : "Voyager plein d'espoir",
-        "german" : "Hoffnungsvoll reisen",
-        "italian" : "Viaggiare pieni di speranza",
-        "spanish" : "Viajar con esperanza"
-      },
-      "translationGroup" : "to-travel-hopefully"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "3c84d5cabb1399e5b2ada130b5467866f0028f0e58ea52ba9a5fb203f36388f5"
+  "sha256" : "f715b6e194d0261a215d221b9744f7dcc76fa08db613451b781105111253c7aa"
 }
