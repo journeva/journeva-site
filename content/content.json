@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 55,
-  "generatedAt" : "2026-12-06",
+  "contentVersion" : 56,
+  "generatedAt" : "2026-12-09",
   "glossary" : {
     "english" : [
       {
@@ -24409,7 +24409,8 @@
       },
       {
         "forms" : [
-          "reflect"
+          "reflect",
+          "reflects"
         ],
         "note" : "\"Time to reflect\" = time to think quietly about something; it can also mean to send back light.",
         "pos" : "verb",
@@ -35497,6 +35498,200 @@
         "note" : "A viewing platform is a high place built so people can look out over the city.",
         "pos" : "adjective",
         "translation" : "made for looking at a view"
+      },
+      {
+        "forms" : [
+          "1,200"
+        ],
+        "note" : "Read \"one thousand two hundred\" or \"twelve hundred\"; English puts a comma after the thousands.",
+        "pos" : "number",
+        "translation" : "1,200"
+      },
+      {
+        "forms" : [
+          "1982"
+        ],
+        "note" : "A year, read \"nineteen eighty-two\".",
+        "pos" : "number",
+        "translation" : "1982"
+      },
+      {
+        "forms" : [
+          "iucn"
+        ],
+        "note" : "Said letter by letter, I-U-C-N; it keeps the Red List of animals and plants in danger.",
+        "pos" : "other",
+        "translation" : "International Union for Conservation of Nature, a nature group based in Switzerland"
+      },
+      {
+        "forms" : [
+          "arabian"
+        ],
+        "note" : "\"Arabian\" is used for animals, places and things (the Arabian oryx, the Arabian desert); for people English says \"Arab\".",
+        "pos" : "adjective",
+        "translation" : "from Arabia, the large peninsula in south-west Asia"
+      },
+      {
+        "forms" : [
+          "oryx"
+        ],
+        "note" : "The plural is usually the same, \"oryx\" (one oryx, many oryx), though \"oryxes\" is also correct.",
+        "pos" : "noun",
+        "translation" : "a large antelope with long, straight horns that lives in dry lands"
+      },
+      {
+        "forms" : [
+          "desert"
+        ],
+        "note" : "Stress on the first part, DE-sert; \"dessert\" with two s's and stress at the end is the sweet course after a meal.",
+        "pos" : "noun",
+        "translation" : "a very dry place with sand or stones and few plants"
+      },
+      {
+        "forms" : [
+          "zoo",
+          "zoos"
+        ],
+        "note" : "Short for \"zoological garden\"; the plural just adds -s.",
+        "pos" : "noun",
+        "translation" : "a place where wild animals are kept so people can see them"
+      },
+      {
+        "forms" : [
+          "oman"
+        ],
+        "note" : "A country name, said oh-MAHN; its capital is Muscat.",
+        "pos" : "other",
+        "translation" : "Oman, a country on the south-east coast of the Arabian Peninsula"
+      },
+      {
+        "forms" : [
+          "fur"
+        ],
+        "note" : "Uncountable, so no -s: \"white fur\", not \"white furs\", when you mean an animal's hair.",
+        "pos" : "noun",
+        "translation" : "the soft, thick hair that covers many animals"
+      },
+      {
+        "forms" : [
+          "arizona"
+        ],
+        "note" : "A US state name; its biggest city is Phoenix.",
+        "pos" : "other",
+        "translation" : "Arizona, a dry, hot state in the south-west of the United States"
+      },
+      {
+        "forms" : [
+          "herd"
+        ],
+        "note" : "Used for animals like cows, elephants and antelopes; for birds English says \"flock\".",
+        "pos" : "noun",
+        "translation" : "a large group of animals of one kind that live together"
+      },
+      {
+        "forms" : [
+          "drought",
+          "droughts"
+        ],
+        "note" : "Rhymes with \"out\": the \"gh\" is silent.",
+        "pos" : "noun",
+        "translation" : "a long time with little or no rain"
+      },
+      {
+        "forms" : [
+          "antelope"
+        ],
+        "note" : "The plural can be \"antelope\" or \"antelopes\".",
+        "pos" : "noun",
+        "translation" : "a fast animal with horns, a little like a deer, from Africa or Asia"
+      },
+      {
+        "forms" : [
+          "phoenix"
+        ],
+        "note" : "Said FEE-nix; it is also the name of a bird in old stories that is born again from fire.",
+        "pos" : "other",
+        "translation" : "Phoenix, the capital city of Arizona in the United States"
+      },
+      {
+        "forms" : [
+          "rescue"
+        ],
+        "note" : "It is also a verb: \"to rescue an animal\" = to save it.",
+        "pos" : "noun",
+        "translation" : "saving someone or something from danger"
+      },
+      {
+        "forms" : [
+          "calves"
+        ],
+        "note" : "Plural of \"calf\": like \"half → halves\", the f becomes v before -es.",
+        "pos" : "noun",
+        "translation" : "young animals such as baby cows, elephants or antelopes"
+      },
+      {
+        "forms" : [
+          "updated"
+        ],
+        "note" : "Past tense of \"update\", stress on the second part when it is a verb: up-DATE.",
+        "pos" : "verb",
+        "translation" : "changed something so it has the newest information"
+      },
+      {
+        "forms" : [
+          "vulnerable"
+        ],
+        "note" : "A Red List step between \"Endangered\" and \"Near Threatened\"; the first \"l\" is often half-silent: VUL-ner-a-ble.",
+        "pos" : "adjective",
+        "translation" : "easily hurt; on the Red List, an animal at high risk of dying out in the wild"
+      },
+      {
+        "forms" : [
+          "cope"
+        ],
+        "note" : "Usually followed by \"with\": cope with heat, cope with stress.",
+        "pos" : "verb",
+        "translation" : "to deal with something difficult and be fine"
+      },
+      {
+        "forms" : [
+          "breeding"
+        ],
+        "note" : "From the verb \"breed\"; \"breeding programmes\" are plans to raise more animals of a rare kind.",
+        "pos" : "noun",
+        "translation" : "helping animals have young ones, again and again, in a planned way"
+      },
+      {
+        "forms" : [
+          "mammal"
+        ],
+        "note" : "People, cows, whales and oryx are all mammals; birds and fish are not.",
+        "pos" : "noun",
+        "translation" : "an animal whose babies drink their mother's milk"
+      },
+      {
+        "forms" : [
+          "overgrazing"
+        ],
+        "note" : "\"Over-\" means too much, as in overeating; the land has no time to grow back.",
+        "pos" : "noun",
+        "translation" : "too many animals eating the grass and plants of one place"
+      },
+      {
+        "forms" : [
+          "uncontrolled"
+        ],
+        "note" : "\"Un-\" makes the opposite: controlled → uncontrolled.",
+        "pos" : "adjective",
+        "translation" : "with no limits or rules to stop it"
+      },
+      {
+        "forms" : [
+          "vanished"
+        ],
+        "note" : "Past tense of \"vanish\"; it sounds a little stronger and more sudden than \"disappeared\".",
+        "pos" : "verb",
+        "translation" : "disappeared completely"
       }
     ],
     "french" : [
@@ -82231,6 +82426,7 @@
       },
       {
         "forms" : [
+          "troupeau",
           "troupeaux"
         ],
         "gender" : "masculine",
@@ -83373,6 +83569,265 @@
         "note" : "Tu imperative of aller with y (there): va gets its -s back before y, joined by a hyphen.",
         "pos" : "verb",
         "translation" : "go (there)"
+      },
+      {
+        "forms" : [
+          "1982"
+        ],
+        "note" : "Read « mille neuf cent quatre-vingt-deux »; years take en: en 1982.",
+        "pos" : "number",
+        "translation" : "1982"
+      },
+      {
+        "forms" : [
+          "1 200"
+        ],
+        "note" : "Read « mille deux cents »: French writes a space, not a comma, between the thousands; « plus de 1 200 oryx » = more than 1,200 oryx.",
+        "pos" : "number",
+        "translation" : "1,200"
+      },
+      {
+        "forms" : [
+          "d'oryx",
+          "l'oryx",
+          "oryx"
+        ],
+        "gender" : "masculine",
+        "note" : "A desert antelope; masculine, and the same in the plural: un oryx, des oryx. « Il n'y avait plus d'oryx » = there were no oryx left.",
+        "pos" : "noun",
+        "translation" : "oryx"
+      },
+      {
+        "forms" : [
+          "d'arabie"
+        ],
+        "gender" : "feminine",
+        "note" : "De + Arabie, shortened before the vowel: « l'oryx d'Arabie » = the Arabian oryx.",
+        "pos" : "noun",
+        "translation" : "of Arabia, Arabian"
+      },
+      {
+        "forms" : [
+          "d'oman",
+          "oman"
+        ],
+        "note" : "A country on the Arabian Peninsula; no article: « à Oman » = in Oman, « le désert d'Oman » = the desert of Oman.",
+        "pos" : "noun",
+        "translation" : "Oman"
+      },
+      {
+        "forms" : [
+          "arizona",
+          "l'arizona"
+        ],
+        "gender" : "masculine",
+        "note" : "A US state, masculine in French: « un zoo de l'Arizona » = a zoo in Arizona, « en Arizona » = in Arizona.",
+        "pos" : "noun",
+        "translation" : "Arizona"
+      },
+      {
+        "forms" : [
+          "phoenix"
+        ],
+        "note" : "A city in Arizona, USA: « le zoo de Phoenix » = the Phoenix Zoo.",
+        "pos" : "other",
+        "translation" : "Phoenix"
+      },
+      {
+        "forms" : [
+          "l'uicn",
+          "uicn"
+        ],
+        "note" : "Union internationale pour la conservation de la nature (International Union for Conservation of Nature); feminine: l'UICN publie la Liste rouge.",
+        "pos" : "other",
+        "translation" : "the IUCN"
+      },
+      {
+        "forms" : [
+          "zoo",
+          "zoos"
+        ],
+        "gender" : "masculine",
+        "note" : "Le zoo, les zoos; « dans des zoos » = in zoos. Said « zo-o », two sounds.",
+        "pos" : "noun",
+        "translation" : "zoo"
+      },
+      {
+        "forms" : [
+          "désert"
+        ],
+        "gender" : "masculine",
+        "note" : "Le désert; « un animal du désert » = a desert animal. Not to be confused with le dessert (the sweet course).",
+        "pos" : "noun",
+        "translation" : "desert"
+      },
+      {
+        "forms" : [
+          "pelage"
+        ],
+        "gender" : "masculine",
+        "note" : "An animal's hair as a whole: « un pelage blanc » = white fur. A person's coat is un manteau.",
+        "pos" : "noun",
+        "translation" : "fur, coat (of an animal)"
+      },
+      {
+        "forms" : [
+          "renvoie"
+        ],
+        "note" : "Present of renvoyer (re- + envoyer, to send): « il renvoie la lumière du soleil » = it sends back the sunlight.",
+        "pos" : "verb",
+        "translation" : "sends back"
+      },
+      {
+        "forms" : [
+          "reflète"
+        ],
+        "note" : "Present of refléter; the é becomes è before a silent ending: « leur pelage reflète le soleil ».",
+        "pos" : "verb",
+        "translation" : "reflects"
+      },
+      {
+        "forms" : [
+          "supportent"
+        ],
+        "note" : "Present of supporter, ils/elles form: « ils supportent plus de 45 degrés » = they can take over 45 degrees. Not « to support » a team (soutenir).",
+        "pos" : "verb",
+        "translation" : "bear, put up with, withstand"
+      },
+      {
+        "forms" : [
+          "éloigné"
+        ],
+        "note" : "Past participle of s'éloigner (to move away), with être: « l'oryx s'est éloigné du danger » = the oryx moved away from danger.",
+        "pos" : "verb",
+        "translation" : "moved away"
+      },
+      {
+        "forms" : [
+          "sécheresse"
+        ],
+        "gender" : "feminine",
+        "note" : "A long time without rain; from sec (dry): « six mois de sécheresse » = six months of drought.",
+        "pos" : "noun",
+        "translation" : "drought"
+      },
+      {
+        "forms" : [
+          "actualisé"
+        ],
+        "note" : "Past participle of actualiser (to update): « l'UICN a actualisé sa Liste rouge » = the IUCN updated its Red List.",
+        "pos" : "verb",
+        "translation" : "updated"
+      },
+      {
+        "forms" : [
+          "antilope"
+        ],
+        "gender" : "feminine",
+        "note" : "Feminine even for a male animal: « une antilope blanche »; the oryx itself is masculine.",
+        "pos" : "noun",
+        "translation" : "antelope"
+      },
+      {
+        "forms" : [
+          "vulnérable"
+        ],
+        "note" : "Also a Red List category: « Vulnérable », one step before « En danger ».",
+        "pos" : "adjective",
+        "translation" : "vulnerable"
+      },
+      {
+        "forms" : [
+          "chassé"
+        ],
+        "note" : "Past participle of chasser (to hunt; also to chase away): « on l'avait tellement chassé » = it had been hunted so much.",
+        "pos" : "verb",
+        "translation" : "hunted"
+      },
+      {
+        "forms" : [
+          "sauvetage"
+        ],
+        "gender" : "masculine",
+        "note" : "From sauver (to save): « un sauvetage avait déjà commencé » = a rescue had already begun.",
+        "pos" : "noun",
+        "translation" : "rescue"
+      },
+      {
+        "forms" : [
+          "world"
+        ],
+        "note" : "English word, as in « World Herd », the English name of the « troupeau mondial ».",
+        "pos" : "other",
+        "translation" : "(English) world"
+      },
+      {
+        "forms" : [
+          "herd"
+        ],
+        "note" : "English word, as in « World Herd »; in French, un troupeau.",
+        "pos" : "other",
+        "translation" : "(English) herd"
+      },
+      {
+        "forms" : [
+          "baptisé"
+        ],
+        "note" : "Past participle of baptiser (to baptise); for things and animals it simply means « named »: « baptisé plus tard le troupeau mondial ».",
+        "pos" : "verb",
+        "translation" : "named, christened"
+      },
+      {
+        "forms" : [
+          "incontrôlée"
+        ],
+        "note" : "Feminine of incontrôlé (in- + contrôlé): « une chasse incontrôlée » = hunting that nobody kept in check.",
+        "pos" : "adjective",
+        "translation" : "uncontrolled, unchecked"
+      },
+      {
+        "forms" : [
+          "constructions"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la construction: « les nouvelles constructions » = new buildings.",
+        "pos" : "noun",
+        "translation" : "buildings, construction work"
+      },
+      {
+        "forms" : [
+          "l'élevage"
+        ],
+        "gender" : "masculine",
+        "note" : "L' + élevage, from élever (to raise): « l'élevage par-delà les frontières » = breeding across borders.",
+        "pos" : "noun",
+        "translation" : "breeding (of animals)"
+      },
+      {
+        "forms" : [
+          "mammifère"
+        ],
+        "gender" : "masculine",
+        "note" : "An animal that feeds its young on milk: « un grand mammifère » = a large mammal.",
+        "pos" : "noun",
+        "translation" : "mammal"
+      },
+      {
+        "forms" : [
+          "surpâturage"
+        ],
+        "gender" : "masculine",
+        "note" : "Sur- (over) + pâturage (grazing): too many animals eating the same pasture.",
+        "pos" : "noun",
+        "translation" : "overgrazing"
+      },
+      {
+        "forms" : [
+          "réintroduit"
+        ],
+        "note" : "Past participle of réintroduire: an animal « réintroduit dans la nature » is brought back to the wild.",
+        "pos" : "verb",
+        "translation" : "reintroduced, brought back"
       }
     ],
     "german" : [
@@ -85076,7 +85531,7 @@
           "gehst",
           "geht"
         ],
-        "note" : "\"Gehen\" infinitive, \"geht\" er/sie/es form. Separable: … hin = hingehen, to go (somewhere); … weiter = weitergehen, to continue; … weg = weggehen, to go away; … zurück = zurückgehen, to go back; „2007 geht er zurück“ = in 2007 he goes back; „Jetzt gehst du einfach weg“ = now you just walk away; … hoch = hochgehen, to go up; „Tore gehen den Berg hoch“ = gates go up the mountain; … raus = rausgehen, to go out; „Tausende rote Tore gehen den Berg hoch“ = thousands of red gates go up the mountain; „viele gehen nur zum Schauen raus“ = many go out just to look.",
+        "note" : "\"Gehen\" infinitive, \"geht\" er/sie/es form. „Es geht um …“ = it's about …: „Es geht um die Arabische Oryx“ = it's about the Arabian oryx (here „um“ is a preposition, not a verb particle). Separable: … hin = hingehen, to go (somewhere); … weiter = weitergehen, to continue; … weg = weggehen, to go away; … zurück = zurückgehen, to go back; „2007 geht er zurück“ = in 2007 he goes back; „Jetzt gehst du einfach weg“ = now you just walk away; … hoch = hochgehen, to go up; „Tore gehen den Berg hoch“ = gates go up the mountain; … raus = rausgehen, to go out; „Tausende rote Tore gehen den Berg hoch“ = thousands of red gates go up the mountain; „viele gehen nur zum Schauen raus“ = many go out just to look.",
         "pos" : "verb",
         "separable" : [
           {
@@ -85110,7 +85565,7 @@
             "verb" : "zurückgehen"
           }
         ],
-        "translation" : "to go, walk"
+        "translation" : "to go, walk; (es geht um) it's about"
       },
       {
         "forms" : [
@@ -86116,9 +86571,9 @@
           "lebens"
         ],
         "gender" : "neuter",
-        "note" : "\"Lebens\" is the genitive form.",
+        "note" : "Das Leben = life; \"Lebens\" is the genitive form. As a verb, leben = to live: „Oryx leben in der Wüste“ = oryx live in the desert; „wir leben“ = we live.",
         "pos" : "noun",
-        "translation" : "life"
+        "translation" : "life; (leben, verb) to live; (they) live"
       },
       {
         "forms" : [
@@ -88169,7 +88624,7 @@
         ],
         "note" : "Um die Berge = around the mountains; um zu = in order to; um 84 Prozent = by 84 percent. At the end of a clause, „um“ is usually the detached half of a separable verb (umrühren, umdrehen …): the meaning is on the verb's card.",
         "pos" : "preposition",
-        "translation" : "around, in order to; at (a time: um drei Uhr = at three o'clock); (with a number) by; (bitten um) for"
+        "translation" : "around, in order to; at (a time: um drei Uhr = at three o'clock); (with a number) by; (bitten um) for; (es geht um) about"
       },
       {
         "forms" : [
@@ -94340,7 +94795,8 @@
       {
         "forms" : [
           "rote",
-          "rotem"
+          "rotem",
+          "roten"
         ],
         "note" : "Case-inflected form of rot.",
         "pos" : "adjective",
@@ -96952,13 +97408,18 @@
           "halten",
           "hältst"
         ],
-        "note" : "Halten; halte is the imperative. Separable: … an = anhalten, to hold (the breath); to stop.",
+        "note" : "Halten; halte is the imperative. Separable: … an = anhalten, to hold (the breath); to stop; … aus = aushalten, to stand, to cope with; „halten sie Hitze … aus“ = they cope with heat.",
         "pos" : "verb",
         "separable" : [
           {
             "particle" : "an",
             "translation" : "to hold (the breath); to stop",
             "verb" : "anhalten"
+          },
+          {
+            "particle" : "aus",
+            "translation" : "to stand, to cope with",
+            "verb" : "aushalten"
           }
         ],
         "translation" : "hold!; to hold; keep! (halte ihn warm = keep him warm); to keep (rein halten = keep pure)"
@@ -108149,13 +108610,18 @@
         "forms" : [
           "wirft"
         ],
-        "note" : "Werfen, \"er/sie/es\" form — \"wirft einen Blick\" = casts a glance. Separable: … weg = wegwerfen, to throw away.",
+        "note" : "Werfen, \"er/sie/es\" form — \"wirft einen Blick\" = casts a glance. Separable: … weg = wegwerfen, to throw away; … zurück = zurückwerfen, to send back, to reflect; „Ihr weißes Fell wirft das Sonnenlicht zurück“ = their white fur sends back the sunlight.",
         "pos" : "verb",
         "separable" : [
           {
             "particle" : "weg",
             "translation" : "to throw away",
             "verb" : "wegwerfen"
+          },
+          {
+            "particle" : "zurück",
+            "translation" : "to send back, to reflect",
+            "verb" : "zurückwerfen"
           }
         ],
         "translation" : "throws, casts"
@@ -125884,6 +126350,7 @@
       {
         "forms" : [
           "weiße",
+          "weißen",
           "weißer",
           "weißes"
         ],
@@ -134047,6 +134514,313 @@
         "note" : "Die Christenheit = all Christians, the Christian world; „die höchste der Christenheit“ = the highest in Christendom.",
         "pos" : "noun",
         "translation" : "Christendom"
+      },
+      {
+        "forms" : [
+          "1.200"
+        ],
+        "note" : "Said „tausendzweihundert“ or „zwölfhundert“: German marks thousands with a dot, so 1.200 is one thousand two hundred.",
+        "pos" : "number",
+        "translation" : "1,200"
+      },
+      {
+        "forms" : [
+          "1970er-jahren"
+        ],
+        "note" : "Said „neunzehnhundertsiebziger Jahren“: „in den 1970er-Jahren“ = in the 1970s; -er turns the year into a decade.",
+        "pos" : "other",
+        "translation" : "the 1970s"
+      },
+      {
+        "forms" : [
+          "1982"
+        ],
+        "note" : "Said „neunzehnhundertzweiundachtzig“: a year alone needs no „im“: „1982 waren sie frei“ = in 1982 they were free.",
+        "pos" : "number",
+        "translation" : "1982"
+      },
+      {
+        "forms" : [
+          "aktualisiert"
+        ],
+        "note" : "Partizip II of aktualisieren (to update), with no ge- because it ends in -ieren: „hat die Liste aktualisiert“ = updated the list.",
+        "pos" : "verb",
+        "translation" : "updated"
+      },
+      {
+        "forms" : [
+          "arabische"
+        ],
+        "note" : "„Die Arabische Oryx“ = the Arabian oryx; capital A because it is part of the animal's name.",
+        "pos" : "adjective",
+        "translation" : "Arabian, Arab"
+      },
+      {
+        "forms" : [
+          "arizona"
+        ],
+        "note" : "A state in the south-west of the USA, said as in English but with a German „r“: „ein Zoo in Arizona“.",
+        "pos" : "other",
+        "translation" : "Arizona"
+      },
+      {
+        "forms" : [
+          "dürre",
+          "dürren"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Dürre: a long time with no rain; plural die Dürren. „Bis zu sechs Monate Dürre“ = up to six months of drought.",
+        "pos" : "noun",
+        "translation" : "drought(s)"
+      },
+      {
+        "forms" : [
+          "fell"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Fell: the hair on an animal's body; never a coat you wear (der Mantel). „Ihr weißes Fell“ = their white fur.",
+        "pos" : "noun",
+        "translation" : "fur, coat (of an animal)"
+      },
+      {
+        "forms" : [
+          "freier"
+        ],
+        "note" : "„In freier Natur“ = in the wild, outside zoos: -er after „in“ for a feminine noun with no article.",
+        "pos" : "adjective",
+        "translation" : "free; (in freier Natur) in the wild"
+      },
+      {
+        "forms" : [
+          "freigekommen"
+        ],
+        "note" : "Partizip II of freikommen (to get free), with ge- between frei and kommen; Perfekt with sein: „sind freigekommen“.",
+        "pos" : "verb",
+        "translation" : "got free, were set free"
+      },
+      {
+        "forms" : [
+          "gewechselt"
+        ],
+        "note" : "Partizip II of wechseln: „von … zu …“ or „von … auf … gewechselt“ = moved from one category to another.",
+        "pos" : "verb",
+        "translation" : "changed, moved (from one to another)"
+      },
+      {
+        "forms" : [
+          "herde"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Herde: a group of animals that live and move together; plural die Herden.",
+        "pos" : "noun",
+        "translation" : "herd"
+      },
+      {
+        "forms" : [
+          "iucn"
+        ],
+        "note" : "Die IUCN, the International Union for Conservation of Nature; it keeps the Red List of animals and plants in danger. Said letter by letter: I-U-C-N.",
+        "pos" : "other",
+        "translation" : "IUCN"
+      },
+      {
+        "forms" : [
+          "jagd"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Jagd: hunting animals; „zu viel Jagd“ = too much hunting.",
+        "pos" : "noun",
+        "translation" : "hunting, hunt"
+      },
+      {
+        "forms" : [
+          "jungtiere"
+        ],
+        "gender" : "neuter",
+        "note" : "Plural of das Jungtier (jung + Tier): the babies of an animal; „Jungtiere bekommen“ = to have young.",
+        "pos" : "noun",
+        "translation" : "young animals, calves"
+      },
+      {
+        "forms" : [
+          "oman"
+        ],
+        "note" : "Der Oman, a country in the south-east of Arabia; with the article: „im Oman“ = in Oman.",
+        "pos" : "other",
+        "translation" : "Oman"
+      },
+      {
+        "forms" : [
+          "oryx"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Oryx: a desert antelope with long straight horns; the plural is the same word, die Oryx.",
+        "pos" : "noun",
+        "translation" : "oryx"
+      },
+      {
+        "forms" : [
+          "phoenix"
+        ],
+        "note" : "A city in Arizona, USA, said „Fieniks“: „der Zoo von Phoenix“ = the Phoenix Zoo.",
+        "pos" : "other",
+        "translation" : "Phoenix"
+      },
+      {
+        "forms" : [
+          "potenziell"
+        ],
+        "note" : "„Potenziell gefährdet“ is the German name of the Red List category Near Threatened: not in danger yet, but close.",
+        "pos" : "adverb",
+        "translation" : "potentially"
+      },
+      {
+        "forms" : [
+          "reflektiert"
+        ],
+        "note" : "Er/sie/es form of reflektieren (to reflect, send back light): „Ihr weißes Fell reflektiert die Sonne“.",
+        "pos" : "verb",
+        "translation" : "reflects"
+      },
+      {
+        "forms" : [
+          "rettung"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Rettung, from retten (to save): „eine Rettung hatte schon begonnen“ = a rescue had already begun.",
+        "pos" : "noun",
+        "translation" : "rescue"
+      },
+      {
+        "forms" : [
+          "säugetier"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Säugetier (säugen = to suckle + Tier): an animal whose babies drink their mother's milk.",
+        "pos" : "noun",
+        "translation" : "mammal"
+      },
+      {
+        "forms" : [
+          "tier"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Tier; plural die Tiere. „Ein weißes Tier aus der Wüste“ = a white animal from the desert.",
+        "pos" : "noun",
+        "translation" : "animal"
+      },
+      {
+        "forms" : [
+          "unkontrollierter"
+        ],
+        "note" : "„Nach Jahren unkontrollierter Jagd“ = after years of uncontrolled hunting: genitive -er for a feminine noun with no article.",
+        "pos" : "adjective",
+        "translation" : "uncontrolled"
+      },
+      {
+        "forms" : [
+          "weggerückt"
+        ],
+        "note" : "Partizip II of wegrücken (to move away), with ge- between weg and rückt; Perfekt with sein: „ist von der Gefahr weggerückt“.",
+        "pos" : "verb",
+        "translation" : "moved away"
+      },
+      {
+        "forms" : [
+          "weltherde"
+        ],
+        "note" : "Die „Weltherde“ (Welt + Herde), the German name for the World Herd: nine oryx at the Phoenix Zoo from 1962.",
+        "pos" : "other",
+        "translation" : "World Herd"
+      },
+      {
+        "forms" : [
+          "wüste"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Wüste: a very dry land with little rain; „in der Wüste“ = in the desert.",
+        "pos" : "noun",
+        "translation" : "desert"
+      },
+      {
+        "forms" : [
+          "wüstenantilope"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Wüstenantilope (Wüste + n + Antilope): an antelope that lives in the desert.",
+        "pos" : "noun",
+        "translation" : "desert antelope"
+      },
+      {
+        "forms" : [
+          "zoo",
+          "zoos"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Zoo, said „tsoh“; plural die Zoos: „in Zoos“ = in zoos.",
+        "pos" : "noun",
+        "translation" : "zoo(s)"
+      },
+      {
+        "forms" : [
+          "zoo-oryx"
+        ],
+        "gender" : "feminine",
+        "note" : "Zoo + Oryx with a hyphen: oryx born or kept in a zoo; plural the same.",
+        "pos" : "noun",
+        "translation" : "zoo oryx"
+      },
+      {
+        "forms" : [
+          "zootieren"
+        ],
+        "gender" : "neuter",
+        "note" : "Dative plural of das Zootier: „mit neun Zootieren“ = with nine zoo animals; -n after „mit“.",
+        "pos" : "noun",
+        "translation" : "zoo animals"
+      },
+      {
+        "forms" : [
+          "zucht"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Zucht: keeping animals so that they have young; „durch Zucht über Grenzen hinweg“ = through breeding across borders.",
+        "pos" : "noun",
+        "translation" : "breeding"
+      },
+      {
+        "forms" : [
+          "zurückkam"
+        ],
+        "note" : "Past of zurückkommen (to come back); in a clause with the verb at the end the particle stays attached: „das … zurückkam“.",
+        "pos" : "verb",
+        "translation" : "came back"
+      },
+      {
+        "forms" : [
+          "überleben"
+        ],
+        "note" : "Plural present of überleben (to survive), which is not separable: „Sie überleben Hitze“ = they survive heat.",
+        "pos" : "verb",
+        "translation" : "to survive; (they) survive"
+      },
+      {
+        "forms" : [
+          "überweidung"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Überweidung: too many animals eating the grass on one piece of land, until it is bare.",
+        "pos" : "noun",
+        "translation" : "overgrazing"
+      },
+      {
+        "forms" : [
+          "rettungsaktion"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Rettungsaktion (Rettung + s + Aktion): an organised effort to save people or animals; „eine Rettungsaktion hatte schon begonnen“ = a rescue had already begun.",
+        "pos" : "noun",
+        "translation" : "rescue (operation)"
       }
     ],
     "italian" : [
@@ -151374,9 +152148,9 @@
           "animali"
         ],
         "gender" : "masculine",
-        "note" : "Plural of animale.",
+        "note" : "Animale = an animal, animali = animals (plural).",
         "pos" : "noun",
-        "translation" : "animals"
+        "translation" : "animal; (animali) animals"
       },
       {
         "forms" : [
@@ -153692,6 +154466,7 @@
           "nascevano",
           "nascono",
           "nata",
+          "nate",
           "nati",
           "nato"
         ],
@@ -176792,6 +177567,288 @@
         "note" : "L' + edificio: lo becomes l' before a vowel; l'edificio più alto = the tallest building.",
         "pos" : "other",
         "translation" : "the building"
+      },
+      {
+        "forms" : [
+          "1.200"
+        ],
+        "note" : "Milleduecento: Italian marks thousands with a dot, so 1.200 = 1,200. Più di 1.200 = more than 1,200.",
+        "pos" : "number",
+        "translation" : "1,200"
+      },
+      {
+        "forms" : [
+          "1982"
+        ],
+        "note" : "A year, read \"millenovecentoottantadue\": nel 1982 = in 1982.",
+        "pos" : "number",
+        "translation" : "1982"
+      },
+      {
+        "forms" : [
+          "70"
+        ],
+        "note" : "Gli anni '70 = the 1970s, read \"gli anni settanta\".",
+        "pos" : "number",
+        "translation" : "(the) '70s"
+      },
+      {
+        "forms" : [
+          "aggiornato"
+        ],
+        "note" : "Past participle of aggiornare, to update: ha aggiornato la lista = it updated the list.",
+        "pos" : "verb",
+        "translation" : "updated"
+      },
+      {
+        "forms" : [
+          "allevamento"
+        ],
+        "note" : "L'allevamento: the breeding or raising of animals; grazie a un allevamento = thanks to breeding.",
+        "pos" : "noun",
+        "translation" : "breeding"
+      },
+      {
+        "forms" : [
+          "allontanato"
+        ],
+        "note" : "From allontanarsi, to move away: si è allontanato di un passo = it moved one step away.",
+        "pos" : "verb",
+        "translation" : "moved away"
+      },
+      {
+        "forms" : [
+          "arizona"
+        ],
+        "note" : "A state in the south-west of the USA.",
+        "pos" : "other",
+        "translation" : "Arizona"
+      },
+      {
+        "forms" : [
+          "controllo"
+        ],
+        "note" : "Il controllo: senza controllo = without control, uncontrolled.",
+        "pos" : "noun",
+        "translation" : "control"
+      },
+      {
+        "forms" : [
+          "costruzioni"
+        ],
+        "note" : "Plural of la costruzione, a building or construction: nuove costruzioni = new buildings.",
+        "pos" : "noun",
+        "translation" : "buildings"
+      },
+      {
+        "forms" : [
+          "arabia",
+          "d'arabia"
+        ],
+        "note" : "L'orice d'Arabia = the Arabian oryx (literally \"the oryx of Arabia\").",
+        "pos" : "other",
+        "translation" : "Arabia; (d'Arabia) Arabian"
+      },
+      {
+        "forms" : [
+          "dell'iucn",
+          "iucn",
+          "l'iucn"
+        ],
+        "note" : "L'IUCN (feminine) is the International Union for Conservation of Nature, which keeps the Red List of threatened species; dell'IUCN = of the IUCN.",
+        "pos" : "other",
+        "translation" : "the IUCN"
+      },
+      {
+        "forms" : [
+          "dell'oman",
+          "oman"
+        ],
+        "note" : "A country in the south-east of the Arabian Peninsula: in Oman; nel deserto dell'Oman = in the desert of Oman.",
+        "pos" : "other",
+        "translation" : "Oman"
+      },
+      {
+        "forms" : [
+          "dell'orice",
+          "l'orice",
+          "orice",
+          "orici",
+          "sull'orice"
+        ],
+        "note" : "L'orice (masculine), plural gli orici: a large antelope of the desert with long straight horns. Dell'orice = of the oryx, sull'orice = about the oryx.",
+        "pos" : "noun",
+        "translation" : "oryx"
+      },
+      {
+        "forms" : [
+          "deserto"
+        ],
+        "note" : "Il deserto: nel deserto = in the desert; del deserto = of the desert.",
+        "pos" : "noun",
+        "translation" : "desert"
+      },
+      {
+        "forms" : [
+          "herd",
+          "world"
+        ],
+        "note" : "English words: the \"World Herd\", la mandria mondiale, is the name of the first zoo herd of Arabian oryx.",
+        "pos" : "other",
+        "translation" : "(World Herd) the name in English"
+      },
+      {
+        "forms" : [
+          "mammifero"
+        ],
+        "note" : "Il mammifero: un grande mammifero = a large mammal.",
+        "pos" : "noun",
+        "translation" : "mammal"
+      },
+      {
+        "forms" : [
+          "mandria"
+        ],
+        "note" : "La mandria, plural le mandrie: a herd of large animals.",
+        "pos" : "noun",
+        "translation" : "herd"
+      },
+      {
+        "forms" : [
+          "minacciata"
+        ],
+        "note" : "From minacciare, to threaten: «Quasi minacciata» = Near Threatened, a category on the Red List.",
+        "pos" : "adjective",
+        "translation" : "threatened"
+      },
+      {
+        "forms" : [
+          "pelo"
+        ],
+        "note" : "Il pelo: an animal's fur or hair. Il pelo bianco = the white fur.",
+        "pos" : "noun",
+        "translation" : "fur"
+      },
+      {
+        "forms" : [
+          "phoenix"
+        ],
+        "note" : "A city in Arizona, USA: lo zoo di Phoenix = the Phoenix Zoo.",
+        "pos" : "other",
+        "translation" : "Phoenix"
+      },
+      {
+        "forms" : [
+          "preoccupano"
+        ],
+        "note" : "From preoccupare, to worry: preoccupano ancora = they are still a worry.",
+        "pos" : "verb",
+        "translation" : "worry (they)"
+      },
+      {
+        "forms" : [
+          "resistono"
+        ],
+        "note" : "From resistere: resistono a un caldo di oltre 45 gradi = they cope with heat over 45 degrees.",
+        "pos" : "verb",
+        "translation" : "(they) withstand, cope with"
+      },
+      {
+        "forms" : [
+          "riflette"
+        ],
+        "note" : "From riflettere, to reflect (light): il pelo bianco riflette il sole = the white fur reflects the sun.",
+        "pos" : "verb",
+        "translation" : "reflects"
+      },
+      {
+        "forms" : [
+          "rossa"
+        ],
+        "note" : "Feminine of rosso: la Lista Rossa = the Red List of threatened species.",
+        "pos" : "adjective",
+        "translation" : "red"
+      },
+      {
+        "forms" : [
+          "salvataggio"
+        ],
+        "note" : "Il salvataggio: a rescue, saving someone or something from danger.",
+        "pos" : "noun",
+        "translation" : "rescue"
+      },
+      {
+        "forms" : [
+          "scomparsa"
+        ],
+        "note" : "Feminine past participle of scomparire, with essere: era già scomparsa = it had already vanished.",
+        "pos" : "verb",
+        "translation" : "vanished, disappeared"
+      },
+      {
+        "forms" : [
+          "siccità"
+        ],
+        "note" : "La siccità (the same in the plural): a long time without rain.",
+        "pos" : "noun",
+        "translation" : "drought"
+      },
+      {
+        "forms" : [
+          "sovrapascolo"
+        ],
+        "note" : "Il sovrapascolo: too many animals eating the grass of one place.",
+        "pos" : "noun",
+        "translation" : "overgrazing"
+      },
+      {
+        "forms" : [
+          "troppa"
+        ],
+        "note" : "Feminine of troppo: troppa caccia = too much hunting.",
+        "pos" : "adjective",
+        "translation" : "too much"
+      },
+      {
+        "forms" : [
+          "trovava"
+        ],
+        "note" : "Imperfect of trovare: si trovava = it was found, it could be found.",
+        "pos" : "verb",
+        "translation" : "was found (si trovava)"
+      },
+      {
+        "forms" : [
+          "antilope",
+          "un'antilope"
+        ],
+        "note" : "L'antilope (feminine): a fast animal with horns, like a deer; un'antilope = an antelope.",
+        "pos" : "noun",
+        "translation" : "an antelope"
+      },
+      {
+        "forms" : [
+          "unici"
+        ],
+        "note" : "Plural of unico: gli unici orici = the only oryx.",
+        "pos" : "adjective",
+        "translation" : "only"
+      },
+      {
+        "forms" : [
+          "vulnerabile"
+        ],
+        "note" : "«Vulnerabile» = Vulnerable, a category on the Red List of threatened species.",
+        "pos" : "adjective",
+        "translation" : "vulnerable"
+      },
+      {
+        "forms" : [
+          "zoo"
+        ],
+        "note" : "Lo zoo, plural gli zoo (it does not change): negli zoo = in zoos.",
+        "pos" : "noun",
+        "translation" : "zoo(s)"
       }
     ],
     "spanish" : [
@@ -178134,6 +179191,7 @@
           "devolver",
           "devolviste",
           "devolvió",
+          "devuelto",
           "devuelve"
         ],
         "note" : "\"Devolver\" infinitive, \"devolviste\" past tense.",
@@ -181809,6 +182867,7 @@
       },
       {
         "forms" : [
+          "aguantan",
           "aguantar",
           "aguantó"
         ],
@@ -183225,7 +184284,8 @@
           "existe",
           "existir",
           "existirán",
-          "existirían"
+          "existirían",
+          "existía"
         ],
         "note" : "Present tense of existir.",
         "pos" : "verb",
@@ -196696,7 +197756,8 @@
       },
       {
         "forms" : [
-          "cría"
+          "cría",
+          "crías"
         ],
         "gender" : "feminine",
         "note" : "A baby animal, as in a kangaroo's joey.",
@@ -216192,7 +217253,8 @@
           "sube",
           "suben",
           "subiendo",
-          "subir"
+          "subir",
+          "subió"
         ],
         "note" : "«Subir al tren» = to get on the train; the opposite is bajar.",
         "pos" : "verb",
@@ -220864,6 +221926,233 @@
         "note" : "From mirar (to look): a place high up to enjoy the view; «hasta el mirador» = up to the viewing platform.",
         "pos" : "noun",
         "translation" : "viewpoint, viewing platform"
+      },
+      {
+        "forms" : [
+          "1200"
+        ],
+        "note" : "Read «mil doscientos»: «más de 1200 órices adultos» = more than 1,200 adult oryx (four-digit numbers are often written without a dot).",
+        "pos" : "number",
+        "translation" : "1200"
+      },
+      {
+        "forms" : [
+          "1982"
+        ],
+        "note" : "Read «mil novecientos ochenta y dos»: «en 1982» = in 1982.",
+        "pos" : "number",
+        "translation" : "1982"
+      },
+      {
+        "forms" : [
+          "70"
+        ],
+        "note" : "Read «setenta»: «los años 70» = the 1970s (decades take los años + the number).",
+        "pos" : "number",
+        "translation" : "70"
+      },
+      {
+        "forms" : [
+          "actualizó"
+        ],
+        "note" : "Pretérito of actualizar: «la UICN actualizó su Lista Roja» = the IUCN updated its Red List (not «actually»).",
+        "pos" : "verb",
+        "translation" : "updated"
+      },
+      {
+        "forms" : [
+          "antílope"
+        ],
+        "gender" : "masculine",
+        "note" : "«Un antílope blanco del desierto» = a white desert antelope.",
+        "pos" : "noun",
+        "translation" : "antelope"
+      },
+      {
+        "forms" : [
+          "arabia"
+        ],
+        "note" : "Name: «el órice de Arabia» = the Arabian oryx.",
+        "pos" : "other",
+        "translation" : "Arabia"
+      },
+      {
+        "forms" : [
+          "arizona"
+        ],
+        "note" : "Name of a US state: «un zoológico de Arizona» = a zoo in Arizona.",
+        "pos" : "other",
+        "translation" : "Arizona"
+      },
+      {
+        "forms" : [
+          "construcciones"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la construcción: «las nuevas construcciones» = new buildings.",
+        "pos" : "noun",
+        "translation" : "buildings, construction"
+      },
+      {
+        "forms" : [
+          "control"
+        ],
+        "gender" : "masculine",
+        "note" : "«Sin control» = uncontrolled: «caza sin control» = uncontrolled hunting.",
+        "pos" : "noun",
+        "translation" : "control"
+      },
+      {
+        "forms" : [
+          "desierto"
+        ],
+        "gender" : "masculine",
+        "note" : "«En casa, en el desierto» = at home in the desert.",
+        "pos" : "noun",
+        "translation" : "desert"
+      },
+      {
+        "forms" : [
+          "formando"
+        ],
+        "note" : "Gerund of formar (to form): «acabaron formando rebaños» = they went on to start herds.",
+        "pos" : "verb",
+        "translation" : "forming, starting"
+      },
+      {
+        "forms" : [
+          "mamífero"
+        ],
+        "gender" : "masculine",
+        "note" : "«El primer gran mamífero» = the first large mammal.",
+        "pos" : "noun",
+        "translation" : "mammal"
+      },
+      {
+        "forms" : [
+          "omán"
+        ],
+        "note" : "Name of a country on the Arabian Peninsula: «en Omán» = in Oman.",
+        "pos" : "other",
+        "translation" : "Oman"
+      },
+      {
+        "forms" : [
+          "pelaje"
+        ],
+        "gender" : "masculine",
+        "note" : "An animal's fur, never a piece of clothing: «su pelaje blanco» = its white fur.",
+        "pos" : "noun",
+        "translation" : "fur, coat (of an animal)"
+      },
+      {
+        "forms" : [
+          "phoenix"
+        ],
+        "note" : "Name of a city in Arizona: «el zoo de Phoenix» = the Phoenix Zoo.",
+        "pos" : "other",
+        "translation" : "Phoenix"
+      },
+      {
+        "forms" : [
+          "rebaño",
+          "rebaños"
+        ],
+        "gender" : "masculine",
+        "note" : "«Un rebaño con nueve órices» = a herd of nine oryx; «el rebaño mundial» = the World Herd.",
+        "pos" : "noun",
+        "translation" : "herd"
+      },
+      {
+        "forms" : [
+          "refleja"
+        ],
+        "note" : "Present of reflejar: «refleja la luz del sol» = it reflects the sunlight.",
+        "pos" : "verb",
+        "translation" : "reflects"
+      },
+      {
+        "forms" : [
+          "reproducción"
+        ],
+        "gender" : "feminine",
+        "note" : "«La reproducción en zoos» = breeding in zoos.",
+        "pos" : "noun",
+        "translation" : "breeding, reproduction"
+      },
+      {
+        "forms" : [
+          "rescate"
+        ],
+        "gender" : "masculine",
+        "note" : "«Ya había empezado un rescate» = a rescue had already begun.",
+        "pos" : "noun",
+        "translation" : "rescue"
+      },
+      {
+        "forms" : [
+          "sequía",
+          "sequías"
+        ],
+        "gender" : "feminine",
+        "note" : "«Hasta seis meses de sequía» = up to six months of drought; «sequías de hasta seis meses» = droughts of up to six months.",
+        "pos" : "noun",
+        "translation" : "drought"
+      },
+      {
+        "forms" : [
+          "sobrepastoreo"
+        ],
+        "gender" : "masculine",
+        "note" : "Sobre- (over) + pastoreo (grazing): too many animals eating the same land.",
+        "pos" : "noun",
+        "translation" : "overgrazing"
+      },
+      {
+        "forms" : [
+          "uicn"
+        ],
+        "note" : "Short for Unión Internacional para la Conservación de la Naturaleza; feminine: «la UICN».",
+        "pos" : "other",
+        "translation" : "IUCN"
+      },
+      {
+        "forms" : [
+          "vulnerable"
+        ],
+        "note" : "Here a Red List category: «pasó de Vulnerable a Casi amenazado» = it moved from Vulnerable to Near Threatened.",
+        "pos" : "adjective",
+        "translation" : "vulnerable"
+      },
+      {
+        "forms" : [
+          "zoo",
+          "zoos"
+        ],
+        "gender" : "masculine",
+        "note" : "Short for zoológico: «el zoo de Phoenix» = the Phoenix Zoo.",
+        "pos" : "noun",
+        "translation" : "zoo"
+      },
+      {
+        "forms" : [
+          "zoológico",
+          "zoológicos"
+        ],
+        "gender" : "masculine",
+        "note" : "«Solo había órices en los zoológicos» = there were oryx only in zoos; the long form of zoo.",
+        "pos" : "noun",
+        "translation" : "zoo"
+      },
+      {
+        "forms" : [
+          "órice",
+          "órices"
+        ],
+        "gender" : "masculine",
+        "note" : "A desert antelope: «el órice de Arabia» = the Arabian oryx; plural «los órices».",
+        "pos" : "noun",
+        "translation" : "oryx"
       }
     ]
   },
@@ -223087,6 +224376,107 @@
           "es" : "¿Para qué es el hielo?",
           "fr" : "La glace, c'est pour quoi ?",
           "it" : "A che cosa serve il ghiaccio?"
+        }
+      }
+    ],
+    "the-oryx-came-home" : [
+      {
+        "answers" : [
+          {
+            "de" : "Grün",
+            "en" : "Green",
+            "es" : "Verde",
+            "fr" : "Vert",
+            "it" : "Verde"
+          },
+          {
+            "de" : "Weiß",
+            "en" : "White",
+            "es" : "Blanco",
+            "fr" : "Blanc",
+            "it" : "Bianco"
+          },
+          {
+            "de" : "Blau",
+            "en" : "Blue",
+            "es" : "Azul",
+            "fr" : "Bleu",
+            "it" : "Blu"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Welche Farbe hat die Oryx?",
+          "en" : "What colour is the oryx?",
+          "es" : "¿De qué color es el órice?",
+          "fr" : "De quelle couleur est l'oryx ?",
+          "it" : "Di che colore è l'orice?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "In Zoos",
+            "en" : "In zoos",
+            "es" : "En los zoológicos",
+            "fr" : "Dans des zoos",
+            "it" : "Negli zoo"
+          },
+          {
+            "de" : "Im Meer",
+            "en" : "In the sea",
+            "es" : "En el mar",
+            "fr" : "Dans la mer",
+            "it" : "Nel mare"
+          },
+          {
+            "de" : "Im Regenwald",
+            "en" : "In the rainforest",
+            "es" : "En la selva",
+            "fr" : "Dans la forêt tropicale",
+            "it" : "Nella foresta pluviale"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Wo waren die Oryx in den 1970er-Jahren?",
+          "en" : "Where were the oryx in the 1970s?",
+          "es" : "¿Dónde estaban los órices en los años 70?",
+          "fr" : "Où étaient les oryx dans les années 1970 ?",
+          "it" : "Dov'erano gli orici negli anni '70?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Nur 12",
+            "en" : "Only 12",
+            "es" : "Solo 12",
+            "fr" : "Seulement 12",
+            "it" : "Solo 12"
+          },
+          {
+            "de" : "Etwa zehn Millionen",
+            "en" : "About ten million",
+            "es" : "Unos diez millones",
+            "fr" : "Environ dix millions",
+            "it" : "Circa dieci milioni"
+          },
+          {
+            "de" : "Mehr als 1.200",
+            "en" : "More than 1,200",
+            "es" : "Más de 1200",
+            "fr" : "Plus de 1 200",
+            "it" : "Più di 1.200"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Wie viele erwachsene Oryx leben jetzt in freier Natur?",
+          "en" : "How many adult oryx live in the wild now?",
+          "es" : "¿Cuántos órices adultos viven ahora en libertad?",
+          "fr" : "Combien d'oryx adultes vivent dans la nature aujourd'hui ?",
+          "it" : "Quanti orici adulti vivono in natura adesso?"
         }
       }
     ],
@@ -292279,6 +293669,596 @@
       "summary" : "Otto si è appena trasferita a Manchester e vuole farsi vedere da un medico per una tosse che non passa, ma prima c'è una piccola questione da sistemare: l'iscrizione.",
       "title" : "L'iscrizione dal medico",
       "translationGroup" : "register-with-a-gp"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-12-09",
+      "id" : "the-oryx-came-home",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Back in the 1970s\" opens a look at the past, so \"there are\" becomes \"there were\" for a moment. Then the story comes back to the present with \"Now\".",
+              "example" : "Back in the 1970s, there were no oryx in the wild.",
+              "title" : "There were: one short look back"
+            },
+            {
+              "body" : "Like \"sheep\" and \"fish\", \"oryx\" often stays the same in the plural: one oryx, 1,200 oryx. \"Oryxes\" is also correct, just less common.",
+              "example" : "Now, more than 1,200 adult oryx live in the wild again.",
+              "title" : "Oryx: the same word for one and many"
+            },
+            {
+              "body" : "\"Can\" is followed by the plain verb, with no \"to\" and no -s: it can live, not it can to live or it can lives.",
+              "example" : "The oryx can live in heat over 45 degrees, too.",
+              "title" : "Can + verb: what something is able to do"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's December 2026, and there's good news on the IUCN Red List. It's about the Arabian oryx, a white desert animal.",
+            "Back in the 1970s, there were no oryx in the wild. The only oryx were in zoos. But people had a plan. Then, in 1982, the first zoo oryx were free in Oman.",
+            "Now, more than 1,200 adult oryx live in the wild again. The oryx has white fur, and the fur sends back the sunlight. The oryx can live in heat over 45 degrees, too.",
+            "So on the list, the oryx moves one step away from danger. It's home again in the desert."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The past simple tells finished events: regular verbs add -ed (start → started), others have their own form (have → had, go → went).",
+              "example" : "In 1982, the first zoo oryx went free in the desert of Oman.",
+              "title" : "Past simple: started, had, went"
+            },
+            {
+              "body" : "\"There were no oryx left\" means all of them were gone; \"left\" here is not the past of \"leave\" but means \"still there\".",
+              "example" : "By the 1970s, there were no oryx left in the wild, only in zoos.",
+              "title" : "No … left: none remaining"
+            },
+            {
+              "body" : "\"Up to six months\" means six months at the most, or any time shorter than that.",
+              "example" : "They can handle heat over 45 degrees and up to six months of drought.",
+              "title" : "Up to: a top limit"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "On 3 December 2026, the IUCN shared good news about the Arabian oryx.",
+            "By the 1970s, there were no oryx left in the wild, only in zoos.",
+            "Luckily, back in 1962, a zoo in Arizona started a herd with just nine oryx. The oryx had babies, and soon other zoos started herds too. In 1982, the first zoo oryx went free in the desert of Oman.",
+            "Today, more than 1,200 adult oryx live in the wild again. Their white fur sends back the sunlight. They can handle heat over 45 degrees and up to six months of drought.",
+            "So, on the Red List, the oryx moved one step away from danger. It's home again in the desert."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Had\" + past participle puts one past event before another: the rescue began in 1962, before the oryx were gone from the wild in the 1970s. \"Already\" stresses that it came first.",
+              "example" : "Luckily, a rescue had already begun.",
+              "title" : "Past perfect: had already begun"
+            },
+            {
+              "body" : "After a comma, \"which\" adds extra information about the noun before it; the sentence still works without it. \"That\" is not used after a comma.",
+              "example" : "In 1962, the Phoenix Zoo in Arizona started a herd with nine oryx, which people called the World Herd.",
+              "title" : "Non-defining relative clause with which"
+            },
+            {
+              "body" : "\"Too much\" goes with uncountable nouns (too much hunting, too much sun) and \"too many\" with plurals (too many hunters). Both mean more than is safe or good.",
+              "example" : "By the 1970s, after too much hunting, there were no oryx left in the wild.",
+              "title" : "Too much + noun: more than is good"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "On 3 December 2026, the IUCN updated its Red List. The Arabian oryx, a white desert antelope, moved from Vulnerable to Near Threatened.",
+            "By the 1970s, after too much hunting, there were no oryx left in the wild.",
+            "Luckily, a rescue had already begun. In 1962, the Phoenix Zoo in Arizona started a herd with nine oryx, which people called the World Herd. Their calves started herds in other zoos, and in 1982 the first group went free in Oman.",
+            "In 2011, the oryx moved from Endangered to Vulnerable. Today, more than 1,200 adults live in the wild. They're built for the desert: their white fur reflects the sun. And they handle heat over 45 degrees and droughts of up to six months.",
+            "It all started with nine zoo animals. Now the oryx is back home in the desert."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Had vanished by the 1970s\" means it happened at some moment before then; \"by\" + a time marks the deadline, and the past perfect looks back from it.",
+              "example" : "Quite something for an animal that had vanished from the wild by the 1970s, after years of uncontrolled hunting.",
+              "title" : "Past perfect with by: before a point in time"
+            },
+            {
+              "body" : "\"Went on to start\" says what someone or something did later, as the next step in a story: the calves grew up and then started herds of their own.",
+              "example" : "Their calves went on to start herds in other zoos, and in 1982 the first group went free in Oman.",
+              "title" : "Go on to + verb: what happened next"
+            },
+            {
+              "body" : "A past participle can follow a noun and replace a whole passive clause: \"the first large mammal brought back\" = the first large mammal that was brought back.",
+              "example" : "The oryx became the first large mammal brought back to the wild through breeding across borders.",
+              "title" : "Reduced passive: brought back, found only"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "On 3 December 2026, the IUCN updated its Red List, and the Arabian oryx, a white desert antelope, moved from Vulnerable to Near Threatened.",
+            "Quite something for an animal that had vanished from the wild by the 1970s, after years of uncontrolled hunting.",
+            "Luckily, in 1962, the Phoenix Zoo in Arizona had started a herd with nine animals, later called the World Herd. Their calves went on to start herds in other zoos, and in 1982 the first group went free in Oman.",
+            "The oryx became the first large mammal brought back to the wild through breeding across borders. In 2011, it moved up to Vulnerable, and today over 1,200 adults live in the wild.",
+            "With white fur that reflects the sun, they cope with heat over 45 degrees and droughts of up to six months. Drought, overgrazing and new buildings are still a worry. But an animal once found only in zoos is back home in the desert."
+          ]
+        }
+      ],
+      "summary" : "In December 2026, a white desert antelope that once lived only in zoos moved one more step away from danger.",
+      "title" : "The Oryx Came Home",
+      "translationGroup" : "the-oryx-came-home"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-12-09",
+      "id" : "the-oryx-came-home-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "« Dans les années 1970 » opens one short look at the past in the imparfait: il y a → il y avait, sont → étaient, ont → avaient. With « Aujourd'hui », the story comes back to the present.",
+              "example" : "Dans les années 1970, il n'y avait plus d'oryx dans la nature.",
+              "title" : "Il y avait, étaient: one look back"
+            },
+            {
+              "body" : "Oryx ends in -x, so it doesn't change in the plural: un oryx, des oryx, 1 200 oryx. Only the article tells you how many.",
+              "example" : "Aujourd'hui, plus de 1 200 oryx adultes vivent à nouveau dans la nature.",
+              "title" : "Oryx: the same for one and many"
+            },
+            {
+              "body" : "Pouvoir (can) is followed by a verb in the infinitive: il peut vivre (it can live). Only pouvoir changes: je peux, il peut, ils peuvent.",
+              "example" : "Il peut aussi vivre sous plus de 45 degrés.",
+              "title" : "Pouvoir + infinitive: what it can do"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "On est en décembre 2026. Il y a une bonne nouvelle sur la Liste rouge de l'UICN. Et elle parle de l'oryx d'Arabie, un animal blanc du désert.",
+            "Dans les années 1970, il n'y avait plus d'oryx dans la nature. Les seuls oryx étaient dans des zoos. Mais des gens avaient un plan. Puis, en 1982, les premiers oryx de zoo étaient libres à Oman.",
+            "Aujourd'hui, plus de 1 200 oryx adultes vivent à nouveau dans la nature. Avec son pelage blanc, l'oryx renvoie la lumière du soleil. Il peut aussi vivre sous plus de 45 degrés.",
+            "Alors, sur la liste, l'oryx s'éloigne d'un pas du danger. Il est de retour chez lui, dans le désert."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the passé composé: avoir in the present + the past participle (créer → créé, avoir → eu, retrouver → retrouvé).",
+              "example" : "Les oryx ont eu des bébés, et bientôt, d'autres zoos ont aussi créé des troupeaux.",
+              "title" : "Passé composé: a créé, ont eu, ont retrouvé"
+            },
+            {
+              "body" : "Ne … plus means \"no more, not any longer\": il n'y avait plus d'oryx = there were no oryx left. After ne … plus, des becomes de (d' before a vowel).",
+              "example" : "Dans les années 1970, il n'y avait plus d'oryx dans la nature, seulement dans des zoos.",
+              "title" : "Ne … plus: none left"
+            },
+            {
+              "body" : "Reflexive verbs build the passé composé with être, and the participle agrees with the subject: il s'est éloigné, elle s'est éloignée.",
+              "example" : "Alors, sur la Liste rouge, l'oryx s'est éloigné d'un pas du danger.",
+              "title" : "S'éloigner: a reflexive verb with être"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Le 3 décembre 2026, l'UICN a annoncé une bonne nouvelle pour l'oryx d'Arabie.",
+            "Dans les années 1970, il n'y avait plus d'oryx dans la nature, seulement dans des zoos.",
+            "Heureusement, dès 1962, un zoo de l'Arizona a créé un troupeau avec seulement neuf oryx. Les oryx ont eu des bébés, et bientôt, d'autres zoos ont aussi créé des troupeaux. En 1982, les premiers oryx de zoo ont retrouvé la liberté dans le désert d'Oman.",
+            "Aujourd'hui, plus de 1 200 oryx adultes vivent à nouveau dans la nature. Leur pelage blanc renvoie la lumière du soleil. Ils supportent plus de 45 degrés et jusqu'à six mois de sécheresse.",
+            "Alors, sur la Liste rouge, l'oryx s'est éloigné d'un pas du danger. Il est de retour chez lui, dans le désert."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Avoir or être in the imparfait + the past participle puts one past event before another: the rescue began in 1962, before the oryx were gone from the wild. Déjà stresses that it came first.",
+              "example" : "Heureusement, un sauvetage avait déjà commencé.",
+              "title" : "Plus-que-parfait: avait déjà commencé"
+            },
+            {
+              "body" : "Que stands for the object of the next verb (people called the herd…) and becomes qu' before a vowel. Qui would be the subject.",
+              "example" : "En 1962, le zoo de Phoenix, en Arizona, a créé un troupeau de neuf oryx, qu'on a appelé le « troupeau mondial » (World Herd).",
+              "title" : "Que as a relative pronoun: qu'on a appelé"
+            },
+            {
+              "body" : "Tellement + participle or adjective + que links a cause to its result: they hunted it so much that none were left (n'en restait plus: en = of them).",
+              "example" : "Dans les années 1970, on l'avait tellement chassé qu'il n'en restait plus dans la nature.",
+              "title" : "Tellement … que: cause and result"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Le 3 décembre 2026, l'UICN a actualisé sa Liste rouge. L'oryx d'Arabie, une antilope blanche du désert, est passé de « Vulnérable » à « Quasi menacée ».",
+            "Dans les années 1970, on l'avait tellement chassé qu'il n'en restait plus dans la nature.",
+            "Heureusement, un sauvetage avait déjà commencé. En 1962, le zoo de Phoenix, en Arizona, a créé un troupeau de neuf oryx, qu'on a appelé le « troupeau mondial » (World Herd). Leurs jeunes ont créé des troupeaux dans d'autres zoos, et en 1982, le premier groupe a été libéré à Oman.",
+            "En 2011, l'oryx est passé de « En danger » à « Vulnérable ». Aujourd'hui, plus de 1 200 adultes vivent dans la nature. Ils sont faits pour le désert : leur pelage blanc reflète le soleil. Ils supportent plus de 45 degrés et jusqu'à six mois de sécheresse.",
+            "Tout a commencé avec neuf animaux de zoo. Maintenant, l'oryx est rentré chez lui, dans le désert."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Avait disparu looks back from the 1970s to something already over by then; the plus-que-parfait is avoir or être in the imparfait + the past participle.",
+              "example" : "Pas mal pour un animal qui avait disparu de la nature dans les années 1970, après des années de chasse incontrôlée.",
+              "title" : "Plus-que-parfait: before a point in the past"
+            },
+            {
+              "body" : "A past participle can follow a noun and replace a passive relative clause: le premier grand mammifère réintroduit = qui a été réintroduit. It agrees with the noun.",
+              "example" : "L'oryx est devenu le premier grand mammifère réintroduit dans la nature grâce à l'élevage par-delà les frontières.",
+              "title" : "Participle after a noun: réintroduit, baptisé"
+            },
+            {
+              "body" : "Ne … que means \"only\": on ne le trouvait que dans des zoos = it was found only in zoos. Que goes right before the word it limits.",
+              "example" : "Mais un animal qu'on ne trouvait autrefois que dans des zoos est rentré chez lui, dans le désert.",
+              "title" : "Ne … que: only"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Le 3 décembre 2026, l'UICN a actualisé sa Liste rouge, et l'oryx d'Arabie, une antilope blanche du désert, est passé de « Vulnérable » à « Quasi menacée ».",
+            "Pas mal pour un animal qui avait disparu de la nature dans les années 1970, après des années de chasse incontrôlée.",
+            "Heureusement, en 1962, le zoo de Phoenix, en Arizona, avait créé un troupeau de neuf animaux, baptisé plus tard le « troupeau mondial » (World Herd). Leurs jeunes ont ensuite fondé des troupeaux dans d'autres zoos, et en 1982, le premier groupe a été libéré à Oman.",
+            "L'oryx est devenu le premier grand mammifère réintroduit dans la nature grâce à l'élevage par-delà les frontières. En 2011, il est remonté à « Vulnérable », et aujourd'hui, plus de 1 200 adultes vivent dans la nature.",
+            "Avec leur pelage blanc qui reflète le soleil, ils supportent plus de 45 degrés et jusqu'à six mois de sécheresse. La sécheresse, le surpâturage et les nouvelles constructions restent un souci. Mais un animal qu'on ne trouvait autrefois que dans des zoos est rentré chez lui, dans le désert."
+          ]
+        }
+      ],
+      "summary" : "En décembre 2026, une antilope blanche du désert, qui ne vivait autrefois que dans des zoos, s'est encore un peu éloignée du danger.",
+      "title" : "Le retour de l'oryx",
+      "translationGroup" : "the-oryx-came-home"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-12-09",
+      "id" : "the-oryx-came-home-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "„Damals“ (back then) opens a look at the past, so es gibt becomes es gab, haben becomes hatten and sind becomes waren. With „Jetzt“ the story comes back to the present.",
+              "example" : "Damals, in den 1970er-Jahren, gab es keine Oryx mehr in freier Natur.",
+              "title" : "Es gab and waren: one short look back"
+            },
+            {
+              "body" : "„Nur noch“ means only … any more: once there were oryx in the wild, and now the zoos are the only place left. „Keine … mehr“ is the other side: none any more.",
+              "example" : "Es gab sie nur noch in Zoos.",
+              "title" : "Nur noch: all that is left"
+            },
+            {
+              "body" : "„Zurückwerfen“ (to send back) splits in a main clause: the verb wirft stands second and zurück goes to the very end. Read the two parts together.",
+              "example" : "Ihr weißes Fell wirft das Sonnenlicht zurück.",
+              "title" : "Wirft … zurück: a verb in two parts"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es ist Dezember 2026, und die IUCN hat gute Neuigkeiten zur Roten Liste. Es geht um die Arabische Oryx, ein weißes Tier aus der Wüste.",
+            "Damals, in den 1970er-Jahren, gab es keine Oryx mehr in freier Natur. Es gab sie nur noch in Zoos. Aber Menschen hatten einen Plan. Dann, 1982, waren die ersten Zoo-Oryx im Oman frei.",
+            "Jetzt leben wieder mehr als 1.200 erwachsene Oryx in freier Natur. Ihr weißes Fell wirft das Sonnenlicht zurück. Die Oryx überlebt auch Hitze über 45 Grad.",
+            "Also macht sie auf der Liste einen Schritt weg von der Gefahr. Sie ist wieder zu Hause in der Wüste."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Most verbs build the Perfekt with haben (hat gegründet), but verbs of movement or change take sein: sind freigekommen, ist weggerückt. The participle goes to the end.",
+              "example" : "1982 sind die ersten Zoo-Oryx in der Wüste im Oman freigekommen.",
+              "title" : "Perfekt with sein: sind freigekommen"
+            },
+            {
+              "body" : "„Keine Oryx mehr“ means no oryx any more; „nur noch in Zoos“ names the one place where some were still left.",
+              "example" : "In den 1970er-Jahren gab es keine Oryx mehr in freier Natur, nur noch in Zoos.",
+              "title" : "Keine … mehr, nur noch: none left but"
+            },
+            {
+              "body" : "„Bis zu sechs Monate“ means six months at the most, or any time shorter than that.",
+              "example" : "Sie überleben Hitze über 45 Grad und bis zu sechs Monate Dürre.",
+              "title" : "Bis zu: a top limit"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Am 3. Dezember 2026 hatte die IUCN gute Neuigkeiten über die Arabische Oryx.",
+            "In den 1970er-Jahren gab es keine Oryx mehr in freier Natur, nur noch in Zoos.",
+            "Zum Glück hat ein Zoo in Arizona schon 1962 eine Herde mit nur neun Oryx gegründet. Die Oryx haben Jungtiere bekommen, und bald hatten auch andere Zoos Herden. 1982 sind die ersten Zoo-Oryx in der Wüste im Oman freigekommen.",
+            "Heute leben wieder mehr als 1.200 erwachsene Oryx in freier Natur. Ihr weißes Fell wirft das Sonnenlicht zurück. Sie überleben Hitze über 45 Grad und bis zu sechs Monate Dürre.",
+            "Deshalb ist die Oryx auf der Roten Liste einen Schritt von der Gefahr weggerückt. Sie ist wieder zu Hause in der Wüste."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Hatte“ or „war“ + participle puts one past event before another: the rescue began in 1962, before the oryx were gone from the wild in the 1970s. „Schon“ stresses that it came first.",
+              "example" : "Zum Glück hatte schon eine Rettungsaktion begonnen.",
+              "title" : "Plusquamperfekt: hatte schon begonnen"
+            },
+            {
+              "body" : "„Die“ points back to die Herde, even with words in between; the verb nannte goes to the end. „Man“ = people in general.",
+              "example" : "1962 hat der Zoo von Phoenix in Arizona eine Herde mit neun Oryx gegründet, die man „Weltherde“ nannte.",
+              "title" : "Relative clause: die man „Weltherde“ nannte"
+            },
+            {
+              "body" : "„Zu viel“ goes with things you can't count (zu viel Jagd, zu viel Sonne), „zu viele“ with plurals (zu viele Jäger). Both mean more than is safe or good.",
+              "example" : "In den 1970er-Jahren gab es nach zu viel Jagd keine Oryx mehr in freier Natur.",
+              "title" : "Zu viel + noun: more than is good"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Am 3. Dezember 2026 hat die IUCN ihre Rote Liste aktualisiert: Die Arabische Oryx, eine weiße Wüstenantilope, ist jetzt „potenziell gefährdet“ statt „gefährdet“.",
+            "In den 1970er-Jahren gab es nach zu viel Jagd keine Oryx mehr in freier Natur.",
+            "Zum Glück hatte schon eine Rettungsaktion begonnen. 1962 hat der Zoo von Phoenix in Arizona eine Herde mit neun Oryx gegründet, die man „Weltherde“ nannte. Ihre Jungtiere haben in anderen Zoos Herden aufgebaut, und 1982 ist die erste Gruppe im Oman freigekommen.",
+            "2011 ist die Oryx von „stark gefährdet“ zu „gefährdet“ gewechselt. Heute leben über 1.200 erwachsene Tiere in freier Natur. Sie sind für die Wüste gemacht: Ihr weißes Fell reflektiert die Sonne. Sie überleben Hitze über 45 Grad und bis zu sechs Monate Dürre.",
+            "Alles hat mit neun Zootieren angefangen. Jetzt ist die Oryx wieder zu Hause in der Wüste."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Verschwunden war“ looks back from a point in the past: the oryx had already vanished by the 1970s. In the relative clause the conjugated verb war goes to the very end.",
+              "example" : "Nicht schlecht für ein Tier, das nach Jahren unkontrollierter Jagd in den 1970er-Jahren aus der Wildnis verschwunden war.",
+              "title" : "Plusquamperfekt in a relative clause: verschwunden war"
+            },
+            {
+              "body" : "„Aushalten“ (to stand, to cope with) splits in a main clause: halten in second place, aus at the end, with everything they cope with in between.",
+              "example" : "Mit ihrem weißen Fell, das die Sonne reflektiert, halten sie Hitze über 45 Grad und bis zu sechs Monate Dürre aus.",
+              "title" : "Halten … aus: a separable verb around its object"
+            },
+            {
+              "body" : "„Nach Jahren unkontrollierter Jagd“ = after years of uncontrolled hunting. With no article, the adjective carries the genitive ending -er (feminine Jagd).",
+              "example" : "nach Jahren unkontrollierter Jagd",
+              "title" : "Genitive without an article: unkontrollierter Jagd"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Am 3. Dezember 2026 hat die IUCN ihre Rote Liste aktualisiert, und die Arabische Oryx, eine weiße Wüstenantilope, ist jetzt „potenziell gefährdet“ statt „gefährdet“.",
+            "Nicht schlecht für ein Tier, das nach Jahren unkontrollierter Jagd in den 1970er-Jahren aus der Wildnis verschwunden war.",
+            "Zum Glück hatte der Zoo von Phoenix in Arizona 1962 mit neun Tieren eine Herde gegründet, die später „Weltherde“ hieß. Ihre Jungtiere haben in anderen Zoos Herden aufgebaut, und 1982 ist die erste Gruppe im Oman freigekommen.",
+            "Die Oryx war das erste große Säugetier, das durch Zucht über Grenzen hinweg in die Wildnis zurückkam. 2011 hat sie es auf „gefährdet“ geschafft, und heute leben über 1.200 erwachsene Tiere in freier Natur.",
+            "Mit ihrem weißen Fell, das die Sonne reflektiert, halten sie Hitze über 45 Grad und bis zu sechs Monate Dürre aus. Dürren, Überweidung und neue Gebäude bleiben ein Problem. Aber ein Tier, das es einmal nur in Zoos gab, ist wieder zu Hause in der Wüste."
+          ]
+        }
+      ],
+      "summary" : "Im Dezember 2026 ist eine weiße Wüstenantilope, die es einmal nur in Zoos gab, noch einen Schritt weiter weg von der Gefahr gerückt.",
+      "title" : "Die Oryx ist wieder zu Hause",
+      "translationGroup" : "the-oryx-came-home"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-12-09",
+      "id" : "the-oryx-came-home-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "«En los años 70» opens a look at the past, so a few verbs move to the imperfect: hay → había, tiene → tenía, son → eran. With «Ahora» the story comes back to the present.",
+              "example" : "En los años 70, no había órices en libertad.",
+              "title" : "Había, tenía, eran: one short look back"
+            },
+            {
+              "body" : "«Así que» joins a cause and its result in one sentence: the fur is white, and because of that it reflects the sunlight.",
+              "example" : "Su pelaje es blanco, así que refleja la luz del sol.",
+              "title" : "Así que: so, as a result"
+            },
+            {
+              "body" : "«Poder» is followed by the plain infinitive, with no «a» or «de» in between: puede vivir (it can live).",
+              "example" : "El órice también puede vivir con más de 45 grados de calor.",
+              "title" : "Poder + infinitive: what something can do"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Estamos en diciembre de 2026. Y la Lista Roja de la UICN trae buenas noticias. Son para el órice de Arabia, un animal blanco del desierto.",
+            "En los años 70, no había órices en libertad. Solo había órices en los zoológicos. Pero la gente tenía un plan. Luego, en 1982, los primeros órices de zoológico eran libres en Omán.",
+            "Ahora, más de 1200 órices adultos viven otra vez en libertad. Su pelaje es blanco, así que refleja la luz del sol. El órice también puede vivir con más de 45 grados de calor.",
+            "Por eso, en la lista, está un paso más lejos del peligro. Y ahora está otra vez en casa, en el desierto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The pretérito tells finished events, one after another: a zoo started a herd (crear → creó), the oryx had young (tener → tuvieron), and in 1982 they went free.",
+              "example" : "Los órices tuvieron crías, y pronto otros zoológicos también crearon rebaños.",
+              "title" : "Pretérito: creó, tuvieron, quedaron"
+            },
+            {
+              "body" : "«Quedar» means to be left; «ya no quedaban» (imperfect, a state in the past) says that by then all of them were gone.",
+              "example" : "En los años 70 ya no quedaban órices en libertad, solo en los zoológicos.",
+              "title" : "Ya no quedaban: none left"
+            },
+            {
+              "body" : "«Volver a» + infinitive is the everyday way to say that something happens again: vuelve a estar = it is (there) again.",
+              "example" : "Vuelve a estar en casa, en el desierto.",
+              "title" : "Volver a + infinitive: again"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "El 3 de diciembre de 2026, la UICN dio buenas noticias sobre el órice de Arabia.",
+            "En los años 70 ya no quedaban órices en libertad, solo en los zoológicos.",
+            "Por suerte, ya en 1962, un zoológico de Arizona creó un rebaño con solo nueve órices. Los órices tuvieron crías, y pronto otros zoológicos también crearon rebaños. En 1982, los primeros órices de zoológico quedaron libres en el desierto de Omán.",
+            "Hoy, más de 1200 órices adultos viven otra vez en libertad. Su pelaje blanco refleja la luz del sol. Pueden aguantar más de 45 grados de calor y hasta seis meses de sequía.",
+            "Así que, en la Lista Roja, el órice quedó un paso más lejos del peligro. Vuelve a estar en casa, en el desierto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "«Había» + participle puts one past event before another: the rescue began in 1962, before the oryx were gone from the wild in the 1970s. «Ya» stresses that it came first.",
+              "example" : "Por suerte, ya había empezado un rescate.",
+              "title" : "Pluscuamperfecto: había empezado"
+            },
+            {
+              "body" : "After a comma, «el que / al que» adds extra information about the noun before it; «al que» because llamar takes «a» before what is named (llamar a algo…).",
+              "example" : "En 1962, el zoo de Phoenix, en Arizona, creó un rebaño con nueve órices, al que llamaron el «rebaño mundial».",
+              "title" : "Al que after a comma: extra information"
+            },
+            {
+              "body" : "«Pasar de X a Y» says something moves from one category or state to the next, like a step on a list.",
+              "example" : "En 2011, el órice pasó de En peligro a Vulnerable.",
+              "title" : "Pasar de … a …: from one state to another"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "El 3 de diciembre de 2026, la UICN actualizó su Lista Roja. El órice de Arabia, un antílope blanco del desierto, pasó de Vulnerable a Casi amenazado.",
+            "En los años 70, después de tanta caza, ya no quedaban órices en libertad.",
+            "Por suerte, ya había empezado un rescate. En 1962, el zoo de Phoenix, en Arizona, creó un rebaño con nueve órices, al que llamaron el «rebaño mundial». Con sus crías, otros zoos crearon rebaños nuevos, y en 1982 el primer grupo quedó en libertad en Omán.",
+            "En 2011, el órice pasó de En peligro a Vulnerable. Hoy, más de 1200 adultos viven en libertad. Están hechos para el desierto: su pelaje blanco refleja el sol. Y aguantan más de 45 grados de calor y sequías de hasta seis meses.",
+            "Todo empezó con nueve animales de zoo. Ahora el órice vuelve a estar en casa, en el desierto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The pluscuamperfecto looks back from a moment in the past: by the 1970s the oryx was already gone from the wild. «Ya» marks that it had happened before then.",
+              "example" : "Nada mal para un animal que en los años 70 ya había desaparecido de la naturaleza, después de años de caza sin control.",
+              "title" : "Había desaparecido: before a point in the past"
+            },
+            {
+              "body" : "«Acabaron formando» says what someone ended up doing later, as the next step in a story: the calves grew up and then started herds of their own.",
+              "example" : "Sus crías acabaron formando rebaños en otros zoos, y en 1982 el primer grupo quedó en libertad en Omán.",
+              "title" : "Acabar + gerund: how things turned out"
+            },
+            {
+              "body" : "«Seguir siendo» means to still be: the worry has not gone away. Spanish uses seguir + gerund where English says «still» + verb.",
+              "example" : "La sequía, el sobrepastoreo y las nuevas construcciones siguen siendo un problema.",
+              "title" : "Seguir + gerund: still the case"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "El 3 de diciembre de 2026, la UICN actualizó su Lista Roja, y el órice de Arabia, un antílope blanco del desierto, pasó de Vulnerable a Casi amenazado.",
+            "Nada mal para un animal que en los años 70 ya había desaparecido de la naturaleza, después de años de caza sin control.",
+            "Por suerte, ya en 1962, el zoo de Phoenix, en Arizona, había creado un rebaño con nueve animales, al que luego llamaron «rebaño mundial». Sus crías acabaron formando rebaños en otros zoos, y en 1982 el primer grupo quedó en libertad en Omán.",
+            "El órice se convirtió en el primer gran mamífero devuelto a la naturaleza gracias a la reproducción en zoos de varios países. En 2011 subió a Vulnerable, y hoy más de 1200 adultos viven en libertad.",
+            "Con un pelaje blanco que refleja el sol, aguantan más de 45 grados de calor y sequías de hasta seis meses. La sequía, el sobrepastoreo y las nuevas construcciones siguen siendo un problema. Pero un animal que antes solo se veía en los zoos está de vuelta en casa, en el desierto."
+          ]
+        }
+      ],
+      "summary" : "En diciembre de 2026, un antílope blanco del desierto que antes solo vivía en zoos se alejó un paso más del peligro.",
+      "title" : "El órice vuelve a casa",
+      "translationGroup" : "the-oryx-came-home"
+    },
+    {
+      "category" : "news",
+      "dateAdded" : "2026-12-09",
+      "id" : "the-oryx-came-home-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Negli anni '70\" (in the 1970s) opens a look at the past, so the verbs change for a moment: ci sono → c'erano, sono → erano, ha → aveva. Then \"Adesso\" brings the story back to the present.",
+              "example" : "Negli anni '70, non c'erano più orici in natura.",
+              "title" : "C'erano and erano: one short look back"
+            },
+            {
+              "body" : "Non goes before the verb and più after it: non c'erano più orici = there were no oryx any more. Più alone means \"more\", as in più di 1.200.",
+              "example" : "Negli anni '70, non c'erano più orici in natura.",
+              "title" : "Non… più: not any more"
+            },
+            {
+              "body" : "Può (from potere, can) is followed by the plain infinitive, with no word in between: può vivere = it can live.",
+              "example" : "L'orice può vivere anche con più di 45 gradi.",
+              "title" : "Potere + infinitive: what something can do"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo a dicembre 2026, e c'è una bella notizia sulla Lista Rossa dell'IUCN. Parla dell'orice d'Arabia: è bianco e vive nel deserto.",
+            "Negli anni '70, non c'erano più orici in natura. Gli unici orici erano negli zoo. Ma qualcuno aveva un piano. Poi, nel 1982, i primi orici degli zoo erano liberi in Oman.",
+            "Adesso più di 1.200 orici adulti vivono di nuovo in natura. Il pelo dell'orice è bianco e riflette la luce del sole. L'orice può vivere anche con più di 45 gradi.",
+            "Così, sulla Lista Rossa, l'orice è un passo più lontano dal pericolo. Ed è di nuovo a casa, nel deserto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Most verbs take avere (ha messo, hanno avuto). Verbs of movement or change, like tornare and nascere, take essere, and the participle agrees: i primi orici sono tornati, sono nate nuove mandrie.",
+              "example" : "Nel 1982 i primi orici degli zoo sono tornati liberi nel deserto dell'Oman.",
+              "title" : "Passato prossimo: avere or essere"
+            },
+            {
+              "body" : "Reflexive verbs always take essere in the passato prossimo: allontanarsi (to move away) → si è allontanato. The participle agrees with l'orice (masculine).",
+              "example" : "Così, sulla Lista Rossa, l'orice si è allontanato di un passo dal pericolo.",
+              "title" : "Reflexive verbs in the past: si è allontanato"
+            },
+            {
+              "body" : "Fino a sets a top limit: fino a sei mesi = up to six months, six at the most. Before a vowel it often becomes fino ad.",
+              "example" : "Resistono a più di 45 gradi e a siccità che durano fino a sei mesi.",
+              "title" : "Fino a: up to"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Il 3 dicembre 2026 l'IUCN ha dato una bella notizia sull'orice d'Arabia.",
+            "Negli anni '70 in natura non c'erano più orici: c'erano solo negli zoo.",
+            "Per fortuna, nel 1962 uno zoo in Arizona ha messo insieme una mandria con solo nove orici. Gli orici hanno avuto dei piccoli, e presto sono nate nuove mandrie anche in altri zoo. Nel 1982 i primi orici degli zoo sono tornati liberi nel deserto dell'Oman.",
+            "Oggi più di 1.200 orici adulti vivono di nuovo in natura. Il loro pelo bianco riflette la luce del sole. Resistono a più di 45 gradi e a siccità che durano fino a sei mesi.",
+            "Così, sulla Lista Rossa, l'orice si è allontanato di un passo dal pericolo. È di nuovo a casa, nel deserto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Imperfect of essere or avere + past participle puts one past event before another: the rescue began in 1962, before the oryx were gone from the wild. Già (already) stresses that it came first.",
+              "example" : "Per fortuna, un salvataggio era già cominciato.",
+              "title" : "Trapassato prossimo: era già cominciato"
+            },
+            {
+              "body" : "After a comma, che adds extra information about the noun before it, and the sentence still works without it. Here che is the object: tutti chiamavano così la mandria di nove orici.",
+              "example" : "Nel 1962 lo zoo di Phoenix, in Arizona, ha messo insieme una mandria di nove orici, che tutti chiamavano la «mandria mondiale» (World Herd).",
+              "title" : "Che after a comma: extra information"
+            },
+            {
+              "body" : "Troppo agrees with its noun like an adjective: troppa caccia (feminine), troppi cacciatori (masculine plural). It means more than is safe or good.",
+              "example" : "Negli anni '70, dopo troppa caccia, in natura non c'erano più orici.",
+              "title" : "Troppo + noun: more than is good"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Il 3 dicembre 2026 l'IUCN ha aggiornato la sua Lista Rossa. L'orice d'Arabia, un'antilope bianca del deserto, è passato da «Vulnerabile» a «Quasi minacciata».",
+            "Negli anni '70, dopo troppa caccia, in natura non c'erano più orici.",
+            "Per fortuna, un salvataggio era già cominciato. Nel 1962 lo zoo di Phoenix, in Arizona, ha messo insieme una mandria di nove orici, che tutti chiamavano la «mandria mondiale» (World Herd). Dai loro piccoli sono nate nuove mandrie in altri zoo, e nel 1982 il primo gruppo è tornato libero in Oman.",
+            "Nel 2011 l'orice è passato da «In pericolo» a «Vulnerabile». Oggi in natura vivono più di 1.200 orici adulti. Sono fatti per il deserto: il loro pelo bianco riflette il sole. E resistono a un caldo di oltre 45 gradi e a siccità lunghe fino a sei mesi.",
+            "Tutto è cominciato con nove animali di zoo. Ora l'orice è di nuovo a casa, nel deserto."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The trapassato looks back from a point in the past: negli anni '70 era già scomparso = by the 1970s it had already vanished. Scomparire takes essere, so the participle agrees with un'antilope: scomparsa.",
+              "example" : "Non male per un'antilope che negli anni '70 era già scomparsa in natura, dopo anni di caccia senza controllo.",
+              "title" : "Trapassato prossimo with a time: era già scomparso"
+            },
+            {
+              "body" : "Grazie a + noun gives the cause of something good: grazie a un allevamento = thanks to breeding. Before the article it joins up: grazie al, grazie all', grazie alla.",
+              "example" : "L'orice è diventato il primo grande mammifero tornato in natura grazie a un allevamento portato avanti da più paesi insieme.",
+              "title" : "Grazie a: thanks to"
+            },
+            {
+              "body" : "A past participle can follow a noun and replace a whole passive clause: una mandria… poi chiamata «mandria mondiale» = a herd that was later called the World Herd. It agrees like an adjective.",
+              "example" : "Per fortuna, nel 1962 lo zoo di Phoenix, in Arizona, aveva messo insieme una mandria di nove animali, poi chiamata «mandria mondiale» (World Herd).",
+              "title" : "Past participle after a noun: poi chiamata"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Il 3 dicembre 2026 l'IUCN ha aggiornato la sua Lista Rossa, e l'orice d'Arabia, un'antilope bianca del deserto, è passato da «Vulnerabile» a «Quasi minacciata».",
+            "Non male per un'antilope che negli anni '70 era già scomparsa in natura, dopo anni di caccia senza controllo.",
+            "Per fortuna, nel 1962 lo zoo di Phoenix, in Arizona, aveva messo insieme una mandria di nove animali, poi chiamata «mandria mondiale» (World Herd). Dai loro piccoli sono nate nuove mandrie in altri zoo, e nel 1982 il primo gruppo è tornato libero in Oman.",
+            "L'orice è diventato il primo grande mammifero tornato in natura grazie a un allevamento portato avanti da più paesi insieme. Nel 2011 è salito a «Vulnerabile», e oggi in natura vivono più di 1.200 adulti.",
+            "Con il loro pelo bianco che riflette il sole, resistono a un caldo di oltre 45 gradi e a siccità lunghe fino a sei mesi. La siccità, il sovrapascolo e le nuove costruzioni preoccupano ancora. Ma una specie che un tempo si trovava solo negli zoo è di nuovo a casa, nel deserto."
+          ]
+        }
+      ],
+      "summary" : "A dicembre 2026 un'antilope bianca del deserto, che un tempo viveva solo negli zoo, si è allontanata di un altro passo dal pericolo.",
+      "title" : "L'orice è tornato a casa",
+      "translationGroup" : "the-oryx-came-home"
     }
   ]
 }
