@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 56,
-  "generatedAt" : "2026-12-09",
+  "contentVersion" : 57,
+  "generatedAt" : "2026-12-11",
   "glossary" : {
     "english" : [
       {
@@ -1493,9 +1493,9 @@
         "forms" : [
           "couple"
         ],
-        "note" : "As in \"a couple of hours.\"",
+        "note" : "As in \"a couple of hours\"; \"a young couple\" = two young people together.",
         "pos" : "noun",
-        "translation" : "two, a small number"
+        "translation" : "two, a small number; two people in love or married"
       },
       {
         "forms" : [
@@ -3781,9 +3781,9 @@
           "long",
           "longer"
         ],
-        "note" : "\"Longer\" is the comparative.",
+        "note" : "\"Longer\" is the comparative; \"she no longer has it\" = she doesn't have it any more.",
         "pos" : "adjective",
-        "translation" : "great in length or time"
+        "translation" : "great in length or time; (no longer) not any more"
       },
       {
         "forms" : [
@@ -8143,9 +8143,9 @@
         "forms" : [
           "watch"
         ],
-        "note" : "Stronger than \"see\" — done on purpose.",
+        "note" : "Stronger than \"see\" — done on purpose. As a noun, a watch tells the time: a gold watch, a pocket watch.",
         "pos" : "verb",
-        "translation" : "to look at carefully over time"
+        "translation" : "to look at carefully over time; (a watch) a small clock you wear or carry"
       },
       {
         "forms" : [
@@ -13695,9 +13695,9 @@
           "love",
           "loved"
         ],
-        "note" : "Cared deeply for.",
+        "note" : "Cared deeply for; \"the best gift is love\" uses the noun.",
         "pos" : "verb",
-        "translation" : "past tense of love"
+        "translation" : "to like very much; (noun) a warm, deep feeling for someone; loved = past tense"
       },
       {
         "forms" : [
@@ -14181,9 +14181,9 @@
           "present",
           "presents"
         ],
-        "note" : "Also a verb meaning \"gives.\"",
+        "note" : "As a noun, a present is a gift: Christmas presents. Also a verb meaning \"gives.\"",
         "pos" : "adjective",
-        "translation" : "here now; gives"
+        "translation" : "here now; a gift (a present, presents); gives"
       },
       {
         "forms" : [
@@ -16939,9 +16939,9 @@
         "forms" : [
           "admired"
         ],
-        "note" : "As in \"one of the most admired writers.\"",
+        "note" : "As in \"one of the most admired writers\"; \"combs she'd admired\" = combs she had looked at and loved.",
         "pos" : "adjective",
-        "translation" : "highly respected"
+        "translation" : "highly respected; looked at with pleasure (past of admire)"
       },
       {
         "forms" : [
@@ -17889,11 +17889,12 @@
         "forms" : [
           "save",
           "saved",
-          "saves"
+          "saves",
+          "saving"
         ],
         "note" : "He/she/it form of \"save.\"",
         "pos" : "verb",
-        "translation" : "keeps from harm"
+        "translation" : "keeps from harm; keeps (money) for later"
       },
       {
         "forms" : [
@@ -18182,7 +18183,7 @@
         ],
         "note" : "The most common blood group in most populations; the letter, not the number zero.",
         "pos" : "noun",
-        "translation" : "O (blood group)"
+        "translation" : "O (blood group); (O. Henry) the initial of a writer's pen name"
       },
       {
         "forms" : [
@@ -18496,6 +18497,7 @@
       },
       {
         "forms" : [
+          "cried",
           "cries",
           "crying"
         ],
@@ -19710,9 +19712,9 @@
         "forms" : [
           "paper"
         ],
-        "note" : "\"The colour of old paper\" = yellowish.",
+        "note" : "\"The colour of old paper\" = yellowish; \"a story in the paper\" = in the newspaper.",
         "pos" : "noun",
-        "translation" : "thin material for writing on"
+        "translation" : "thin material for writing on; a newspaper"
       },
       {
         "forms" : [
@@ -29587,7 +29589,7 @@
         ],
         "note" : "Italian di + la, \"of the\", in the name Accademia della Crusca.",
         "pos" : "other",
-        "translation" : "of the (Italian)"
+        "translation" : "of the (Italian); (Della) a woman's name"
       },
       {
         "forms" : [
@@ -35692,6 +35694,152 @@
         "note" : "Past tense of \"vanish\"; it sounds a little stronger and more sudden than \"disappeared\".",
         "pos" : "verb",
         "translation" : "disappeared completely"
+      },
+      {
+        "forms" : [
+          "1905"
+        ],
+        "note" : "A year, read \"nineteen oh five\".",
+        "pos" : "number",
+        "translation" : "1905"
+      },
+      {
+        "forms" : [
+          "87"
+        ],
+        "note" : "Read \"eighty-seven\": \"one dollar and 87 cents\" is $1.87.",
+        "pos" : "number",
+        "translation" : "87"
+      },
+      {
+        "forms" : [
+          "dollar",
+          "dollars"
+        ],
+        "note" : "Written $: \"one dollar\", \"20 dollars\"; a dollar in 1905 bought far more than today.",
+        "pos" : "noun",
+        "translation" : "the money of the United States; 100 cents"
+      },
+      {
+        "forms" : [
+          "cents"
+        ],
+        "note" : "One cent, two cents: 100 cents make a dollar.",
+        "pos" : "noun",
+        "translation" : "coins worth one hundredth of a dollar"
+      },
+      {
+        "forms" : [
+          "eighty-seven"
+        ],
+        "note" : "Tens and units take a hyphen when written as words: eighty-seven, twenty-one.",
+        "pos" : "number",
+        "translation" : "87"
+      },
+      {
+        "forms" : [
+          "jim"
+        ],
+        "note" : "The short, friendly form of James.",
+        "pos" : "other",
+        "translation" : "Jim, a man's name"
+      },
+      {
+        "forms" : [
+          "jim's"
+        ],
+        "note" : "'s after a name shows who something belongs to: Jim's watch = the watch of Jim.",
+        "pos" : "other",
+        "translation" : "Jim's, belonging to Jim"
+      },
+      {
+        "forms" : [
+          "chain"
+        ],
+        "note" : "A watch chain fixes a pocket watch to your clothes.",
+        "pos" : "noun",
+        "translation" : "a line of small metal rings joined together"
+      },
+      {
+        "forms" : [
+          "combs"
+        ],
+        "note" : "The b is silent: \"comb\" rhymes with \"home\"; one comb, two combs.",
+        "pos" : "noun",
+        "translation" : "small hair pieces with teeth, for holding hair in place or tidying it"
+      },
+      {
+        "forms" : [
+          "gift",
+          "gifts"
+        ],
+        "note" : "\"Gift\" is a little more formal than \"present\"; both are everyday words at Christmas.",
+        "pos" : "noun",
+        "translation" : "a present, something you give"
+      },
+      {
+        "forms" : [
+          "stares"
+        ],
+        "note" : "People stare in surprise or shock: \"he stares at her\"; stronger than \"looks\".",
+        "pos" : "verb",
+        "translation" : "looks at something for a long time without moving the eyes"
+      },
+      {
+        "forms" : [
+          "wonder"
+        ],
+        "note" : "\"No wonder\" starts a sentence when the result is easy to understand: no wonder they love it.",
+        "pos" : "noun",
+        "translation" : "surprise; (no wonder) it's not surprising"
+      },
+      {
+        "forms" : [
+          "knee-length"
+        ],
+        "note" : "A compound with a hyphen before a noun: knee-length hair, a knee-length coat.",
+        "pos" : "adjective",
+        "translation" : "long enough to reach the knees"
+      },
+      {
+        "forms" : [
+          "platinum"
+        ],
+        "note" : "Here used like an adjective: a platinum chain = a chain made of platinum.",
+        "pos" : "noun",
+        "translation" : "a precious silver-white metal"
+      },
+      {
+        "forms" : [
+          "package"
+        ],
+        "note" : "\"Pulls out a package\" = takes a wrapped present out of his coat.",
+        "pos" : "noun",
+        "translation" : "a small parcel, something wrapped in paper"
+      },
+      {
+        "forms" : [
+          "tortoiseshell"
+        ],
+        "note" : "Said TOR-tus-shell; combs and glasses were made of it a century ago.",
+        "pos" : "noun",
+        "translation" : "made of the shell of a sea turtle, brown and gold"
+      },
+      {
+        "forms" : [
+          "silly"
+        ],
+        "note" : "A soft, friendly word: \"presents are silly\" = presents don't really matter.",
+        "pos" : "adjective",
+        "translation" : "a bit stupid, not serious"
+      },
+      {
+        "forms" : [
+          "reread"
+        ],
+        "note" : "Re- means again: reread, rewrite, rethink; the past is also \"reread\", said \"red\".",
+        "pos" : "verb",
+        "translation" : "to read again"
       }
     ],
     "french" : [
@@ -35882,9 +36030,9 @@
         "forms" : [
           "entre"
         ],
-        "note" : "Describes something located between two or more things.",
+        "note" : "Describes something located between two or more things; « Jim entre » = Jim comes in (entrer).",
         "pos" : "preposition",
-        "translation" : "between"
+        "translation" : "between; (entrer) comes in, enters"
       },
       {
         "forms" : [
@@ -38487,7 +38635,8 @@
       },
       {
         "forms" : [
-          "hérité"
+          "hérité",
+          "héritée"
         ],
         "note" : "Past participle of hériter.",
         "pos" : "verb",
@@ -43170,9 +43319,9 @@
         "forms" : [
           "fixe"
         ],
-        "note" : "Unmoving.",
+        "note" : "Unmoving; « il la fixe » = he stares at her.",
         "pos" : "adjective",
-        "translation" : "fixed, steady"
+        "translation" : "fixed, steady; (fixer) stares at"
       },
       {
         "forms" : [
@@ -46505,7 +46654,8 @@
       },
       {
         "forms" : [
-          "fier"
+          "fier",
+          "fiers"
         ],
         "note" : "\"Fier de son travail\" (proud of its work).",
         "pos" : "adjective",
@@ -48109,7 +48259,7 @@
         ],
         "note" : "Compter, ils/elles form; also \"matter\" figuratively.",
         "pos" : "verb",
-        "translation" : "count"
+        "translation" : "count; matter"
       },
       {
         "forms" : [
@@ -50506,9 +50656,9 @@
         "forms" : [
           "offert"
         ],
-        "note" : "Past participle of offrir.",
+        "note" : "Past participle of offrir: « il lui a offert des peignes » = he gave her combs as a present.",
         "pos" : "verb",
-        "translation" : "offered"
+        "translation" : "offered; given (as a present)"
       },
       {
         "forms" : [
@@ -53147,9 +53297,9 @@
         "forms" : [
           "cents"
         ],
-        "note" : "Plural of \"cent.\"",
+        "note" : "Plural of \"cent\"; « 87 cents » in a story set in New York are US cents.",
         "pos" : "number",
-        "translation" : "hundred"
+        "translation" : "hundred; (US money) cents, hundredths of a dollar"
       },
       {
         "forms" : [
@@ -58644,9 +58794,9 @@
           "rentra",
           "rentre"
         ],
-        "note" : "Rentrer, present tense.",
+        "note" : "Rentrer, present tense: « Jim rentre » = Jim comes home.",
         "pos" : "verb",
-        "translation" : "brings in"
+        "translation" : "brings in; comes (back) home"
       },
       {
         "forms" : [
@@ -60818,7 +60968,7 @@
         "gender" : "masculine",
         "note" : "La lettre, pas le chiffre zéro.",
         "pos" : "noun",
-        "translation" : "O (blood group)"
+        "translation" : "O (blood group); (O. Henry) the initial of a writer's pen name"
       },
       {
         "forms" : [
@@ -62209,7 +62359,8 @@
         "forms" : [
           "pleurant",
           "pleure",
-          "pleurer"
+          "pleurer",
+          "pleuré"
         ],
         "note" : "Présent de « pleurer ».",
         "pos" : "verb",
@@ -66735,6 +66886,7 @@
       },
       {
         "forms" : [
+          "renoncer",
           "renoncé",
           "renonça"
         ],
@@ -71970,7 +72122,8 @@
       },
       {
         "forms" : [
-          "sage"
+          "sage",
+          "sages"
         ],
         "note" : "« Le plus sage » = the wisest; « sage » also means well-behaved for a child.",
         "pos" : "adjective",
@@ -75911,7 +76064,7 @@
         ],
         "note" : "Italian di + la, in the name Accademia della Crusca.",
         "pos" : "other",
-        "translation" : "of the (Italian)"
+        "translation" : "of the (Italian); (Della) a woman's name"
       },
       {
         "forms" : [
@@ -83357,7 +83510,8 @@
       },
       {
         "forms" : [
-          "admirer"
+          "admirer",
+          "admirés"
         ],
         "note" : "Infinitive after pour: pour admirer la vue = to take in the view.",
         "pos" : "verb",
@@ -83828,6 +83982,184 @@
         "note" : "Past participle of réintroduire: an animal « réintroduit dans la nature » is brought back to the wild.",
         "pos" : "verb",
         "translation" : "reintroduced, brought back"
+      },
+      {
+        "forms" : [
+          "1905"
+        ],
+        "note" : "Said « mille neuf cent cinq » (or « dix-neuf cent cinq »).",
+        "pos" : "number",
+        "translation" : "1905"
+      },
+      {
+        "forms" : [
+          "new-yorkais"
+        ],
+        "note" : "Adjectives of place take no capital in French: un journal new-yorkais = a New York paper.",
+        "pos" : "adjective",
+        "translation" : "from New York, New York's"
+      },
+      {
+        "forms" : [
+          "cadeau",
+          "cadeaux"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural in -x: un cadeau, des cadeaux; faire un cadeau = to give a present.",
+        "pos" : "noun",
+        "translation" : "present, gift"
+      },
+      {
+        "forms" : [
+          "jim"
+        ],
+        "note" : "Short for James; French says it the English way, « Djim ».",
+        "pos" : "other",
+        "translation" : "Jim (a man's name)"
+      },
+      {
+        "forms" : [
+          "dollar",
+          "dollars"
+        ],
+        "gender" : "masculine",
+        "note" : "The final r is said: « dol-lar »; un dollar, 20 dollars.",
+        "pos" : "noun",
+        "translation" : "dollar(s)"
+      },
+      {
+        "forms" : [
+          "87"
+        ],
+        "note" : "Said « quatre-vingt-sept »: 4 × 20 + 7.",
+        "pos" : "number",
+        "translation" : "87"
+      },
+      {
+        "forms" : [
+          "chaîne"
+        ],
+        "gender" : "feminine",
+        "note" : "Une chaîne de montre = a watch chain; the î keeps the memory of an old s (Latin catena).",
+        "pos" : "noun",
+        "translation" : "chain"
+      },
+      {
+        "forms" : [
+          "peignes"
+        ],
+        "gender" : "masculine",
+        "note" : "Un peigne, des peignes; peigner = to comb.",
+        "pos" : "noun",
+        "translation" : "combs"
+      },
+      {
+        "forms" : [
+          "deux-là"
+        ],
+        "note" : "« Ces deux-là » points at two people already named, a little warmly: those two.",
+        "pos" : "pronoun",
+        "translation" : "those two"
+      },
+      {
+        "forms" : [
+          "d'o"
+        ],
+        "note" : "De + O. Henry: « une histoire d'O. Henry » = a story by O. Henry; de becomes d' before a vowel sound.",
+        "pos" : "other",
+        "translation" : "of O. (initial)"
+      },
+      {
+        "forms" : [
+          "quatre-vingt-sept"
+        ],
+        "note" : "French counts 80 as « quatre-vingts » (4 × 20), so 87 = quatre-vingt-sept, with hyphens and no s.",
+        "pos" : "number",
+        "translation" : "eighty-seven"
+      },
+      {
+        "forms" : [
+          "couple"
+        ],
+        "gender" : "masculine",
+        "note" : "Un jeune couple = a young couple; masculine even for two people of any gender.",
+        "pos" : "noun",
+        "translation" : "couple"
+      },
+      {
+        "forms" : [
+          "sunday"
+        ],
+        "note" : "Part of the English name of the paper, the New York Sunday World.",
+        "pos" : "other",
+        "translation" : "(English) Sunday"
+      },
+      {
+        "forms" : [
+          "d'économies"
+        ],
+        "note" : "De + économies: « après des mois d'économies » = after months of saving.",
+        "pos" : "other",
+        "translation" : "of savings, of saving"
+      },
+      {
+        "forms" : [
+          "jusqu'aux"
+        ],
+        "note" : "Jusqu'à + les: des cheveux longs jusqu'aux genoux = hair down to the knees.",
+        "pos" : "preposition",
+        "translation" : "down to the, up to the"
+      },
+      {
+        "forms" : [
+          "platine"
+        ],
+        "gender" : "masculine",
+        "note" : "Une chaîne en platine = a platinum chain; en + material says what a thing is made of.",
+        "pos" : "noun",
+        "translation" : "platinum"
+      },
+      {
+        "forms" : [
+          "écaille"
+        ],
+        "gender" : "feminine",
+        "note" : "Des peignes en écaille = tortoiseshell combs.",
+        "pos" : "noun",
+        "translation" : "tortoiseshell; a scale (of a fish)"
+      },
+      {
+        "forms" : [
+          "vitrine"
+        ],
+        "gender" : "feminine",
+        "note" : "Dans une vitrine = in a shop window; faire du lèche-vitrine = to go window-shopping.",
+        "pos" : "noun",
+        "translation" : "shop window"
+      },
+      {
+        "forms" : [
+          "idiots"
+        ],
+        "note" : "Plural of idiot; in speech it is softer than in English: c'est idiot = it's silly.",
+        "pos" : "adjective",
+        "translation" : "silly, stupid"
+      },
+      {
+        "forms" : [
+          "relise"
+        ],
+        "note" : "Subjunctive of relire (to read again), after pas étonnant que: qu'on la relise = that people reread it.",
+        "pos" : "verb",
+        "translation" : "(that one) reread"
+      },
+      {
+        "forms" : [
+          "inutilisables"
+        ],
+        "note" : "In- + utilisable: that you can't use. Inutile = useless, of no use.",
+        "pos" : "adjective",
+        "translation" : "unusable"
       }
     ],
     "german" : [
@@ -85717,9 +86049,14 @@
           "gibt",
           "gibt's"
         ],
-        "note" : "Geben (to give), \"er/sie/es\" form — \"es gibt\" means \"there is/are.\" Separable: … dazu = dazugeben, to add; „Dann gibt er Tomaten und Gemüsebrühe dazu“ = then he adds tomatoes and stock.",
+        "note" : "Geben (to give), \"er/sie/es\" form — \"es gibt\" means \"there is/are.\" Separable: … dazu = dazugeben, to add; „Dann gibt er Tomaten und Gemüsebrühe dazu“ = then he adds tomatoes and stock; … aus = ausgeben, to spend (money); „gibt 21 für eine Uhrkette aus“ = spends 21 on a watch chain.",
         "pos" : "verb",
         "separable" : [
+          {
+            "particle" : "aus",
+            "translation" : "to spend (money)",
+            "verb" : "ausgeben"
+          },
           {
             "particle" : "dazu",
             "translation" : "to add",
@@ -86768,7 +87105,7 @@
             "verb" : "zurücklassen"
           }
         ],
-        "translation" : "lets, leaves; (lässt … gelten) accepts"
+        "translation" : "lets, leaves; (lässt sich … abschneiden) has … cut off; (lässt … gelten) accepts"
       },
       {
         "forms" : [
@@ -86914,9 +87251,9 @@
           "gemeint",
           "meint"
         ],
-        "note" : "Meinen (to mean/think), \"er/sie/es\" form.",
+        "note" : "Meinen (to mean/think), \"er/sie/es\" form; gemeint is the Partizip II: „hat nicht gemeint“ = didn't mean.",
         "pos" : "verb",
-        "translation" : "means, thinks"
+        "translation" : "means, thinks; (gemeint) meant"
       },
       {
         "forms" : [
@@ -89216,13 +89553,18 @@
         "forms" : [
           "zieht"
         ],
-        "note" : "Ziehen (to pull/move), \"er/sie/es\" form — \"zieht weiter\" (moves on); „rundherum zieht sich ein Markt“ = a market runs all the way around it. Separable: … auf = aufziehen, to gather, to roll in (of a storm); „Im Sommer zieht ein Sturm auf“ = in summer a storm rolls in.",
+        "note" : "Ziehen (to pull/move), \"er/sie/es\" form — \"zieht weiter\" (moves on); „rundherum zieht sich ein Markt“ = a market runs all the way around it. Separable: … auf = aufziehen, to gather, to roll in (of a storm); „Im Sommer zieht ein Sturm auf“ = in summer a storm rolls in; … heraus = herausziehen, to pull out; „zieht ein Päckchen heraus“ = pulls out a package.",
         "pos" : "verb",
         "separable" : [
           {
             "particle" : "auf",
             "translation" : "to gather, to roll in (of a storm)",
             "verb" : "aufziehen"
+          },
+          {
+            "particle" : "heraus",
+            "translation" : "to pull out",
+            "verb" : "herausziehen"
           }
         ],
         "translation" : "moves, pulls; (sich ziehen) runs, stretches (around something)"
@@ -91443,7 +91785,7 @@
           "kommst",
           "kommt"
         ],
-        "note" : "Present tense of kommen. Separable: … heraus = herauskommen, to come out; … hinein = hineinkommen, to go in; … wieder = wiederkommen, to come back; … zurück = zurückkommen, to come back; „die Energie kommt zurück“ = the energy comes back; … an = ankommen, to arrive; „Diesmal kommt der Brief an“ = this time the letter arrives; … dazu = dazukommen, to be added; „Das Salz kommt am Ende dazu“ = the salt goes in at the end.",
+        "note" : "Present tense of kommen. Separable: … heraus = herauskommen, to come out; … hinein = hineinkommen, to go in; … wieder = wiederkommen, to come back; … zurück = zurückkommen, to come back; „die Energie kommt zurück“ = the energy comes back; … an = ankommen, to arrive; „Diesmal kommt der Brief an“ = this time the letter arrives; … dazu = dazukommen, to be added; „Das Salz kommt am Ende dazu“ = the salt goes in at the end; … herein = hereinkommen, to come in; „Jim kommt herein“ = Jim comes in.",
         "pos" : "verb",
         "separable" : [
           {
@@ -91460,6 +91802,11 @@
             "particle" : "heraus",
             "translation" : "to come out",
             "verb" : "herauskommen"
+          },
+          {
+            "particle" : "herein",
+            "translation" : "to come in",
+            "verb" : "hereinkommen"
           },
           {
             "particle" : "hinein",
@@ -92457,6 +92804,7 @@
         "forms" : [
           "schön",
           "schöner",
+          "schönste",
           "schönsten"
         ],
         "note" : "Also used as an intensifier, like \"schön dick\" (nice and thick).",
@@ -99777,9 +100125,9 @@
           "uhr"
         ],
         "gender" : "feminine",
-        "note" : "\"Um sieben Uhr\" = at seven o'clock.",
+        "note" : "\"Um sieben Uhr\" = at seven o'clock; „eine goldene Uhr“ = a gold watch.",
         "pos" : "noun",
-        "translation" : "clock; o'clock"
+        "translation" : "clock, watch; o'clock"
       },
       {
         "forms" : [
@@ -99882,7 +100230,8 @@
       },
       {
         "forms" : [
-          "vater"
+          "vater",
+          "vaters"
         ],
         "gender" : "masculine",
         "note" : "A male parent.",
@@ -104036,10 +104385,18 @@
       {
         "forms" : [
           "starren",
+          "starrt",
           "starten"
         ],
-        "note" : "Infinitives.",
+        "note" : "Infinitives. Separable: … an = anstarren, to stare at; „Jim starrt sie an“ = Jim stares at her.",
         "pos" : "verb",
+        "separable" : [
+          {
+            "particle" : "an",
+            "translation" : "to stare at",
+            "verb" : "anstarren"
+          }
+        ],
         "translation" : "to stare; to start"
       },
       {
@@ -107129,9 +107486,9 @@
           "männer"
         ],
         "gender" : "masculine",
-        "note" : "Mann and its genitive form.",
+        "note" : "Mann and its genitive form; with a possessive it often means husband: „ihr Mann“.",
         "pos" : "noun",
-        "translation" : "man / man's"
+        "translation" : "man / man's; (ihr Mann) her husband"
       },
       {
         "forms" : [
@@ -107342,7 +107699,8 @@
       },
       {
         "forms" : [
-          "nutzlos"
+          "nutzlos",
+          "nutzlose"
         ],
         "note" : "\"Niemand ist nutzlos\" = no one is useless.",
         "pos" : "adjective",
@@ -108710,6 +109068,7 @@
       },
       {
         "forms" : [
+          "zeitung",
           "zeitungen"
         ],
         "gender" : "feminine",
@@ -108866,7 +109225,7 @@
         "gender" : "neuter",
         "note" : "Der Buchstabe, nicht die Null.",
         "pos" : "noun",
-        "translation" : "O (blood group)"
+        "translation" : "O (blood group); (O. Henry) the initial of a writer's pen name"
       },
       {
         "forms" : [
@@ -109789,6 +110148,7 @@
       {
         "forms" : [
           "jung",
+          "junges",
           "jüngste",
           "jüngsten"
         ],
@@ -110860,6 +111220,7 @@
       },
       {
         "forms" : [
+          "geweint",
           "weint"
         ],
         "note" : "Präsens von „weinen\".",
@@ -112342,9 +112703,9 @@
           "wunder"
         ],
         "gender" : "neuter",
-        "note" : "Das Wunder, plural Wunder: „nicht auf ein Wunder warten“ = not to wait for a miracle.",
+        "note" : "Das Wunder, plural Wunder: „nicht auf ein Wunder warten“ = not to wait for a miracle; „Kein Wunder, dass …“ = no wonder …",
         "pos" : "noun",
-        "translation" : "miracle"
+        "translation" : "miracle; (kein Wunder) no wonder"
       },
       {
         "forms" : [
@@ -119621,6 +119982,7 @@
       },
       {
         "forms" : [
+          "kauf",
           "kaufen"
         ],
         "note" : "Infinitive after the modal „konnte“, at the end of the clause: „Magermilch kaufen konnte“.",
@@ -125583,7 +125945,7 @@
         ],
         "note" : "Italian di + la, in the name Accademia della Crusca.",
         "pos" : "other",
-        "translation" : "of the (Italian)"
+        "translation" : "of the (Italian); (Della) a woman's name"
       },
       {
         "forms" : [
@@ -125882,6 +126244,7 @@
       },
       {
         "forms" : [
+          "verzichten",
           "verzichtet"
         ],
         "note" : "From verzichten auf (to do without): „Palermo verzichtet auf Brot“ = Palermo goes without bread.",
@@ -134821,6 +135184,261 @@
         "note" : "Die Rettungsaktion (Rettung + s + Aktion): an organised effort to save people or animals; „eine Rettungsaktion hatte schon begonnen“ = a rescue had already begun.",
         "pos" : "noun",
         "translation" : "rescue (operation)"
+      },
+      {
+        "forms" : [
+          "1905"
+        ],
+        "note" : "Said „neunzehnhundertfünf“: „im Dezember 1905“ = in December 1905.",
+        "pos" : "number",
+        "translation" : "1905"
+      },
+      {
+        "forms" : [
+          "yorker"
+        ],
+        "note" : "Town names + -er make an adjective that never changes: eine New Yorker Zeitung, der Berliner Bahnhof.",
+        "pos" : "adjective",
+        "translation" : "New York (as an adjective)"
+      },
+      {
+        "forms" : [
+          "geschenk",
+          "geschenke"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Geschenk, plural die Geschenke; ein Geschenk machen = to give a present.",
+        "pos" : "noun",
+        "translation" : "present, gift"
+      },
+      {
+        "forms" : [
+          "jim"
+        ],
+        "note" : "Short for James; German says it the English way, „Dschim“.",
+        "pos" : "other",
+        "translation" : "Jim (a man's name)"
+      },
+      {
+        "forms" : [
+          "jims"
+        ],
+        "note" : "German marks the owner with -s and no apostrophe: Jims Uhr = Jim's watch.",
+        "pos" : "other",
+        "translation" : "Jim's"
+      },
+      {
+        "forms" : [
+          "dollar"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Dollar; after a number it stays singular: 20 Dollar.",
+        "pos" : "noun",
+        "translation" : "dollar(s)"
+      },
+      {
+        "forms" : [
+          "87"
+        ],
+        "note" : "Said „siebenundachtzig“: German says the units first, seven-and-eighty.",
+        "pos" : "number",
+        "translation" : "87"
+      },
+      {
+        "forms" : [
+          "cent"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Cent, a hundredth of a dollar or euro; after a number it stays singular: 87 Cent.",
+        "pos" : "noun",
+        "translation" : "cent(s)"
+      },
+      {
+        "forms" : [
+          "kette"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Kette, plural die Ketten; eine Kette für die Uhr = a watch chain.",
+        "pos" : "noun",
+        "translation" : "chain; necklace"
+      },
+      {
+        "forms" : [
+          "uhrkette"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Uhrkette = Uhr (watch) + Kette (chain): it holds a pocket watch.",
+        "pos" : "noun",
+        "translation" : "watch chain"
+      },
+      {
+        "forms" : [
+          "kämme"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Kamm, plural die Kämme (with an umlaut).",
+        "pos" : "noun",
+        "translation" : "combs"
+      },
+      {
+        "forms" : [
+          "weisesten"
+        ],
+        "note" : "Weise (wise) → weiser → am weisesten; „die Weisesten von allen“ = the wisest of all.",
+        "pos" : "adjective",
+        "translation" : "wisest"
+      },
+      {
+        "forms" : [
+          "sonntagszeitung"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Sonntagszeitung = Sonntag + s + Zeitung: a paper that comes out on Sundays.",
+        "pos" : "noun",
+        "translation" : "Sunday paper"
+      },
+      {
+        "forms" : [
+          "siebenundachtzig"
+        ],
+        "note" : "Written as one word: units, und, tens (sieben + und + achtzig).",
+        "pos" : "number",
+        "translation" : "eighty-seven"
+      },
+      {
+        "forms" : [
+          "geschenkt",
+          "schenkt"
+        ],
+        "note" : "Schenken = to give as a present: „er schenkt ihr Kämme“; Partizip II geschenkt: „hat ihr Kämme geschenkt“.",
+        "pos" : "verb",
+        "translation" : "gives (as a present); given"
+      },
+      {
+        "forms" : [
+          "herein"
+        ],
+        "note" : "„Herein!“ = come in! At the end of a clause, „herein“ is usually the detached half of a separable verb (hereinkommen …): the meaning is on the verb's card.",
+        "pos" : "adverb",
+        "translation" : "in (towards the speaker)"
+      },
+      {
+        "forms" : [
+          "liebstes"
+        ],
+        "gender" : "neuter",
+        "note" : "From am liebsten (gern): „sein Liebstes“ = his dearest thing; an adjective used as a noun takes a capital letter.",
+        "pos" : "noun",
+        "translation" : "dearest thing, what you love most"
+      },
+      {
+        "forms" : [
+          "hergegeben"
+        ],
+        "note" : "Partizip II of hergeben (her + geben): „hat sein Liebstes hergegeben“ = gave away what he loved most.",
+        "pos" : "verb",
+        "translation" : "given away, given up"
+      },
+      {
+        "forms" : [
+          "sunday"
+        ],
+        "note" : "Part of the English name of the paper, the New York Sunday World.",
+        "pos" : "other",
+        "translation" : "(English) Sunday"
+      },
+      {
+        "forms" : [
+          "world"
+        ],
+        "note" : "Part of the English name of the paper, the New York Sunday World.",
+        "pos" : "other",
+        "translation" : "(English) world"
+      },
+      {
+        "forms" : [
+          "monatelangem"
+        ],
+        "note" : "Monatelang (for months) with a dative ending: „nach monatelangem Sparen“ = after months of saving.",
+        "pos" : "adjective",
+        "translation" : "months of, lasting months"
+      },
+      {
+        "forms" : [
+          "knielangen"
+        ],
+        "note" : "Knie (knee) + lang: „ihre knielangen Haare“ = her knee-length hair.",
+        "pos" : "adjective",
+        "translation" : "knee-length"
+      },
+      {
+        "forms" : [
+          "erbstück"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Erbstück = something you inherit (erben = to inherit) + Stück (piece).",
+        "pos" : "noun",
+        "translation" : "heirloom"
+      },
+      {
+        "forms" : [
+          "abschneiden"
+        ],
+        "note" : "Ab + schneiden: „sich die Haare abschneiden lassen“ = to have your hair cut off.",
+        "pos" : "verb",
+        "translation" : "to cut off"
+      },
+      {
+        "forms" : [
+          "platin"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Platin; „eine Uhrkette aus Platin“ = a platinum watch chain (aus + material).",
+        "pos" : "noun",
+        "translation" : "platinum"
+      },
+      {
+        "forms" : [
+          "päckchen"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Päckchen: das Paket + -chen (small), so it is neuter and takes an umlaut.",
+        "pos" : "noun",
+        "translation" : "small package"
+      },
+      {
+        "forms" : [
+          "schildpatt"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Schildpatt: the shell of a sea turtle, once used for combs: „Kämme aus Schildpatt“.",
+        "pos" : "noun",
+        "translation" : "tortoiseshell"
+      },
+      {
+        "forms" : [
+          "schaufenster"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Schaufenster = schauen (to look) + Fenster (window).",
+        "pos" : "noun",
+        "translation" : "shop window"
+      },
+      {
+        "forms" : [
+          "bewundert"
+        ],
+        "note" : "Partizip II of bewundern (no ge- after be-): „die sie bewundert hatte“ = which she had admired.",
+        "pos" : "verb",
+        "translation" : "admired"
+      },
+      {
+        "forms" : [
+          "albern"
+        ],
+        "note" : "Light and friendly: „Das ist albern“ = that's silly.",
+        "pos" : "adjective",
+        "translation" : "silly"
       }
     ],
     "italian" : [
@@ -138168,7 +138786,7 @@
         ],
         "note" : "Contractions of di + il/i/lo/la/le, forms of the partitive.",
         "pos" : "preposition",
-        "translation" : "of the"
+        "translation" : "of the; (Della) a woman's name"
       },
       {
         "forms" : [
@@ -139321,6 +139939,7 @@
       {
         "forms" : [
           "fiera",
+          "fieri",
           "fiero"
         ],
         "note" : "Describes Jo's spirit.",
@@ -140697,9 +141316,9 @@
         "forms" : [
           "l'orologio"
         ],
-        "note" : "L' + orologio.",
+        "note" : "L' + orologio: a clock or a wristwatch/pocket watch.",
         "pos" : "other",
-        "translation" : "the clock"
+        "translation" : "the clock, the watch"
       },
       {
         "forms" : [
@@ -141914,7 +142533,7 @@
         ],
         "note" : "The basic disjunctive conjunction. Anche la lettera del gruppo sanguigno O.",
         "pos" : "conjunction",
-        "translation" : "or"
+        "translation" : "or; (O. Henry) the initial of a writer's pen name"
       },
       {
         "forms" : [
@@ -145892,6 +146511,7 @@
       {
         "forms" : [
           "taglia",
+          "tagliare",
           "tagliarlo",
           "tagliato"
         ],
@@ -152503,6 +153123,7 @@
       },
       {
         "forms" : [
+          "giornale",
           "giornali"
         ],
         "gender" : "masculine",
@@ -154038,7 +154659,7 @@
         ],
         "note" : "From contare — to count, or to matter.",
         "pos" : "verb",
-        "translation" : "counted, count"
+        "translation" : "counted, count; matter"
       },
       {
         "forms" : [
@@ -155698,6 +156319,7 @@
           "compra",
           "comprano",
           "comprare",
+          "comprarli",
           "comprarono",
           "compravano"
         ],
@@ -161325,6 +161947,7 @@
       },
       {
         "forms" : [
+          "rinunciare",
           "rinunciato",
           "rinunciò"
         ],
@@ -161950,6 +162573,7 @@
       },
       {
         "forms" : [
+          "pagarli",
           "pagati",
           "pagato"
         ],
@@ -162108,9 +162732,9 @@
           "tartaruga"
         ],
         "gender" : "feminine",
-        "note" : "One word for the animal on land and in the sea: una tartaruga marina = a sea turtle; the plural is tartarughe.",
+        "note" : "One word for the animal on land and in the sea: una tartaruga marina = a sea turtle; the plural is tartarughe. Pettini di tartaruga = tortoiseshell combs.",
         "pos" : "noun",
-        "translation" : "turtle, tortoise"
+        "translation" : "turtle, tortoise; (di tartaruga) tortoiseshell"
       },
       {
         "forms" : [
@@ -174695,6 +175319,7 @@
       },
       {
         "forms" : [
+          "regala",
           "regalato"
         ],
         "note" : "Past participle of regalare, to give as a present; ha regalato la pole a Verstappen = it handed Verstappen pole, with avere in the passato prossimo.",
@@ -177849,6 +178474,186 @@
         "note" : "Lo zoo, plural gli zoo (it does not change): negli zoo = in zoos.",
         "pos" : "noun",
         "translation" : "zoo(s)"
+      },
+      {
+        "forms" : [
+          "1905"
+        ],
+        "note" : "Said « millenovecentocinque »: nel dicembre del 1905 = in December 1905.",
+        "pos" : "number",
+        "translation" : "1905"
+      },
+      {
+        "forms" : [
+          "racconto"
+        ],
+        "gender" : "masculine",
+        "note" : "Il racconto, i racconti; from raccontare (to tell).",
+        "pos" : "noun",
+        "translation" : "short story, tale"
+      },
+      {
+        "forms" : [
+          "newyorkese"
+        ],
+        "note" : "Adjectives of place take no capital in Italian: un giornale newyorkese = a New York paper.",
+        "pos" : "adjective",
+        "translation" : "from New York, New York's"
+      },
+      {
+        "forms" : [
+          "regali",
+          "regalo"
+        ],
+        "gender" : "masculine",
+        "note" : "Il regalo, i regali; fare un regalo = to give a present.",
+        "pos" : "noun",
+        "translation" : "present, gift"
+      },
+      {
+        "forms" : [
+          "jim"
+        ],
+        "note" : "Short for James; Italian says it the English way, « Gim ».",
+        "pos" : "other",
+        "translation" : "Jim (a man's name)"
+      },
+      {
+        "forms" : [
+          "dollari",
+          "dollaro"
+        ],
+        "gender" : "masculine",
+        "note" : "Il dollaro, i dollari.",
+        "pos" : "noun",
+        "translation" : "dollar(s)"
+      },
+      {
+        "forms" : [
+          "87"
+        ],
+        "note" : "Said « ottantasette ».",
+        "pos" : "number",
+        "translation" : "87"
+      },
+      {
+        "forms" : [
+          "centesimi"
+        ],
+        "gender" : "masculine",
+        "note" : "Il centesimo = a hundredth of a dollar or euro; un dollaro e 87 centesimi = $1.87.",
+        "pos" : "noun",
+        "translation" : "cents"
+      },
+      {
+        "forms" : [
+          "catena"
+        ],
+        "gender" : "feminine",
+        "note" : "Una catena per l'orologio, una catena da orologio = a watch chain.",
+        "pos" : "noun",
+        "translation" : "chain"
+      },
+      {
+        "forms" : [
+          "pettini"
+        ],
+        "gender" : "masculine",
+        "note" : "Il pettine, i pettini; pettinarsi = to comb your hair.",
+        "pos" : "noun",
+        "translation" : "combs"
+      },
+      {
+        "forms" : [
+          "saggi"
+        ],
+        "note" : "Masculine plural of saggio: i più saggi = the wisest. As a noun, i saggi are also essays.",
+        "pos" : "adjective",
+        "translation" : "wise (plural)"
+      },
+      {
+        "forms" : [
+          "ottantasette"
+        ],
+        "note" : "Written as one word: ottanta + sette.",
+        "pos" : "number",
+        "translation" : "eighty-seven"
+      },
+      {
+        "forms" : [
+          "pianto"
+        ],
+        "note" : "Participle of piangere (to cry): ha pianto = she cried. Il pianto is also the noun, crying.",
+        "pos" : "verb",
+        "translation" : "cried"
+      },
+      {
+        "forms" : [
+          "coppia"
+        ],
+        "gender" : "feminine",
+        "note" : "Una giovane coppia = a young couple; the adjective often comes first for warmth.",
+        "pos" : "noun",
+        "translation" : "couple, pair"
+      },
+      {
+        "forms" : [
+          "stupirsi"
+        ],
+        "note" : "Non c'è da stupirsi = it's no surprise, no wonder; the si is joined to the infinitive.",
+        "pos" : "verb",
+        "translation" : "to be surprised"
+      },
+      {
+        "forms" : [
+          "sunday"
+        ],
+        "note" : "Part of the English name of the paper, the New York Sunday World.",
+        "pos" : "other",
+        "translation" : "(English) Sunday"
+      },
+      {
+        "forms" : [
+          "risparmi"
+        ],
+        "gender" : "masculine",
+        "note" : "I risparmi = money put aside; dopo mesi di risparmi = after months of saving.",
+        "pos" : "noun",
+        "translation" : "savings"
+      },
+      {
+        "forms" : [
+          "platino"
+        ],
+        "gender" : "masculine",
+        "note" : "Una catena di platino = a platinum chain (di + material).",
+        "pos" : "noun",
+        "translation" : "platinum"
+      },
+      {
+        "forms" : [
+          "ammirato"
+        ],
+        "note" : "Participle of ammirare: aveva ammirato = she had admired.",
+        "pos" : "verb",
+        "translation" : "admired"
+      },
+      {
+        "forms" : [
+          "vetrina"
+        ],
+        "gender" : "feminine",
+        "note" : "In vetrina = in the shop window; also a glass display case.",
+        "pos" : "noun",
+        "translation" : "shop window"
+      },
+      {
+        "forms" : [
+          "rilegge"
+        ],
+        "note" : "Ri- + leggere: to read again; lo si rilegge = people reread it.",
+        "pos" : "verb",
+        "translation" : "rereads"
       }
     ],
     "spanish" : [
@@ -181003,7 +181808,7 @@
         ],
         "note" : "Becomes \"u\" before a word starting with \"o.\" También la letra del grupo sanguíneo O.",
         "pos" : "conjunction",
-        "translation" : "or"
+        "translation" : "or; (O. Henry) the initial of a writer's pen name"
       },
       {
         "forms" : [
@@ -187032,7 +187837,8 @@
       {
         "forms" : [
           "orgullosa",
-          "orgulloso"
+          "orgulloso",
+          "orgullosos"
         ],
         "note" : "\"Orgulloso de su trabajo\" (proud of its work).",
         "pos" : "adjective",
@@ -191334,9 +192140,9 @@
           "relojes"
         ],
         "gender" : "masculine",
-        "note" : "A device that shows the time.",
+        "note" : "A device that shows the time; un reloj de oro = a gold watch.",
         "pos" : "noun",
-        "translation" : "clock"
+        "translation" : "clock, watch"
       },
       {
         "forms" : [
@@ -198671,7 +199477,8 @@
       },
       {
         "forms" : [
-          "inútil"
+          "inútil",
+          "inútiles"
         ],
         "note" : "\"Nadie es inútil\" (no one is useless).",
         "pos" : "adjective",
@@ -198712,9 +199519,9 @@
           "leyeron",
           "leyó"
         ],
-        "note" : "Imperfect subjunctive and preterite of leer.",
+        "note" : "Leyendo is the gerund (se sigue leyendo = people still read it); leyeran, leyeron and leyó are past forms of leer.",
         "pos" : "verb",
-        "translation" : "read"
+        "translation" : "reading; read"
       },
       {
         "forms" : [
@@ -199999,6 +200806,7 @@
           "venden",
           "vender",
           "venderla",
+          "vendido",
           "vendieron",
           "vendió"
         ],
@@ -200567,7 +201375,9 @@
           "compran",
           "comprar",
           "comprara",
+          "comprarlos",
           "compraron",
+          "compres",
           "compró"
         ],
         "note" : "Comprar = to buy; compra = buys; compró / compraron = bought.",
@@ -201229,7 +202039,8 @@
         "forms" : [
           "llora",
           "llorando",
-          "llorar"
+          "llorar",
+          "lloró"
         ],
         "note" : "Presente de «llorar».",
         "pos" : "verb",
@@ -202468,9 +203279,9 @@
           "pareja"
         ],
         "gender" : "feminine",
-        "note" : "\"La pareja de otro\": someone else's partner.",
+        "note" : "\"La pareja de otro\": someone else's partner; una pareja joven = a young couple.",
         "pos" : "noun",
-        "translation" : "partner"
+        "translation" : "partner; couple"
       },
       {
         "forms" : [
@@ -204855,6 +205666,7 @@
       {
         "forms" : [
           "ahorrado",
+          "ahorrando",
           "ahorrar"
         ],
         "note" : "Ahorrar is to save money or time; \"había ahorrado\" = had saved (pluscuamperfecto).",
@@ -205967,6 +206779,7 @@
       },
       {
         "forms" : [
+          "renunciar",
           "renunció"
         ],
         "note" : "Pretérito indefinido of renunciar, always with a: \"renunció a la guerra\" = he gave up war.",
@@ -210943,7 +211756,8 @@
       },
       {
         "forms" : [
-          "sabio"
+          "sabio",
+          "sabios"
         ],
         "note" : "El más sabio = the wisest; used of advice as well as of people.",
         "pos" : "adjective",
@@ -214960,7 +215774,7 @@
         ],
         "note" : "Italian di + la, in the name Accademia della Crusca.",
         "pos" : "other",
-        "translation" : "of the (Italian)"
+        "translation" : "of the (Italian); (Della) a woman's name"
       },
       {
         "forms" : [
@@ -217291,7 +218105,8 @@
       },
       {
         "forms" : [
-          "pagar"
+          "pagar",
+          "pagarlos"
         ],
         "note" : "«No tiene que pagar nada más» = you don't have to pay anything extra.",
         "pos" : "verb",
@@ -222153,6 +222968,178 @@
         "note" : "A desert antelope: «el órice de Arabia» = the Arabian oryx; plural «los órices».",
         "pos" : "noun",
         "translation" : "oryx"
+      },
+      {
+        "forms" : [
+          "1905"
+        ],
+        "note" : "Said « mil novecientos cinco »; years take de after the month: diciembre de 1905.",
+        "pos" : "number",
+        "translation" : "1905"
+      },
+      {
+        "forms" : [
+          "neoyorquino"
+        ],
+        "note" : "Adjectives of place take no capital in Spanish: un periódico neoyorquino = a New York paper.",
+        "pos" : "adjective",
+        "translation" : "from New York, New York's"
+      },
+      {
+        "forms" : [
+          "regalo",
+          "regalos"
+        ],
+        "gender" : "masculine",
+        "note" : "El regalo, los regalos; hacer un regalo = to give a present.",
+        "pos" : "noun",
+        "translation" : "present, gift"
+      },
+      {
+        "forms" : [
+          "regala",
+          "regaló"
+        ],
+        "note" : "Regalar = to give as a present: le regala unos peines (present), le regaló unos peines (pretérito).",
+        "pos" : "verb",
+        "translation" : "gives (as a present); gave (as a present)"
+      },
+      {
+        "forms" : [
+          "jim"
+        ],
+        "note" : "Short for James; Spanish says it the English way, « Yim ».",
+        "pos" : "other",
+        "translation" : "Jim (a man's name)"
+      },
+      {
+        "forms" : [
+          "dólar",
+          "dólares"
+        ],
+        "gender" : "masculine",
+        "note" : "El dólar, los dólares: the accent moves away in the plural because the stress stays on dó-.",
+        "pos" : "noun",
+        "translation" : "dollar(s)"
+      },
+      {
+        "forms" : [
+          "87"
+        ],
+        "note" : "Said « ochenta y siete ».",
+        "pos" : "number",
+        "translation" : "87"
+      },
+      {
+        "forms" : [
+          "centavos"
+        ],
+        "gender" : "masculine",
+        "note" : "El centavo = a hundredth of a dollar or peso; for the euro Spain says céntimo.",
+        "pos" : "noun",
+        "translation" : "cents"
+      },
+      {
+        "forms" : [
+          "cadena"
+        ],
+        "gender" : "feminine",
+        "note" : "Una cadena para el reloj = a watch chain; a TV channel is also una cadena.",
+        "pos" : "noun",
+        "translation" : "chain"
+      },
+      {
+        "forms" : [
+          "peines"
+        ],
+        "gender" : "masculine",
+        "note" : "El peine, los peines; peinarse = to comb your hair.",
+        "pos" : "noun",
+        "translation" : "combs"
+      },
+      {
+        "forms" : [
+          "dominical"
+        ],
+        "note" : "From domingo: un periódico dominical = a Sunday paper; « el dominical » is also the Sunday magazine.",
+        "pos" : "adjective",
+        "translation" : "Sunday (as an adjective)"
+      },
+      {
+        "forms" : [
+          "new"
+        ],
+        "note" : "Part of the English name of the paper, the New York Sunday World; in Spanish the town is Nueva York.",
+        "pos" : "other",
+        "translation" : "(English) New"
+      },
+      {
+        "forms" : [
+          "sunday"
+        ],
+        "note" : "Part of the English name of the paper, the New York Sunday World.",
+        "pos" : "other",
+        "translation" : "(English) Sunday"
+      },
+      {
+        "forms" : [
+          "world"
+        ],
+        "note" : "Part of the English name of the paper, the New York Sunday World.",
+        "pos" : "other",
+        "translation" : "(English) world"
+      },
+      {
+        "forms" : [
+          "herencia"
+        ],
+        "gender" : "feminine",
+        "note" : "Herencia de su padre = something he inherited from his father.",
+        "pos" : "noun",
+        "translation" : "inheritance, heirloom"
+      },
+      {
+        "forms" : [
+          "platino"
+        ],
+        "gender" : "masculine",
+        "note" : "Una cadena de platino = a platinum chain (de + material).",
+        "pos" : "noun",
+        "translation" : "platinum"
+      },
+      {
+        "forms" : [
+          "carey"
+        ],
+        "gender" : "masculine",
+        "note" : "The shell of a sea turtle, once used for combs and glasses: peines de carey.",
+        "pos" : "noun",
+        "translation" : "tortoiseshell"
+      },
+      {
+        "forms" : [
+          "admirado"
+        ],
+        "note" : "Participle of admirar; with haber it never changes: los peines que había admirado.",
+        "pos" : "verb",
+        "translation" : "admired"
+      },
+      {
+        "forms" : [
+          "escaparate"
+        ],
+        "gender" : "masculine",
+        "note" : "Spain says escaparate; much of Latin America says vidriera or vitrina.",
+        "pos" : "noun",
+        "translation" : "shop window"
+      },
+      {
+        "forms" : [
+          "relea"
+        ],
+        "note" : "Subjunctive of releer (to read again) after no es raro que: que se relea = that it is reread.",
+        "pos" : "verb",
+        "translation" : "(that people) reread"
       }
     ]
   },
@@ -224578,6 +225565,107 @@
           "es" : "¿Cuántos años tiene Malala cuando recibe el Nobel?",
           "fr" : "Quel âge a Malala quand elle reçoit le prix Nobel ?",
           "it" : "Quanti anni ha Malala quando vince il Nobel?"
+        }
+      }
+    ],
+    "the-wisest-gifts" : [
+      {
+        "answers" : [
+          {
+            "de" : "Ihre Haare",
+            "en" : "Her hair",
+            "es" : "Su pelo",
+            "fr" : "Ses cheveux",
+            "it" : "I capelli"
+          },
+          {
+            "de" : "Ihre Schuhe",
+            "en" : "Her shoes",
+            "es" : "Sus zapatos",
+            "fr" : "Ses chaussures",
+            "it" : "Le scarpe"
+          },
+          {
+            "de" : "Ihr Haus",
+            "en" : "Her house",
+            "es" : "Su casa",
+            "fr" : "Sa maison",
+            "it" : "La casa"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Was verkauft Della?",
+          "en" : "What does Della sell?",
+          "es" : "¿Qué vende Della?",
+          "fr" : "Qu'est-ce que Della vend ?",
+          "it" : "Che cosa vende Della?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Sein Auto",
+            "en" : "His car",
+            "es" : "Su coche",
+            "fr" : "Sa voiture",
+            "it" : "La macchina"
+          },
+          {
+            "de" : "Seine Bücher",
+            "en" : "His books",
+            "es" : "Sus libros",
+            "fr" : "Ses livres",
+            "it" : "I libri"
+          },
+          {
+            "de" : "Seine Uhr",
+            "en" : "His watch",
+            "es" : "Su reloj",
+            "fr" : "Sa montre",
+            "it" : "L'orologio"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Was verkauft Jim?",
+          "en" : "What does Jim sell?",
+          "es" : "¿Qué vende Jim?",
+          "fr" : "Qu'est-ce que Jim vend ?",
+          "it" : "Che cosa vende Jim?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Im Sommer",
+            "en" : "In summer",
+            "es" : "En verano",
+            "fr" : "En été",
+            "it" : "In estate"
+          },
+          {
+            "de" : "An Weihnachten",
+            "en" : "At Christmas",
+            "es" : "En Navidad",
+            "fr" : "À Noël",
+            "it" : "A Natale"
+          },
+          {
+            "de" : "An Ostern",
+            "en" : "At Easter",
+            "es" : "En Semana Santa",
+            "fr" : "À Pâques",
+            "it" : "A Pasqua"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Wann spielt die Geschichte?",
+          "en" : "When does the story happen?",
+          "es" : "¿Cuándo pasa el cuento?",
+          "fr" : "Quand se passe l'histoire ?",
+          "it" : "Quando si svolge il racconto?"
         }
       }
     ],
@@ -294259,6 +295347,596 @@
       "summary" : "A dicembre 2026 un'antilope bianca del deserto, che un tempo viveva solo negli zoo, si è allontanata di un altro passo dal pericolo.",
       "title" : "L'orice è tornato a casa",
       "translationGroup" : "the-oryx-came-home"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-11",
+      "id" : "the-wisest-gifts",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"In December 1905\" looks back at the real past, so the verb is had (have → had). Inside his story, everything stays in the present: it's Christmas, Della wants a present.",
+              "example" : "In December 1905, O. Henry had a story in a New York paper.",
+              "title" : "Had: one look back"
+            },
+            {
+              "body" : "\"No\" before a noun means not any at all: no long hair, no watch. \"But\" joins what they have and what they don't have.",
+              "example" : "So Della has combs but no long hair.",
+              "title" : "No + noun: not any"
+            },
+            {
+              "body" : "Short adjectives add -er and -est: wise → wiser → the wisest. The superlative takes \"the\", and \"of all\" makes it stronger.",
+              "example" : "But O. Henry calls these two the wisest of all.",
+              "title" : "The superlative: the wisest"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "In December 1905, O. Henry had a story in a New York paper. In the story, it's Christmas, and Della wants a present for Jim. But she has only one dollar and 87 cents.",
+            "Della has long hair, and Jim, her husband, has a gold watch. So Della sells her hair and buys a chain for his watch.",
+            "And Jim? He sells his watch and buys combs for her hair. So Della has combs but no long hair. And Jim has a chain but no watch!",
+            "But O. Henry calls these two the wisest of all. In simple words: the best gift is love."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Many common verbs have their own past form: sell → sold, buy → bought, give → gave. Regular verbs add -ed: print → printed, cry → cried.",
+              "example" : "So Della sold her hair for 20 dollars and bought a chain for the watch.",
+              "title" : "Past simple: sold, bought"
+            },
+            {
+              "body" : "The negative past is didn't + the base verb, never a past form after it: he didn't mean, not he didn't meant.",
+              "example" : "O. Henry didn't mean: never buy presents.",
+              "title" : "Didn't + base verb"
+            },
+            {
+              "body" : "\"To\" + a verb says why someone does something: to buy them = in order to buy them. It can open the sentence, followed by a comma.",
+              "example" : "To buy them, he sold his watch!",
+              "title" : "To + verb: the reason why"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "On 10 December 1905, a New York Sunday paper printed a story by O. Henry.",
+            "The story starts on Christmas Eve. Della had only one dollar and eighty-seven cents, and she cried. She wanted a present for her husband, Jim.",
+            "They were proud of two things: her long hair and his gold watch. So Della sold her hair for 20 dollars and bought a chain for the watch.",
+            "That evening, Jim gave her his present: combs for her long hair. To buy them, he sold his watch!",
+            "It ends: \"of all who give gifts these two were the wisest.\" O. Henry didn't mean: never buy presents. He meant: the best gift is love. Two useless presents, and still the wisest."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "English usually tells the plot of a book or film in the present, even an old one: it's about…, Della sells…, Jim comes home. The facts about the real world stay in the past.",
+              "example" : "It's about a young couple, Della and Jim, on Christmas Eve.",
+              "title" : "The present for a story's plot"
+            },
+            {
+              "body" : "\"No longer\" sits before the main verb and means that something was true but isn't now: the hair she no longer has = the hair she doesn't have any more.",
+              "example" : "Jim comes home and stares, then gives her his present: combs for the hair she no longer has.",
+              "title" : "No longer: not any more"
+            },
+            {
+              "body" : "He's sold = he has sold. In a plot told in the present, the present perfect shows what happened just before: the watch is already gone when he comes home.",
+              "example" : "To pay for them, he's sold his watch.",
+              "title" : "Present perfect: he's sold"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "On 10 December 1905, a New York Sunday paper printed a story by O. Henry, who wrote for it every week.",
+            "It's about a young couple, Della and Jim, on Christmas Eve. Della has only one dollar and eighty-seven cents. They're proud of two things: her long hair and his gold watch.",
+            "So Della sells her hair for 20 dollars and spends 21 on a chain for the watch. Jim comes home and stares, then gives her his present: combs for the hair she no longer has. To pay for them, he's sold his watch.",
+            "It ends: \"of all who give gifts these two were the wisest.\" That doesn't mean presents don't matter. It means each gave up what they loved most, for the other.",
+            "No wonder people still read it every December. Two useless presents, and still the wisest."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Have + object + past participle means someone else does it for you: she has her hair cut off = a hairdresser cuts it. Compare: she cuts her hair (herself).",
+              "example" : "So Della has her hair cut off and sold for 20 dollars, then spends 21 on a platinum chain for the watch.",
+              "title" : "Have something done"
+            },
+            {
+              "body" : "She'd admired = she had admired. In a plot told in the present, it steps further back: she looked at the combs in the window long before this evening.",
+              "example" : "Jim walks in, stares, and pulls out a package: tortoiseshell combs she'd admired in a shop window.",
+              "title" : "Past perfect: she'd admired"
+            },
+            {
+              "body" : "\"No wonder\" + a clause says the result is not surprising after what you've just heard: no wonder people reread it = of course people reread it.",
+              "example" : "No wonder people reread it every December.",
+              "title" : "No wonder: it's easy to see why"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "On 10 December 1905, the New York Sunday World printed a story by O. Henry, who wrote one a week for it.",
+            "It's about Della and Jim, a young couple, on Christmas Eve. After months of saving, Della has one dollar and eighty-seven cents. They're proud of two things: her knee-length hair and Jim's gold watch, once his father's.",
+            "So Della has her hair cut off and sold for 20 dollars, then spends 21 on a platinum chain for the watch. Jim walks in, stares, and pulls out a package: tortoiseshell combs she'd admired in a shop window. He's sold the watch to buy them.",
+            "It ends: \"of all who give gifts these two were the wisest.\" It isn't saying presents are silly, or that giving things up is always right: each gave away what they loved most, for the other.",
+            "No wonder people reread it every December. Two presents neither can use, and the story calls them the wisest."
+          ]
+        }
+      ],
+      "summary" : "A young couple, one dollar and eighty-seven cents, and two Christmas presents that go wrong in the wisest possible way.",
+      "title" : "The Wisest Gifts",
+      "translationGroup" : "the-wisest-gifts"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-11",
+      "id" : "the-wisest-gifts-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"En décembre 1905\" looks back at the real past, so the verb is in the imparfait: il a → il avait. Inside the story, everything stays in the present: c'est Noël, Della veut.",
+              "example" : "En décembre 1905, O. Henry avait une histoire dans un journal new-yorkais.",
+              "title" : "Avait: one look back"
+            },
+            {
+              "body" : "In everyday French, \"plus de\" + noun (short for \"il n'a plus de\") means none left: plus de montre = no watch any more. After it, the article becomes de.",
+              "example" : "Et Jim a une chaîne, mais plus de montre !",
+              "title" : "Plus de: no more"
+            },
+            {
+              "body" : "The superlative is le/la/les + plus + adjective: sage → plus sage → les plus sages. \"De tous\" = of all.",
+              "example" : "Mais pour O. Henry, ces deux-là sont les plus sages de tous.",
+              "title" : "Les plus sages: the superlative"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "En décembre 1905, O. Henry avait une histoire dans un journal new-yorkais. Dans l'histoire, c'est Noël, et Della veut un cadeau pour Jim. Mais elle a seulement un dollar et 87 cents.",
+            "Della a de longs cheveux. Et Jim, son mari, a une montre en or. Alors Della vend ses cheveux et achète une chaîne pour la montre.",
+            "Et Jim ? Il vend sa montre et lui achète des peignes pour les cheveux. Du coup, Della a des peignes, mais plus de longs cheveux. Et Jim a une chaîne, mais plus de montre !",
+            "Mais pour O. Henry, ces deux-là sont les plus sages de tous. Donc, pour faire simple : le plus beau cadeau, c'est l'amour."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The imparfait describes the situation (elle avait, elle voulait); the passé composé tells what happened (elle a pleuré).",
+              "example" : "Della n'avait qu'un dollar et quatre-vingt-sept cents, et elle a pleuré.",
+              "title" : "Passé composé and imparfait"
+            },
+            {
+              "body" : "\"Vouloir dire\" is the everyday way to say \"to mean\": il voulait dire = he meant. Only vouloir changes; dire stays in the infinitive.",
+              "example" : "Il ne voulait pas dire : n'achète jamais de cadeaux.",
+              "title" : "Vouloir dire: to mean"
+            },
+            {
+              "body" : "\"Pour\" + an infinitive gives the purpose: pour les acheter = to buy them. The object pronoun les goes before the infinitive.",
+              "example" : "Pour les acheter, il a vendu sa montre !",
+              "title" : "Pour + infinitive: in order to"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Le 10 décembre 1905, un journal new-yorkais du dimanche a publié une histoire d'O. Henry.",
+            "L'histoire commence la veille de Noël. Della n'avait qu'un dollar et quatre-vingt-sept cents, et elle a pleuré. Elle voulait un cadeau pour son mari, Jim.",
+            "Ils avaient deux trésors : les cheveux de Della et la montre en or de Jim. Alors Della a vendu ses cheveux 20 dollars et a acheté une chaîne pour la montre.",
+            "Le soir, Jim lui a offert des peignes pour ses cheveux. Pour les acheter, il a vendu sa montre !",
+            "Ça finit ainsi : « de tous ceux qui font des cadeaux, ces deux-là étaient les plus sages ». Il ne voulait pas dire : n'achète jamais de cadeaux. Il voulait dire : le plus beau cadeau, c'est l'amour. Deux cadeaux inutiles, mais les plus sages."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Ne … que\" means only and is more spoken than seulement: elle n'a qu'un dollar = she has only one dollar. Que becomes qu' before a vowel.",
+              "example" : "Della n'a qu'un dollar et quatre-vingt-sept cents.",
+              "title" : "Ne … que: only"
+            },
+            {
+              "body" : "\"En\" replaces de + something already named: en dépense 21 = spends 21 of them (dollars). It goes right before the verb.",
+              "example" : "Alors Della vend ses cheveux 20 dollars et en dépense 21 pour une chaîne de montre.",
+              "title" : "En: of it, of them"
+            },
+            {
+              "body" : "French has no single word for the relative \"what\": it says ce que (ce qui as subject). Ce qu'il aimait le plus = what he loved most.",
+              "example" : "Ça veut dire que chacun a renoncé à ce qu'il aimait le plus, pour l'autre.",
+              "title" : "Ce que: what"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Le 10 décembre 1905, un journal new-yorkais du dimanche a publié une histoire d'O. Henry, qui y écrivait chaque semaine.",
+            "C'est l'histoire d'un jeune couple, Della et Jim, la veille de Noël. Della n'a qu'un dollar et quatre-vingt-sept cents. Ils sont fiers de deux choses : ses longs cheveux à elle et la montre en or de Jim.",
+            "Alors Della vend ses cheveux 20 dollars et en dépense 21 pour une chaîne de montre. Jim rentre, la fixe, puis lui donne son cadeau : des peignes pour les cheveux qu'elle n'a plus. Pour les payer, il a vendu sa montre.",
+            "Elle finit ainsi : « de tous ceux qui font des cadeaux, ces deux-là étaient les plus sages ». Ça ne veut pas dire que les cadeaux ne comptent pas. Ça veut dire que chacun a renoncé à ce qu'il aimait le plus, pour l'autre.",
+            "Pas étonnant qu'on la lise à chaque Noël. Deux cadeaux inutiles, mais les plus sages."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Se faire couper les cheveux\" means someone else cuts them for you, at the hairdresser's; \"se couper les cheveux\" would mean cutting them yourself.",
+              "example" : "Della se fait couper les cheveux, les vend 20 dollars, puis en dépense 21 pour une chaîne de montre en platine.",
+              "title" : "Se faire + infinitive: having it done"
+            },
+            {
+              "body" : "Elle avait admiré steps back before the evening of the story. With avoir, the participle agrees with a direct object placed before it: les peignes qu'elle avait admirés.",
+              "example" : "Jim entre, la fixe et sort un paquet : des peignes en écaille qu'elle avait admirés dans une vitrine.",
+              "title" : "Plus-que-parfait and agreement"
+            },
+            {
+              "body" : "\"Pas étonnant que\" (no wonder) is followed by the subjunctive: qu'on la relise, not qu'on la relit.",
+              "example" : "Pas étonnant qu'on la relise à chaque Noël.",
+              "title" : "Pas étonnant que + subjonctif"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Le 10 décembre 1905, le New York Sunday World a publié une histoire d'O. Henry, qui y écrivait alors chaque semaine.",
+            "C'est l'histoire de Della et Jim, un jeune couple, la veille de Noël. Après des mois d'économies, Della a un dollar et quatre-vingt-sept cents. Ils sont fiers de deux choses : ses cheveux longs jusqu'aux genoux et la montre en or de Jim, héritée de son père.",
+            "Della se fait couper les cheveux, les vend 20 dollars, puis en dépense 21 pour une chaîne de montre en platine. Jim entre, la fixe et sort un paquet : des peignes en écaille qu'elle avait admirés dans une vitrine. Il a vendu sa montre pour les acheter.",
+            "Elle finit ainsi : « de tous ceux qui font des cadeaux, ces deux-là étaient les plus sages ». Elle ne dit pas que les cadeaux sont idiots, ni que renoncer est toujours bien : chacun a donné ce qu'il aimait le plus, pour l'autre.",
+            "Pas étonnant qu'on la relise à chaque Noël. Deux cadeaux inutilisables, et pourtant, pour l'histoire, ce sont ces deux-là les plus sages."
+          ]
+        }
+      ],
+      "summary" : "Un jeune couple, un dollar et quatre-vingt-sept cents, et deux cadeaux de Noël qui tournent mal de la façon la plus sage qui soit.",
+      "title" : "Les cadeaux les plus sages",
+      "translationGroup" : "the-wisest-gifts"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-11",
+      "id" : "the-wisest-gifts-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Im Dezember 1905\" looks back at the real past, so the verb is hatte (haben → hatte). In der Geschichte, everything stays in the present: ist, will, hat.",
+              "example" : "Im Dezember 1905 hatte O. Henry eine Geschichte in einer New Yorker Zeitung.",
+              "title" : "Hatte: one look back"
+            },
+            {
+              "body" : "German says \"no\" before a noun with kein/keine, not with nicht: keine Uhr = no watch, keine langen Haare = no long hair.",
+              "example" : "Und Jim hat eine Kette, aber keine Uhr!",
+              "title" : "Kein, keine: not a, no"
+            },
+            {
+              "body" : "\"Also\" (so) takes the first place, so the verb comes next and the subject after it: Also verkauft Della, not Also Della verkauft.",
+              "example" : "Also verkauft Della ihre Haare und kauft eine Kette für die Uhr.",
+              "title" : "Verb second after also"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Im Dezember 1905 hatte O. Henry eine Geschichte in einer New Yorker Zeitung. In der Geschichte ist Weihnachten, und Della will ein Geschenk für Jim. Aber sie hat nur einen Dollar und 87 Cent.",
+            "Della hat lange Haare, und Jim, ihr Mann, hat eine goldene Uhr. Also verkauft Della ihre Haare und kauft eine Kette für die Uhr.",
+            "Und Jim? Er verkauft seine Uhr und kauft Kämme für ihre Haare. Jetzt hat Della Kämme, aber keine langen Haare. Und Jim hat eine Kette, aber keine Uhr!",
+            "Aber O. Henry nennt die beiden die Weisesten von allen. Also einfach gesagt: Das schönste Geschenk ist die Liebe."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells the past with the Perfekt: haben + participle at the end. With two verbs, hat is said once: hat … verkauft und … gekauft.",
+              "example" : "Also hat Della ihre Haare für 20 Dollar verkauft und eine Kette für die Uhr gekauft.",
+              "title" : "Perfekt: hat verkauft, hat gekauft"
+            },
+            {
+              "body" : "Dafür (da + für) points back to what was just said: dafür = for the combs, to pay for them. The verb still comes second.",
+              "example" : "Dafür hat er seine Uhr verkauft!",
+              "title" : "Dafür: for that"
+            },
+            {
+              "body" : "The du imperative drops -st and du: du kaufst → kauf! Nie (never) follows the verb.",
+              "example" : "O. Henry hat nicht gemeint: Kauf nie Geschenke.",
+              "title" : "Kauf nie: the du imperative"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Am 10. Dezember 1905 hat eine New Yorker Sonntagszeitung eine Geschichte von O. Henry gedruckt.",
+            "Sie beginnt an Heiligabend. Della hatte nur einen Dollar und siebenundachtzig Cent, und sie hat geweint. Sie wollte ein Geschenk für ihren Mann Jim.",
+            "Sie waren auf zwei Dinge stolz: ihre langen Haare und seine goldene Uhr. Also hat Della ihre Haare für 20 Dollar verkauft und eine Kette für die Uhr gekauft.",
+            "Am Abend hat Jim ihr Kämme für ihre langen Haare geschenkt. Dafür hat er seine Uhr verkauft!",
+            "Am Ende steht: „von allen, die Geschenke machen, waren diese beiden die weisesten.“ O. Henry hat nicht gemeint: Kauf nie Geschenke. Sondern: Das schönste Geschenk ist die Liebe. Zwei nutzlose Geschenke, und trotzdem die weisesten."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Ausgeben (to spend) and anstarren (to stare at) split in a main clause: the particle goes to the end, gibt … aus, starrt sie an.",
+              "example" : "Also verkauft Della ihre Haare für 20 Dollar und gibt 21 für eine Uhrkette aus.",
+              "title" : "Separable verbs: gibt … aus, starrt … an"
+            },
+            {
+              "body" : "A relative clause starts with der/die/das after a comma and puts the verb at the end: die Haare, die sie nicht mehr hat = the hair that she no longer has.",
+              "example" : "Jim kommt nach Hause, starrt sie an und schenkt ihr Kämme für die Haare, die sie nicht mehr hat.",
+              "title" : "Relative clause: die sie nicht mehr hat"
+            },
+            {
+              "body" : "\"Kein Wunder\" (no wonder) is followed by a dass clause with the verb at the end: dass man sie jeden Dezember wieder liest.",
+              "example" : "Kein Wunder, dass man sie jeden Dezember wieder liest.",
+              "title" : "Kein Wunder, dass …"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Am 10. Dezember 1905 hat eine New Yorker Sonntagszeitung eine Geschichte von O. Henry gedruckt, der jede Woche für sie schrieb.",
+            "Es geht um ein junges Paar, Della und Jim, an Heiligabend. Della hat nur einen Dollar und siebenundachtzig Cent. Sie sind auf zwei Dinge stolz: ihre langen Haare und seine goldene Uhr.",
+            "Also verkauft Della ihre Haare für 20 Dollar und gibt 21 für eine Uhrkette aus. Jim kommt nach Hause, starrt sie an und schenkt ihr Kämme für die Haare, die sie nicht mehr hat. Dafür hat er seine Uhr verkauft.",
+            "Am Ende steht: „von allen, die Geschenke machen, waren diese beiden die weisesten.“ Das heißt nicht, dass Geschenke egal sind. Sondern: Jeder hat sein Liebstes für den anderen hergegeben.",
+            "Kein Wunder, dass man sie jeden Dezember wieder liest. Zwei nutzlose Geschenke, und trotzdem die weisesten."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Lassen + infinitive means someone else does it: sie lässt sich die Haare abschneiden = she has her hair cut off. Sie schneidet sich die Haare ab = she cuts them herself.",
+              "example" : "Della lässt sich die Haare abschneiden, verkauft sie für 20 Dollar und kauft für 21 eine Uhrkette aus Platin.",
+              "title" : "Sich etwas machen lassen"
+            },
+            {
+              "body" : "Hatte + participle steps back before the evening of the story: she had admired the combs long before. In the relative clause, hatte goes to the end.",
+              "example" : "Jim kommt herein, starrt sie an und zieht ein Päckchen heraus: Kämme aus Schildpatt, die sie im Schaufenster bewundert hatte.",
+              "title" : "Plusquamperfekt: bewundert hatte"
+            },
+            {
+              "body" : "Am liebsten (gern) becomes a noun with a capital letter: sein Liebstes = the thing dearest to him, what he loved most. Many adjectives work this way: das Beste, das Schönste.",
+              "example" : "Das heißt nicht, dass Geschenke albern sind oder Verzichten immer richtig ist: Jeder hat sein Liebstes für den anderen hergegeben.",
+              "title" : "Sein Liebstes: an adjective as a noun"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Am 10. Dezember 1905 hat die New York Sunday World eine Geschichte von O. Henry gedruckt, der jede Woche für sie schrieb.",
+            "Es geht um das junge Paar Della und Jim an Heiligabend. Nach monatelangem Sparen hat Della einen Dollar und siebenundachtzig Cent. Sie sind auf zwei Dinge stolz: ihre knielangen Haare und Jims goldene Uhr, ein Erbstück seines Vaters.",
+            "Della lässt sich die Haare abschneiden, verkauft sie für 20 Dollar und kauft für 21 eine Uhrkette aus Platin. Jim kommt herein, starrt sie an und zieht ein Päckchen heraus: Kämme aus Schildpatt, die sie im Schaufenster bewundert hatte. Dafür hat er die Uhr verkauft.",
+            "Am Ende steht: „von allen, die Geschenke machen, waren diese beiden die weisesten.“ Das heißt nicht, dass Geschenke albern sind oder Verzichten immer richtig ist: Jeder hat sein Liebstes für den anderen hergegeben.",
+            "Kein Wunder, dass man sie jeden Dezember wieder liest. Zwei nutzlose Geschenke, und die Geschichte nennt die beiden die Weisesten."
+          ]
+        }
+      ],
+      "summary" : "Ein junges Paar, ein Dollar und siebenundachtzig Cent und zwei Weihnachtsgeschenke, die auf die weiseste Art schiefgehen.",
+      "title" : "Die weisesten Geschenke",
+      "translationGroup" : "the-wisest-gifts"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-11",
+      "id" : "the-wisest-gifts-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"En diciembre de 1905\" looks back at the real past, so the verb is in the imperfect: tiene → tenía. Inside the story, everything stays in the present: es Navidad, Della quiere.",
+              "example" : "En diciembre de 1905, O. Henry tenía un cuento en un periódico neoyorquino.",
+              "title" : "Tenía: one look back"
+            },
+            {
+              "body" : "\"Ya no\" before the verb says something has stopped being true: ya no tiene el pelo largo = she doesn't have long hair any more.",
+              "example" : "Así que Della tiene peines, pero ya no tiene el pelo largo.",
+              "title" : "Ya no: not any more"
+            },
+            {
+              "body" : "The superlative is el/la/los/las + más + adjective: sabio → más sabio → los más sabios. \"De todos\" = of all.",
+              "example" : "Pero para O. Henry, estos dos son los más sabios de todos.",
+              "title" : "Los más sabios: the superlative"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "En diciembre de 1905, O. Henry tenía un cuento en un periódico neoyorquino. En el cuento, es Navidad, y Della quiere un regalo para Jim. Pero solo tiene un dólar y 87 centavos.",
+            "Della tiene el pelo muy largo. Y Jim, su marido, tiene un reloj de oro. Entonces Della vende su pelo y compra una cadena para el reloj.",
+            "¿Y Jim? Vende su reloj y le compra unos peines para el pelo. Así que Della tiene peines, pero ya no tiene el pelo largo. Y Jim tiene una cadena, pero ya no tiene reloj.",
+            "Pero para O. Henry, estos dos son los más sabios de todos. O sea, en palabras sencillas: el mejor regalo es el amor."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The imperfect describes the situation (tenía, quería); the pretérito tells what happened, once (lloró, vendió, compró).",
+              "example" : "Della solo tenía un dólar y ochenta y siete centavos, y lloró.",
+              "title" : "Imperfect and pretérito: tenía, lloró"
+            },
+            {
+              "body" : "\"Querer decir\" is the everyday way to say \"to mean\": quería decir = he meant. Only querer changes; decir stays in the infinitive.",
+              "example" : "O. Henry no quería decir: no compres nunca regalos.",
+              "title" : "Querer decir: to mean"
+            },
+            {
+              "body" : "An object pronoun can be joined to the end of an infinitive: para comprarlos = to buy them (los = the combs).",
+              "example" : "¡Para comprarlos, vendió su reloj!",
+              "title" : "Comprarlos: a pronoun on the infinitive"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "El 10 de diciembre de 1905, un periódico dominical de Nueva York publicó un cuento de O. Henry.",
+            "El cuento empieza en Nochebuena. Della solo tenía un dólar y ochenta y siete centavos, y lloró. Quería un regalo para su marido, Jim.",
+            "Estaban orgullosos de dos cosas: el pelo largo de ella y el reloj de oro de él. Así que Della vendió su pelo por 20 dólares y compró una cadena para el reloj.",
+            "Esa noche, Jim le regaló unos peines para su pelo largo. ¡Para comprarlos, vendió su reloj!",
+            "Termina así: «de todos los que hacen regalos, estos dos eran los más sabios». O. Henry no quería decir: no compres nunca regalos. Quería decir: el mejor regalo es el amor. Dos regalos inútiles, y aun así los más sabios."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Quedarse + -ando/-iendo\" means to stay doing something, here in surprise: se la queda mirando = he stands there staring at her.",
+              "example" : "Jim llega a casa, se la queda mirando y le regala unos peines para el pelo que ella ya no tiene.",
+              "title" : "Quedarse mirando: to stand staring"
+            },
+            {
+              "body" : "After a denied verb of saying or meaning, Spanish uses the subjunctive: no quiere decir que los regalos no importen (not importan).",
+              "example" : "No quiere decir que los regalos no importen.",
+              "title" : "No quiere decir que + subjunctive"
+            },
+            {
+              "body" : "Spanish says \"lo que\" for the relative \"what\": lo que más quería = what he loved most. \"Qué\" with an accent is only for questions.",
+              "example" : "Quiere decir que cada uno renunció a lo que más quería, por el otro.",
+              "title" : "Lo que: what"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "El 10 de diciembre de 1905, un periódico dominical de Nueva York publicó un cuento de O. Henry, que escribía para él cada semana.",
+            "Trata de una pareja joven, Della y Jim, en Nochebuena. Della solo tiene un dólar y ochenta y siete centavos. Están orgullosos de dos cosas: el pelo largo de ella y el reloj de oro de él.",
+            "Así que Della vende su pelo por 20 dólares y se gasta 21 en una cadena para el reloj. Jim llega a casa, se la queda mirando y le regala unos peines para el pelo que ella ya no tiene. Para pagarlos, ha vendido su reloj.",
+            "Termina así: «de todos los que hacen regalos, estos dos eran los más sabios». No quiere decir que los regalos no importen. Quiere decir que cada uno renunció a lo que más quería, por el otro.",
+            "No es raro que se siga leyendo cada diciembre. Dos regalos inútiles, y aun así los más sabios."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spanish uses the reflexive for things done to you at a hairdresser's: se corta el pelo = she has her hair cut, even if someone else holds the scissors.",
+              "example" : "Así que Della se corta el pelo, lo vende por 20 dólares y se gasta 21 en una cadena de platino para el reloj.",
+              "title" : "Cortarse el pelo: having it done"
+            },
+            {
+              "body" : "Había + participle steps back before the evening of the story: she admired the combs long before.",
+              "example" : "Jim entra, se la queda mirando y saca un paquete: unos peines de carey que ella había admirado en un escaparate.",
+              "title" : "Pluscuamperfecto: había admirado"
+            },
+            {
+              "body" : "\"No es raro que\" (no wonder) takes the subjunctive: que se relea, not que se relee. Se relea = people reread it.",
+              "example" : "No es raro que se relea cada diciembre.",
+              "title" : "No es raro que + subjunctive"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "El 10 de diciembre de 1905, el New York Sunday World publicó un cuento de O. Henry, que escribía uno cada semana.",
+            "Trata de Della y Jim, una pareja joven, en Nochebuena. Después de meses ahorrando, Della tiene un dólar y ochenta y siete centavos. Están orgullosos de dos cosas: el pelo de ella, largo hasta las rodillas, y el reloj de oro de Jim, herencia de su padre.",
+            "Así que Della se corta el pelo, lo vende por 20 dólares y se gasta 21 en una cadena de platino para el reloj. Jim entra, se la queda mirando y saca un paquete: unos peines de carey que ella había admirado en un escaparate. Ha vendido el reloj para comprarlos.",
+            "Termina así: «de todos los que hacen regalos, estos dos eran los más sabios». No dice que los regalos sean una tontería, ni que renunciar a algo esté siempre bien: cada uno dio lo que más quería, por el otro.",
+            "No es raro que se relea cada diciembre. Dos regalos que ninguno puede usar, y para el cuento, ellos dos son los más sabios."
+          ]
+        }
+      ],
+      "summary" : "Una pareja joven, un dólar con ochenta y siete centavos y dos regalos de Navidad que salen mal de la forma más sabia posible.",
+      "title" : "Los regalos más sabios",
+      "translationGroup" : "the-wisest-gifts"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-11",
+      "id" : "the-wisest-gifts-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"Nel dicembre del 1905\" looks back at the real past, so the verb is in the imperfetto: ha → aveva. Inside the story, everything stays in the present: è Natale, Della vuole.",
+              "example" : "Nel dicembre del 1905, O. Henry aveva un racconto su un giornale newyorkese.",
+              "title" : "Aveva: one look back"
+            },
+            {
+              "body" : "\"Non\" before the verb and \"più\" after it say something has stopped: non ha più l'orologio = he doesn't have the watch any more.",
+              "example" : "E Jim ha una catena, ma non ha più l'orologio!",
+              "title" : "Non … più: not any more"
+            },
+            {
+              "body" : "The superlative is il/la/i/le + più + adjective: saggio → più saggio → i più saggi. \"Di tutti\" = of all.",
+              "example" : "Ma per O. Henry, questi due sono i più saggi di tutti.",
+              "title" : "I più saggi: the superlative"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Nel dicembre del 1905, O. Henry aveva un racconto su un giornale newyorkese. Nel racconto è Natale, e Della vuole un regalo per Jim. Ma ha solo un dollaro e 87 centesimi.",
+            "Della ha i capelli molto lunghi. E Jim, suo marito, ha un orologio d'oro. Allora Della vende i capelli e compra una catena per l'orologio.",
+            "E Jim? Vende il suo orologio e le compra dei pettini per i capelli. Così Della ha i pettini, ma non ha più i capelli lunghi. E Jim ha una catena, ma non ha più l'orologio!",
+            "Ma per O. Henry, questi due sono i più saggi di tutti. Quindi, in parole semplici: il regalo più bello è l'amore."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The imperfetto describes the situation (aveva, voleva); the passato prossimo tells what happened (ha pianto, ha venduto, ha comprato).",
+              "example" : "Della aveva solo un dollaro e ottantasette centesimi, e ha pianto.",
+              "title" : "Passato prossimo and imperfetto"
+            },
+            {
+              "body" : "\"Voler dire\" is the everyday way to say \"to mean\": voleva dire = he meant. Only volere changes; dire stays in the infinitive.",
+              "example" : "O. Henry non voleva dire: non comprare mai regali.",
+              "title" : "Voler dire: to mean"
+            },
+            {
+              "body" : "An object pronoun is joined to the end of an infinitive, which drops its final -e: comprare + li → comprarli = to buy them.",
+              "example" : "Per comprarli, ha venduto l'orologio!",
+              "title" : "Comprarli: a pronoun on the infinitive"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Il 10 dicembre 1905, un giornale della domenica di New York ha pubblicato un racconto di O. Henry.",
+            "Il racconto comincia la vigilia di Natale. Della aveva solo un dollaro e ottantasette centesimi, e ha pianto. Voleva un regalo per suo marito, Jim.",
+            "Erano fieri di due cose: i capelli lunghi di lei e l'orologio d'oro di lui. Così Della ha venduto i capelli per 20 dollari e ha comprato una catena per l'orologio.",
+            "Quella sera, Jim le ha regalato dei pettini per i suoi capelli lunghi. Per comprarli, ha venduto l'orologio!",
+            "Finisce così: «di tutti quelli che fanno regali, questi due erano i più saggi». O. Henry non voleva dire: non comprare mai regali. Voleva dire: il regalo più bello è l'amore. Due regali inutili, eppure i più saggi."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Ne\" replaces a quantity of something already named: ne spende 21 = she spends 21 of them (dollars). It goes before the verb.",
+              "example" : "Così Della vende i capelli per 20 dollari e ne spende 21 per una catena da orologio.",
+              "title" : "Ne: of them"
+            },
+            {
+              "body" : "\"Voler dire\" often drops its final -e in speech: vuol dire = it means. After it, che opens what is meant.",
+              "example" : "Non vuol dire che i regali non contino.",
+              "title" : "Non vuol dire che"
+            },
+            {
+              "body" : "Italian has no single word for the relative \"what\": it uses ciò che (or quello che). Ciò che amava di più = what he loved most.",
+              "example" : "Vuol dire che ognuno ha rinunciato a ciò che amava di più, per l'altro.",
+              "title" : "Ciò che: what"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Il 10 dicembre 1905, un giornale della domenica di New York ha pubblicato un racconto di O. Henry, che ci scriveva ogni settimana.",
+            "Parla di una giovane coppia, Della e Jim, la vigilia di Natale. Della ha solo un dollaro e ottantasette centesimi. Sono fieri di due cose: i capelli lunghi di lei e l'orologio d'oro di lui.",
+            "Così Della vende i capelli per 20 dollari e ne spende 21 per una catena da orologio. Jim torna a casa, la fissa, poi le regala dei pettini per i capelli che lei non ha più. Per pagarli, ha venduto l'orologio.",
+            "Finisce così: «di tutti quelli che fanno regali, questi due erano i più saggi». Non vuol dire che i regali non contino. Vuol dire che ognuno ha rinunciato a ciò che amava di più, per l'altro.",
+            "Non c'è da stupirsi se lo si legge ancora ogni dicembre. Due regali inutili, eppure i più saggi."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Si fa tagliare i capelli\" means someone else cuts them for her, at the hairdresser's; \"si taglia i capelli\" would mean she cuts them herself.",
+              "example" : "Così Della si fa tagliare i capelli, li vende per 20 dollari e ne spende 21 per una catena di platino per l'orologio.",
+              "title" : "Farsi + infinitive: having it done"
+            },
+            {
+              "body" : "Aveva + participle steps back before the evening of the story: she admired the combs long before.",
+              "example" : "Jim entra, la fissa e tira fuori un pacchetto: dei pettini di tartaruga che lei aveva ammirato in una vetrina.",
+              "title" : "Trapassato prossimo: aveva ammirato"
+            },
+            {
+              "body" : "\"Non c'è da stupirsi se\" (no wonder) is followed by the indicative: se lo si rilegge = if people reread it. Lo si = it, one (impersonal).",
+              "example" : "Non c'è da stupirsi se lo si rilegge ogni dicembre.",
+              "title" : "Non c'è da stupirsi se"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Il 10 dicembre 1905, il New York Sunday World ha pubblicato un racconto di O. Henry, che ne scriveva uno alla settimana.",
+            "Parla di Della e Jim, una giovane coppia, la vigilia di Natale. Dopo mesi di risparmi, Della ha un dollaro e ottantasette centesimi. Sono fieri di due cose: i capelli di lei, lunghi fin sotto le ginocchia, e l'orologio d'oro di Jim, che era stato di suo padre.",
+            "Così Della si fa tagliare i capelli, li vende per 20 dollari e ne spende 21 per una catena di platino per l'orologio. Jim entra, la fissa e tira fuori un pacchetto: dei pettini di tartaruga che lei aveva ammirato in una vetrina. Ha venduto l'orologio per comprarli.",
+            "Finisce così: «di tutti quelli che fanno regali, questi due erano i più saggi». Non dice che i regali siano una sciocchezza, né che rinunciare a qualcosa sia sempre giusto: ognuno ha dato ciò che amava di più, per l'altro.",
+            "Non c'è da stupirsi se lo si rilegge ogni dicembre. Due regali che nessuno può usare, eppure per il racconto sono loro i più saggi."
+          ]
+        }
+      ],
+      "summary" : "Una giovane coppia, un dollaro e ottantasette centesimi, e due regali di Natale che vanno storti nel modo più saggio possibile.",
+      "title" : "I regali più saggi",
+      "translationGroup" : "the-wisest-gifts"
     }
   ]
 }

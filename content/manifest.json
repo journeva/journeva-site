@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 56,
-  "generatedAt" : "2026-12-09",
+  "contentVersion" : 57,
+  "generatedAt" : "2026-12-11",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-11",
+      "titles" : {
+        "english" : "The Wisest Gifts",
+        "french" : "Les cadeaux les plus sages",
+        "german" : "Die weisesten Geschenke",
+        "italian" : "I regali più saggi",
+        "spanish" : "Los regalos más sabios"
+      },
+      "translationGroup" : "the-wisest-gifts"
+    },
     {
       "category" : "news",
       "dateAdded" : "2026-12-09",
@@ -28,20 +40,8 @@
         "spanish" : "Inscribirse en el médico"
       },
       "translationGroup" : "register-with-a-gp"
-    },
-    {
-      "category" : "travel",
-      "dateAdded" : "2026-12-05",
-      "titles" : {
-        "english" : "Strasbourg: The Christ Child's Market",
-        "french" : "Strasbourg : le marché de l'Enfant Jésus",
-        "german" : "Straßburg: Der Markt des Christkinds",
-        "italian" : "Strasburgo: il mercatino di Gesù Bambino",
-        "spanish" : "Estrasburgo: el mercado del Niño Jesús"
-      },
-      "translationGroup" : "strasbourg"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "c5847383b7bc3fefac11bd7939f2bc3b760784be15a41e6eb1f6c448cfb7bb5d"
+  "sha256" : "e413a6d4a5720fea02a7bf8c0429bc32c0837bd1408249141037d081dc433cb5"
 }
