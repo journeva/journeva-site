@@ -1,10 +1,46 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 57,
-  "generatedAt" : "2026-12-11",
+  "contentVersion" : 58,
+  "generatedAt" : "2026-12-14",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-14",
+      "titles" : {
+        "english" : "Buns Before Sunrise",
+        "french" : "Des brioches avant le lever du soleil",
+        "german" : "Brötchen vor Sonnenaufgang",
+        "italian" : "Panini dolci prima dell'alba",
+        "spanish" : "Bollos antes del amanecer"
+      },
+      "translationGroup" : "buns-before-sunrise"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-14",
+      "titles" : {
+        "english" : "Tallinn: The Tree on the Square",
+        "french" : "Tallinn : le sapin sur la place",
+        "german" : "Tallinn: Der Baum auf dem Platz",
+        "italian" : "Tallinn: l'albero in piazza",
+        "spanish" : "Tallin: el árbol de la plaza"
+      },
+      "translationGroup" : "tallinn"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-12-14",
+      "titles" : {
+        "english" : "Pancakes Before Potatoes",
+        "french" : "Des galettes avant la pomme de terre",
+        "german" : "Pfannkuchen vor der Kartoffel",
+        "italian" : "Frittelle prima delle patate",
+        "spanish" : "Tortitas antes que patatas"
+      },
+      "translationGroup" : "pancakes-before-potatoes"
+    },
     {
       "category" : "bookQuotes",
       "dateAdded" : "2026-12-11",
@@ -28,20 +64,8 @@
         "spanish" : "El órice vuelve a casa"
       },
       "translationGroup" : "the-oryx-came-home"
-    },
-    {
-      "category" : "conversations",
-      "dateAdded" : "2026-12-06",
-      "titles" : {
-        "english" : "Signing Up at the Surgery",
-        "french" : "Inscription chez le médecin",
-        "german" : "Anmeldung in der Hausarztpraxis",
-        "italian" : "L'iscrizione dal medico",
-        "spanish" : "Inscribirse en el médico"
-      },
-      "translationGroup" : "register-with-a-gp"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "e413a6d4a5720fea02a7bf8c0429bc32c0837bd1408249141037d081dc433cb5"
+  "sha256" : "74e2fff87ce92fae38c0ca07683abfa85610bff58ca95a72746537cac278836a"
 }
