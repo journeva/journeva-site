@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 58,
-  "generatedAt" : "2026-12-14",
+  "contentVersion" : 59,
+  "generatedAt" : "2026-12-18",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-18",
+      "titles" : {
+        "english" : "Montréal: The Cross on the Mountain",
+        "french" : "Montréal : la croix sur la montagne",
+        "german" : "Montreal: Das Kreuz auf dem Berg",
+        "italian" : "Montréal: la croce sulla montagna",
+        "spanish" : "Montreal: la cruz en la montaña"
+      },
+      "translationGroup" : "montreal"
+    },
     {
       "category" : "conversations",
       "dateAdded" : "2026-12-14",
@@ -52,20 +64,8 @@
         "spanish" : "Los regalos más sabios"
       },
       "translationGroup" : "the-wisest-gifts"
-    },
-    {
-      "category" : "news",
-      "dateAdded" : "2026-12-09",
-      "titles" : {
-        "english" : "The Oryx Came Home",
-        "french" : "Le retour de l'oryx",
-        "german" : "Die Oryx ist wieder zu Hause",
-        "italian" : "L'orice è tornato a casa",
-        "spanish" : "El órice vuelve a casa"
-      },
-      "translationGroup" : "the-oryx-came-home"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "74e2fff87ce92fae38c0ca07683abfa85610bff58ca95a72746537cac278836a"
+  "sha256" : "d434f10aab9e09264487223d9a24ec458ef4c2051eee4ba73e5d7bb77888f434"
 }

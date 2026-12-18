@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 58,
-  "generatedAt" : "2026-12-14",
+  "contentVersion" : 59,
+  "generatedAt" : "2026-12-18",
   "glossary" : {
     "english" : [
       {
@@ -1567,9 +1567,9 @@
           "cross",
           "crossing"
         ],
-        "note" : "\"Crossing\" is the present participle.",
+        "note" : "\"Crossing\" is the present participle. As a noun, \"a cross on the mountain\" = a tall sign in the shape of a +.",
         "pos" : "verb",
-        "translation" : "to go from one side to another"
+        "translation" : "to go from one side to another; (a cross) a shape of two crossing lines, a Christian sign"
       },
       {
         "forms" : [
@@ -1601,9 +1601,9 @@
           "cut",
           "cuts"
         ],
-        "note" : "Same form in present and past tense.",
+        "note" : "Same form in present and past tense. \"The wind cuts through your coat\" = it's so cold your coat doesn't help.",
         "pos" : "verb",
-        "translation" : "to divide with a sharp tool"
+        "translation" : "to divide with a sharp tool; (the wind cuts through) goes right through"
       },
       {
         "forms" : [
@@ -3969,9 +3969,9 @@
           "may",
           "maybe"
         ],
-        "note" : "\"Maybe\" is the adverb meaning \"perhaps.\"",
+        "note" : "\"Maybe\" is the adverb meaning \"perhaps.\" With a capital, May is the month: \"in May 1642\".",
         "pos" : "verb",
-        "translation" : "might (possibility) / perhaps"
+        "translation" : "might (possibility) / perhaps; (May) the fifth month of the year"
       },
       {
         "forms" : [
@@ -6730,9 +6730,9 @@
         "forms" : [
           "top"
         ],
-        "note" : "As in \"spread on top.\"",
+        "note" : "As in \"spread on top.\" \"Up top\" = up there, at the top of the mountain.",
         "pos" : "noun",
-        "translation" : "the highest part; (top with) to put on top"
+        "translation" : "the highest part; (top with) to put on top; (up top) at the top"
       },
       {
         "forms" : [
@@ -12540,9 +12540,9 @@
         "forms" : [
           "bites"
         ],
-        "note" : "As in \"between bites.\"",
+        "note" : "As in \"between bites.\" Said of wind or cold, \"bites\" = it hurts your skin, it's freezing.",
         "pos" : "noun",
-        "translation" : "small amounts of food taken by mouth"
+        "translation" : "small amounts of food taken by mouth; (the wind bites) is sharp and very cold"
       },
       {
         "forms" : [
@@ -16821,9 +16821,9 @@
         "forms" : [
           "word"
         ],
-        "note" : "As in \"a kind word.\"",
+        "note" : "As in \"a kind word.\" \"He kept his word\" = he did what he had promised.",
         "pos" : "noun",
-        "translation" : "a single unit of language"
+        "translation" : "a single unit of language; (keep your word) do what you promised"
       },
       {
         "forms" : [
@@ -17276,9 +17276,9 @@
         "forms" : [
           "high"
         ],
-        "note" : "As in \"high above\"; a High Court is a senior court of law.",
+        "note" : "As in \"high above\"; a High Court is a senior court of law. \"The river is high\" = there is much more water than usual.",
         "pos" : "adverb",
-        "translation" : "at or to a great height; senior (High Court)"
+        "translation" : "at or to a great height; senior (High Court); (of a river) full, with the water up"
       },
       {
         "forms" : [
@@ -17570,9 +17570,9 @@
           "falls",
           "fell"
         ],
-        "note" : "\"Falls\" is the he/she/it form of \"fall\"; \"fell\" is the past tense. Here also used of numbers going down.",
+        "note" : "\"Falls\" is the he/she/it form of \"fall\"; \"fell\" is the past tense. Here also used of numbers going down. \"As night falls\" = as it gets dark.",
         "pos" : "verb",
-        "translation" : "comes down / went down"
+        "translation" : "comes down / went down; (night falls) it gets dark"
       },
       {
         "forms" : [
@@ -25913,7 +25913,8 @@
       },
       {
         "forms" : [
-          "kilometre"
+          "kilometre",
+          "kilometres"
         ],
         "note" : "US spelling: kilometer.",
         "pos" : "noun",
@@ -33537,9 +33538,9 @@
         "forms" : [
           "view"
         ],
-        "note" : "What someone thinks; his view = what he thought.",
+        "note" : "What someone thinks; his view = what he thought. \"The view is wonderful\" = what you see from up there is beautiful.",
         "pos" : "noun",
-        "translation" : "view, opinion"
+        "translation" : "view, opinion; what you can see from a place"
       },
       {
         "forms" : [
@@ -36336,6 +36337,206 @@
         "note" : "The name Lucia comes from it.",
         "pos" : "other",
         "translation" : "lux: Latin for \"light\""
+      },
+      {
+        "forms" : [
+          "1535"
+        ],
+        "note" : "A year, read \"fifteen thirty-five\".",
+        "pos" : "number",
+        "translation" : "1535"
+      },
+      {
+        "forms" : [
+          "1642"
+        ],
+        "note" : "A year, read \"sixteen forty-two\".",
+        "pos" : "number",
+        "translation" : "1642"
+      },
+      {
+        "forms" : [
+          "1643"
+        ],
+        "note" : "A year, read \"sixteen forty-three\".",
+        "pos" : "number",
+        "translation" : "1643"
+      },
+      {
+        "forms" : [
+          "1876"
+        ],
+        "note" : "A year, read \"eighteen seventy-six\".",
+        "pos" : "number",
+        "translation" : "1876"
+      },
+      {
+        "forms" : [
+          "montréal"
+        ],
+        "note" : "Written with or without the accent (Montréal, Montreal); in English say \"mun-tree-AWL\", in French \"mon-ray-AL\".",
+        "pos" : "other",
+        "translation" : "Montréal, the largest city of Quebec, in Canada"
+      },
+      {
+        "forms" : [
+          "ville-marie"
+        ],
+        "note" : "French for \"town of Mary\"; the settlers' little town of 1642, and today the name of Montréal's central district.",
+        "pos" : "other",
+        "translation" : "Ville-Marie, the first name of Montréal"
+      },
+      {
+        "forms" : [
+          "maisonneuve"
+        ],
+        "note" : "A French name, said \"may-zon-NUV\"; many streets and places in Montréal carry it.",
+        "pos" : "other",
+        "translation" : "(Paul de Chomedey de) Maisonneuve, the leader of the first French settlers in Montréal"
+      },
+      {
+        "forms" : [
+          "st"
+        ],
+        "note" : "Short for \"Saint\": the St. Lawrence = the Saint Lawrence River.",
+        "pos" : "other",
+        "translation" : "Saint (in names)"
+      },
+      {
+        "forms" : [
+          "lawrence"
+        ],
+        "note" : "\"The St. Lawrence\" is the big river that flows past Montréal to the Atlantic.",
+        "pos" : "other",
+        "translation" : "Lawrence (a name)"
+      },
+      {
+        "forms" : [
+          "jacques"
+        ],
+        "note" : "Said \"zhahk\"; Jacques Cartier was a French sailor and explorer.",
+        "pos" : "other",
+        "translation" : "Jacques, a French first name (= James)"
+      },
+      {
+        "forms" : [
+          "cartier"
+        ],
+        "note" : "He sailed up the St. Lawrence in 1535 and gave Mount Royal its name.",
+        "pos" : "other",
+        "translation" : "Cartier (Jacques Cartier, a French explorer of the 1530s)"
+      },
+      {
+        "forms" : [
+          "hochelaga"
+        ],
+        "note" : "Said \"osh-uh-LAH-guh\"; today a district of Montréal has the same name.",
+        "pos" : "other",
+        "translation" : "Hochelaga, an Iroquoian village on the island of Montréal in the 1500s"
+      },
+      {
+        "forms" : [
+          "iroquoian"
+        ],
+        "note" : "\"Iroquoian\" is a family of peoples and languages; the St. Lawrence Iroquoians lived where Montréal is now.",
+        "pos" : "adjective",
+        "translation" : "of the Iroquoian peoples, who lived along the St. Lawrence and the Great Lakes"
+      },
+      {
+        "forms" : [
+          "bagel"
+        ],
+        "note" : "Montréal bagels are small, a little sweet and baked in a wood-fired oven.",
+        "pos" : "noun",
+        "translation" : "a ring-shaped bread roll, boiled and then baked"
+      },
+      {
+        "forms" : [
+          "bonjour"
+        ],
+        "note" : "The French greeting for the whole day until evening; in Montréal shops it's the first word to say.",
+        "pos" : "interjection",
+        "translation" : "hello, good morning (French)"
+      },
+      {
+        "forms" : [
+          "wood"
+        ],
+        "note" : "\"A wood oven\" = an oven that burns wood for its heat; \"the woods\" can also mean a small forest.",
+        "pos" : "noun",
+        "translation" : "the hard material that trees are made of"
+      },
+      {
+        "forms" : [
+          "wood-fired"
+        ],
+        "note" : "\"A wood-fired oven\" bakes with the heat of a wood fire, not with gas or electricity.",
+        "pos" : "adjective",
+        "translation" : "heated by burning wood"
+      },
+      {
+        "forms" : [
+          "settlers"
+        ],
+        "note" : "Plural of \"settler\"; \"French settlers\" = French people who came to live in a new land.",
+        "pos" : "noun",
+        "translation" : "people who go to live in a new place and build homes there"
+      },
+      {
+        "forms" : [
+          "landed"
+        ],
+        "note" : "Past of \"land\": \"they landed on an island\" = their boats reached the island and they got off.",
+        "pos" : "verb",
+        "translation" : "arrived on land (from a boat or a plane)"
+      },
+      {
+        "forms" : [
+          "rose"
+        ],
+        "note" : "Rise, rose, risen: \"the river rose\" = the water got higher. \"A rose\" is also a flower.",
+        "pos" : "verb",
+        "translation" : "went up, got higher (past of rise); (a rose) a flower"
+      },
+      {
+        "forms" : [
+          "fort"
+        ],
+        "note" : "\"Their little fort\" = the settlers' small camp behind a wall of wooden posts.",
+        "pos" : "noun",
+        "translation" : "a small building or place with strong walls, built to protect people"
+      },
+      {
+        "forms" : [
+          "spared"
+        ],
+        "note" : "Past participle of \"spare\": \"the town was spared\" = nothing destroyed it.",
+        "pos" : "verb",
+        "translation" : "not harmed, kept safe from something bad"
+      },
+      {
+        "forms" : [
+          "vowed"
+        ],
+        "note" : "Past of \"vow\": a vow is a solemn promise; \"he vowed to put up a cross\" = he promised it.",
+        "pos" : "verb",
+        "translation" : "promised seriously"
+      },
+      {
+        "forms" : [
+          "walkways"
+        ],
+        "note" : "Plural of \"walkway\"; in Montréal, the walkways under the streets link shops, offices and metro stations.",
+        "pos" : "noun",
+        "translation" : "paths or corridors for walking"
+      },
+      {
+        "forms" : [
+          "join"
+        ],
+        "note" : "\"The walkways join the city\" = they connect its parts; \"to join a club\" = to become a member.",
+        "pos" : "verb",
+        "translation" : "to connect; to come together"
       }
     ],
     "french" : [
@@ -37819,7 +38020,8 @@
       },
       {
         "forms" : [
-          "chaud"
+          "chaud",
+          "chauds"
         ],
         "gender" : "masculine",
         "note" : "Masculine form.",
@@ -38924,9 +39126,9 @@
         "forms" : [
           "fort"
         ],
-        "note" : "Also used as an adverb, \"loudly.\"",
+        "note" : "Also used as an adverb, \"loudly.\" As a masculine noun, un fort is a fortified post: « l'eau menaçait leur fort » = the water threatened their fort.",
         "pos" : "adjective",
-        "translation" : "loud, strong"
+        "translation" : "loud, strong; (un fort) a fort, a fortress"
       },
       {
         "forms" : [
@@ -40799,9 +41001,9 @@
         "forms" : [
           "que"
         ],
-        "note" : "One of the most common French words, with several uses; « elle n'a que 17 ans » = she is only 17.",
+        "note" : "One of the most common French words, with several uses; « elle n'a que 17 ans » = she is only 17; « le mont Royal, que Cartier a baptisé » = Mount Royal, which Cartier named.",
         "pos" : "conjunction",
-        "translation" : "that, than, what; (ne … que) only"
+        "translation" : "that, than, what; (ne … que) only; (relative) which, whom"
       },
       {
         "forms" : [
@@ -41653,9 +41855,9 @@
           "toute",
           "toutes"
         ],
-        "note" : "\"Tous\" (masc. plural), \"toute\" (fem. singular), \"toutes\" (fem. plural).",
+        "note" : "\"Tous\" (masc. plural), \"toute\" (fem. singular), \"toutes\" (fem. plural); « toute une ville » = a whole city, « une toute petite ville » = a very small town.",
         "pos" : "adjective",
-        "translation" : "all, every"
+        "translation" : "all, every; (toute une ville) a whole (city); (toute petite) very (small)"
       },
       {
         "forms" : [
@@ -41706,6 +41908,7 @@
       {
         "forms" : [
           "traverse",
+          "traversent",
           "traverser",
           "traversèrent"
         ],
@@ -41811,7 +42014,8 @@
       },
       {
         "forms" : [
-          "va"
+          "va",
+          "vas"
         ],
         "note" : "Aller (to go), \"il/elle\" form, and also the tu imperative: « Va le matin » = go in the morning.",
         "pos" : "verb",
@@ -44935,12 +45139,13 @@
       },
       {
         "forms" : [
+          "parole",
           "paroles"
         ],
         "gender" : "feminine",
-        "note" : "Plural of parole — spoken words.",
+        "note" : "Plural of parole — spoken words; « tenir parole » (no article) = to keep one's word.",
         "pos" : "noun",
-        "translation" : "words"
+        "translation" : "words; (tenir parole) to keep one's word"
       },
       {
         "forms" : [
@@ -47456,9 +47661,9 @@
           "planté",
           "plantés"
         ],
-        "note" : "Past participle of planter.",
+        "note" : "Past participle of planter; « il a planté une croix sur la montagne » = he put up a cross on the mountain.",
         "pos" : "verb",
-        "translation" : "planted"
+        "translation" : "planted; (planter une croix) put up, set up"
       },
       {
         "forms" : [
@@ -51423,9 +51628,9 @@
           "planter",
           "plantée"
         ],
-        "note" : "Plantée is the feminine past participle.",
+        "note" : "Plantée is the feminine past participle; « planter une croix » = to put up a cross.",
         "pos" : "verb",
-        "translation" : "to plant, planted"
+        "translation" : "to plant, planted; (planter une croix) to put up, set up"
       },
       {
         "forms" : [
@@ -53357,7 +53562,8 @@
       },
       {
         "forms" : [
-          "aille"
+          "aille",
+          "ailles"
         ],
         "note" : "Subjunctive of \"aller.\"",
         "pos" : "verb",
@@ -57311,9 +57517,9 @@
           "tombée",
           "tombés"
         ],
-        "note" : "Tomber (infinitive); « tombée / tombés » = fallen (past participle).",
+        "note" : "Tomber (infinitive); « tombée / tombés » = fallen (past participle); « la tombée de la nuit » = nightfall.",
         "pos" : "verb",
-        "translation" : "to fall; fallen"
+        "translation" : "to fall; fallen; (à la tombée de la nuit) at nightfall"
       },
       {
         "forms" : [
@@ -59442,7 +59648,8 @@
         "forms" : [
           "sauvait",
           "sauve",
-          "sauvé"
+          "sauvé",
+          "sauvée"
         ],
         "note" : "Sauver, present tense.",
         "pos" : "verb",
@@ -66372,9 +66579,9 @@
         "forms" : [
           "montée"
         ],
-        "note" : "Past participle of monter; with être it agrees with the subject: « l'avance est montée à 84 points ».",
+        "note" : "Past participle of monter; with être it agrees with the subject: « l'avance est montée à 84 points ». As a noun, « la montée des eaux » = the rising water.",
         "pos" : "verb",
-        "translation" : "risen, gone up (feminine)"
+        "translation" : "risen, gone up (feminine); (la montée) the rise"
       },
       {
         "forms" : [
@@ -67687,9 +67894,9 @@
         "forms" : [
           "tenu"
         ],
-        "note" : "Past participle of tenir (to hold); « tenir un hôtel » = to run a hotel: « elles ont tenu un hôtel ».",
+        "note" : "Past participle of tenir (to hold); « tenir un hôtel » = to run a hotel: « elles ont tenu un hôtel »; « il a tenu parole » = he kept his word.",
         "pos" : "verb",
-        "translation" : "run, kept (a hotel); kept (a journal)"
+        "translation" : "run, kept (a hotel); kept (a journal); (tenir parole) kept (one's) word"
       },
       {
         "forms" : [
@@ -72464,7 +72671,9 @@
       },
       {
         "forms" : [
-          "montaient"
+          "montaient",
+          "montait",
+          "monté"
         ],
         "note" : "Imparfait of monter: « les roses montaient plus haut » = the roses grew higher.",
         "pos" : "verb",
@@ -72648,7 +72857,8 @@
         "forms" : [
           "brille",
           "brillent",
-          "briller"
+          "briller",
+          "brillé"
         ],
         "note" : "« Chercher à briller » = to try to stand out, to show off.",
         "pos" : "verb",
@@ -73554,9 +73764,9 @@
         "forms" : [
           "pique"
         ],
-        "note" : "« Il pique du nez » = he nods off, his head drops with sleep: an everyday idiom for the after-lunch slump.",
+        "note" : "« Il pique du nez » = he nods off, his head drops with sleep: an everyday idiom for the after-lunch slump. Said of cold or wind, piquer = to sting: « le vent pique ».",
         "pos" : "verb",
-        "translation" : "nods off (in « piquer du nez »)"
+        "translation" : "nods off (in « piquer du nez »); (le vent pique) stings, bites"
       },
       {
         "forms" : [
@@ -85236,6 +85446,229 @@
         "note" : "« Du latin lux » = from the Latin lux.",
         "pos" : "other",
         "translation" : "lux: Latin for \"light\""
+      },
+      {
+        "forms" : [
+          "1642"
+        ],
+        "note" : "Read « mille six cent quarante-deux » (or « seize cent quarante-deux »); « à Noël 1642 » = at Christmas 1642, « en mai 1642 » = in May 1642.",
+        "pos" : "number",
+        "translation" : "1642"
+      },
+      {
+        "forms" : [
+          "1643"
+        ],
+        "note" : "Read « mille six cent quarante-trois »; years take en: en 1643.",
+        "pos" : "number",
+        "translation" : "1643"
+      },
+      {
+        "forms" : [
+          "1535"
+        ],
+        "note" : "Read « mille cinq cent trente-cinq »; years take en: en 1535.",
+        "pos" : "number",
+        "translation" : "1535"
+      },
+      {
+        "forms" : [
+          "montréal"
+        ],
+        "note" : "The largest city of Quebec, in Canada, on an island in the Saint-Laurent; the French spelling keeps the accent: « à Montréal » = in Montreal.",
+        "pos" : "other",
+        "translation" : "Montreal"
+      },
+      {
+        "forms" : [
+          "saint-laurent"
+        ],
+        "gender" : "masculine",
+        "note" : "Le Saint-Laurent, the great river that flows past Montréal to the Atlantic; « une île du Saint-Laurent » = an island in the St. Lawrence. Hyphenated like most French saint names.",
+        "pos" : "noun",
+        "translation" : "the St. Lawrence (River)"
+      },
+      {
+        "forms" : [
+          "ville-marie"
+        ],
+        "note" : "The little French town founded in 1642 that grew into Montréal; today also the name of its central district.",
+        "pos" : "other",
+        "translation" : "Ville-Marie (the first name of Montreal)"
+      },
+      {
+        "forms" : [
+          "maisonneuve"
+        ],
+        "note" : "Paul de Chomedey de Maisonneuve, the French officer who led the settlers of 1642; Montréal has a boulevard and a district named after him.",
+        "pos" : "other",
+        "translation" : "Maisonneuve (the founder of Montreal)"
+      },
+      {
+        "forms" : [
+          "jacques"
+        ],
+        "note" : "A French first name, the same as English James: « Jacques Cartier » was the French explorer of the Saint-Laurent.",
+        "pos" : "other",
+        "translation" : "Jacques (a first name, James)"
+      },
+      {
+        "forms" : [
+          "cartier"
+        ],
+        "note" : "Jacques Cartier sailed up the Saint-Laurent from France in 1535 and gave Mount Royal its name.",
+        "pos" : "other",
+        "translation" : "Cartier (Jacques Cartier, French explorer)"
+      },
+      {
+        "forms" : [
+          "d'hochelaga"
+        ],
+        "note" : "De + Hochelaga, shortened before the silent h: « le village d'Hochelaga » = the village of Hochelaga, the Iroquoian village Cartier visited on the island in 1535.",
+        "pos" : "other",
+        "translation" : "of Hochelaga"
+      },
+      {
+        "forms" : [
+          "iroquoien"
+        ],
+        "note" : "Of the Iroquoian peoples of the St. Lawrence and the Great Lakes; feminine iroquoienne. Like all adjectives of peoples, it takes no capital: « un village iroquoien ».",
+        "pos" : "adjective",
+        "translation" : "Iroquoian"
+      },
+      {
+        "forms" : [
+          "colons"
+        ],
+        "gender" : "masculine",
+        "note" : "Un colon, des colons: people who settle in a new land; « des colons français » = French settlers. Not to be confused with le côlon (the bowel).",
+        "pos" : "noun",
+        "translation" : "settlers, colonists"
+      },
+      {
+        "forms" : [
+          "croix"
+        ],
+        "gender" : "feminine",
+        "note" : "La croix, les croix (the same in the plural); « une croix sur la montagne » = a cross on the mountain, « la croix d'acier » = the steel cross.",
+        "pos" : "noun",
+        "translation" : "cross"
+      },
+      {
+        "forms" : [
+          "bagel"
+        ],
+        "gender" : "masculine",
+        "note" : "Un bagel, des bagels; Montréal's bagels are boiled in honey water and baked « au feu de bois », in a wood-fired oven.",
+        "pos" : "noun",
+        "translation" : "bagel"
+      },
+      {
+        "forms" : [
+          "dis"
+        ],
+        "note" : "Dire in the tu imperative: « dis bonjour » = say hello. The same form is the present: je dis, tu dis.",
+        "pos" : "verb",
+        "translation" : "say! (tu imperative of dire); (je dis, tu dis) say"
+      },
+      {
+        "forms" : [
+          "descends"
+        ],
+        "note" : "Descendre keeps its s in the tu imperative, unlike -er verbs: « descends sous les rues » = go down under the streets.",
+        "pos" : "verb",
+        "translation" : "go down! (tu imperative of descendre); (je/tu descends) go down"
+      },
+      {
+        "forms" : [
+          "débarqué"
+        ],
+        "note" : "Participle of débarquer, to get off a boat: « ils ont débarqué sur une île » = they landed on an island.",
+        "pos" : "verb",
+        "translation" : "landed (from a boat)"
+      },
+      {
+        "forms" : [
+          "bâti"
+        ],
+        "note" : "Participle of bâtir, a regular -ir verb: « ils ont bâti une ville » = they built a town.",
+        "pos" : "verb",
+        "translation" : "built"
+      },
+      {
+        "forms" : [
+          "menaçait"
+        ],
+        "note" : "Imparfait of menacer, with ç before a to keep the soft s sound: « l'eau menaçait leur fort » = the water was threatening their fort.",
+        "pos" : "verb",
+        "translation" : "threatened, was threatening"
+      },
+      {
+        "forms" : [
+          "épargnée",
+          "épargnés"
+        ],
+        "note" : "Participle of épargner, agreeing with its subject: « la ville a été épargnée » = the town was spared; « s'ils étaient épargnés » = if they were spared.",
+        "pos" : "verb",
+        "translation" : "spared"
+      },
+      {
+        "forms" : [
+          "relient"
+        ],
+        "note" : "Relier in the present, ils/elles form: « des couloirs relient la ville » = walkways join up the city.",
+        "pos" : "verb",
+        "translation" : "link, join"
+      },
+      {
+        "forms" : [
+          "kilomètres"
+        ],
+        "gender" : "masculine",
+        "note" : "Un kilomètre, des kilomètres; « plus de 30 kilomètres » = more than 30 kilometres.",
+        "pos" : "noun",
+        "translation" : "kilometres"
+      },
+      {
+        "forms" : [
+          "vœu"
+        ],
+        "gender" : "masculine",
+        "note" : "Un vœu, des vœux; « faire le vœu de » + infinitive = to vow to do something; « meilleurs vœux » = best wishes.",
+        "pos" : "noun",
+        "translation" : "vow, wish"
+      },
+      {
+        "forms" : [
+          "s'ils"
+        ],
+        "note" : "Si + ils: si becomes s' only before il and ils (never before elle): « s'ils étaient épargnés » = if they were spared.",
+        "pos" : "other",
+        "translation" : "if they"
+      },
+      {
+        "forms" : [
+          "visitant"
+        ],
+        "note" : "Present participle of visiter; « en visitant » (the gérondif) = while visiting, when he visited.",
+        "pos" : "verb",
+        "translation" : "visiting; (en visitant) while visiting"
+      },
+      {
+        "forms" : [
+          "transperce"
+        ],
+        "note" : "Transpercer: « le vent transperce ton manteau » = the wind goes right through your coat.",
+        "pos" : "verb",
+        "translation" : "pierces, goes right through"
+      },
+      {
+        "forms" : [
+          "mord"
+        ],
+        "note" : "Mordre in the present, il/elle form (no ending after the d): « le chien mord » = the dog bites; « le froid mord » = the cold bites.",
+        "pos" : "verb",
+        "translation" : "bites"
       }
     ],
     "german" : [
@@ -85259,7 +85692,7 @@
         "forms" : [
           "ab"
         ],
-        "note" : "Often part of a separable verb, like \"abbrechen\" (to break off). At the end of a clause, „ab“ is usually the detached half of a separable verb (abhören, abdecken, abhängen …): the meaning is on the verb's card.",
+        "note" : "Often part of a separable verb, like \"abbrechen\" (to break off). At the end of a clause, „ab“ is usually the detached half of a separable verb (abhören, abdecken, abhängen, abtauchen: „tauch … ab“ …): the meaning is on the verb's card.",
         "pos" : "preposition",
         "translation" : "off, from; (ab 1944) from … on"
       },
@@ -85270,9 +85703,9 @@
           "abends"
         ],
         "gender" : "masculine",
-        "note" : "\"Abende\" is the plural.",
+        "note" : "\"Abende\" is the plural; „abends“ is an adverb, in the evening: „Abends leuchtet das Kreuz“.",
         "pos" : "noun",
-        "translation" : "evening(s)"
+        "translation" : "evening(s); (abends) in the evening"
       },
       {
         "forms" : [
@@ -85457,15 +85890,15 @@
         "forms" : [
           "auch"
         ],
-        "note" : "Used to add something.",
+        "note" : "Used to add something; „auch wenn der Wind eiskalt ist“ = even if the wind is freezing.",
         "pos" : "adverb",
-        "translation" : "also, too"
+        "translation" : "also, too; (auch wenn) even if"
       },
       {
         "forms" : [
           "auf"
         ],
-        "note" : "Describes position, often horizontal surfaces. At the end of a clause, „auf“ is usually the detached half of a separable verb (aufhören, aufwachen, aufschreiben, auffrischen: „frischt … auf“ …): the meaning is on the verb's card.",
+        "note" : "Describes position, often horizontal surfaces. At the end of a clause, „auf“ is usually the detached half of a separable verb (aufhören, aufwachen, aufschreiben, auffrischen: „frischt … auf“, aufleuchten: „leuchtet … auf“ …): the meaning is on the verb's card.",
         "pos" : "preposition",
         "translation" : "on, onto"
       },
@@ -85664,9 +86097,9 @@
         "forms" : [
           "bei"
         ],
-        "note" : "As in \"bei Feuerschein\" (by firelight).",
+        "note" : "As in \"bei Feuerschein\" (by firelight); „bei bitterer Kälte“ = in bitter cold.",
         "pos" : "preposition",
-        "translation" : "at, near, with"
+        "translation" : "at, near, with; (bei + weather) in"
       },
       {
         "forms" : [
@@ -85832,6 +86265,7 @@
         "forms" : [
           "bleib",
           "bleiben",
+          "bleibst",
           "bleibt"
         ],
         "note" : "\"Bleiben\" infinitive, \"bleibt\" er/sie/es form; „stehen bleiben“ = to stop: „er bleibt stehen“ = he stops.",
@@ -98706,9 +99140,9 @@
         "forms" : [
           "gleich"
         ],
-        "note" : "\"Gleich dort\" = right there.",
+        "note" : "\"Gleich dort\" = right there; „gleich an Weihnachten“ = right at Christmas.",
         "pos" : "adjective",
-        "translation" : "same, equal; right away"
+        "translation" : "same, equal; right away; (gleich an …) right at"
       },
       {
         "forms" : [
@@ -102750,9 +103184,9 @@
           "besucht"
         ],
         "gender" : "masculine",
-        "note" : "Verb forms included.",
+        "note" : "Verb forms included; „besucht hat“ is the Perfekt: „als er das Dorf besucht hat“ = when he visited the village.",
         "pos" : "noun",
-        "translation" : "visit; to visit; visits"
+        "translation" : "visit; to visit; visits; visited"
       },
       {
         "forms" : [
@@ -103417,9 +103851,9 @@
           "fort",
           "fortan"
         ],
-        "note" : "Adverbs included. At the end of a clause, „fort“ is usually the detached half of a separable verb (fortfahren …): the meaning is on the verb's card.",
+        "note" : "Adverbs included. At the end of a clause, „fort“ is usually the detached half of a separable verb (fortfahren …): the meaning is on the verb's card. As a noun, das Fort is a small fortress: „ihr Fort“ = their fort.",
         "pos" : "verb",
-        "translation" : "to follow; onward; from now on"
+        "translation" : "to follow; onward; from now on; (das Fort) a fort, a small fortress"
       },
       {
         "forms" : [
@@ -103433,6 +103867,7 @@
       {
         "forms" : [
           "französisch",
+          "französische",
           "französischen",
           "französischer",
           "französisches"
@@ -103899,9 +104334,9 @@
           "gänge"
         ],
         "gender" : "masculine",
-        "note" : "Plural of \"Gang.\"",
+        "note" : "Plural of \"Gang\"; „warme Gänge unter den Straßen“ = warm walkways under the streets.",
         "pos" : "noun",
-        "translation" : "corridors, hallways"
+        "translation" : "corridors, hallways; (underground) walkways, passages"
       },
       {
         "forms" : [
@@ -105604,9 +106039,14 @@
           "tauchen",
           "taucht"
         ],
-        "note" : "Forms of \"tauchen.\" Separable: … hinein = hineintauchen, to dip in; „tauch es hinein“ = dip it in.",
+        "note" : "Forms of \"tauchen.\" Separable: … hinein = hineintauchen, to dip in; „tauch es hinein“ = dip it in; … ab = abtauchen, to go under, to disappear from view („tauch unter die Straßen ab“ = slip down under the streets).",
         "pos" : "verb",
         "separable" : [
+          {
+            "particle" : "ab",
+            "translation" : "to go under, to disappear from view",
+            "verb" : "abtauchen"
+          },
           {
             "particle" : "hinein",
             "translation" : "to dip in",
@@ -113064,7 +113504,8 @@
       },
       {
         "forms" : [
-          "verspricht"
+          "verspricht",
+          "versprochen"
         ],
         "note" : "Versprechen (verb), er/sie/es form; the noun „das Versprechen“ has its own card.",
         "pos" : "verb",
@@ -113348,7 +113789,8 @@
       },
       {
         "forms" : [
-          "bitter"
+          "bitter",
+          "bitterer"
         ],
         "note" : "„Brauner Knoblauch ist bitter“: garlic that browns turns bitter.",
         "pos" : "adjective",
@@ -114136,9 +114578,9 @@
         "forms" : [
           "royal"
         ],
-        "note" : "First word of the name „Royal Society“, kept in English.",
+        "note" : "First word of the name „Royal Society“, kept in English; in „der Mont Royal“ it is French: Mount Royal, the mountain in Montreal.",
         "pos" : "other",
-        "translation" : "Royal"
+        "translation" : "Royal; (Mont Royal) Mount Royal"
       },
       {
         "forms" : [
@@ -118169,8 +118611,15 @@
           "leuchten",
           "leuchtet"
         ],
-        "note" : "Leuchten (to shine, to give light): „Die Lichter leuchten“ = the lights are on; the Perfekt is „haben geleuchtet“.",
+        "note" : "Leuchten (to shine, to give light): „Die Lichter leuchten“ = the lights are on; the Perfekt is „haben geleuchtet“. Separable: … auf = aufleuchten, to light up, to come on („leuchtet das Stahlkreuz auf“ = the steel cross lights up).",
         "pos" : "verb",
+        "separable" : [
+          {
+            "particle" : "auf",
+            "translation" : "to light up, to come on",
+            "verb" : "aufleuchten"
+          }
+        ],
         "translation" : "to shine, to be lit; shone"
       },
       {
@@ -137253,6 +137702,249 @@
         "note" : "„Vom lateinischen lux“ = from the Latin lux.",
         "pos" : "other",
         "translation" : "lux: Latin for \"light\""
+      },
+      {
+        "forms" : [
+          "1535"
+        ],
+        "note" : "Said „fünfzehnhundertfünfunddreißig“: a year alone needs no „im“: „den Cartier 1535 benannt hat“.",
+        "pos" : "number",
+        "translation" : "1535"
+      },
+      {
+        "forms" : [
+          "1642"
+        ],
+        "note" : "Said „sechzehnhundertzweiundvierzig“: German says years before 2000 in hundreds.",
+        "pos" : "number",
+        "translation" : "1642"
+      },
+      {
+        "forms" : [
+          "1643"
+        ],
+        "note" : "Said „sechzehnhundertdreiundvierzig“: „1643 hat er ein Kreuz auf den Berg gestellt“ = in 1643 he put a cross on the mountain.",
+        "pos" : "number",
+        "translation" : "1643"
+      },
+      {
+        "forms" : [
+          "1876"
+        ],
+        "note" : "Said „achtzehnhundertsechsundsiebzig“: „seit 1876“ = since 1876.",
+        "pos" : "number",
+        "translation" : "1876"
+      },
+      {
+        "forms" : [
+          "anführer"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Anführer, plural die Anführer: the person at the head of a group; from anführen, to lead.",
+        "pos" : "noun",
+        "translation" : "leader"
+      },
+      {
+        "forms" : [
+          "aufzustellen"
+        ],
+        "note" : "Aufstellen with „zu“ between the particle and the verb, written as one word: „ein Kreuz aufzustellen“ = to put up a cross.",
+        "pos" : "verb",
+        "translation" : "to put up, to set up"
+      },
+      {
+        "forms" : [
+          "bagel"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Bagel, plural die Bagels: a round bread roll with a hole in the middle, said as in English.",
+        "pos" : "noun",
+        "translation" : "bagel"
+      },
+      {
+        "forms" : [
+          "bonjour"
+        ],
+        "note" : "French for hello; in Montreal you say it first when you walk into a shop.",
+        "pos" : "interjection",
+        "translation" : "hello, good day (French)"
+      },
+      {
+        "forms" : [
+          "cartier",
+          "jacques"
+        ],
+        "note" : "Jacques Cartier, a French explorer; said the French way, „Schack Kartjeh“.",
+        "pos" : "other",
+        "translation" : "Jacques Cartier"
+      },
+      {
+        "forms" : [
+          "eiskalt"
+        ],
+        "note" : "Eis (ice) + kalt (cold): „der Wind ist eiskalt“ = the wind is freezing.",
+        "pos" : "adjective",
+        "translation" : "ice-cold, freezing"
+      },
+      {
+        "forms" : [
+          "geschworen"
+        ],
+        "note" : "Partizip II of schwören (to swear, to vow): „hat geschworen, ein Kreuz aufzustellen“ = vowed to put up a cross.",
+        "pos" : "verb",
+        "translation" : "sworn, vowed"
+      },
+      {
+        "forms" : [
+          "hochelaga"
+        ],
+        "note" : "Hochelaga, the Iroquoian village that Jacques Cartier visited in 1535.",
+        "pos" : "other",
+        "translation" : "Hochelaga"
+      },
+      {
+        "forms" : [
+          "holzofen"
+        ],
+        "gender" : "masculine",
+        "note" : "Holz (wood) + Ofen (oven): „ein Bagel aus dem Holzofen“ = a bagel from a wood oven.",
+        "pos" : "noun",
+        "translation" : "wood(-fired) oven"
+      },
+      {
+        "forms" : [
+          "innenstadt"
+        ],
+        "gender" : "feminine",
+        "note" : "Innen (inside) + Stadt (town): the centre of a city, plural die Innenstädte.",
+        "pos" : "noun",
+        "translation" : "city centre, downtown"
+      },
+      {
+        "forms" : [
+          "irokesische"
+        ],
+        "note" : "From die Irokesen, the Iroquois peoples: „das irokesische Dorf“ = the Iroquoian village.",
+        "pos" : "adjective",
+        "translation" : "Iroquoian"
+      },
+      {
+        "forms" : [
+          "jacke"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Jacke, plural die Jacken: a short coat; a long one is der Mantel.",
+        "pos" : "noun",
+        "translation" : "jacket, coat"
+      },
+      {
+        "forms" : [
+          "kreuz"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Kreuz, plural die Kreuze: „ein Kreuz auf den Berg stellen“ = to put a cross on the mountain.",
+        "pos" : "noun",
+        "translation" : "cross"
+      },
+      {
+        "forms" : [
+          "maisonneuve"
+        ],
+        "note" : "Maisonneuve, the leader of the French settlers of 1642; said the French way.",
+        "pos" : "other",
+        "translation" : "Maisonneuve"
+      },
+      {
+        "forms" : [
+          "mont"
+        ],
+        "note" : "French for mountain: der Mont Royal = Mount Royal, the mountain in Montreal; Germans keep the French name.",
+        "pos" : "other",
+        "translation" : "mount, mountain (French)"
+      },
+      {
+        "forms" : [
+          "montreal"
+        ],
+        "note" : "A city in Canada; German writes it without the accent of French „Montréal“.",
+        "pos" : "other",
+        "translation" : "Montreal"
+      },
+      {
+        "forms" : [
+          "pfeift"
+        ],
+        "note" : "Pfeifen (to whistle), er/sie/es form: „Oben pfeift dir der Wind durch die Jacke“ = up top, the wind cuts right through your jacket.",
+        "pos" : "verb",
+        "translation" : "whistles; (of wind) blows hard"
+      },
+      {
+        "forms" : [
+          "sankt-lorenz-strom"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Sankt-Lorenz-Strom: der Strom here means a very big river; „im Sankt-Lorenz-Strom“ = in the St. Lawrence.",
+        "pos" : "noun",
+        "translation" : "St. Lawrence River"
+      },
+      {
+        "forms" : [
+          "siedler"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Siedler, plural die Siedler: people who make a home in a new land; from siedeln, to settle.",
+        "pos" : "noun",
+        "translation" : "settlers"
+      },
+      {
+        "forms" : [
+          "stahlkreuz"
+        ],
+        "gender" : "neuter",
+        "note" : "Stahl (steel) + Kreuz (cross); the last part decides the gender: das Stahlkreuz.",
+        "pos" : "noun",
+        "translation" : "steel cross"
+      },
+      {
+        "forms" : [
+          "steigende"
+        ],
+        "note" : "Steigen + d, the present participle used as an adjective: „das steigende Wasser“ = the rising water.",
+        "pos" : "adjective",
+        "translation" : "rising"
+      },
+      {
+        "forms" : [
+          "städtchen"
+        ],
+        "gender" : "neuter",
+        "note" : "-chen makes a word small, adds an umlaut and makes it neuter: die Stadt → das Städtchen.",
+        "pos" : "noun",
+        "translation" : "little town"
+      },
+      {
+        "forms" : [
+          "verbinden"
+        ],
+        "note" : "Plural present of verbinden, which is not separable: „Gänge verbinden die Stadt“ = walkways connect the city.",
+        "pos" : "verb",
+        "translation" : "to connect, to join"
+      },
+      {
+        "forms" : [
+          "verschont"
+        ],
+        "note" : "Partizip II of verschonen (to spare); „verschont bleiben“ = to be spared, to come to no harm.",
+        "pos" : "verb",
+        "translation" : "spared"
+      },
+      {
+        "forms" : [
+          "ville-marie"
+        ],
+        "note" : "Ville-Marie, the French settlers' little town of 1642 and the first name of Montreal; said the French way.",
+        "pos" : "other",
+        "translation" : "Ville-Marie"
       }
     ],
     "italian" : [
@@ -138322,6 +139014,7 @@
         "forms" : [
           "attraversa",
           "attraversando",
+          "attraversano",
           "attraversare"
         ],
         "note" : "From attraversare.",
@@ -138940,6 +139633,7 @@
       {
         "forms" : [
           "calda",
+          "caldi",
           "caldissimo",
           "caldo"
         ],
@@ -141768,9 +142462,9 @@
           "fin",
           "finché"
         ],
-        "note" : "\"Fin\" is short for fino; finché means \"until\", and the non that often follows adds no negation: finché non diventa nero = until it goes black.",
+        "note" : "\"Fin\" is short for fino; finché means \"until\", and the non that often follows adds no negation: finché non diventa nero = until it goes black; fin sotto il cappotto = right under your coat.",
         "pos" : "conjunction",
-        "translation" : "until; (fin troppo) far too"
+        "translation" : "until; (fin troppo) far too; (fin sotto) right under"
       },
       {
         "forms" : [
@@ -141967,9 +142661,9 @@
         "forms" : [
           "forte"
         ],
-        "note" : "Describes Jo's spirit.",
+        "note" : "As an adjective, strong; as a masculine noun, il forte is a fort: minacciava il loro forte = it threatened their fort.",
         "pos" : "adjective",
-        "translation" : "strong"
+        "translation" : "strong; (il forte) a fort"
       },
       {
         "forms" : [
@@ -142654,9 +143348,9 @@
           "infilano",
           "infilati"
         ],
-        "note" : "Past participle of infilare.",
+        "note" : "Past participle of infilare; also the tu imperative of infilarsi: infilati sotto le strade = slip under the streets.",
         "pos" : "verb",
-        "translation" : "slipped in / tucked"
+        "translation" : "slipped in / tucked; (infilati!) slip into"
       },
       {
         "forms" : [
@@ -143770,9 +144464,9 @@
           "messi",
           "messo"
         ],
-        "note" : "Past participle of mettere.",
+        "note" : "Past participle of mettere; mettere su = to set up, start: hanno messo su una piccola città = they started a little town.",
         "pos" : "verb",
-        "translation" : "put"
+        "translation" : "put; (messo su) set up, started"
       },
       {
         "forms" : [
@@ -144571,9 +145265,9 @@
         "forms" : [
           "ovunque"
         ],
-        "note" : "A common locative adverb.",
+        "note" : "Everywhere; before a verb it means wherever and takes the congiuntivo: ovunque tu vada = wherever you go.",
         "pos" : "adverb",
-        "translation" : "everywhere"
+        "translation" : "everywhere; (ovunque tu vada) wherever you go"
       },
       {
         "forms" : [
@@ -145106,9 +145800,9 @@
           "piantato",
           "pianti"
         ],
-        "note" : "Piantare (verb), pianta/piantagione (noun).",
+        "note" : "Piantare (verb), pianta/piantagione (noun); piantare also means to set something firmly in the ground: piantare una croce = to put up a cross.",
         "pos" : "other",
-        "translation" : "plant(s) / to plant; (piantagione) plantation"
+        "translation" : "plant(s) / to plant; (piantagione) plantation; (piantare una croce) to put up a cross"
       },
       {
         "forms" : [
@@ -149776,11 +150470,12 @@
           "alzare",
           "alzarsi",
           "alzata",
+          "alzato",
           "alzava"
         ],
-        "note" : "Alzare, with gerund alzando, participle alzata and imperfect alzava; « si è alzata » = she stood up.",
+        "note" : "Alzare, with gerund alzando, participle alzata and imperfect alzava; « si è alzata » = she stood up; « il fiume si è alzato » = the river rose.",
         "pos" : "verb",
-        "translation" : "to raise; raised; (si è alzata) stood up"
+        "translation" : "to raise; raised; (si è alzata) stood up; (alzarsi, of water) to rise"
       },
       {
         "forms" : [
@@ -150501,11 +151196,12 @@
       {
         "forms" : [
           "cotte",
-          "cotti"
+          "cotti",
+          "cotto"
         ],
-        "note" : "Past participle of \"cuocere.\"",
+        "note" : "Past participle of \"cuocere\": un bagel cotto nel forno a legna = a bagel baked in a wood-fired oven.",
         "pos" : "adjective",
-        "translation" : "cooked (feminine/masculine plural)"
+        "translation" : "cooked, baked (cotto, cotte, cotti)"
       },
       {
         "forms" : [
@@ -153011,9 +153707,9 @@
           "rompere",
           "rompi"
         ],
-        "note" : "Forms of \"rompere.\"",
+        "note" : "Forms of \"rompere\"; rompi il ghiaccio = break the ice, get the conversation started.",
         "pos" : "verb",
-        "translation" : "breaks (an egg); break (imperative)"
+        "translation" : "breaks (an egg); break (imperative); (rompere il ghiaccio) to break the ice"
       },
       {
         "forms" : [
@@ -157193,12 +157889,14 @@
       {
         "forms" : [
           "salva",
+          "salvata",
+          "salvati",
           "salvato",
           "salvava"
         ],
-        "note" : "From salvare, third person singular present.",
+        "note" : "From salvare, to save: salva = saves; as an adjective, la città è salva = the town is safe; si è salvata = it came through safely, it was spared.",
         "pos" : "verb",
-        "translation" : "saves; salvato, salvava = saved"
+        "translation" : "saves; salvato, salvava = saved; (è salva) safe; (si è salvata) was spared"
       },
       {
         "forms" : [
@@ -160273,12 +160971,13 @@
       },
       {
         "forms" : [
+          "promesso",
           "promette",
           "promettere"
         ],
-        "note" : "«Una persona promette di non fare».",
+        "note" : "«Una persona promette di non fare»; « ha promesso di … » = he promised to …",
         "pos" : "verb",
-        "translation" : "promises; promettere = to promise"
+        "translation" : "promises; promettere = to promise; promesso = promised"
       },
       {
         "forms" : [
@@ -161861,11 +162560,12 @@
       {
         "forms" : [
           "scende",
+          "scendi",
           "scendono"
         ],
-        "note" : "Present of scendere, loro form: to go down, to drop; the opposite of salire.",
+        "note" : "Present of scendere: scende, scendono = goes down, go down; the tu imperative is scendi (scendi sotto le strade = go down under the streets); the opposite of salire.",
         "pos" : "verb",
-        "translation" : "go down, fall (they)"
+        "translation" : "go down, fall (they); goes down; (scendi) go down!"
       },
       {
         "forms" : [
@@ -167057,9 +167757,9 @@
           "lorenzo"
         ],
         "gender" : "masculine",
-        "note" : "San Lorenzo is a working-class district of Rome, east of Termini station, where the first Casa dei Bambini opened.",
+        "note" : "San Lorenzo is a working-class district of Rome, east of Termini station, where the first Casa dei Bambini opened; il San Lorenzo is also the great river of Montréal, the St. Lawrence.",
         "pos" : "noun",
-        "translation" : "Lorenzo"
+        "translation" : "Lorenzo; (San Lorenzo) the St. Lawrence River"
       },
       {
         "forms" : [
@@ -167543,6 +168243,7 @@
       },
       {
         "forms" : [
+          "chilometri",
           "chilometro"
         ],
         "gender" : "masculine",
@@ -167837,12 +168538,13 @@
       },
       {
         "forms" : [
+          "passaggi",
           "passaggio"
         ],
         "gender" : "masculine",
-        "note" : "Di passaggio = passing by, just passing through.",
+        "note" : "Di passaggio = passing by, just passing through; i passaggi sotto le strade = the walkways under the streets.",
         "pos" : "noun",
-        "translation" : "passing (in: di passaggio)"
+        "translation" : "passing (in: di passaggio); a passage, walkway"
       },
       {
         "forms" : [
@@ -172665,11 +173367,12 @@
       {
         "forms" : [
           "brilla",
-          "brillano"
+          "brillano",
+          "brillato"
         ],
-        "note" : "Present of brillare: « brilla di mosaico » = it shines with mosaic (brillare di + noun).",
+        "note" : "Present of brillare: « brilla di mosaico » = it shines with mosaic (brillare di + noun); « ha brillato per la prima volta » = it shone for the first time.",
         "pos" : "verb",
-        "translation" : "shines; brillano = (they) shine"
+        "translation" : "shines; brillano = (they) shine; brillato = shone"
       },
       {
         "forms" : [
@@ -175359,11 +176062,12 @@
       {
         "forms" : [
           "salendo",
-          "salire"
+          "salire",
+          "saliva"
         ],
-        "note" : "Salire takes essere and is the everyday verb for getting on any vehicle: salire sul treno = to get on the train; prima di salire = before getting on.",
+        "note" : "Salire takes essere and is the everyday verb for getting on any vehicle: salire sul treno = to get on the train; l'acqua saliva = the water was rising (la saliva, the noun, is spit).",
         "pos" : "verb",
-        "translation" : "to get on (a train, a bus); to go up, rise"
+        "translation" : "to get on (a train, a bus); to go up, rise; (saliva) was rising"
       },
       {
         "forms" : [
@@ -175859,9 +176563,9 @@
           "capo"
         ],
         "gender" : "masculine",
-        "note" : "Il capo is the head of a group or an office; il capo dell'ONU = the head of the UN, used for a woman too.",
+        "note" : "Il capo is the head of a group or an office; il capo dell'ONU = the head of the UN; il loro capo, Maisonneuve = their leader.",
         "pos" : "noun",
-        "translation" : "head, boss"
+        "translation" : "head, boss; (of a group) leader"
       },
       {
         "forms" : [
@@ -181057,6 +181761,180 @@
         "note" : "Dal latino lux = from the Latin lux.",
         "pos" : "other",
         "translation" : "lux: Latin for \"light\""
+      },
+      {
+        "forms" : [
+          "1535"
+        ],
+        "note" : "A year, read \"millecinquecentotrentacinque\": nel 1535 = in 1535.",
+        "pos" : "number",
+        "translation" : "1535"
+      },
+      {
+        "forms" : [
+          "1642"
+        ],
+        "note" : "A year, read \"milleseicentoquarantadue\": il Natale del 1642 = Christmas 1642.",
+        "pos" : "number",
+        "translation" : "1642"
+      },
+      {
+        "forms" : [
+          "1643"
+        ],
+        "note" : "A year, read \"milleseicentoquarantatré\": nel 1643 = in 1643.",
+        "pos" : "number",
+        "translation" : "1643"
+      },
+      {
+        "forms" : [
+          "1876"
+        ],
+        "note" : "A year, read \"milleottocentosettantasei\": un parco dal 1876 = a park since 1876.",
+        "pos" : "number",
+        "translation" : "1876"
+      },
+      {
+        "forms" : [
+          "montréal"
+        ],
+        "note" : "The big French-speaking city in Canada; Italian keeps the French spelling with the accent, « Montréal ».",
+        "pos" : "other",
+        "translation" : "Montréal"
+      },
+      {
+        "forms" : [
+          "mont"
+        ],
+        "note" : "French for « monte »: il Mont Royal is the mountain in the middle of Montréal; Italian keeps the French name.",
+        "pos" : "other",
+        "translation" : "(Mont Royal) Mount Royal"
+      },
+      {
+        "forms" : [
+          "ville-marie"
+        ],
+        "note" : "The first name of the French town that became Montréal, founded in 1642.",
+        "pos" : "other",
+        "translation" : "Ville-Marie"
+      },
+      {
+        "forms" : [
+          "maisonneuve"
+        ],
+        "note" : "Paul de Chomedey de Maisonneuve, the French leader of the settlers who started Ville-Marie in 1642.",
+        "pos" : "other",
+        "translation" : "Maisonneuve"
+      },
+      {
+        "forms" : [
+          "jacques"
+        ],
+        "note" : "French for Giacomo; Jacques Cartier was a French explorer.",
+        "pos" : "other",
+        "translation" : "Jacques (a French man's name)"
+      },
+      {
+        "forms" : [
+          "cartier"
+        ],
+        "note" : "Jacques Cartier, the French explorer who sailed up the St. Lawrence and named Mont Royal in 1535.",
+        "pos" : "other",
+        "translation" : "Cartier"
+      },
+      {
+        "forms" : [
+          "hochelaga"
+        ],
+        "note" : "An Iroquoian village on the island of Montréal, visited by Jacques Cartier in 1535.",
+        "pos" : "other",
+        "translation" : "Hochelaga"
+      },
+      {
+        "forms" : [
+          "irochese"
+        ],
+        "note" : "From the Iroquoian peoples of North America: il villaggio irochese = the Iroquoian village; no capital in Italian.",
+        "pos" : "adjective",
+        "translation" : "Iroquoian"
+      },
+      {
+        "forms" : [
+          "bagel"
+        ],
+        "gender" : "masculine",
+        "note" : "Il bagel (masculine), plural i bagel: a round bread ring; in Montréal often baked in a wood-fired oven.",
+        "pos" : "noun",
+        "translation" : "bagel"
+      },
+      {
+        "forms" : [
+          "bonjour"
+        ],
+        "note" : "French for « buongiorno »: in Montréal you say it first when you walk into a shop.",
+        "pos" : "interjection",
+        "translation" : "hello, good morning (French)"
+      },
+      {
+        "forms" : [
+          "croce"
+        ],
+        "gender" : "feminine",
+        "note" : "La croce (feminine), plural le croci: mettere una croce sulla montagna = to put a cross on the mountain; la croce d'acciaio = the steel cross.",
+        "pos" : "noun",
+        "translation" : "cross"
+      },
+      {
+        "forms" : [
+          "legna"
+        ],
+        "gender" : "feminine",
+        "note" : "La legna (feminine): wood for burning; il forno a legna = a wood-fired oven. Il legno is wood as a material.",
+        "pos" : "noun",
+        "translation" : "firewood"
+      },
+      {
+        "forms" : [
+          "coloni"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of il colono (masculine): someone who goes to live in a new land; coloni francesi = French settlers.",
+        "pos" : "noun",
+        "translation" : "settlers"
+      },
+      {
+        "forms" : [
+          "attuale",
+          "l'attuale"
+        ],
+        "note" : "Attuale means current, not « actual »: l'attuale Montréal = today's Montréal.",
+        "pos" : "adjective",
+        "translation" : "current, present-day"
+      },
+      {
+        "forms" : [
+          "pungente"
+        ],
+        "note" : "From pungere, to sting: il vento è pungente = the wind is biting.",
+        "pos" : "adjective",
+        "translation" : "sharp, biting (of wind or cold)"
+      },
+      {
+        "forms" : [
+          "sbarcati",
+          "sbarcato"
+        ],
+        "note" : "Passato prossimo of sbarcare with essere: è sbarcato, sono sbarcati = he/they landed (from a boat).",
+        "pos" : "verb",
+        "translation" : "landed, came ashore"
+      },
+      {
+        "forms" : [
+          "minacciava"
+        ],
+        "note" : "Imperfetto of minacciare, to threaten: l'acqua minacciava il forte = the water was threatening the fort.",
+        "pos" : "verb",
+        "translation" : "was threatening"
       }
     ],
     "spanish" : [
@@ -181383,7 +182261,8 @@
       },
       {
         "forms" : [
-          "atravesar"
+          "atravesar",
+          "atraviesa"
         ],
         "note" : "Infinitive of atravesar.",
         "pos" : "verb",
@@ -182802,7 +183681,7 @@
         ],
         "note" : "Demonstrative pronouns/adjectives, gender- and number-inflected; eso sí, set off by commas, means mind you or that said.",
         "pos" : "other",
-        "translation" : "that, those; eso sí = mind you"
+        "translation" : "that, those; eso sí = mind you; (por eso) that's why, so"
       },
       {
         "forms" : [
@@ -183072,9 +183951,9 @@
           "fuerte",
           "fuertes"
         ],
-        "note" : "Same form for masculine and feminine.",
+        "note" : "Same form for masculine and feminine. As a noun, el fuerte = a fort: « el agua amenazó su fuerte » = the water threatened their fort.",
         "pos" : "adjective",
-        "translation" : "strong"
+        "translation" : "strong; (un fuerte) a fort"
       },
       {
         "forms" : [
@@ -186860,6 +187739,7 @@
       {
         "forms" : [
           "cruza",
+          "cruzan",
           "cruzar"
         ],
         "note" : "Infinitive of cruzar.",
@@ -189183,9 +190063,9 @@
         "forms" : [
           "salvo"
         ],
-        "note" : "As in \"a salvo\" (safe) or \"salvo que\" (except that).",
+        "note" : "As in « a salvo » (safe: « el pueblo está a salvo » = the town is safe) or « salvo que » (except that).",
         "pos" : "adjective",
-        "translation" : "safe, except"
+        "translation" : "safe, except; (a salvo) safe, out of danger"
       },
       {
         "forms" : [
@@ -193480,11 +194360,12 @@
           "metes",
           "metido",
           "metérsela",
-          "métela"
+          "métela",
+          "métete"
         ],
-        "note" : "Meter, él/ella form.",
+        "note" : "Meter, él/ella form; métete is the tú imperative of meterse: « métete bajo las calles » = get yourself under the streets.",
         "pos" : "verb",
-        "translation" : "puts in"
+        "translation" : "puts in; (métete) get in, go into"
       },
       {
         "forms" : [
@@ -195840,9 +196721,9 @@
           "apretó",
           "aprieta"
         ],
-        "note" : "Infinitive.",
+        "note" : "Infinitive. Of cold or heat, apretar means to get fierce: « cuando el frío aprieta » = when the cold bites.",
         "pos" : "verb",
-        "translation" : "to squeeze, press; apretó = squeezed"
+        "translation" : "to squeeze, press; apretó = squeezed; (el frío aprieta) the cold bites"
       },
       {
         "forms" : [
@@ -196835,9 +197716,9 @@
           "enciende",
           "encienden"
         ],
-        "note" : "Past tense of \"encender.\"",
+        "note" : "Past tense of \"encender\"; with se, the light comes on by itself: « la cruz se enciende » = the cross lights up.",
         "pos" : "verb",
-        "translation" : "lit, turned on"
+        "translation" : "lit, turned on; (se enciende) lights up"
       },
       {
         "forms" : [
@@ -198312,9 +199193,9 @@
           "pasará",
           "pasillos"
         ],
-        "note" : "Noun form is masculine plural.",
+        "note" : "Pasa is also the tú imperative: « pasa la mañana en el monte Royal » = spend the morning on Mount Royal; pasillos (noun, masculine plural) = walkways.",
         "pos" : "verb",
-        "translation" : "happens, passes; (pasa de) goes beyond; hallways"
+        "translation" : "happens, passes; (pasa de) goes beyond; (pasa la mañana) spend the morning; hallways, corridors, walkways"
       },
       {
         "forms" : [
@@ -201922,11 +202803,12 @@
           "levantada",
           "levantar",
           "levantara",
+          "levantaron",
           "levantó"
         ],
-        "note" : "Infinitive and preterite; « se levantó para hablar » = she stood up to speak.",
+        "note" : "Infinitive and preterite; « se levantó para hablar » = she stood up to speak; « levantaron un pueblecito » = they built a little town.",
         "pos" : "verb",
-        "translation" : "to lift / lifted; (se levantó) stood up"
+        "translation" : "to lift / lifted; (se levantó) stood up; (levantar una cruz, un pueblo) to put up, build"
       },
       {
         "forms" : [
@@ -202830,12 +203712,14 @@
         "forms" : [
           "salva",
           "salvaba",
+          "salvaban",
           "salvado",
+          "salvaron",
           "salvó"
         ],
-        "note" : "Present of salvar.",
+        "note" : "Present of salvar. With se, nobody needs to be named: « el pueblo se salvó » = the town was spared.",
         "pos" : "verb",
-        "translation" : "saves; salvaba, salvó, salvado = saved"
+        "translation" : "saves; salvaba, salvó, salvado = saved; (se salvó, se salvaron) was, were spared"
       },
       {
         "forms" : [
@@ -205711,11 +206595,12 @@
       },
       {
         "forms" : [
-          "promete"
+          "promete",
+          "prometió"
         ],
-        "note" : "Present of prometer; the noun is \"promesa\".",
+        "note" : "Present of prometer; pretérito prometió (he/she promised); the noun is \"promesa\".",
         "pos" : "verb",
-        "translation" : "promises"
+        "translation" : "promises; prometió = promised"
       },
       {
         "forms" : [
@@ -205858,9 +206743,9 @@
         "forms" : [
           "di"
         ],
-        "note" : "Italian, inside the name \"spaghettata di mezzanotte\".",
+        "note" : "Italian, inside the name \"spaghettata di mezzanotte\". In Spanish, di is the tú imperative of decir: « di primero \"bonjour\" » = say bonjour first.",
         "pos" : "preposition",
-        "translation" : "of (Italian)"
+        "translation" : "of (Italian); (decir) say! (to tú); (dar) I gave"
       },
       {
         "forms" : [
@@ -206516,9 +207401,9 @@
           "royal"
         ],
         "gender" : "feminine",
-        "note" : "First half of the English name the Royal Society, Britain's academy of sciences, which elected Ramanujan in 1918.",
+        "note" : "First half of the English name the Royal Society, Britain's academy of sciences, which elected Ramanujan in 1918. In « el monte Royal », the mountain in the middle of Montreal.",
         "pos" : "noun",
-        "translation" : "Royal (Society)"
+        "translation" : "Royal (Society); (el monte Royal) Mount Royal"
       },
       {
         "forms" : [
@@ -212659,6 +213544,7 @@
       },
       {
         "forms" : [
+          "preciosa",
           "preciosas",
           "precioso"
         ],
@@ -212769,7 +213655,8 @@
       },
       {
         "forms" : [
-          "kilómetro"
+          "kilómetro",
+          "kilómetros"
         ],
         "gender" : "masculine",
         "note" : "Medio kilómetro = half a kilometre; the plural is kilómetros.",
@@ -218125,11 +219012,12 @@
         "forms" : [
           "brilla",
           "brillan",
-          "brillando"
+          "brillando",
+          "brilló"
         ],
-        "note" : "Present of brillar, él/ella form: « brilla con más de 6.000 metros cuadrados de mosaico ».",
+        "note" : "Present of brillar, él/ella form: « brilla con más de 6.000 metros cuadrados de mosaico »; pretérito brilló: « brilló por primera vez en 1924 ».",
         "pos" : "verb",
-        "translation" : "shines; brillan = (they) shine"
+        "translation" : "shines; brillan = (they) shine; brilló = shone"
       },
       {
         "forms" : [
@@ -220389,6 +221277,7 @@
       },
       {
         "forms" : [
+          "fundaron",
           "fundó"
         ],
         "note" : "Fundar, pretérito indefinido, él form: «fundó El Cairo en 969» = founded Cairo in 969.",
@@ -220890,9 +221779,9 @@
           "cumple",
           "cumplió"
         ],
-        "note" : "Cumplir + años means to turn an age: hoy cumple 16 años = today she turns 16, cumplió 16 años = she turned 16.",
+        "note" : "Cumplir + años means to turn an age: hoy cumple 16 años = today she turns 16, cumplió 16 años = she turned 16; « cumplió su palabra » = he kept his word.",
         "pos" : "verb",
-        "translation" : "turns (an age); turned"
+        "translation" : "turns (an age); turned; (cumplir su palabra) kept (one's word)"
       },
       {
         "forms" : [
@@ -220916,9 +221805,9 @@
           "jefe"
         ],
         "gender" : "masculine",
-        "note" : "El jefe is the person in charge, from a shop to the UN; a woman in charge is la jefa.",
+        "note" : "El jefe is the person in charge, from a shop to the UN, or the leader of a group of settlers; a woman in charge is la jefa.",
         "pos" : "noun",
-        "translation" : "head, boss"
+        "translation" : "head, boss; leader (of a group)"
       },
       {
         "forms" : [
@@ -222011,9 +222900,9 @@
           "monte"
         ],
         "gender" : "masculine",
-        "note" : "« En el monte » = up in the hills, out in the wild woods; not only one mountain.",
+        "note" : "« En el monte » = up in the hills, out in the wild woods; before a name it is a mountain: « el monte Royal » = Mount Royal.",
         "pos" : "noun",
-        "translation" : "the hills, the mountains (countryside)"
+        "translation" : "the hills, the mountains (countryside); (el monte …) Mount …"
       },
       {
         "forms" : [
@@ -226051,6 +226940,172 @@
         "note" : "Del latín lux = from the Latin lux.",
         "pos" : "other",
         "translation" : "lux: Latin for \"light\""
+      },
+      {
+        "forms" : [
+          "1535"
+        ],
+        "note" : "Read «mil quinientos treinta y cinco»: «en 1535» = in 1535.",
+        "pos" : "number",
+        "translation" : "1535"
+      },
+      {
+        "forms" : [
+          "1642"
+        ],
+        "note" : "Read «mil seiscientos cuarenta y dos»: «la Navidad de 1642» = Christmas 1642.",
+        "pos" : "number",
+        "translation" : "1642"
+      },
+      {
+        "forms" : [
+          "1643"
+        ],
+        "note" : "Read «mil seiscientos cuarenta y tres»: «en 1643» = in 1643.",
+        "pos" : "number",
+        "translation" : "1643"
+      },
+      {
+        "forms" : [
+          "1876"
+        ],
+        "note" : "Read «mil ochocientos setenta y seis»: «es un parque desde 1876» = it has been a park since 1876.",
+        "pos" : "number",
+        "translation" : "1876"
+      },
+      {
+        "forms" : [
+          "aldea"
+        ],
+        "gender" : "feminine",
+        "note" : "A small village, smaller than un pueblo: «la aldea iroquesa de Hochelaga» = the Iroquoian village of Hochelaga.",
+        "pos" : "noun",
+        "translation" : "village"
+      },
+      {
+        "forms" : [
+          "amenazó"
+        ],
+        "note" : "Pretérito of amenazar (él/ella): «el agua amenazó su fuerte» = the water threatened their fort.",
+        "pos" : "verb",
+        "translation" : "threatened"
+      },
+      {
+        "forms" : [
+          "bagel"
+        ],
+        "gender" : "masculine",
+        "note" : "A loanword, said as in English: «un bagel de horno de leña» = a bagel from a wood-fired oven.",
+        "pos" : "noun",
+        "translation" : "bagel"
+      },
+      {
+        "forms" : [
+          "bonjour"
+        ],
+        "note" : "French for hello; in Montreal people greet with it: «di primero bonjour» = say bonjour first.",
+        "pos" : "interjection",
+        "translation" : "hello, good morning (French)"
+      },
+      {
+        "forms" : [
+          "cartier"
+        ],
+        "note" : "Name: Jacques Cartier, the French explorer who named Mount Royal in 1535.",
+        "pos" : "other",
+        "translation" : "Cartier"
+      },
+      {
+        "forms" : [
+          "colonos"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of el colono: «colonos franceses» = French settlers.",
+        "pos" : "noun",
+        "translation" : "settlers"
+      },
+      {
+        "forms" : [
+          "crecida"
+        ],
+        "gender" : "feminine",
+        "note" : "La crecida = the rise of a river's water: «la crecida amenazó su fuerte» = the rising water threatened their fort.",
+        "pos" : "noun",
+        "translation" : "rising water, high water"
+      },
+      {
+        "forms" : [
+          "cruz"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural cruces (z → c before e): «una cruz en la montaña» = a cross on the mountain.",
+        "pos" : "noun",
+        "translation" : "cross"
+      },
+      {
+        "forms" : [
+          "hochelaga"
+        ],
+        "note" : "Name of the Iroquoian village Cartier visited in 1535, where Montreal is today.",
+        "pos" : "other",
+        "translation" : "Hochelaga"
+      },
+      {
+        "forms" : [
+          "iroquesa"
+        ],
+        "note" : "Feminine of iroqués, agreeing with la aldea: «la aldea iroquesa» = the Iroquoian village.",
+        "pos" : "adjective",
+        "translation" : "Iroquoian"
+      },
+      {
+        "forms" : [
+          "jacques"
+        ],
+        "note" : "French first name, said «yak»: Jacques Cartier.",
+        "pos" : "other",
+        "translation" : "Jacques"
+      },
+      {
+        "forms" : [
+          "leña"
+        ],
+        "gender" : "feminine",
+        "note" : "Wood for burning: «un horno de leña» = a wood-fired oven.",
+        "pos" : "noun",
+        "translation" : "firewood"
+      },
+      {
+        "forms" : [
+          "maisonneuve"
+        ],
+        "note" : "Name: Paul de Chomedey de Maisonneuve, leader of the French settlers who started Montreal in 1642.",
+        "pos" : "other",
+        "translation" : "Maisonneuve"
+      },
+      {
+        "forms" : [
+          "montreal"
+        ],
+        "note" : "Name of the city in Canada, written without an accent in Spanish (Montréal in French).",
+        "pos" : "other",
+        "translation" : "Montreal"
+      },
+      {
+        "forms" : [
+          "saluda"
+        ],
+        "note" : "Tú imperative of saludar (also «he/she greets»): «saluda con un bonjour» = greet people with a bonjour.",
+        "pos" : "verb",
+        "translation" : "greet!, say hello"
+      },
+      {
+        "forms" : [
+          "ville-marie"
+        ],
+        "note" : "Name of the first French town (1642) that became Montreal; one hyphenated name.",
+        "pos" : "other",
+        "translation" : "Ville-Marie"
       }
     ]
   },
@@ -227365,6 +228420,107 @@
           "es" : "¿Con qué salen los niños de Alemania el día de San Martín?",
           "fr" : "Avec quoi les enfants d'Allemagne marchent-ils à la Saint-Martin ?",
           "it" : "Con che cosa escono i bambini in Germania il giorno di san Martino?"
+        }
+      }
+    ],
+    "montreal" : [
+      {
+        "answers" : [
+          {
+            "de" : "Auf ein Boot",
+            "en" : "On a boat",
+            "es" : "En un barco",
+            "fr" : "Sur un bateau",
+            "it" : "Su una barca"
+          },
+          {
+            "de" : "Auf den Berg",
+            "en" : "On the mountain",
+            "es" : "En la montaña",
+            "fr" : "Sur la montagne",
+            "it" : "Sulla montagna"
+          },
+          {
+            "de" : "In den Fluss",
+            "en" : "In the river",
+            "es" : "En el río",
+            "fr" : "Dans la rivière",
+            "it" : "Nel fiume"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Wohin stellt der Anführer ein Kreuz?",
+          "en" : "Where does the leader put a cross?",
+          "es" : "¿Dónde pone el jefe una cruz?",
+          "fr" : "Où est-ce que le chef met une croix ?",
+          "it" : "Dove mette una croce il capo?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Bonjour",
+            "en" : "Bonjour",
+            "es" : "Bonjour",
+            "fr" : "Bonjour",
+            "it" : "Bonjour"
+          },
+          {
+            "de" : "Ciao",
+            "en" : "Ciao",
+            "es" : "Ciao",
+            "fr" : "Ciao",
+            "it" : "Ciao"
+          },
+          {
+            "de" : "Hallo",
+            "en" : "Hallo",
+            "es" : "Hallo",
+            "fr" : "Hallo",
+            "it" : "Hallo"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Was sagst du im Laden zuerst?",
+          "en" : "What should you say first in a shop?",
+          "es" : "¿Qué tienes que decir primero en una tienda?",
+          "fr" : "Qu'est-ce que tu dis d'abord dans un magasin ?",
+          "it" : "Che cosa devi dire per prima cosa in un negozio?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Auf den Dächern",
+            "en" : "On the rooftops",
+            "es" : "En los tejados",
+            "fr" : "Sur les toits",
+            "it" : "Sui tetti"
+          },
+          {
+            "de" : "Im Wald",
+            "en" : "In the forest",
+            "es" : "En el bosque",
+            "fr" : "Dans la forêt",
+            "it" : "Nel bosco"
+          },
+          {
+            "de" : "Unter den Straßen",
+            "en" : "Under the streets",
+            "es" : "Bajo las calles",
+            "fr" : "Sous les rues",
+            "it" : "Sotto le strade"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Wo bleibst du im Winter warm?",
+          "en" : "Where can you stay warm in winter?",
+          "es" : "¿Dónde puedes estar al calor en invierno?",
+          "fr" : "Où est-ce que tu peux rester au chaud en hiver ?",
+          "it" : "Dove puoi stare al caldo d'inverno?"
         }
       }
     ],
@@ -301016,6 +302172,596 @@
       "summary" : "È ancora buio quando Otto arriva al lavoro a Stoccolma, e qualcuno ha acceso le candele e messo dei panini gialli sul tavolo.",
       "title" : "Panini dolci prima dell'alba",
       "translationGroup" : "buns-before-sunrise"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-18",
+      "id" : "montreal",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A story about the past can start in the present: \"It's Christmas 1642\" puts you right there. The rest of the scene stays in the present too: the river is high, the leader makes a promise.",
+              "example" : "It's Christmas 1642 in Canada.",
+              "title" : "It's + a year: telling it now"
+            },
+            {
+              "body" : "\"So\" joins a reason to what happens next. The reason comes first, then \"so\", then the result.",
+              "example" : "The town is safe, so he puts a cross on the mountain.",
+              "title" : "So: from the reason to the result"
+            },
+            {
+              "body" : "\"Back then\" looks back to 1642, so the verb is in the past: it is → it was. Then \"Now\" brings the story back to today.",
+              "example" : "Back then, it was a promise for a little town.",
+              "title" : "Was: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's Christmas 1642 in Canada. A small group from France has a little town on an island. It's Montréal today. But the river is high, and the people are scared. So their leader makes a promise.",
+            "The town is safe, so he puts a cross on the mountain. Today, walk up that mountain, Mount Royal. Then have a bagel from a wood oven.",
+            "In a shop, say \"bonjour\" first, because people speak French. In winter, go under the streets and stay warm.",
+            "In the evening, the cross shines. Back then, it was a promise for a little town. Now it shines over a big city."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The past simple tells finished events in order. Regular verbs add -ed (land → landed); many common verbs are irregular: rise → rose, make → made, put → put.",
+              "example" : "So their leader, Maisonneuve, made a promise.",
+              "title" : "Past simple: landed, rose, made"
+            },
+            {
+              "body" : "\"Since 1876\" says when something started; it is still true today. \"A park since 1876\" = it became a park in 1876 and it is one now.",
+              "example" : "Climb that mountain first: Mount Royal, a park since 1876.",
+              "title" : "Since + a year"
+            },
+            {
+              "body" : "\"Because\" joins a tip to its reason. Here the tip comes first and the reason second.",
+              "example" : "In shops, say \"bonjour\" first, because people speak French.",
+              "title" : "Because: giving the reason"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "In May 1642, a small group of French settlers landed on an island in Canada. They started a little town, and today it's Montréal. At Christmas, the river rose, and they were scared. So their leader, Maisonneuve, made a promise.",
+            "The town stayed safe, and in 1643 he put a cross on the mountain. Climb that mountain first: Mount Royal, a park since 1876.",
+            "Have a bagel from a wood oven. In shops, say \"bonjour\" first, because people speak French.",
+            "In winter, go under the streets. More than 30 kilometres of warm walkways join the city.",
+            "In the evening, the cross shines. Back then, it was a promise for a little town. Now it shines over a whole city."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Was\" + past participle puts the focus on what happened to the town, not on who or what did it: the town was spared = nothing destroyed it.",
+              "example" : "The town was spared, and in 1643 he put a cross on the mountain.",
+              "title" : "Passive past: was spared"
+            },
+            {
+              "body" : "\"Has been … since 1876\" means it started in 1876 and is still true today. With \"since\" + a year, English uses the present perfect, not \"is\".",
+              "example" : "Climb that mountain first, Mount Royal, which has been a park since 1876.",
+              "title" : "Has been … since: up to now"
+            },
+            {
+              "body" : "\"Even if\" adds something that could stop you but doesn't: the wind is cold, and the view is still wonderful.",
+              "example" : "The view is wonderful, even if the wind bites.",
+              "title" : "Even if: a fact that doesn't change things"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "In May 1642, French settlers landed on an island in the St. Lawrence and started a little town, Ville-Marie, today's Montréal. That first Christmas, rising water threatened their fort, so their leader, Maisonneuve, made a promise. The town was spared, and in 1643 he put a cross on the mountain.",
+            "Climb that mountain first, Mount Royal, which has been a park since 1876. The view is wonderful, even if the wind bites.",
+            "Grab a bagel from a wood-fired oven, and wherever you go, start with \"bonjour\": the city speaks French.",
+            "In winter, slip under the streets, where over 30 kilometres of walkways stay warm.",
+            "When it gets dark, the steel cross lights up. It first shone on Christmas Eve in 1924. Back then, it was a promise for a little town. Now it shines over a whole city."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "In a reported promise, the condition after \"if\" moves into the past: he vowed to do it if they were spared. The short answer \"They were\" repeats only the verb.",
+              "example" : "That first Christmas, rising water threatened their fort, and their leader, Maisonneuve, vowed to put up a cross on the mountain if they were spared.",
+              "title" : "If + past in a vow"
+            },
+            {
+              "body" : "\"Which\" after a comma adds facts about a thing or place; two \"which\" clauses joined by \"and\" stack two facts about the same mountain.",
+              "example" : "Spend the morning on Mount Royal, which Jacques Cartier named in 1535 when he visited the Iroquoian village of Hochelaga, and which has been a park since 1876.",
+              "title" : "Two relative clauses with which"
+            },
+            {
+              "body" : "\"As\" at the start of a sentence can mean \"while\" or \"at the moment when\": as night falls = while it is getting dark. The second \"as\" means \"in the same way\".",
+              "example" : "As night falls, the steel cross lights up, as it first did on Christmas Eve in 1924.",
+              "title" : "As + clause: at the same time"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "In May 1642, about fifty French settlers landed on an island in the St. Lawrence and founded Ville-Marie, today's Montréal. That first Christmas, rising water threatened their fort, and their leader, Maisonneuve, vowed to put up a cross on the mountain if they were spared. They were, and in 1643 he kept his word.",
+            "Spend the morning on Mount Royal, which Jacques Cartier named in 1535 when he visited the Iroquoian village of Hochelaga, and which has been a park since 1876. Up top, the wind cuts through your coat.",
+            "Grab a bagel from a wood-fired oven, and wherever you go, open with \"bonjour\": the city speaks French.",
+            "When the cold bites, slip under the streets, where over 30 kilometres of walkways cross the centre.",
+            "As night falls, the steel cross lights up, as it first did on Christmas Eve in 1924. Back then, it was a promise for one little town. Now it shines over a whole city."
+          ]
+        }
+      ],
+      "summary" : "At Christmas 1642, the water rose around a tiny French town on an island, and the promise its leader made still shines over Montréal.",
+      "title" : "Montréal: The Cross on the Mountain",
+      "translationGroup" : "montreal"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-18",
+      "id" : "montreal-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken French sets a scene with « on est à / en » + a time: « On est à Noël 1642 » = it's Christmas 1642. The scene then stays in the present: la rivière est haute, le chef fait une promesse.",
+              "example" : "On est à Noël 1642, au Canada.",
+              "title" : "On est à + a time: telling it now"
+            },
+            {
+              "body" : "A tip to a friend uses the tu imperative with no subject: monte, mange, dis, descends, reste. For -er verbs it drops the final s (tu restes → reste); other verbs keep it (tu descends → descends).",
+              "example" : "En hiver, descends sous les rues et reste au chaud.",
+              "title" : "The tu imperative for a tip"
+            },
+            {
+              "body" : "« À l'époque » looks back to 1642, so « c'est » becomes the imparfait « c'était » (it was). « Maintenant » brings the story back to today.",
+              "example" : "À l'époque, c'était une promesse pour une petite ville.",
+              "title" : "C'était: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "On est à Noël 1642, au Canada. Un petit groupe de Français habite une petite ville sur une île. Aujourd'hui, c'est Montréal. Mais la rivière est haute, et les gens ont très peur. Alors leur chef fait une promesse.",
+            "La ville est sauvée, donc il met une croix sur la montagne. Aujourd'hui, monte sur cette montagne, le mont Royal. Puis mange un bagel cuit au feu de bois.",
+            "Dans un magasin, dis d'abord « bonjour », parce que les gens parlent français. En hiver, descends sous les rues et reste au chaud.",
+            "Le soir, la croix brille. À l'époque, c'était une promesse pour une petite ville. Et maintenant, elle brille pour une grande ville."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the passé composé: avoir or être in the present + the past participle. Verbs of movement like arriver take être: il est arrivé.",
+              "example" : "Alors leur chef, Maisonneuve, a fait une promesse.",
+              "title" : "Passé composé: est arrivé, a monté, a fait"
+            },
+            {
+              "body" : "French uses the present with « depuis » for something that started in the past and is still true: c'est un parc depuis 1876 = it has been a park since 1876.",
+              "example" : "Commence par cette montagne, le mont Royal : c'est un parc depuis 1876.",
+              "title" : "Depuis + present: still true"
+            },
+            {
+              "body" : "« Parce que » joins a tip to its reason. It becomes « parce qu' » before a vowel.",
+              "example" : "Dans les magasins, dis d'abord « bonjour », parce que les gens parlent français.",
+              "title" : "Parce que: giving the reason"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En mai 1642, un petit groupe de colons français est arrivé sur une île, au Canada. Ils ont créé une petite ville, et aujourd'hui, c'est Montréal. À Noël, la rivière a monté, et ils ont eu très peur. Alors leur chef, Maisonneuve, a fait une promesse.",
+            "Il n'est rien arrivé à la ville, et en 1643, Maisonneuve a mis une croix sur la montagne. Commence par cette montagne, le mont Royal : c'est un parc depuis 1876.",
+            "Prends un bagel cuit au feu de bois. Dans les magasins, dis d'abord « bonjour », parce que les gens parlent français.",
+            "En hiver, descends sous les rues. Plus de 30 kilomètres de couloirs bien chauds relient la ville.",
+            "Le soir, la croix brille. À l'époque, c'était une promesse pour une petite ville. Aujourd'hui, elle brille sur toute une ville."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Être in the passé composé (a été) + a past participle puts the focus on what happened to the town, not on who did it. The participle agrees with the subject: la ville → épargnée.",
+              "example" : "La ville a été épargnée, et en 1643, il a planté une croix sur la montagne.",
+              "title" : "Passive passé composé: a été épargnée"
+            },
+            {
+              "body" : "The imparfait sets the scene that was going on (l'eau montait, elle menaçait), while the passé composé tells what happened next (il a fait une promesse).",
+              "example" : "Le premier Noël, l'eau qui montait menaçait leur fort, alors leur chef, Maisonneuve, a fait une promesse.",
+              "title" : "Imparfait for the background"
+            },
+            {
+              "body" : "« Même si » (even if) adds something that could spoil it but doesn't: the wind stings, and the view is still magnificent. It takes the indicative.",
+              "example" : "La vue est magnifique, même si le vent pique.",
+              "title" : "Même si: a fact that doesn't change things"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En mai 1642, des colons français ont débarqué sur une île du Saint-Laurent et ont bâti une petite ville, Ville-Marie, aujourd'hui Montréal. Le premier Noël, l'eau qui montait menaçait leur fort, alors leur chef, Maisonneuve, a fait une promesse. La ville a été épargnée, et en 1643, il a planté une croix sur la montagne.",
+            "Commence par cette montagne, le mont Royal, qui est un parc depuis 1876. La vue est magnifique, même si le vent pique.",
+            "Prends un bagel cuit au feu de bois, et partout où tu vas, dis d'abord « bonjour » : la ville parle français.",
+            "En hiver, file sous les rues, où plus de 30 kilomètres de couloirs restent bien chauds.",
+            "Quand la nuit tombe, la croix d'acier s'allume. Elle a brillé pour la première fois la veille de Noël 1924. À l'époque, c'était une promesse pour une petite ville. Aujourd'hui, elle brille sur toute une ville."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A promise about a condition told in the past puts « si » with the imparfait: s'ils étaient épargnés = if they were spared. In « Ils l'ont été », the neuter « l' » stands for the whole idea « épargnés ».",
+              "example" : "Le premier Noël, la montée des eaux menaçait leur fort, et leur chef, Maisonneuve, a fait le vœu de planter une croix sur la montagne s'ils étaient épargnés.",
+              "title" : "Si + imparfait in a vow"
+            },
+            {
+              "body" : "« Que » is the object of the clause (Cartier named the mountain), « qui » its subject (the mountain is a park); joined by « et », they stack two facts about the same place.",
+              "example" : "Passe la matinée sur le mont Royal, que Jacques Cartier a baptisé ainsi en 1535 en visitant le village iroquoien d'Hochelaga, et qui est un parc depuis 1876.",
+              "title" : "Que and qui on one mountain"
+            },
+            {
+              "body" : "« Où que tu ailles » = wherever you go; « où que » always takes the subjunctive (aller → que tu ailles). B1 says the same with « partout où tu vas ».",
+              "example" : "Prends un bagel cuit au feu de bois, et où que tu ailles, commence par un « bonjour » : la ville parle français.",
+              "title" : "Où que + subjunctive"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En mai 1642, une cinquantaine de colons français ont débarqué sur une île du Saint-Laurent et fondé Ville-Marie, l'actuelle Montréal. Le premier Noël, la montée des eaux menaçait leur fort, et leur chef, Maisonneuve, a fait le vœu de planter une croix sur la montagne s'ils étaient épargnés. Ils l'ont été, et en 1643, il a tenu parole.",
+            "Passe la matinée sur le mont Royal, que Jacques Cartier a baptisé ainsi en 1535 en visitant le village iroquoien d'Hochelaga, et qui est un parc depuis 1876. Là-haut, le vent transperce ton manteau.",
+            "Prends un bagel cuit au feu de bois, et où que tu ailles, commence par un « bonjour » : la ville parle français.",
+            "Quand le froid mord, file sous les rues, où plus de 30 kilomètres de couloirs traversent le centre.",
+            "À la tombée de la nuit, la croix d'acier s'allume, comme la toute première fois, la veille de Noël 1924. À l'époque, c'était une promesse pour une toute petite ville. Aujourd'hui, elle brille sur toute une ville."
+          ]
+        }
+      ],
+      "summary" : "Une rivière qui monte, une promesse faite à Noël 1642, et une croix qui brille encore au-dessus de Montréal.",
+      "title" : "Montréal : la croix sur la montagne",
+      "translationGroup" : "montreal"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-18",
+      "id" : "montreal-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A story about the past can start in the present: „Es ist Weihnachten 1642“ puts you right there. The rest of the scene stays in the present too: der Fluss steigt, alle haben Angst.",
+              "example" : "Es ist Weihnachten 1642 in Kanada.",
+              "title" : "Es ist + a year: telling it now"
+            },
+            {
+              "body" : "„Also“ means „so“ here, not „also“ (that is „auch“). It joins a reason to its result, and the verb comes straight after it: also stellt er …",
+              "example" : "Die Stadt bleibt sicher, also stellt er ein Kreuz auf den Berg.",
+              "title" : "Also: so, with the verb next"
+            },
+            {
+              "body" : "„Damals“ (back then) looks back to 1642, so „ist“ becomes the past „war“. „Heute“ brings the story back to now.",
+              "example" : "Damals war es ein Versprechen für eine kleine Stadt.",
+              "title" : "War: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es ist Weihnachten 1642 in Kanada. Ein paar Leute aus Frankreich haben eine kleine Stadt auf einer Insel. Heute ist das Montreal. Aber der Fluss steigt, und alle haben Angst. Also gibt ihr Anführer ein Versprechen.",
+            "Die Stadt bleibt sicher, also stellt er ein Kreuz auf den Berg. Geh auf diesen Berg, den Mont Royal. Dann iss einen Bagel aus dem Holzofen.",
+            "Sag im Laden zuerst „bonjour“, denn die Leute sprechen Französisch. Geh im Winter unter die Straßen, da bleibst du warm.",
+            "Am Abend leuchtet das Kreuz. Damals war es ein Versprechen für eine kleine Stadt. Und heute leuchtet es über einer großen Stadt."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Verbs of movement or change take „sein“ in the Perfekt, not „haben“: landen → sind gelandet, steigen → ist gestiegen, bleiben → ist geblieben.",
+              "example" : "An Weihnachten ist der Fluss gestiegen, und sie hatten Angst.",
+              "title" : "Perfekt with sein: sind gelandet, ist gestiegen"
+            },
+            {
+              "body" : "German uses the present with „seit“ for something that started in the past and is still true: seit 1876 ist er ein Park = it has been a park since 1876.",
+              "example" : "Seit 1876 ist er ein Park.",
+              "title" : "Seit + present: still true"
+            },
+            {
+              "body" : "Anfangen (to start) splits in the du imperative: the verb comes first, the particle „an“ goes to the end: fang mit diesem Berg an.",
+              "example" : "Fang mit diesem Berg an, dem Mont Royal.",
+              "title" : "Separable verb in a tip: fang … an"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Im Mai 1642 sind ein paar französische Siedler auf einer Insel in Kanada gelandet. Sie haben eine kleine Stadt aufgebaut, das heutige Montreal. An Weihnachten ist der Fluss gestiegen, und sie hatten Angst. Also hat ihr Anführer Maisonneuve etwas versprochen.",
+            "Die Stadt ist sicher geblieben, und 1643 hat er ein Kreuz auf den Berg gestellt. Fang mit diesem Berg an, dem Mont Royal. Seit 1876 ist er ein Park.",
+            "Iss einen Bagel aus dem Holzofen. Sag im Laden zuerst „bonjour“, denn die Leute sprechen Französisch.",
+            "Geh im Winter unter die Straßen. Dort verbinden über 30 Kilometer warme Gänge die Stadt.",
+            "Abends leuchtet das Kreuz. Damals war es ein Versprechen für eine kleine Stadt. Jetzt leuchtet es über einer ganzen Stadt."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "„Verschont bleiben“ (to be spared) puts the focus on the town, not on what could have hurt it. In the Perfekt it takes „sein“: die Stadt ist verschont geblieben.",
+              "example" : "Die Stadt ist verschont geblieben, und 1643 hat er ein Kreuz auf den Berg gestellt.",
+              "title" : "Verschont geblieben: what happened to the town"
+            },
+            {
+              "body" : "„Der“ starts a relative clause about der Mont Royal, and the conjugated verb goes to the end: der seit 1876 ein Park ist.",
+              "example" : "Fang auf diesem Berg an, dem Mont Royal, der seit 1876 ein Park ist.",
+              "title" : "Relative clause: verb at the end"
+            },
+            {
+              "body" : "„Auch wenn“ adds something that could stop you but doesn't. Like „wenn“, it sends the verb to the end: auch wenn der Wind eiskalt ist.",
+              "example" : "Die Aussicht ist wunderbar, auch wenn der Wind eiskalt ist.",
+              "title" : "Auch wenn: even if"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Im Mai 1642 sind französische Siedler auf einer Insel im Sankt-Lorenz-Strom gelandet und haben Ville-Marie aufgebaut, das heutige Montreal. Gleich an Weihnachten hat das steigende Wasser ihr Fort bedroht, also hat ihr Anführer Maisonneuve ein Versprechen gegeben. Die Stadt ist verschont geblieben, und 1643 hat er ein Kreuz auf den Berg gestellt.",
+            "Fang auf diesem Berg an, dem Mont Royal, der seit 1876 ein Park ist. Die Aussicht ist wunderbar, auch wenn der Wind eiskalt ist.",
+            "Hol dir einen Bagel aus dem Holzofen, und egal wohin du gehst, sag zuerst „bonjour“: Die Stadt spricht Französisch.",
+            "Tauch im Winter unter die Straßen ab, wo über 30 Kilometer Gänge warm bleiben.",
+            "Wenn es dunkel wird, leuchtet das Stahlkreuz auf, wie zum ersten Mal an Heiligabend 1924. Damals war es ein Versprechen für eine kleine Stadt. Jetzt leuchtet es über einer ganzen Stadt."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "With a separable verb, „zu“ goes between the particle and the verb, written as one word: aufstellen → aufzustellen. The infinitive clause sits after „geschworen“.",
+              "example" : "Ihr Anführer Maisonneuve hat geschworen, ein Kreuz auf dem Berg aufzustellen, wenn sie verschont bleiben.",
+              "title" : "Zu-infinitive inside a separable verb"
+            },
+            {
+              "body" : "Two relative clauses about the same mountain take different cases: „den“ is the object (Cartier named it), „der“ the subject (it is a park). Each sends its verb to the end.",
+              "example" : "Verbring den Vormittag auf dem Mont Royal, den Jacques Cartier 1535 so genannt hat, als er das irokesische Dorf Hochelaga besucht hat, und der seit 1876 ein Park ist.",
+              "title" : "Two relative clauses: den … und der …"
+            },
+            {
+              "body" : "Spoken German puts the person affected in the dative instead of saying „your“: der Wind pfeift dir durch die Jacke = the wind whistles through your jacket.",
+              "example" : "Oben pfeift dir der Wind durch die Jacke.",
+              "title" : "Dir: the person it happens to"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Im Mai 1642 sind rund fünfzig französische Siedler auf einer Insel im Sankt-Lorenz-Strom gelandet und haben Ville-Marie gegründet, das heutige Montreal. Gleich an Weihnachten hat das steigende Wasser ihr Fort bedroht. Ihr Anführer Maisonneuve hat geschworen, ein Kreuz auf dem Berg aufzustellen, wenn sie verschont bleiben. Sie sind verschont geblieben, und 1643 hat er sein Wort gehalten.",
+            "Verbring den Vormittag auf dem Mont Royal, den Jacques Cartier 1535 so genannt hat, als er das irokesische Dorf Hochelaga besucht hat, und der seit 1876 ein Park ist. Oben pfeift dir der Wind durch die Jacke.",
+            "Hol dir einen Bagel aus dem Holzofen, und egal wohin du gehst, fang mit „bonjour“ an: Die Stadt spricht Französisch.",
+            "Bei bitterer Kälte tauch unter die Straßen ab, wo sich über 30 Kilometer Gänge durch die Innenstadt ziehen.",
+            "Abends leuchtet das Stahlkreuz auf, wie zum ersten Mal an Heiligabend 1924. Damals war es ein Versprechen für ein einziges Städtchen. Jetzt leuchtet es über einer ganzen Stadt."
+          ]
+        }
+      ],
+      "summary" : "An Weihnachten 1642 ist das Wasser um eine winzige französische Stadt gestiegen, und das Versprechen ihres Anführers leuchtet bis heute über Montreal.",
+      "title" : "Montreal: Das Kreuz auf dem Berg",
+      "translationGroup" : "montreal"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-18",
+      "id" : "montreal-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken Spanish sets a scene with « estamos en »: Estamos en la Navidad de 1642 = it's Christmas 1642. The scene then stays in the present: el río está alto, el jefe hace una promesa.",
+              "example" : "Estamos en la Navidad de 1642, en Canadá.",
+              "title" : "Estamos en + a time: telling it now"
+            },
+            {
+              "body" : "« Por eso » (that's why, so) opens a sentence with the result of what came just before: the town is safe, so the leader puts up a cross.",
+              "example" : "Por eso el jefe pone una cruz en la montaña.",
+              "title" : "Por eso: from the reason to the result"
+            },
+            {
+              "body" : "« Antes » looks back to 1642, so « es » becomes the imperfect « era » (it was). « Ahora » brings the story back to today.",
+              "example" : "Antes, era la promesa de un pueblo pequeño.",
+              "title" : "Era: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Estamos en la Navidad de 1642, en Canadá. Un pequeño grupo de franceses tiene un pueblo en una isla. Hoy, ese pueblo es Montreal. Pero el río está muy alto, y la gente tiene miedo. Así que su jefe hace una promesa.",
+            "El pueblo está a salvo. Por eso el jefe pone una cruz en la montaña. Sube tú también a esa montaña, el monte Royal. Luego prueba un bagel de horno de leña.",
+            "En una tienda, di primero «bonjour», porque aquí la gente habla francés. Y en invierno, ve bajo las calles y quédate al calor.",
+            "Por la noche, la cruz brilla. Antes, era la promesa de un pueblo pequeño. Ahora brilla sobre una gran ciudad."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events in the past take the pretérito indefinido: llegar → llegó, subir → subió; some common verbs are irregular: hacer → hizo, poner → puso.",
+              "example" : "Así que su jefe, Maisonneuve, hizo una promesa.",
+              "title" : "Pretérito indefinido: llegó, subió, hizo"
+            },
+            {
+              "body" : "Spanish uses the present with « desde » for something that started in the past and is still true: es un parque desde 1876 = it has been a park since 1876.",
+              "example" : "Es un parque desde 1876.",
+              "title" : "Desde + present: still true"
+            },
+            {
+              "body" : "« Porque » joins a tip to its reason. Here the tip comes first and the reason second.",
+              "example" : "En las tiendas, di primero «bonjour», porque la gente habla francés.",
+              "title" : "Porque: giving the reason"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En mayo de 1642, un pequeño grupo de colonos franceses llegó a una isla de Canadá. Allí nació un pueblo pequeño, y hoy es Montreal. En Navidad, el río subió, y todos tuvieron miedo. Así que su jefe, Maisonneuve, hizo una promesa.",
+            "El pueblo se salvó, y en 1643 Maisonneuve puso una cruz en la montaña. Empieza por esa montaña, el monte Royal. Es un parque desde 1876.",
+            "Prueba un bagel de horno de leña. En las tiendas, di primero «bonjour», porque la gente habla francés.",
+            "En invierno, ve bajo las calles. Allí hace calor, y más de 30 kilómetros de pasillos recorren la ciudad.",
+            "Por la noche, la cruz brilla. En aquella época, era la promesa de un pueblo pequeño. Ahora brilla sobre toda una ciudad."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Where English says « was spared », Spanish often uses a reflexive verb: el pueblo se salvó = the town was saved, with no need to say who or what saved it.",
+              "example" : "El pueblo se salvó, y en 1643 Maisonneuve puso una cruz en la montaña.",
+              "title" : "Se salvó: what happened to it"
+            },
+            {
+              "body" : "« Aunque » with the indicative adds a real fact that could stop you but doesn't: the wind is cold, and the view is still lovely.",
+              "example" : "La vista es preciosa, aunque el viento te corta la cara.",
+              "title" : "Aunque + indicative: a fact that doesn't change things"
+            },
+            {
+              "body" : "Spanish repeats a verb in the present subjunctive around « donde » to say « wherever »: vayas donde vayas = wherever you go.",
+              "example" : "Pide un bagel de horno de leña y, vayas donde vayas, empieza con un «bonjour»: la ciudad habla francés.",
+              "title" : "Vayas donde vayas: wherever you go"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En mayo de 1642, unos colonos franceses llegaron a una isla del San Lorenzo y levantaron un pueblecito, Ville-Marie, la actual Montreal. Aquella primera Navidad, el agua empezó a subir y amenazó su fuerte, así que su jefe, Maisonneuve, hizo una promesa. El pueblo se salvó, y en 1643 Maisonneuve puso una cruz en la montaña.",
+            "Empieza por esa montaña, el monte Royal, que es un parque desde 1876. La vista es preciosa, aunque el viento te corta la cara.",
+            "Pide un bagel de horno de leña y, vayas donde vayas, empieza con un «bonjour»: la ciudad habla francés.",
+            "En invierno, métete bajo las calles, donde se está calentito en más de 30 kilómetros de pasillos.",
+            "Cuando oscurece, la cruz de acero se enciende. Brilló por primera vez en la Nochebuena de 1924. En aquella época, era la promesa de un pueblecito. Ahora brilla sobre toda una ciudad."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "In a promise told in the past, the condition after « si » moves into the imperfect: « si nos salvamos » becomes « si se salvaban ». The short answer « Se salvaron » repeats only the verb.",
+              "example" : "Aquella primera Navidad, la crecida amenazó su fuerte, y su jefe, Maisonneuve, prometió levantar una cruz en la montaña si se salvaban.",
+              "title" : "Si + imperfect in a reported promise"
+            },
+            {
+              "body" : "« Al que » (with a, because Cartier gave a name to the mountain) and « que » stack two relative clauses on the same noun, joined by « y ».",
+              "example" : "Pasa la mañana en el monte Royal, al que Jacques Cartier puso nombre en 1535, cuando visitó la aldea iroquesa de Hochelaga, y que es parque desde 1876.",
+              "title" : "Al que … y que: two facts about one place"
+            },
+            {
+              "body" : "« Al caer la noche » = as night falls: al + infinitive says when something happens, with no conjugated verb.",
+              "example" : "Al caer la noche, la cruz de acero se enciende, igual que la primera vez, en la Nochebuena de 1924.",
+              "title" : "Al + infinitive: at the moment when"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En mayo de 1642, unos cincuenta colonos franceses llegaron a una isla del San Lorenzo y fundaron Ville-Marie, la actual Montreal. Aquella primera Navidad, la crecida amenazó su fuerte, y su jefe, Maisonneuve, prometió levantar una cruz en la montaña si se salvaban. Se salvaron, y en 1643 cumplió su palabra.",
+            "Pasa la mañana en el monte Royal, al que Jacques Cartier puso nombre en 1535, cuando visitó la aldea iroquesa de Hochelaga, y que es parque desde 1876. Arriba, el viento te atraviesa el abrigo.",
+            "Pide un bagel de horno de leña y, allá donde vayas, saluda con un «bonjour»: la ciudad habla francés.",
+            "Cuando el frío aprieta, métete bajo las calles, donde más de 30 kilómetros de pasillos cruzan el centro.",
+            "Al caer la noche, la cruz de acero se enciende, igual que la primera vez, en la Nochebuena de 1924. En aquella época, era la promesa de un solo pueblecito. Ahora brilla sobre toda una ciudad."
+          ]
+        }
+      ],
+      "summary" : "En la Navidad de 1642, el agua subía alrededor de un pueblecito francés en una isla, y la promesa de su jefe todavía brilla sobre Montreal.",
+      "title" : "Montreal: la cruz en la montaña",
+      "translationGroup" : "montreal"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-18",
+      "id" : "montreal-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A story about the past can start in the present: « è il Natale del 1642 » puts you right there. The scene then stays in the present: il fiume è alto, il capo fa una promessa.",
+              "example" : "È il Natale del 1642, in Canada.",
+              "title" : "È il Natale del + a year: telling it now"
+            },
+            {
+              "body" : "« Così » (so) joins a reason to what happens next: the reason comes first, then così, then the result.",
+              "example" : "La città è salva, così il capo mette una croce sulla montagna.",
+              "title" : "Così: from the reason to the result"
+            },
+            {
+              "body" : "« A quei tempi » (back then) looks back to 1642, so « è » becomes the imperfetto « era » (it was). « Adesso » brings the story back to today.",
+              "example" : "A quei tempi era una promessa per una piccola città.",
+              "title" : "Era: one look back"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "È il Natale del 1642, in Canada. Alcuni francesi vivono in una piccola città su un'isola. Oggi quella città è Montréal. Ma il fiume è alto, e la gente ha paura. Allora il loro capo fa una promessa.",
+            "La città è salva, così il capo mette una croce sulla montagna. Oggi sali a piedi su quella montagna, il Mont Royal. Poi prendi un bagel cotto nel forno a legna.",
+            "In un negozio, di' prima \"bonjour\", perché qui la gente parla francese. D'inverno, scendi sotto le strade e resta al caldo.",
+            "La sera, la croce brilla. A quei tempi era una promessa per una piccola città. Ma adesso brilla su una grande città."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Verbs of movement and change take essere in the passato prossimo, and the participle agrees with the subject: il gruppo è sbarcato, la città è rimasta. Most other verbs take avere: ha fatto, ha messo.",
+              "example" : "Nel maggio del 1642, un piccolo gruppo di coloni francesi è sbarcato su un'isola in Canada.",
+              "title" : "Passato prossimo with essere: è sbarcato"
+            },
+            {
+              "body" : "« Dal 1876 » says when something started; it is still true today. Italian says « un parco dal 1876 » where English says « a park since 1876 ».",
+              "example" : "Comincia proprio da quella montagna, il Mont Royal, un parco dal 1876.",
+              "title" : "Dal + a year: still true"
+            },
+            {
+              "body" : "« Perché » joins a tip to its reason: the tip comes first, the reason second. The same word also asks why.",
+              "example" : "Nei negozi, di' prima \"bonjour\", perché qui la gente parla francese.",
+              "title" : "Perché: giving the reason"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Nel maggio del 1642, un piccolo gruppo di coloni francesi è sbarcato su un'isola in Canada. Lì hanno messo su una piccola città, e oggi è Montréal. A Natale il fiume si è alzato, e tutti hanno avuto paura. Allora il loro capo, Maisonneuve, ha fatto una promessa.",
+            "La città è rimasta salva, e nel 1643 lui ha messo una croce sulla montagna. Comincia proprio da quella montagna, il Mont Royal, un parco dal 1876.",
+            "Prendi un bagel cotto nel forno a legna. Nei negozi, di' prima \"bonjour\", perché qui la gente parla francese.",
+            "D'inverno, scendi sotto le strade. Più di 30 chilometri di passaggi caldi collegano la città.",
+            "La sera, la croce brilla. A quei tempi era una promessa per una piccola città. Adesso brilla su una città intera."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The imperfetto sets the scene (l'acqua saliva e minacciava = the water was rising and threatening); the passato prossimo tells what happened next (ha fatto una promessa).",
+              "example" : "Quel primo Natale l'acqua saliva e minacciava il loro forte, così il capo, Maisonneuve, ha fatto una promessa.",
+              "title" : "Imperfetto for the scene, passato prossimo for the event"
+            },
+            {
+              "body" : "« Anche se » adds a fact that could stop you but doesn't, and it takes the indicative: the wind is sharp, and the view is still wonderful.",
+              "example" : "La vista è bellissima, anche se il vento è pungente.",
+              "title" : "Anche se: even if, even though"
+            },
+            {
+              "body" : "« Ovunque » (wherever) is followed by the congiuntivo: ovunque tu vada = wherever you go (vada is the congiuntivo of andare).",
+              "example" : "Prendi un bagel cotto nel forno a legna, e ovunque tu vada, comincia sempre con un \"bonjour\": qui si parla francese.",
+              "title" : "Ovunque + congiuntivo"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Nel maggio del 1642, alcuni coloni francesi sono sbarcati su un'isola del San Lorenzo. Lì hanno messo su una piccola città, Ville-Marie, che oggi è Montréal. Quel primo Natale l'acqua saliva e minacciava il loro forte, così il capo, Maisonneuve, ha fatto una promessa. La città si è salvata, e nel 1643 lui ha messo una croce sulla montagna.",
+            "Comincia proprio da quella montagna, il Mont Royal, che è un parco dal 1876. La vista è bellissima, anche se il vento è pungente.",
+            "Prendi un bagel cotto nel forno a legna, e ovunque tu vada, comincia sempre con un \"bonjour\": qui si parla francese.",
+            "D'inverno, infilati sotto le strade, dove più di 30 chilometri di passaggi restano al caldo.",
+            "Quando fa buio, la croce d'acciaio si accende. Ha brillato per la prima volta la vigilia di Natale del 1924. A quei tempi era una promessa per una piccola città. Adesso brilla su una città intera."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "In a reported promise, the condition after « se » moves into the congiuntivo trapassato: ha promesso di farlo se si fossero salvati = he promised to do it if they were spared.",
+              "example" : "Quel primo Natale l'acqua saliva e minacciava il forte, e il loro capo, Maisonneuve, ha promesso di piantare una croce sulla montagna se si fossero salvati.",
+              "title" : "Se + congiuntivo trapassato in a promise"
+            },
+            {
+              "body" : "« A cui » (to which) and « che » (which) can stack two facts about the same place: Cartier gave the mountain its name, and it is a park.",
+              "example" : "Passa la mattina sul Mont Royal, a cui Jacques Cartier ha dato il nome nel 1535, quando ha visitato il villaggio irochese di Hochelaga, e che è un parco dal 1876.",
+              "title" : "A cui … e che: two relative clauses"
+            },
+            {
+              "body" : "« Come ha fatto » refers back to a verb already said, like English « as it did »: the cross lights up, as it did for the first time in 1924.",
+              "example" : "Appena fa buio, la croce d'acciaio si accende, come ha fatto per la prima volta la vigilia di Natale del 1924.",
+              "title" : "Come ha fatto: as it did"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Nel maggio del 1642, una cinquantina di coloni francesi sono sbarcati su un'isola del San Lorenzo e hanno fondato Ville-Marie, l'attuale Montréal. Quel primo Natale l'acqua saliva e minacciava il forte, e il loro capo, Maisonneuve, ha promesso di piantare una croce sulla montagna se si fossero salvati. Così è stato, e nel 1643 ha mantenuto la parola.",
+            "Passa la mattina sul Mont Royal, a cui Jacques Cartier ha dato il nome nel 1535, quando ha visitato il villaggio irochese di Hochelaga, e che è un parco dal 1876. Lassù il vento ti entra fin sotto il cappotto.",
+            "Prendi un bagel cotto nel forno a legna, e ovunque tu vada, rompi il ghiaccio con un \"bonjour\": la città parla francese.",
+            "Quando il freddo si fa sentire, infilati sotto le strade, dove più di 30 chilometri di passaggi attraversano il centro.",
+            "Appena fa buio, la croce d'acciaio si accende, come ha fatto per la prima volta la vigilia di Natale del 1924. A quei tempi era una promessa per una piccola città. Adesso brilla su una città intera."
+          ]
+        }
+      ],
+      "summary" : "Una promessa fatta a Natale del 1642, con l'acqua alta intorno a una piccola città francese, brilla ancora sopra Montréal.",
+      "title" : "Montréal: la croce sulla montagna",
+      "translationGroup" : "montreal"
     }
   ]
 }
