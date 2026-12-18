@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 59,
-  "generatedAt" : "2026-12-18",
+  "contentVersion" : 60,
+  "generatedAt" : "2026-12-19",
   "glossary" : {
     "english" : [
       {
@@ -947,9 +947,9 @@
         "forms" : [
           "by"
         ],
-        "note" : "As in \"by firelight.\"",
+        "note" : "As in \"by firelight.\" Before a day or time it gives a deadline: \"by Monday\" = on Monday or before, not later.",
         "pos" : "preposition",
-        "translation" : "near, through the action of"
+        "translation" : "near, through the action of; (by Monday) no later than"
       },
       {
         "forms" : [
@@ -2948,9 +2948,9 @@
         "forms" : [
           "half"
         ],
-        "note" : "As in \"cut in half.\"",
+        "note" : "As in \"cut in half.\" \"I was half expecting it\" = I partly expected it.",
         "pos" : "noun",
-        "translation" : "one of two equal parts"
+        "translation" : "one of two equal parts; (half + verb) partly"
       },
       {
         "forms" : [
@@ -3647,9 +3647,9 @@
         "forms" : [
           "left"
         ],
-        "note" : "Past tense of \"leave,\" or a direction; \"left everything behind\" = went away without their things.",
+        "note" : "Past tense of \"leave,\" or a direction; \"left everything behind\" = went away without their things; \"I'd left it too late\" = I had waited too long.",
         "pos" : "verb",
-        "translation" : "went away, let remain / the opposite of right"
+        "translation" : "went away, let remain / the opposite of right; (left it too late) waited too long"
       },
       {
         "forms" : [
@@ -3687,7 +3687,8 @@
       },
       {
         "forms" : [
-          "letter"
+          "letter",
+          "letters"
         ],
         "note" : "As in \"a short letter.\"",
         "pos" : "noun",
@@ -3901,9 +3902,9 @@
           "make",
           "makes"
         ],
-        "note" : "Forms of \"make\"; \"make for the square\" = walk towards the square.",
+        "note" : "Forms of \"make\"; \"make for the square\" = walk towards the square; \"it won't make it in time\" = it won't arrive in time.",
         "pos" : "verb",
-        "translation" : "to create or produce; (makes sense) is easy to understand, seems right"
+        "translation" : "to create or produce; (makes sense) is easy to understand, seems right; (make it) to get there in time"
       },
       {
         "forms" : [
@@ -5156,9 +5157,9 @@
         "forms" : [
           "registered"
         ],
-        "note" : "As in \"barely registered as exercise.\"",
+        "note" : "As in \"barely registered as exercise.\" A registered letter is signed for when it arrives.",
         "pos" : "verb",
-        "translation" : "recorded officially, noted"
+        "translation" : "recorded officially, noted; (a registered letter) sent with proof of delivery"
       },
       {
         "forms" : [
@@ -8823,9 +8824,9 @@
         "forms" : [
           "chance"
         ],
-        "note" : "\"Gave it a chance to recover\" = an opportunity to recover.",
+        "note" : "\"Gave it a chance to recover\" = an opportunity to recover. \"Any chance it'll get there?\" = is it possible it will?",
         "pos" : "noun",
-        "translation" : "an opportunity"
+        "translation" : "an opportunity; (any chance …?) a possibility"
       },
       {
         "forms" : [
@@ -11242,9 +11243,9 @@
         "forms" : [
           "scale"
         ],
-        "note" : "\"The scale of the recovery.\"",
+        "note" : "\"The scale of the recovery.\" At a post office or in a kitchen, \"put it on the scale\" = weigh it.",
         "pos" : "noun",
-        "translation" : "the size or extent of something"
+        "translation" : "the size or extent of something; (a scale) a machine for weighing"
       },
       {
         "forms" : [
@@ -18298,11 +18299,12 @@
       },
       {
         "forms" : [
-          "card"
+          "card",
+          "cards"
         ],
-        "note" : "A blood-group card says O positive or O negative.",
+        "note" : "A blood-group card says O positive or O negative. At Christmas, people send cards with good wishes.",
         "pos" : "noun",
-        "translation" : "a small piece of stiff paper with information"
+        "translation" : "a small piece of stiff paper with information; (a Christmas card) a folded card with a greeting"
       },
       {
         "forms" : [
@@ -21400,9 +21402,9 @@
         "forms" : [
           "wish"
         ],
-        "note" : "\"A wish to rest\" = wanting to rest; the verb wish means to want.",
+        "note" : "\"A wish to rest\" = wanting to rest; the verb wish means to want. \"Wish them a happy New Year\" = send them your good wishes for it.",
         "pos" : "noun",
-        "translation" : "a strong want"
+        "translation" : "a strong want; (wish someone something) to say you hope they have it"
       },
       {
         "forms" : [
@@ -26815,9 +26817,9 @@
         "forms" : [
           "stuck"
         ],
-        "note" : "\"Stuck at a desk\" = sitting there all day with no way out; \"stuck to its plans\" = kept to them.",
+        "note" : "\"Stuck at a desk\" = sitting there all day with no way out; \"stuck to its plans\" = kept to them. Also the past tense of stick: \"I stuck the label on top\" = I glued it there.",
         "pos" : "adjective",
-        "translation" : "unable to move or get away; (stuck to) kept to"
+        "translation" : "unable to move or get away; (stuck to) kept to; (stuck … on) fixed with glue"
       },
       {
         "forms" : [
@@ -36537,6 +36539,72 @@
         "note" : "\"The walkways join the city\" = they connect its parts; \"to join a club\" = to become a member.",
         "pos" : "verb",
         "translation" : "to connect; to come together"
+      },
+      {
+        "forms" : [
+          "9"
+        ],
+        "note" : "Said \"the ninth of December\" or \"December the ninth\": \"the last recommended day was 9 December\".",
+        "pos" : "number",
+        "translation" : "nine; (9 December) the ninth of December"
+      },
+      {
+        "forms" : [
+          "ah"
+        ],
+        "note" : "\"Ah, that's trickier\" = oh, I see, and the news isn't so good.",
+        "pos" : "interjection",
+        "translation" : "a sound showing you understand, or that you're sorry about what comes next"
+      },
+      {
+        "forms" : [
+          "merry"
+        ],
+        "note" : "Mostly heard in \"Merry Christmas!\", the usual Christmas wish.",
+        "pos" : "adjective",
+        "translation" : "happy, cheerful"
+      },
+      {
+        "forms" : [
+          "neighbouring"
+        ],
+        "note" : "British spelling (US neighboring): \"neighbouring countries\" = the countries next to yours.",
+        "pos" : "adjective",
+        "translation" : "next to each other, sharing a border"
+      },
+      {
+        "forms" : [
+          "parcel",
+          "parcel's",
+          "parcels"
+        ],
+        "note" : "\"Parcel's\" is short for \"parcel is\": \"this parcel's for a friend\".",
+        "pos" : "noun",
+        "translation" : "a package wrapped up to be sent by post"
+      },
+      {
+        "forms" : [
+          "posted"
+        ],
+        "note" : "Past participle of post (to send by mail): \"should be posted by Monday\".",
+        "pos" : "verb",
+        "translation" : "sent by post"
+      },
+      {
+        "forms" : [
+          "tied"
+        ],
+        "note" : "Past tense of tie; \"tied it up with string\" = closed it with string.",
+        "pos" : "verb",
+        "translation" : "fastened with string or a knot"
+      },
+      {
+        "forms" : [
+          "weigh"
+        ],
+        "note" : "\"Let's weigh it first\" = let's see how heavy it is; the machine is a scale.",
+        "pos" : "verb",
+        "translation" : "to measure how heavy something is"
       }
     ],
     "french" : [
@@ -47109,6 +47177,7 @@
         "forms" : [
           "appelais",
           "appeler",
+          "appellerai",
           "appelles",
           "d'appeler",
           "l'appeler",
@@ -48740,7 +48809,8 @@
       },
       {
         "forms" : [
-          "chance"
+          "chance",
+          "chances"
         ],
         "gender" : "feminine",
         "note" : "\"Une chance de se rétablir\" = a chance to recover.",
@@ -54297,6 +54367,7 @@
         "forms" : [
           "croient",
           "croire",
+          "croyais",
           "cru"
         ],
         "note" : "Infinitive.",
@@ -54515,7 +54586,8 @@
       },
       {
         "forms" : [
-          "dire"
+          "dire",
+          "disiez"
         ],
         "note" : "Infinitive. « Vouloir dire » = to mean: « ça veut dire » = that means.",
         "pos" : "verb",
@@ -61917,7 +61989,8 @@
       },
       {
         "forms" : [
-          "carte"
+          "carte",
+          "cartes"
         ],
         "gender" : "feminine",
         "note" : "« Carte de groupe sanguin ».",
@@ -68763,9 +68836,9 @@
           "avance"
         ],
         "gender" : "feminine",
-        "note" : "The gap between the one in front and the next one: « une avance de sept secondes » = a lead of seven seconds.",
+        "note" : "The gap between the one in front and the next one: « une avance de sept secondes » = a lead of seven seconds. « Vous êtes en avance » = you're early.",
         "pos" : "noun",
-        "translation" : "lead, margin"
+        "translation" : "lead, margin; (en avance) early"
       },
       {
         "forms" : [
@@ -74728,8 +74801,10 @@
       },
       {
         "forms" : [
+          "européen",
           "européenne",
-          "européennes"
+          "européennes",
+          "européens"
         ],
         "note" : "Feminine of européen; « la loi européenne » = EU law, the rules all EU countries share.",
         "pos" : "adjective",
@@ -76370,7 +76445,8 @@
       },
       {
         "forms" : [
-          "adresse"
+          "adresse",
+          "l'adresse"
         ],
         "gender" : "feminine",
         "note" : "L'adresse: déclarer son adresse = to register where you live.",
@@ -85669,6 +85745,111 @@
         "note" : "Mordre in the present, il/elle form (no ending after the d): « le chien mord » = the dog bites; « le froid mord » = the cold bites.",
         "pos" : "verb",
         "translation" : "bites"
+      },
+      {
+        "forms" : [
+          "9"
+        ],
+        "note" : "Said « neuf »; French dates use the plain number: « le 9 décembre ».",
+        "pos" : "number",
+        "translation" : "nine; (le 9 décembre) 9 December"
+      },
+      {
+        "forms" : [
+          "colis"
+        ],
+        "gender" : "masculine",
+        "note" : "Le colis, the same in the plural: « les colis de Noël » = Christmas parcels.",
+        "pos" : "noun",
+        "translation" : "parcel"
+      },
+      {
+        "forms" : [
+          "collé"
+        ],
+        "note" : "Past participle of coller: « j'ai collé l'étiquette » = I stuck the label on.",
+        "pos" : "verb",
+        "translation" : "stuck, glued"
+      },
+      {
+        "forms" : [
+          "conseillé"
+        ],
+        "note" : "Past participle of conseiller; « le dernier jour conseillé » = the last recommended day.",
+        "pos" : "verb",
+        "translation" : "advised, recommended"
+      },
+      {
+        "forms" : [
+          "emballé"
+        ],
+        "note" : "Past participle of emballer (to wrap up, to pack): « je l'ai emballé » = I wrapped it.",
+        "pos" : "verb",
+        "translation" : "wrapped, packed"
+      },
+      {
+        "forms" : [
+          "j'y"
+        ],
+        "note" : "Je + y: « tant que j'y suis » = while I'm here, while I'm at it.",
+        "pos" : "pronoun",
+        "translation" : "I … there, I … here (je + y)"
+      },
+      {
+        "forms" : [
+          "lisible"
+        ],
+        "note" : "From lire (to read): « bien lisible » = clear, easy to read.",
+        "pos" : "adjective",
+        "translation" : "easy to read, legible"
+      },
+      {
+        "forms" : [
+          "m'attendais"
+        ],
+        "note" : "S'attendre à (to expect), imparfait with je: « je m'attendais à ce que … » takes the subjunctive.",
+        "pos" : "verb",
+        "translation" : "(I) was expecting"
+      },
+      {
+        "forms" : [
+          "m'inquiéter"
+        ],
+        "note" : "S'inquiéter with je: « arrêter de m'inquiéter » = stop worrying.",
+        "pos" : "verb",
+        "translation" : "(to) worry"
+      },
+      {
+        "forms" : [
+          "n'arrivera"
+        ],
+        "note" : "Ne + arrivera (futur of arriver): « elle n'arrivera pas à temps » = it won't arrive in time.",
+        "pos" : "verb",
+        "translation" : "will not arrive"
+      },
+      {
+        "forms" : [
+          "postés"
+        ],
+        "note" : "Past participle of poster (to post), masculine plural: « les colis devraient être postés ».",
+        "pos" : "verb",
+        "translation" : "posted, sent by post"
+      },
+      {
+        "forms" : [
+          "recommandées"
+        ],
+        "note" : "« Une lettre recommandée » = a registered letter, sent with proof of delivery.",
+        "pos" : "adjective",
+        "translation" : "registered (letters)"
+      },
+      {
+        "forms" : [
+          "souhaitera"
+        ],
+        "note" : "Futur of souhaiter: « la carte leur souhaitera une bonne année » = the card will wish them a happy New Year.",
+        "pos" : "verb",
+        "translation" : "will wish"
       }
     ],
     "german" : [
@@ -93312,7 +93493,7 @@
           "kommst",
           "kommt"
         ],
-        "note" : "Present tense of kommen. Separable: … heraus = herauskommen, to come out; … hinein = hineinkommen, to go in; … wieder = wiederkommen, to come back; … zurück = zurückkommen, to come back; „die Energie kommt zurück“ = the energy comes back; … an = ankommen, to arrive; „Diesmal kommt der Brief an“ = this time the letter arrives; … dazu = dazukommen, to be added; „Das Salz kommt am Ende dazu“ = the salt goes in at the end; … herein = hereinkommen, to come in; „Jim kommt herein“ = Jim comes in.",
+        "note" : "Present tense of kommen. Separable: … heraus = herauskommen, to come out; … hinein = hineinkommen, to go in; … wieder = wiederkommen, to come back; … zurück = zurückkommen, to come back; „die Energie kommt zurück“ = the energy comes back; … an = ankommen, to arrive; „Diesmal kommt der Brief an“ = this time the letter arrives; … dazu = dazukommen, to be added; „Das Salz kommt am Ende dazu“ = the salt goes in at the end; … herein = hereinkommen, to come in; „Jim kommt herein“ = Jim comes in; „Kommt es bis Weihnachten an?“ = will it arrive by Christmas?.",
         "pos" : "verb",
         "separable" : [
           {
@@ -94311,6 +94492,7 @@
         "forms" : [
           "schwierig",
           "schwierige",
+          "schwieriger",
           "schwieriges"
         ],
         "note" : "Case-inflected forms of schwierig.",
@@ -96358,7 +96540,9 @@
       },
       {
         "forms" : [
-          "froh"
+          "froh",
+          "frohe",
+          "frohes"
         ],
         "note" : "A warm, simple word for happy.",
         "pos" : "adjective",
@@ -107325,9 +107509,9 @@
           "aufgeben",
           "aufgegeben"
         ],
-        "note" : "Infinitive.",
+        "note" : "Infinitive and Partizip II. At the post office, „ein Paket aufgeben“ = to hand in a parcel to be sent: „sollten bis Montag aufgegeben werden“ = should be posted by Monday.",
         "pos" : "verb",
-        "translation" : "to give up"
+        "translation" : "to give up; (ein Paket aufgeben) to post, to send"
       },
       {
         "forms" : [
@@ -109541,9 +109725,10 @@
       {
         "forms" : [
           "ruf",
+          "rufe",
           "ruft"
         ],
-        "note" : "Rufen, \"er/sie/es\" form. Separable: … an = anrufen, to call (by phone); „ruf deine Hebamme an“ = call your midwife.",
+        "note" : "Rufen, \"er/sie/es\" form. Separable: … an = anrufen, to call (by phone); „ruf deine Hebamme an“ = call your midwife; „rufe ich sie einfach an“ = I'll just call them.",
         "pos" : "verb",
         "separable" : [
           {
@@ -111140,7 +111325,8 @@
       },
       {
         "forms" : [
-          "deutschland"
+          "deutschland",
+          "deutschlands"
         ],
         "note" : "„In Deutschland\".",
         "pos" : "other",
@@ -111746,7 +111932,8 @@
       },
       {
         "forms" : [
-          "karte"
+          "karte",
+          "karten"
         ],
         "gender" : "feminine",
         "note" : "„Auf deiner Karte\".",
@@ -116811,9 +116998,9 @@
           "gespart",
           "sparen"
         ],
-        "note" : "Sparen: „Geld sparen“ = to save money; „gespart“ is the Partizip II: „hatte Geld gespart“ = had saved money.",
+        "note" : "Sparen: „Geld sparen“ = to save money; „gespart“ is the Partizip II: „hatte Geld gespart“ = had saved money. „Ich kann mir die Sorgen sparen“ = I can stop worrying.",
         "pos" : "verb",
-        "translation" : "to save (money); saved"
+        "translation" : "to save (money); saved; (sich etwas sparen) to spare yourself something"
       },
       {
         "forms" : [
@@ -123380,9 +123567,9 @@
         "forms" : [
           "dran"
         ],
-        "note" : "Spoken short form of daran; „jetzt ist Singapur dran“ = now it's Singapore's turn.",
+        "note" : "Spoken short form of daran; „jetzt ist Singapur dran“ = now it's Singapore's turn; „Sie sind früh dran“ = you're in good time, „zu spät dran“ = too late.",
         "pos" : "adverb",
-        "translation" : "(it's) someone's turn"
+        "translation" : "(it's) someone's turn; (früh / spät dran) early / late"
       },
       {
         "forms" : [
@@ -127109,9 +127296,9 @@
         "forms" : [
           "ach"
         ],
-        "note" : "Shows that you suddenly understand: „Ach, das Papier von meinem Vermieter?“",
+        "note" : "Shows that you suddenly understand: „Ach, das Papier von meinem Vermieter?“ „Ach was!“ = not at all, don't worry.",
         "pos" : "interjection",
-        "translation" : "oh, ah"
+        "translation" : "oh, ah; (ach was!) not at all"
       },
       {
         "forms" : [
@@ -137945,6 +138132,124 @@
         "note" : "Ville-Marie, the French settlers' little town of 1642 and the first name of Montreal; said the French way.",
         "pos" : "other",
         "translation" : "Ville-Marie"
+      },
+      {
+        "forms" : [
+          "9"
+        ],
+        "note" : "With a full stop it is an ordinal: „der 9. Dezember“, said „der neunte Dezember“.",
+        "pos" : "number",
+        "translation" : "nine; (der 9. Dezember) 9 December"
+      },
+      {
+        "forms" : [
+          "adressaufkleber"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Adressaufkleber: Adresse + Aufkleber (sticker).",
+        "pos" : "noun",
+        "translation" : "address label"
+      },
+      {
+        "forms" : [
+          "draufgeklebt"
+        ],
+        "note" : "Partizip II of draufkleben (drauf = on it + kleben = to stick): „oben draufgeklebt“ = stuck on the top.",
+        "pos" : "verb",
+        "translation" : "stuck on (top)"
+      },
+      {
+        "forms" : [
+          "einschreiben"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Einschreiben, the same in the plural: a letter sent with proof of delivery.",
+        "pos" : "noun",
+        "translation" : "registered letter(s)"
+      },
+      {
+        "forms" : [
+          "empfohlene"
+        ],
+        "note" : "Empfohlen used as an adjective, with -e after „der“: „der letzte empfohlene Tag“.",
+        "pos" : "adjective",
+        "translation" : "recommended"
+      },
+      {
+        "forms" : [
+          "nachbarländer"
+        ],
+        "gender" : "neuter",
+        "note" : "Plural of das Nachbarland (Nachbar = neighbour + Land): „in die Nachbarländer“.",
+        "pos" : "noun",
+        "translation" : "neighbouring countries"
+      },
+      {
+        "forms" : [
+          "rechtzeitig"
+        ],
+        "note" : "„Rechtzeitig bis Weihnachten“ = in time for Christmas.",
+        "pos" : "adverb",
+        "translation" : "in time"
+      },
+      {
+        "forms" : [
+          "unbedingt"
+        ],
+        "note" : "„Es soll unbedingt ankommen“ = it really has to arrive.",
+        "pos" : "adverb",
+        "translation" : "really, absolutely"
+      },
+      {
+        "forms" : [
+          "weihnachtsgeschenk"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Weihnachtsgeschenk: Weihnachten + Geschenk (present).",
+        "pos" : "noun",
+        "translation" : "Christmas present"
+      },
+      {
+        "forms" : [
+          "weihnachtskarten"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of die Weihnachtskarte: Weihnachten + Karte.",
+        "pos" : "noun",
+        "translation" : "Christmas cards"
+      },
+      {
+        "forms" : [
+          "weihnachtspakete"
+        ],
+        "gender" : "neuter",
+        "note" : "Plural of das Weihnachtspaket: Weihnachten + Paket.",
+        "pos" : "noun",
+        "translation" : "Christmas parcels"
+      },
+      {
+        "forms" : [
+          "wiegen"
+        ],
+        "note" : "„Wiegen wir es erst mal“ = let's weigh it first; wiegen also means to rock (a baby).",
+        "pos" : "verb",
+        "translation" : "to weigh"
+      },
+      {
+        "forms" : [
+          "wünscht"
+        ],
+        "note" : "Er/sie/es form of wünschen: „die Karte wünscht ein frohes neues Jahr“ = the card wishes a happy New Year.",
+        "pos" : "verb",
+        "translation" : "wishes"
+      },
+      {
+        "forms" : [
+          "zugebunden"
+        ],
+        "note" : "Partizip II of zubinden (to tie up, to close with string): „mit Schnur zugebunden“.",
+        "pos" : "verb",
+        "translation" : "tied up"
       }
     ],
     "italian" : [
@@ -138768,6 +139073,7 @@
           "andava",
           "andavano",
           "andrebbe",
+          "andrebbero",
           "andrà",
           "vado"
         ],
@@ -138910,6 +139216,7 @@
           "arrivato",
           "arrivava",
           "arriveranno",
+          "arriverà",
           "arriviamo",
           "arrivò"
         ],
@@ -138932,6 +139239,7 @@
           "aspettassero",
           "aspettato",
           "aspettava",
+          "aspettavo",
           "aspetti",
           "aspettò"
         ],
@@ -139339,9 +139647,9 @@
           "basta",
           "bastato"
         ],
-        "note" : "From bastare, \"to be enough.\"",
+        "note" : "From bastare, \"to be enough.\" «Li chiamo e basta» = I'll just call them, that's all.",
         "pos" : "verb",
-        "translation" : "is enough"
+        "translation" : "is enough; (e basta) and that's it"
       },
       {
         "forms" : [
@@ -139992,7 +140300,8 @@
           "chiamarsi",
           "chiamavi",
           "chiami",
-          "chiamiamo"
+          "chiamiamo",
+          "chiamo"
         ],
         "note" : "From chiamare; chiamarsi = to be named: si chiamano Kundan Lal = they're called Kundan Lal.",
         "pos" : "verb",
@@ -142337,7 +142646,8 @@
           "farla",
           "farli",
           "farlo",
-          "farsi"
+          "farsi",
+          "farà"
         ],
         "note" : "From fare, one of the most common irregular verbs; fare da + noun = to serve as: fanno da galleria = they form a tunnel.",
         "pos" : "verb",
@@ -145525,6 +145835,7 @@
           "pensava",
           "pensavano",
           "pensavi",
+          "pensavo",
           "pensi",
           "pensiamo",
           "pensino",
@@ -158288,7 +158599,8 @@
           "pesa",
           "pesare",
           "pesate",
-          "pesato"
+          "pesato",
+          "pesiamo"
         ],
         "note" : "From pesare.",
         "pos" : "verb",
@@ -160863,12 +161175,13 @@
       },
       {
         "forms" : [
+          "pacchi",
           "pacco"
         ],
         "gender" : "masculine",
-        "note" : "«Un pacco di spaghetti».",
+        "note" : "«Un pacco di spaghetti»; at the post office, «spedire un pacco» = to send a parcel.",
         "pos" : "noun",
-        "translation" : "packet"
+        "translation" : "packet; parcel"
       },
       {
         "forms" : [
@@ -169884,6 +170197,7 @@
       },
       {
         "forms" : [
+          "spediti",
           "spedito"
         ],
         "note" : "Past participle of spedire: ha spedito = he sent off (by post, train or truck).",
@@ -171423,7 +171737,9 @@
       {
         "forms" : [
           "europea",
-          "europee"
+          "europee",
+          "europei",
+          "europeo"
         ],
         "note" : "Feminine plural of europeo; «le regole europee» = the EU rules, the law all EU countries share.",
         "pos" : "adjective",
@@ -175760,9 +176076,9 @@
         "forms" : [
           "attaccato"
         ],
-        "note" : "Participle of attaccare in the sense to attack (a disease, an army): la ruggine ha attaccato le foglie = the rust struck the leaves.",
+        "note" : "Participle of attaccare in the sense to attack (a disease, an army): la ruggine ha attaccato le foglie = the rust struck the leaves. It also means to stick on: «ho attaccato l'etichetta» = I stuck the label on.",
         "pos" : "verb",
-        "translation" : "attacked, struck"
+        "translation" : "attacked, struck; (attaccare un'etichetta) stuck on"
       },
       {
         "forms" : [
@@ -177445,7 +177761,8 @@
       },
       {
         "forms" : [
-          "indirizzo"
+          "indirizzo",
+          "l'indirizzo"
         ],
         "gender" : "masculine",
         "note" : "Il mio indirizzo = my address; plural indirizzi.",
@@ -181935,6 +182252,90 @@
         "note" : "Imperfetto of minacciare, to threaten: l'acqua minacciava il forte = the water was threatening the fort.",
         "pos" : "verb",
         "translation" : "was threatening"
+      },
+      {
+        "forms" : [
+          "9"
+        ],
+        "note" : "Said «nove»: «il 9 dicembre».",
+        "pos" : "number",
+        "translation" : "nine; (il 9 dicembre) 9 December"
+      },
+      {
+        "forms" : [
+          "auguri"
+        ],
+        "gender" : "masculine",
+        "note" : "Gli auguri; «fare gli auguri di buon anno» = to wish a happy New Year.",
+        "pos" : "noun",
+        "translation" : "good wishes, greetings"
+      },
+      {
+        "forms" : [
+          "baviera"
+        ],
+        "note" : "La Baviera, a region of southern Germany; «Monaco di Baviera» = Munich.",
+        "pos" : "other",
+        "translation" : "Bavaria"
+      },
+      {
+        "forms" : [
+          "cartolina",
+          "cartoline"
+        ],
+        "gender" : "feminine",
+        "note" : "La cartolina, plural le cartoline: «le cartoline di Natale» = Christmas cards.",
+        "pos" : "noun",
+        "translation" : "card, postcard"
+      },
+      {
+        "forms" : [
+          "complica"
+        ],
+        "note" : "From complicare; «la cosa si complica» = it gets trickier.",
+        "pos" : "verb",
+        "translation" : "gets complicated (si complica)"
+      },
+      {
+        "forms" : [
+          "confinanti"
+        ],
+        "note" : "«I paesi confinanti» = the countries that share a border.",
+        "pos" : "adjective",
+        "translation" : "neighbouring, bordering"
+      },
+      {
+        "forms" : [
+          "legato"
+        ],
+        "note" : "Past participle of legare (to tie): «l'ho legato con lo spago».",
+        "pos" : "verb",
+        "translation" : "tied"
+      },
+      {
+        "forms" : [
+          "preoccuparmi"
+        ],
+        "note" : "Preoccuparsi with mi: «smettere di preoccuparmi» = stop worrying.",
+        "pos" : "verb",
+        "translation" : "(to) worry"
+      },
+      {
+        "forms" : [
+          "raccomandate"
+        ],
+        "gender" : "feminine",
+        "note" : "La raccomandata, plural le raccomandate: a letter sent with proof of delivery.",
+        "pos" : "noun",
+        "translation" : "registered letters"
+      },
+      {
+        "forms" : [
+          "spedire"
+        ],
+        "note" : "«Devo spedire questo pacco» = I have to send this parcel.",
+        "pos" : "verb",
+        "translation" : "to send (by post)"
       }
     ],
     "spanish" : [
@@ -182638,7 +183039,8 @@
       },
       {
         "forms" : [
-          "carta"
+          "carta",
+          "cartas"
         ],
         "gender" : "feminine",
         "note" : "A written letter.",
@@ -188956,6 +189358,7 @@
           "llegamos",
           "llegar",
           "llegara",
+          "llegará",
           "llegue",
           "lleguen",
           "llegué",
@@ -189409,7 +189812,8 @@
       },
       {
         "forms" : [
-          "poner"
+          "poner",
+          "ponerlo"
         ],
         "note" : "Infinitive of poner.",
         "pos" : "verb",
@@ -191004,7 +191408,8 @@
           "llamar",
           "llamarlo",
           "llamarse",
-          "llamas"
+          "llamas",
+          "llamo"
         ],
         "note" : "Forms of llamar — \"lo que tú llamas un problema\" (what you call a problem).",
         "pos" : "verb",
@@ -203285,6 +203690,7 @@
       {
         "forms" : [
           "pesar",
+          "pesarlo",
           "pesarlos"
         ],
         "note" : "Also in the idiom \"a pesar de\" (in spite of).",
@@ -205916,7 +206322,8 @@
       },
       {
         "forms" : [
-          "tarjeta"
+          "tarjeta",
+          "tarjetas"
         ],
         "gender" : "feminine",
         "note" : "«Tu tarjeta».",
@@ -217097,6 +217504,7 @@
       {
         "forms" : [
           "europea",
+          "europeo",
           "europeos"
         ],
         "note" : "Feminine of europeo; «la ley europea» = EU law, the rules all EU countries share.",
@@ -224458,7 +224866,8 @@
       },
       {
         "forms" : [
-          "desea"
+          "desea",
+          "deseará"
         ],
         "note" : "Present of desear: «¿Qué desea?» = what would you like?",
         "pos" : "verb",
@@ -227106,6 +227515,113 @@
         "note" : "Name of the first French town (1642) that became Montreal; one hyphenated name.",
         "pos" : "other",
         "translation" : "Ville-Marie"
+      },
+      {
+        "forms" : [
+          "9"
+        ],
+        "note" : "Said «nueve»: «el 9 de diciembre».",
+        "pos" : "number",
+        "translation" : "nine; (el 9 de diciembre) 9 December"
+      },
+      {
+        "forms" : [
+          "anoche"
+        ],
+        "note" : "A finished time, so it takes the indefinido: «lo empaqueté anoche».",
+        "pos" : "adverb",
+        "translation" : "last night"
+      },
+      {
+        "forms" : [
+          "até"
+        ],
+        "note" : "Indefinido of atar (to tie), yo form: «lo até con una cuerda».",
+        "pos" : "verb",
+        "translation" : "(I) tied"
+      },
+      {
+        "forms" : [
+          "báscula"
+        ],
+        "gender" : "feminine",
+        "note" : "La báscula: «póngalo en la báscula» = put it on the scale.",
+        "pos" : "noun",
+        "translation" : "scale (for weighing)"
+      },
+      {
+        "forms" : [
+          "certificadas"
+        ],
+        "note" : "«Una carta certificada» = a registered letter, sent with proof of delivery.",
+        "pos" : "adjective",
+        "translation" : "registered (letters)"
+      },
+      {
+        "forms" : [
+          "detalle"
+        ],
+        "gender" : "masculine",
+        "note" : "El detalle; «¡Qué detalle!» = how kind, what a nice thought.",
+        "pos" : "noun",
+        "translation" : "detail; (¡qué detalle!) how thoughtful"
+      },
+      {
+        "forms" : [
+          "empaqueté"
+        ],
+        "note" : "Indefinido of empaquetar (to pack, to wrap), yo form.",
+        "pos" : "verb",
+        "translation" : "(I) packed, wrapped"
+      },
+      {
+        "forms" : [
+          "enviarse"
+        ],
+        "note" : "Enviar + se (passive se): «deberían enviarse» = should be sent.",
+        "pos" : "verb",
+        "translation" : "to be sent"
+      },
+      {
+        "forms" : [
+          "pegué"
+        ],
+        "note" : "Indefinido of pegar (to stick, to glue), yo form: «le pegué la etiqueta».",
+        "pos" : "verb",
+        "translation" : "(I) stuck"
+      },
+      {
+        "forms" : [
+          "posibilidad"
+        ],
+        "gender" : "feminine",
+        "note" : "La posibilidad; «¿hay alguna posibilidad de que …?» takes the subjunctive.",
+        "pos" : "noun",
+        "translation" : "possibility, chance"
+      },
+      {
+        "forms" : [
+          "preocuparme"
+        ],
+        "note" : "Preocuparse with me: «dejar de preocuparme» = stop worrying.",
+        "pos" : "verb",
+        "translation" : "(to) worry"
+      },
+      {
+        "forms" : [
+          "póngalo"
+        ],
+        "note" : "Usted imperative of poner + lo; the accent keeps the stress on pón-.",
+        "pos" : "verb",
+        "translation" : "put it (usted imperative)"
+      },
+      {
+        "forms" : [
+          "recomendado"
+        ],
+        "note" : "From recomendar: «el último día recomendado» = the last recommended day.",
+        "pos" : "adjective",
+        "translation" : "recommended"
       }
     ]
   },
@@ -228723,6 +229239,107 @@
           "es" : "¿Qué pones sobre el aceite que arde?",
           "fr" : "Qu'est-ce que tu mets sur de l'huile qui brûle ?",
           "it" : "Che cosa metti sull'olio che brucia?"
+        }
+      }
+    ],
+    "post-by-monday" : [
+      {
+        "answers" : [
+          {
+            "de" : "Ein Auto",
+            "en" : "A car",
+            "es" : "Un coche",
+            "fr" : "Une voiture",
+            "it" : "Una macchina"
+          },
+          {
+            "de" : "Ein Paket",
+            "en" : "A parcel",
+            "es" : "Un paquete",
+            "fr" : "Un colis",
+            "it" : "Un pacco"
+          },
+          {
+            "de" : "Ein Boot",
+            "en" : "A boat",
+            "es" : "Un barco",
+            "fr" : "Un bateau",
+            "it" : "Una barca"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Was schickt Otto?",
+          "en" : "What does Otto send?",
+          "es" : "¿Qué envía Otto?",
+          "fr" : "Qu'est-ce qu'Otto envoie ?",
+          "it" : "Che cosa spedisce Otto?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Nach Rom",
+            "en" : "To Rome",
+            "es" : "A Roma",
+            "fr" : "À Rome",
+            "it" : "A Roma"
+          },
+          {
+            "de" : "Nach Paris",
+            "en" : "To Paris",
+            "es" : "A París",
+            "fr" : "À Paris",
+            "it" : "A Parigi"
+          },
+          {
+            "de" : "Nach München",
+            "en" : "To Munich",
+            "es" : "A Múnich",
+            "fr" : "À Munich",
+            "it" : "A Monaco di Baviera"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Wohin schickt Otto es?",
+          "en" : "Where does Otto send it?",
+          "es" : "¿Adónde lo envía Otto?",
+          "fr" : "Où est-ce qu'Otto l'envoie ?",
+          "it" : "Dove lo spedisce Otto?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Bis Montag",
+            "en" : "By Monday",
+            "es" : "El lunes",
+            "fr" : "Lundi",
+            "it" : "Entro lunedì"
+          },
+          {
+            "de" : "Bis zum ersten Weihnachtstag",
+            "en" : "By Christmas Day",
+            "es" : "El día de Navidad",
+            "fr" : "Le jour de Noël",
+            "it" : "Entro il giorno di Natale"
+          },
+          {
+            "de" : "Bis Neujahr",
+            "en" : "By New Year",
+            "es" : "Año Nuevo",
+            "fr" : "Le Nouvel An",
+            "it" : "Entro Capodanno"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Bis wann soll Weihnachtspost in Deutschland bei der Post sein?",
+          "en" : "By which day should Christmas post go in Germany?",
+          "es" : "¿Cuál es el último día para el correo de Navidad en Alemania?",
+          "fr" : "Pour Noël, en Allemagne, quel est le dernier jour pour poster ?",
+          "it" : "Entro che giorno deve partire la posta di Natale in Germania?"
         }
       }
     ],
@@ -302762,6 +303379,686 @@
       "summary" : "Una promessa fatta a Natale del 1642, con l'acqua alta intorno a una piccola città francese, brilla ancora sopra Montréal.",
       "title" : "Montréal: la croce sulla montagna",
       "translationGroup" : "montreal"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-19",
+      "id" : "post-by-monday",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A yes/no question in the present starts with do or does: does + it + the base verb, with no -s on the verb: does it get, never does it gets.",
+              "example" : "Does it get there by Christmas?",
+              "title" : "Does it …? questions"
+            },
+            {
+              "body" : "By Monday means on Monday or earlier, not later. It is how English gives a deadline.",
+              "example" : "In Germany, Christmas parcels should go by Monday.",
+              "title" : "By + a day: the latest moment"
+            },
+            {
+              "body" : "Should + the base verb says what is best to do. It is a tip, not a rule: parcels should go by Monday.",
+              "example" : "In Germany, Christmas parcels should go by Monday.",
+              "title" : "Should for advice"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Counter clerk: Good morning! What can I do for you? 😊",
+            "Otto: Good morning. I need to send this parcel to Munich.",
+            "Counter clerk: Of course. Is it for Christmas?",
+            "Otto: Yes, it's for a friend. Does it get there by Christmas? 🤔",
+            "Counter clerk: Yes. In Germany, Christmas parcels should go by Monday.",
+            "Otto: And today is Saturday, so that's good!",
+            "Counter clerk: Exactly. Then it normally gets there in time.",
+            "Otto: Thank you very much! Have a nice weekend! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A finished time like last night or yesterday takes the past simple: I packed, I tied. Regular verbs add -ed.",
+              "example" : "I packed it last night and tied it up with string.",
+              "title" : "Past simple with last night"
+            },
+            {
+              "body" : "Will + the base verb asks what is going to happen: will it get there? The answer can be in the present.",
+              "example" : "But will it get to Munich before Christmas?",
+              "title" : "Will for a question about the future"
+            },
+            {
+              "body" : "\"Today is only Saturday\" means it is still early, and there is more time than you thought.",
+              "example" : "And today is only Saturday.",
+              "title" : "Only before a day: earlier than you feared"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Counter clerk: Good morning! How can I help you? 😊",
+            "Otto: Morning! I want to send this parcel to a friend in Munich.",
+            "Counter clerk: Of course. Is it a Christmas present?",
+            "Otto: Yes. I packed it last night and tied it up with string.",
+            "Counter clerk: It looks lovely, and the address is nice and clear.",
+            "Otto: Thanks. But will it get to Munich before Christmas? 🤔",
+            "Counter clerk: Yes, don't worry. In Germany, Christmas parcels should go by Monday, 21 December.",
+            "Otto: And today is only Saturday. What a relief! 😅",
+            "Counter clerk: Exactly, so you're in good time. Christmas cards should go by Monday too.",
+            "Otto: Great, thank you! Have a nice weekend, and merry Christmas! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Could you + the base verb asks someone to do something, more softly than can you. Please makes it softer still.",
+              "example" : "Could you put it on the scale for me, please?",
+              "title" : "Could you …? for a polite request"
+            },
+            {
+              "body" : "Should be posted is a passive: it says what should happen to the parcels, not who does it.",
+              "example" : "Inside Germany, Christmas parcels should be posted by Monday, 21 December, so you're early.",
+              "title" : "Should be + past participle"
+            },
+            {
+              "body" : "I'd left is the past perfect (had left): an earlier moment seen from the past. Here it is a worry that turned out wrong.",
+              "example" : "I thought I'd left it too late.",
+              "title" : "I thought I'd left: the past before the past"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Counter clerk: Good morning! What can I do for you? 😊",
+            "Otto: Morning! I'd like to send this parcel to a friend in Munich. It's her Christmas present.",
+            "Counter clerk: How nice. Could you put it on the scale for me, please?",
+            "Otto: Of course. I packed it last night and stuck the address label right on top.",
+            "Counter clerk: Perfect, that's exactly where it should be.",
+            "Otto: How long does it take to get there? I really want it to arrive before Christmas. 🤔",
+            "Counter clerk: Don't worry. Inside Germany, Christmas parcels should be posted by Monday, 21 December, so you're early.",
+            "Otto: Oh, good! I thought I'd left it too late. 😅",
+            "Counter clerk: Not at all. Registered letters even have until Tuesday.",
+            "Otto: Then I can stop worrying. Thanks, and have a nice weekend! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Any chance + a clause is short, spoken English for \"is there any chance\": it asks whether something is possible while you're not sure it is.",
+              "example" : "Any chance it'll get there by Christmas?",
+              "title" : "Any chance …? for a hopeful question"
+            },
+            {
+              "body" : "Was half expecting says what you thought might happen at that moment. Half softens it: you thought it, but not fully.",
+              "example" : "Here you go. I packed it last night, and I was half expecting you to say I'd left it too late.",
+              "title" : "Was half expecting: a past continuous for a fear"
+            },
+            {
+              "body" : "Make it means to manage to get somewhere or to do something in time; won't make it is the negative future.",
+              "example" : "So it probably won't make it in time for Christmas.",
+              "title" : "Make it: to arrive in time"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Counter clerk: Good morning! What can I do for you? 😊",
+            "Otto: Morning! This parcel's for a friend in Munich. Any chance it'll get there by Christmas? 🤔",
+            "Counter clerk: Let's weigh it first. On the scale, please.",
+            "Otto: Here you go. I packed it last night, and I was half expecting you to say I'd left it too late. 😅",
+            "Counter clerk: Not at all. Christmas parcels inside Germany should go by Monday, so you're in good time.",
+            "Otto: What a relief! While I'm here, I've got this card for my family in another European country.",
+            "Counter clerk: Ah, that's trickier, I'm afraid. For cards to other European countries, the last recommended day was 9 December. 😕",
+            "Otto: The ninth? So it probably won't make it in time for Christmas.",
+            "Counter clerk: Probably not. Even parcels to neighbouring countries only had until Thursday.",
+            "Otto: Then the card can wish them a happy New Year, and I'll call them on Christmas Eve. 😄"
+          ]
+        }
+      ],
+      "summary" : "At a post office counter in Leipzig, Otto has a parcel for a friend in Munich and one question: will it get there by Christmas?",
+      "title" : "Post by Monday",
+      "translationGroup" : "post-by-monday"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-19",
+      "id" : "post-by-monday-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "In speech, a yes/no question can keep normal word order and just rise at the end: Il arrive avant Noël ?",
+              "example" : "Il arrive avant Noël ?",
+              "title" : "Questions with intonation only"
+            },
+            {
+              "body" : "Devoir (je dois, ils doivent) + an infinitive says what you have to do or what is expected: ils doivent partir.",
+              "example" : "En Allemagne, les colis de Noël doivent partir lundi au plus tard.",
+              "title" : "Devoir + infinitive"
+            },
+            {
+              "body" : "Lundi au plus tard means on Monday or before, not later. It is how French gives a deadline.",
+              "example" : "En Allemagne, les colis de Noël doivent partir lundi au plus tard.",
+              "title" : "Au plus tard: the latest moment"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Guichetière : Bonjour ! Je peux vous aider ? 😊",
+            "Otto : Bonjour. Je dois envoyer ce colis à Munich.",
+            "Guichetière : Bien sûr. C'est pour Noël ?",
+            "Otto : Oui, c'est pour une amie. Il arrive avant Noël ? 🤔",
+            "Guichetière : Oui. En Allemagne, les colis de Noël doivent partir lundi au plus tard.",
+            "Otto : Et aujourd'hui, c'est samedi, alors c'est bon !",
+            "Guichetière : Exactement. Donc normalement, il arrive à temps.",
+            "Otto : Merci beaucoup ! Bon week-end ! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The object pronoun goes before avoir: je l'ai emballé, je l'ai fermé. L' stands for le colis.",
+              "example" : "Je l'ai emballé hier soir et je l'ai fermé avec de la ficelle.",
+              "title" : "Passé composé with an object pronoun"
+            },
+            {
+              "body" : "Est-ce qu'il va arriver ? asks what is going to happen: aller in the present + an infinitive.",
+              "example" : "Mais est-ce qu'il va arriver à Munich avant Noël ?",
+              "title" : "Aller + infinitive for the near future"
+            },
+            {
+              "body" : "The vous imperative of a reflexive verb, in the negative: the pronoun stays before the verb, inside ne … pas.",
+              "example" : "Oui, ne vous inquiétez pas.",
+              "title" : "Ne vous inquiétez pas"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Guichetière : Bonjour ! Je peux vous aider ? 😊",
+            "Otto : Bonjour ! Je voudrais envoyer ce colis à une amie à Munich.",
+            "Guichetière : Bien sûr. C'est un cadeau de Noël ?",
+            "Otto : Oui. Je l'ai emballé hier soir et je l'ai fermé avec de la ficelle.",
+            "Guichetière : Il est très joli, et l'adresse est bien lisible.",
+            "Otto : Merci. Mais est-ce qu'il va arriver à Munich avant Noël ? 🤔",
+            "Guichetière : Oui, ne vous inquiétez pas. En Allemagne, les colis de Noël doivent partir le lundi 21 décembre au plus tard.",
+            "Otto : Et on est seulement samedi. Ouf, quel soulagement ! 😅",
+            "Guichetière : Exactement, vous êtes donc en avance. Les cartes de Noël, c'est aussi jusqu'à lundi.",
+            "Otto : Super, merci ! Bon week-end, et joyeux Noël ! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Tenir à ce que (to really want that) takes the subjunctive: qu'il arrive is the subjunctive of arriver, the same form as the present here.",
+              "example" : "Je tiens vraiment à ce qu'il arrive avant Noël.",
+              "title" : "Tenir à ce que + subjunctive"
+            },
+            {
+              "body" : "Devraient is the conditional of devoir: it softens must into should. With être postés it is a passive.",
+              "example" : "En Allemagne, les colis de Noël devraient être postés d'ici le lundi 21 décembre, donc vous êtes en avance.",
+              "title" : "Devraient: advice, not a rule"
+            },
+            {
+              "body" : "Je croyais que … says what you thought until a moment ago; the imparfait describes a state of mind, not an event.",
+              "example" : "Je croyais que c'était trop tard.",
+              "title" : "Imparfait for a belief: je croyais"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Guichetière : Bonjour ! Qu'est-ce que je peux faire pour vous ? 😊",
+            "Otto : Bonjour ! Je voudrais envoyer ce colis à une amie à Munich. C'est son cadeau de Noël.",
+            "Guichetière : Comme c'est gentil. Vous pouvez le poser sur la balance, s'il vous plaît ?",
+            "Otto : Bien sûr. Je l'ai emballé hier soir et j'ai collé l'étiquette avec l'adresse juste dessus.",
+            "Guichetière : Parfait, c'est exactement là qu'elle doit être.",
+            "Otto : Ça met combien de temps ? Je tiens vraiment à ce qu'il arrive avant Noël. 🤔",
+            "Guichetière : Ne vous inquiétez pas. En Allemagne, les colis de Noël devraient être postés d'ici le lundi 21 décembre, donc vous êtes en avance.",
+            "Otto : Ah, tant mieux ! Je croyais que c'était trop tard. 😅",
+            "Guichetière : Pas du tout. Les lettres recommandées ont même jusqu'à mardi.",
+            "Otto : Alors je peux arrêter de m'inquiéter. Merci, et bon week-end ! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "S'attendre à ce que (to expect that) takes the subjunctive; after a past main verb the spoken subjunctive stays present: que vous me disiez.",
+              "example" : "Je l'ai emballé hier soir, et je m'attendais à moitié à ce que vous me disiez que c'était trop tard.",
+              "title" : "S'attendre à ce que + subjunctive"
+            },
+            {
+              "body" : "Ne … que means only, with ne before the verb and que before what is limited: n'avaient que jusqu'à jeudi = only had until Thursday.",
+              "example" : "Même les colis pour les pays voisins n'avaient que jusqu'à jeudi.",
+              "title" : "Ne … que: only"
+            },
+            {
+              "body" : "The futur simple says what will happen as a decision: souhaitera, appellerai. Appeler doubles its l in the future.",
+              "example" : "Alors la carte leur souhaitera une bonne année, et la veille de Noël, je les appellerai.",
+              "title" : "Futur simple for a plan"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Guichetière : Bonjour ! Qu'est-ce que je peux faire pour vous ? 😊",
+            "Otto : Bonjour ! Ce colis est pour une amie à Munich. Il a des chances d'arriver avant Noël ? 🤔",
+            "Guichetière : On va d'abord le peser. Sur la balance, s'il vous plaît.",
+            "Otto : Voilà. Je l'ai emballé hier soir, et je m'attendais à moitié à ce que vous me disiez que c'était trop tard. 😅",
+            "Guichetière : Pas du tout. En Allemagne, les colis de Noël devraient partir d'ici lundi, donc vous êtes dans les temps.",
+            "Otto : Quel soulagement ! Tant que j'y suis, j'ai aussi cette carte pour ma famille, dans un autre pays européen.",
+            "Guichetière : Ah, là, c'est plus compliqué. Pour les cartes vers les autres pays européens, le dernier jour conseillé était le 9 décembre. 😕",
+            "Otto : Le 9 ? Alors elle n'arrivera sans doute pas à temps pour Noël.",
+            "Guichetière : Sans doute pas, non. Même les colis pour les pays voisins n'avaient que jusqu'à jeudi.",
+            "Otto : Alors la carte leur souhaitera une bonne année, et la veille de Noël, je les appellerai. 😄"
+          ]
+        }
+      ],
+      "summary" : "Au guichet de la poste, à Leipzig, Otto a un colis pour une amie à Munich, et une seule question : est-ce qu'il arrivera avant Noël ?",
+      "title" : "À poster d'ici lundi",
+      "translationGroup" : "post-by-monday"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-19",
+      "id" : "post-by-monday-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Ankommen (to arrive) splits in a main clause and in a yes/no question: kommt … an. The particle an goes to the end.",
+              "example" : "Kommt es bis Weihnachten an?",
+              "title" : "Separable verb: ankommen"
+            },
+            {
+              "body" : "Sollen in the present says what is advised or expected, not what is certain: Pakete sollen bis Montag bei der Post sein. The infinitive goes to the end.",
+              "example" : "In Deutschland sollen Weihnachtspakete bis Montag bei der Post sein.",
+              "title" : "Sollen: what you are meant to do"
+            },
+            {
+              "body" : "At a counter, staff and customers say Sie, with a capital S, and the verb takes the -en form: Was kann ich für Sie tun?",
+              "example" : "Guten Morgen! Was kann ich für Sie tun?",
+              "title" : "Sie for a stranger at a counter"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Schalterbeamtin: Guten Morgen! Was kann ich für Sie tun? 😊",
+            "Otto: Guten Morgen. Ich möchte dieses Paket nach München schicken.",
+            "Schalterbeamtin: Gern. Ist es für Weihnachten?",
+            "Otto: Ja, es ist für eine Freundin. Kommt es bis Weihnachten an? 🤔",
+            "Schalterbeamtin: Ja. In Deutschland sollen Weihnachtspakete bis Montag bei der Post sein.",
+            "Otto: Und heute ist Samstag, also passt das!",
+            "Schalterbeamtin: Genau. Dann kommt es normalerweise pünktlich an.",
+            "Otto: Vielen Dank! Schönes Wochenende! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells the past with the Perfekt: habe … gepackt, (habe) … zugebunden. The participle goes to the end.",
+              "example" : "Ich habe es gestern Abend gepackt und mit Schnur zugebunden.",
+              "title" : "Perfekt: haben + Partizip II"
+            },
+            {
+              "body" : "Helfen takes the dative, so the polite you is Ihnen, not Sie: Wie kann ich Ihnen helfen?",
+              "example" : "Guten Morgen! Wie kann ich Ihnen helfen?",
+              "title" : "Ihnen: the dative of Sie"
+            },
+            {
+              "body" : "Erst before a time or day means it is still early: heute ist erst Samstag = it is only Saturday.",
+              "example" : "Und heute ist erst Samstag.",
+              "title" : "Erst: earlier than you feared"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Schalterbeamtin: Guten Morgen! Wie kann ich Ihnen helfen? 😊",
+            "Otto: Morgen! Ich möchte dieses Paket an eine Freundin in München schicken.",
+            "Schalterbeamtin: Gern. Ist das ein Weihnachtsgeschenk?",
+            "Otto: Ja. Ich habe es gestern Abend gepackt und mit Schnur zugebunden.",
+            "Schalterbeamtin: Es sieht schön aus, und die Adresse ist gut zu lesen.",
+            "Otto: Danke. Aber kommt es noch vor Weihnachten in München an? 🤔",
+            "Schalterbeamtin: Ja, keine Sorge. In Deutschland sollen Weihnachtspakete bis Montag, den 21. Dezember, bei der Post sein.",
+            "Otto: Und heute ist erst Samstag. Da bin ich aber erleichtert! 😅",
+            "Schalterbeamtin: Genau, Sie sind also früh dran. Weihnachtskarten sollen auch bis Montag weg sein.",
+            "Otto: Super, danke! Schönes Wochenende und frohe Weihnachten! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A polite request to one person puts the verb first, then Sie: Legen Sie es … auf die Waage. Bitte and mal make it softer.",
+              "example" : "Legen Sie es bitte mal auf die Waage.",
+              "title" : "The Sie imperative"
+            },
+            {
+              "body" : "Sollten (Konjunktiv II of sollen) gives advice; with werden + Partizip II it is passive: sollten … aufgegeben werden = should be posted.",
+              "example" : "Innerhalb Deutschlands sollten Weihnachtspakete bis Montag, den 21. Dezember, aufgegeben werden, Sie sind also früh dran.",
+              "title" : "Sollten + Passiv: what is advised"
+            },
+            {
+              "body" : "Dran sein is spoken German for being early or late with something: Sie sind früh dran = you are in good time.",
+              "example" : "Ach, gut! Ich habe schon gedacht, ich bin zu spät dran.",
+              "title" : "Früh dran, spät dran"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Schalterbeamtin: Guten Morgen! Was kann ich für Sie tun? 😊",
+            "Otto: Morgen! Ich möchte dieses Paket an eine Freundin in München schicken. Es ist ihr Weihnachtsgeschenk.",
+            "Schalterbeamtin: Wie schön. Legen Sie es bitte mal auf die Waage.",
+            "Otto: Gern. Ich habe es gestern Abend gepackt und den Adressaufkleber gleich oben draufgeklebt.",
+            "Schalterbeamtin: Perfekt, genau da soll er sein.",
+            "Otto: Wie lange dauert es denn? Es soll unbedingt vor Weihnachten ankommen. 🤔",
+            "Schalterbeamtin: Keine Sorge. Innerhalb Deutschlands sollten Weihnachtspakete bis Montag, den 21. Dezember, aufgegeben werden, Sie sind also früh dran.",
+            "Otto: Ach, gut! Ich habe schon gedacht, ich bin zu spät dran. 😅",
+            "Schalterbeamtin: Überhaupt nicht. Einschreiben haben sogar bis Dienstag Zeit.",
+            "Otto: Dann kann ich mir die Sorgen sparen. Danke, und schönes Wochenende! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Rechnen mit = to expect; with a dass-clause the preposition becomes damit: damit gerechnet, dass … In speech the dass-clause often keeps main-clause order: dass Sie sagen, es ist zu spät.",
+              "example" : "Ich habe es gestern Abend gepackt und halb damit gerechnet, dass Sie sagen, es ist zu spät.",
+              "title" : "Damit rechnen, dass …"
+            },
+            {
+              "body" : "Es schaffen means to manage something, here to arrive in time. Wohl adds a guess: Dann schafft sie es wohl nicht = it probably won't make it.",
+              "example" : "Dann schafft sie es wohl nicht mehr rechtzeitig bis Weihnachten.",
+              "title" : "Es schaffen: to make it"
+            },
+            {
+              "body" : "Anrufen (to call) splits in a main clause: rufe … an. After a fronted time phrase the verb still comes second: an Heiligabend rufe ich …",
+              "example" : "Dann wünscht die Karte eben ein frohes neues Jahr, und an Heiligabend rufe ich sie einfach an.",
+              "title" : "Separable verb: anrufen"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Schalterbeamtin: Guten Morgen! Was kann ich für Sie tun? 😊",
+            "Otto: Morgen! Das Paket hier ist für eine Freundin in München. Kommt das noch rechtzeitig bis Weihnachten an? 🤔",
+            "Schalterbeamtin: Wiegen wir es erst mal. Auf die Waage, bitte.",
+            "Otto: Bitte schön. Ich habe es gestern Abend gepackt und halb damit gerechnet, dass Sie sagen, es ist zu spät. 😅",
+            "Schalterbeamtin: Ach was. Innerhalb Deutschlands sollten Weihnachtspakete bis Montag aufgegeben werden, Sie sind also gut in der Zeit.",
+            "Otto: Was für eine Erleichterung! Wenn ich schon mal hier bin: Diese Karte ist für meine Familie in einem anderen Land in Europa.",
+            "Schalterbeamtin: Oh, das ist schwieriger. Für Karten ins europäische Ausland war der letzte empfohlene Tag der 9. Dezember. 😕",
+            "Otto: Der Neunte? Dann schafft sie es wohl nicht mehr rechtzeitig bis Weihnachten.",
+            "Schalterbeamtin: Eher nicht. Sogar Pakete in die Nachbarländer hatten nur bis Donnerstag Zeit.",
+            "Otto: Dann wünscht die Karte eben ein frohes neues Jahr, und an Heiligabend rufe ich sie einfach an. 😄"
+          ]
+        }
+      ],
+      "summary" : "Am Postschalter in Leipzig hat Otto ein Paket für eine Freundin in München und nur eine Frage: Kommt es bis Weihnachten an?",
+      "title" : "Bis Montag zur Post",
+      "translationGroup" : "post-by-monday"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-19",
+      "id" : "post-by-monday-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Tener que (tengo, tiene…) + an infinitive says what you have to do: tengo que enviar = I have to send.",
+              "example" : "Buenos días. Tengo que enviar este paquete a Múnich.",
+              "title" : "Tener que + infinitive"
+            },
+            {
+              "body" : "Tener hasta el lunes means having until Monday, so Monday is the last day: los paquetes tienen hasta el lunes.",
+              "example" : "En Alemania, los paquetes de Navidad tienen hasta el lunes.",
+              "title" : "Tener hasta + a day: a deadline"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Empleada: ¡Buenos días! ¿Qué desea? 😊",
+            "Otto: Buenos días. Tengo que enviar este paquete a Múnich.",
+            "Empleada: Claro. ¿Es para Navidad?",
+            "Otto: Sí, es para una amiga. ¿Llega antes de Navidad? 🤔",
+            "Empleada: Sí. En Alemania, los paquetes de Navidad tienen hasta el lunes.",
+            "Otto: Y hoy es sábado, así que está bien.",
+            "Empleada: Exacto. Entonces normalmente llega a tiempo.",
+            "Otto: ¡Muchas gracias! ¡Buen fin de semana! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "A finished time like anoche (last night) takes the indefinido: empaqueté, até. The yo form of -ar verbs ends in -é.",
+              "example" : "Sí. Lo empaqueté anoche y lo até con una cuerda.",
+              "title" : "Pretérito indefinido with anoche"
+            },
+            {
+              "body" : "Usted takes le as its indirect object: ¿En qué puedo ayudarle? = how can I help you? The pronoun can join the infinitive.",
+              "example" : "¡Buenos días! ¿En qué puedo ayudarle?",
+              "title" : "Le for usted"
+            },
+            {
+              "body" : "The negative usted imperative uses the subjunctive form, with the pronoun before the verb: no se preocupe.",
+              "example" : "Sí, no se preocupe.",
+              "title" : "No se preocupe: the usted imperative"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Empleada: ¡Buenos días! ¿En qué puedo ayudarle? 😊",
+            "Otto: ¡Buenos días! Quiero enviar este paquete a una amiga en Múnich.",
+            "Empleada: Claro. ¿Es un regalo de Navidad?",
+            "Otto: Sí. Lo empaqueté anoche y lo até con una cuerda.",
+            "Empleada: Está muy bonito, y la dirección se lee muy bien.",
+            "Otto: Gracias. Pero ¿llegará a Múnich antes de Navidad? 🤔",
+            "Empleada: Sí, no se preocupe. En Alemania, los paquetes de Navidad deben salir como muy tarde el lunes 21 de diciembre.",
+            "Otto: Y hoy solo es sábado. ¡Qué alivio! 😅",
+            "Empleada: Exacto, así que tiene tiempo. Las tarjetas de Navidad también tienen hasta el lunes.",
+            "Otto: ¡Genial, gracias! ¡Buen fin de semana y feliz Navidad! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "The imperfect quería softens a request at a counter: quería enviar = I'd like to send.",
+              "example" : "¡Buenos días! Quería enviar este paquete a una amiga en Múnich.",
+              "title" : "Quería for a polite request"
+            },
+            {
+              "body" : "When you want someone or something else to do it, querer que takes the subjunctive: quiero que llegue.",
+              "example" : "Quiero que llegue antes de Navidad, sea como sea.",
+              "title" : "Querer que + subjunctive"
+            },
+            {
+              "body" : "Deberían is the conditional of deber: it softens must into should. Enviarse is a passive se.",
+              "example" : "Dentro de Alemania, los paquetes de Navidad deberían enviarse como muy tarde el lunes 21 de diciembre, así que tiene tiempo de sobra.",
+              "title" : "Deberían: advice, not a rule"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Empleada: ¡Buenos días! ¿Qué desea? 😊",
+            "Otto: ¡Buenos días! Quería enviar este paquete a una amiga en Múnich. Es su regalo de Navidad.",
+            "Empleada: Qué detalle. ¿Puede ponerlo en la báscula, por favor?",
+            "Otto: Claro. Lo empaqueté anoche y le pegué la etiqueta con la dirección justo encima.",
+            "Empleada: Perfecto, ahí es exactamente donde tiene que ir.",
+            "Otto: ¿Cuánto tarda en llegar? Quiero que llegue antes de Navidad, sea como sea. 🤔",
+            "Empleada: No se preocupe. Dentro de Alemania, los paquetes de Navidad deberían enviarse como muy tarde el lunes 21 de diciembre, así que tiene tiempo de sobra.",
+            "Otto: ¡Ah, menos mal! Pensaba que ya era demasiado tarde. 😅",
+            "Empleada: Para nada. Las cartas certificadas tienen incluso hasta el martes.",
+            "Otto: Entonces ya puedo dejar de preocuparme. ¡Gracias, y buen fin de semana! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "¿Hay alguna posibilidad de que …? asks if something can happen; de que takes the subjunctive: llegue.",
+              "example" : "¿Hay alguna posibilidad de que llegue antes de Navidad?",
+              "title" : "Posibilidad de que + subjunctive"
+            },
+            {
+              "body" : "After a past verb of hoping or expecting, the subjunctive moves to the past: esperaba que me dijera.",
+              "example" : "Lo empaqueté anoche, y casi esperaba que me dijera que ya era demasiado tarde.",
+              "title" : "Imperfect subjunctive after esperaba"
+            },
+            {
+              "body" : "Spoken Spanish often uses the present for a decided plan: en Nochebuena los llamo = I'll call them on Christmas Eve.",
+              "example" : "Pues la tarjeta les deseará un feliz Año Nuevo, y en Nochebuena los llamo y ya está.",
+              "title" : "Present for a firm plan"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Empleada: ¡Buenos días! ¿Qué desea? 😊",
+            "Otto: ¡Buenos días! Este paquete es para una amiga en Múnich. ¿Hay alguna posibilidad de que llegue antes de Navidad? 🤔",
+            "Empleada: Primero vamos a pesarlo. Póngalo en la báscula, por favor.",
+            "Otto: Aquí tiene. Lo empaqueté anoche, y casi esperaba que me dijera que ya era demasiado tarde. 😅",
+            "Empleada: Para nada. Dentro de Alemania, los paquetes de Navidad deberían enviarse como muy tarde el lunes, así que no hay prisa.",
+            "Otto: ¡Qué alivio! Ya que estoy aquí, también tengo esta tarjeta para mi familia, que vive en otro país europeo.",
+            "Empleada: Ah, eso ya es más complicado, me temo. Para las tarjetas a otros países europeos, el último día recomendado fue el 9 de diciembre. 😕",
+            "Otto: ¿El 9? Entonces seguramente no llegará a tiempo para Navidad.",
+            "Empleada: Seguramente no. Incluso los paquetes a los países vecinos solo tenían hasta el jueves.",
+            "Otto: Pues la tarjeta les deseará un feliz Año Nuevo, y en Nochebuena los llamo y ya está. 😄"
+          ]
+        }
+      ],
+      "summary" : "En la ventanilla de correos de Leipzig, Otto tiene un paquete para una amiga en Múnich y una sola pregunta: ¿llegará antes de Navidad?",
+      "title" : "Enviar hasta el lunes",
+      "translationGroup" : "post-by-monday"
+    },
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-19",
+      "id" : "post-by-monday-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "At a counter, staff and customers use Lei, often written with a capital L, and the verb in the third person: per Lei.",
+              "example" : "Buongiorno! Cosa posso fare per Lei?",
+              "title" : "Lei for a stranger at a counter"
+            },
+            {
+              "body" : "Dovere (devo, devono) + an infinitive says what you have to do or what is expected: devo spedire, devono partire.",
+              "example" : "Buongiorno. Devo spedire questo pacco a Monaco di Baviera.",
+              "title" : "Dovere + infinitive"
+            },
+            {
+              "body" : "Entro lunedì means on Monday or before, not later. It is how Italian gives a deadline.",
+              "example" : "In Germania, i pacchi di Natale devono partire entro lunedì.",
+              "title" : "Entro: by a day"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Impiegata: Buongiorno! Cosa posso fare per Lei? 😊",
+            "Otto: Buongiorno. Devo spedire questo pacco a Monaco di Baviera.",
+            "Impiegata: Certo. È per Natale?",
+            "Otto: Sì, è per un'amica. Arriva entro Natale? 🤔",
+            "Impiegata: Sì. In Germania, i pacchi di Natale devono partire entro lunedì.",
+            "Otto: E oggi è sabato, quindi va bene!",
+            "Impiegata: Esatto. Allora di solito arriva in tempo.",
+            "Otto: Grazie mille! Buon fine settimana! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Before avere, lo becomes l': l'ho preparato, l'ho legato. The participle ends in -o because lo (il pacco) is masculine.",
+              "example" : "Sì. L'ho preparato ieri sera e l'ho legato con lo spago.",
+              "title" : "Passato prossimo with lo"
+            },
+            {
+              "body" : "Arriverà is the future of arrivare: it asks what is going to happen.",
+              "example" : "Ma arriverà a Monaco prima di Natale?",
+              "title" : "Futuro semplice in a question"
+            },
+            {
+              "body" : "The polite imperative uses the subjunctive form, with the pronoun before the verb: non si preoccupi.",
+              "example" : "Sì, non si preoccupi.",
+              "title" : "Non si preoccupi: the Lei imperative"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Impiegata: Buongiorno! Cosa posso fare per Lei? 😊",
+            "Otto: Buongiorno! Vorrei spedire questo pacco a un'amica a Monaco di Baviera.",
+            "Impiegata: Certo. È un regalo di Natale?",
+            "Otto: Sì. L'ho preparato ieri sera e l'ho legato con lo spago.",
+            "Impiegata: È molto bello, e l'indirizzo si legge bene.",
+            "Otto: Grazie. Ma arriverà a Monaco prima di Natale? 🤔",
+            "Impiegata: Sì, non si preoccupi. In Germania, i pacchi di Natale devono partire entro lunedì 21 dicembre.",
+            "Otto: E oggi è solo sabato. Che sollievo! 😅",
+            "Impiegata: Esatto, quindi è in anticipo. Anche le cartoline di Natale hanno tempo fino a lunedì.",
+            "Otto: Benissimo, grazie! Buon fine settimana e buon Natale! 😄"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Ci tengo che … (I really want that …) takes the congiuntivo: che arrivi.",
+              "example" : "Ci tengo davvero che arrivi prima di Natale.",
+              "title" : "Tenerci che + congiuntivo"
+            },
+            {
+              "body" : "Andare + past participle is a passive of duty; in the conditional it gives advice: andrebbero spediti = should be sent.",
+              "example" : "In Germania, i pacchi di Natale andrebbero spediti entro lunedì 21 dicembre, quindi è in anticipo.",
+              "title" : "Andrebbero spediti: what should be done"
+            },
+            {
+              "body" : "After pensare in the past, the clause takes the imperfect subjunctive: pensavo che fosse = I thought it was.",
+              "example" : "Ah, meno male! Pensavo che fosse già troppo tardi.",
+              "title" : "Pensavo che + congiuntivo"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Impiegata: Buongiorno! Cosa posso fare per Lei? 😊",
+            "Otto: Buongiorno! Vorrei spedire questo pacco a un'amica a Monaco di Baviera. È il suo regalo di Natale.",
+            "Impiegata: Che pensiero carino. Può metterlo sulla bilancia, per favore?",
+            "Otto: Certo. L'ho preparato ieri sera e ho attaccato l'etichetta con l'indirizzo proprio sopra.",
+            "Impiegata: Perfetto, è proprio lì che deve stare.",
+            "Otto: Quanto ci mette ad arrivare? Ci tengo davvero che arrivi prima di Natale. 🤔",
+            "Impiegata: Non si preoccupi. In Germania, i pacchi di Natale andrebbero spediti entro lunedì 21 dicembre, quindi è in anticipo.",
+            "Otto: Ah, meno male! Pensavo che fosse già troppo tardi. 😅",
+            "Impiegata: Per niente. Le raccomandate hanno addirittura tempo fino a martedì.",
+            "Otto: Allora posso smettere di preoccuparmi. Grazie, e buon fine settimana! 🙂"
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Asking about a hope or a chance takes the congiuntivo: c'è qualche speranza che arrivi?",
+              "example" : "C'è qualche speranza che arrivi entro Natale?",
+              "title" : "C'è qualche speranza che + congiuntivo"
+            },
+            {
+              "body" : "After a past verb of expecting, the clause takes the imperfect subjunctive: mi aspettavo che mi dicesse.",
+              "example" : "L'ho preparato ieri sera, e mi aspettavo quasi che mi dicesse che era troppo tardi.",
+              "title" : "Mi aspettavo che + congiuntivo imperfetto"
+            },
+            {
+              "body" : "Già che ci sono = while I'm here, since I'm here anyway; a fixed spoken phrase before adding a second request.",
+              "example" : "Già che ci sono, ho anche questa cartolina per la mia famiglia, che vive in un altro paese europeo.",
+              "title" : "Già che ci sono"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Impiegata: Buongiorno! Cosa posso fare per Lei? 😊",
+            "Otto: Buongiorno! Questo pacco è per un'amica a Monaco di Baviera. C'è qualche speranza che arrivi entro Natale? 🤔",
+            "Impiegata: Prima lo pesiamo. Sulla bilancia, per favore.",
+            "Otto: Ecco qua. L'ho preparato ieri sera, e mi aspettavo quasi che mi dicesse che era troppo tardi. 😅",
+            "Impiegata: Ma no. In Germania, i pacchi di Natale andrebbero spediti entro lunedì, quindi è perfettamente in tempo.",
+            "Otto: Che sollievo! Già che ci sono, ho anche questa cartolina per la mia famiglia, che vive in un altro paese europeo.",
+            "Impiegata: Ah, qui la cosa si complica, temo. Per le cartoline verso gli altri paesi europei, l'ultimo giorno consigliato era il 9 dicembre. 😕",
+            "Otto: Il 9? Allora probabilmente non arriverà in tempo per Natale.",
+            "Impiegata: Probabilmente no. Perfino i pacchi per i paesi confinanti avevano tempo solo fino a giovedì.",
+            "Otto: Allora la cartolina farà gli auguri di buon anno, e la sera della Vigilia li chiamo e basta. 😄"
+          ]
+        }
+      ],
+      "summary" : "Allo sportello della posta di Lipsia, Otto ha un pacco per un'amica a Monaco di Baviera e una sola domanda: arriverà entro Natale?",
+      "title" : "Spedire entro lunedì",
+      "translationGroup" : "post-by-monday"
     }
   ]
 }

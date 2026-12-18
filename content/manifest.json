@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 59,
-  "generatedAt" : "2026-12-18",
+  "contentVersion" : 60,
+  "generatedAt" : "2026-12-19",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-19",
+      "titles" : {
+        "english" : "Post by Monday",
+        "french" : "À poster d'ici lundi",
+        "german" : "Bis Montag zur Post",
+        "italian" : "Spedire entro lunedì",
+        "spanish" : "Enviar hasta el lunes"
+      },
+      "translationGroup" : "post-by-monday"
+    },
     {
       "category" : "travel",
       "dateAdded" : "2026-12-18",
@@ -52,20 +64,8 @@
         "spanish" : "Tortitas antes que patatas"
       },
       "translationGroup" : "pancakes-before-potatoes"
-    },
-    {
-      "category" : "bookQuotes",
-      "dateAdded" : "2026-12-11",
-      "titles" : {
-        "english" : "The Wisest Gifts",
-        "french" : "Les cadeaux les plus sages",
-        "german" : "Die weisesten Geschenke",
-        "italian" : "I regali più saggi",
-        "spanish" : "Los regalos más sabios"
-      },
-      "translationGroup" : "the-wisest-gifts"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "d434f10aab9e09264487223d9a24ec458ef4c2051eee4ba73e5d7bb77888f434"
+  "sha256" : "6cf530f5d62c1e58d82274c6b2afccdce4aaeb8fc862370ecfa062ec354132f1"
 }
