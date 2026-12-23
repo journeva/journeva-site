@@ -1,10 +1,22 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 60,
-  "generatedAt" : "2026-12-19",
+  "contentVersion" : 61,
+  "generatedAt" : "2026-12-23",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-23",
+      "titles" : {
+        "english" : "One Hour of Singing",
+        "french" : "Une heure de chant",
+        "german" : "Eine Stunde Singen",
+        "italian" : "Un'ora di canto",
+        "spanish" : "Una hora cantando"
+      },
+      "translationGroup" : "one-hour-of-singing"
+    },
     {
       "category" : "conversations",
       "dateAdded" : "2026-12-19",
@@ -28,44 +40,8 @@
         "spanish" : "Montreal: la cruz en la montaña"
       },
       "translationGroup" : "montreal"
-    },
-    {
-      "category" : "conversations",
-      "dateAdded" : "2026-12-14",
-      "titles" : {
-        "english" : "Buns Before Sunrise",
-        "french" : "Des brioches avant le lever du soleil",
-        "german" : "Brötchen vor Sonnenaufgang",
-        "italian" : "Panini dolci prima dell'alba",
-        "spanish" : "Bollos antes del amanecer"
-      },
-      "translationGroup" : "buns-before-sunrise"
-    },
-    {
-      "category" : "travel",
-      "dateAdded" : "2026-12-14",
-      "titles" : {
-        "english" : "Tallinn: The Tree on the Square",
-        "french" : "Tallinn : le sapin sur la place",
-        "german" : "Tallinn: Der Baum auf dem Platz",
-        "italian" : "Tallinn: l'albero in piazza",
-        "spanish" : "Tallin: el árbol de la plaza"
-      },
-      "translationGroup" : "tallinn"
-    },
-    {
-      "category" : "recipes",
-      "dateAdded" : "2026-12-14",
-      "titles" : {
-        "english" : "Pancakes Before Potatoes",
-        "french" : "Des galettes avant la pomme de terre",
-        "german" : "Pfannkuchen vor der Kartoffel",
-        "italian" : "Frittelle prima delle patate",
-        "spanish" : "Tortitas antes que patatas"
-      },
-      "translationGroup" : "pancakes-before-potatoes"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "6cf530f5d62c1e58d82274c6b2afccdce4aaeb8fc862370ecfa062ec354132f1"
+  "sha256" : "df372f58fea22964de78e98aa3d04415f198842cd4e96b9d22722144c6069481"
 }

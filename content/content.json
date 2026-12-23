@@ -1,6 +1,6 @@
 {
-  "contentVersion" : 60,
-  "generatedAt" : "2026-12-19",
+  "contentVersion" : 61,
+  "generatedAt" : "2026-12-23",
   "glossary" : {
     "english" : [
       {
@@ -140,9 +140,9 @@
           "after",
           "afterward"
         ],
-        "note" : "\"Afterward\" is the adverb form, meaning \"later.\" Before a name, \"after\" can also mean named after or modelled on: \"perhaps after Etna\".",
+        "note" : "\"Afterward\" is the adverb form, meaning \"later.\" Before a name, \"after\" can also mean named after or modelled on: \"perhaps after Etna\". \"Look after someone\" = take care of them.",
         "pos" : "preposition",
-        "translation" : "following in time; named after, modelled on"
+        "translation" : "following in time; named after, modelled on; (look after someone) take care of them"
       },
       {
         "forms" : [
@@ -248,9 +248,9 @@
           "along",
           "alongside"
         ],
-        "note" : "Describes moving or being together with something.",
+        "note" : "Describes moving or being together with something. \"Go along\" to an event = go there and join in.",
         "pos" : "preposition",
-        "translation" : "next to, together with"
+        "translation" : "next to, together with; (go along) go to something, join in"
       },
       {
         "forms" : [
@@ -2152,9 +2152,9 @@
         "forms" : [
           "enough"
         ],
-        "note" : "A sufficient amount.",
+        "note" : "A sufficient amount. \"Funnily enough\" comes before a fact you didn't expect.",
         "pos" : "adjective",
-        "translation" : "as much as needed"
+        "translation" : "as much as needed; (funnily enough) strangely, but it's true"
       },
       {
         "forms" : [
@@ -2323,9 +2323,9 @@
         "forms" : [
           "fair"
         ],
-        "note" : "As in \"a fair amount.\"",
+        "note" : "As in \"a fair amount.\" \"To be fair, the study was small\" = I should say that, too.",
         "pos" : "adjective",
-        "translation" : "reasonable, just"
+        "translation" : "reasonable, just; (to be fair) to tell the other side too"
       },
       {
         "forms" : [
@@ -2476,9 +2476,9 @@
         "forms" : [
           "first"
         ],
-        "note" : "The number-one position; your \"first name\" is your own name, before the family name.",
+        "note" : "The number-one position; your \"first name\" is your own name, before the family name. \"At first\" = in the beginning, before things change.",
         "pos" : "adjective",
-        "translation" : "before all others"
+        "translation" : "before all others; (at first) in the beginning"
       },
       {
         "forms" : [
@@ -3187,9 +3187,9 @@
           "how",
           "however"
         ],
-        "note" : "\"However\" introduces a contrast.",
+        "note" : "\"However\" introduces a contrast. \"However shy you are\" = it doesn't matter how shy you are.",
         "pos" : "adverb",
-        "translation" : "in what way / but, nevertheless"
+        "translation" : "in what way / but, nevertheless; (however shy) no matter how"
       },
       {
         "forms" : [
@@ -3802,9 +3802,9 @@
           "looking",
           "looks"
         ],
-        "note" : "Forms of \"look.\"",
+        "note" : "Forms of \"look.\" \"Look after someone\" = take care of them.",
         "pos" : "verb",
-        "translation" : "to use your eyes to see"
+        "translation" : "to use your eyes to see; (look after) to take care of"
       },
       {
         "forms" : [
@@ -4549,9 +4549,9 @@
         "forms" : [
           "over"
         ],
-        "note" : "As in \"over the mountains\"; \"start over\" = begin again from nothing.",
+        "note" : "As in \"over the mountains\"; \"start over\" = begin again from nothing. \"Just over an hour\" = a little more than an hour.",
         "pos" : "preposition",
-        "translation" : "above, across; finished; about; again (start over)"
+        "translation" : "above, across; finished; about; again (start over); (just over) a little more than"
       },
       {
         "forms" : [
@@ -4891,9 +4891,9 @@
         "forms" : [
           "practice"
         ],
-        "note" : "As in \"confidence that comes from practice.\"",
+        "note" : "As in \"confidence that comes from practice.\" \"Before choir practice\" = before the choir's evening of singing.",
         "pos" : "noun",
-        "translation" : "repeated action to improve a skill"
+        "translation" : "repeated action to improve a skill; (choir practice) the group's regular meeting to learn its songs"
       },
       {
         "forms" : [
@@ -6179,9 +6179,9 @@
         "forms" : [
           "still"
         ],
-        "note" : "Has two related meanings.",
+        "note" : "Has two related meanings. At the start of a sentence, before a comma, \"still\" means \"even so\".",
         "pos" : "adverb",
-        "translation" : "continuing until now; not moving"
+        "translation" : "continuing until now; not moving; (Still, …) but, even so"
       },
       {
         "forms" : [
@@ -6991,9 +6991,9 @@
           "uses",
           "using"
         ],
-        "note" : "Forms of \"use\" across tenses.",
+        "note" : "Forms of \"use\" across tenses. \"The person they used to look after\" = they did it for a time, and now they don't.",
         "pos" : "verb",
-        "translation" : "to employ something for a purpose; (get used to) to start to find something normal"
+        "translation" : "to employ something for a purpose; (get used to) to start to find something normal; (used to + verb) did before, but not now"
       },
       {
         "forms" : [
@@ -9880,9 +9880,9 @@
           "hear",
           "heard"
         ],
-        "note" : "\"Heard\" is the past tense.",
+        "note" : "\"Heard\" is the past tense. \"If you hear of carols nearby\" = if somebody tells you about them.",
         "pos" : "verb",
-        "translation" : "to notice sound with your ears"
+        "translation" : "to notice sound with your ears; (hear of) to find out about"
       },
       {
         "forms" : [
@@ -10504,9 +10504,9 @@
         "forms" : [
           "off"
         ],
-        "note" : "\"Set off\" = start a journey.",
+        "note" : "\"Set off\" = start a journey. \"A quiet evening off\" = a free evening.",
         "pos" : "preposition",
-        "translation" : "away from; not on"
+        "translation" : "away from; not on; (an evening off) free, with no work or plans"
       },
       {
         "forms" : [
@@ -12691,9 +12691,9 @@
           "comparing",
           "comparison"
         ],
-        "note" : "Judging one thing against another.",
+        "note" : "Judging one thing against another. \"No comparison group\" = nobody was tested who didn't sing.",
         "pos" : "noun",
-        "translation" : "the act of comparing"
+        "translation" : "the act of comparing; (a comparison group) people who don't do the thing, so you can see the difference"
       },
       {
         "forms" : [
@@ -16050,9 +16050,9 @@
         "forms" : [
           "average"
         ],
-        "note" : "As in \"the ten-year average.\"",
+        "note" : "As in \"the ten-year average.\" \"On average, they were happier\" = not each one, but the group as a whole.",
         "pos" : "noun",
-        "translation" : "a typical amount, found by adding then dividing"
+        "translation" : "a typical amount, found by adding then dividing; (on average) taking everybody together"
       },
       {
         "forms" : [
@@ -22117,9 +22117,9 @@
           "company",
           "company's"
         ],
-        "note" : "A company makes or sells things. \"The company's rule\" = the rule of the company.",
+        "note" : "A company makes or sells things. \"The company's rule\" = the rule of the company. \"A choir keeps you company\" = you're not alone there.",
         "pos" : "noun",
-        "translation" : "a business"
+        "translation" : "a business; (keep someone company) being with someone, so they're not alone"
       },
       {
         "forms" : [
@@ -22564,9 +22564,9 @@
         "forms" : [
           "tube"
         ],
-        "note" : "The neural tube is a tiny tube in an unborn baby that becomes the brain and spine.",
+        "note" : "The neural tube is a tiny tube in an unborn baby that becomes the brain and spine. In a lab, a tube is a small container: \"a little saliva in a tube\".",
         "pos" : "noun",
-        "translation" : "a long hollow shape, like a pipe"
+        "translation" : "a long hollow shape, like a pipe; (a small tube) a little container for a sample"
       },
       {
         "forms" : [
@@ -26801,9 +26801,9 @@
         "forms" : [
           "stress"
         ],
-        "note" : "\"Stress someone out\" is everyday English for making them feel under pressure.",
+        "note" : "\"Stress someone out\" is everyday English for making them feel under pressure. As a noun: \"a stress hormone\" = one the body makes more of when you're under pressure.",
         "pos" : "verb",
-        "translation" : "(stress out) make someone worried and tense"
+        "translation" : "(stress out) make someone worried and tense; (stress, noun) the feeling of too much pressure"
       },
       {
         "forms" : [
@@ -31893,9 +31893,9 @@
         "forms" : [
           "badly"
         ],
-        "note" : "With hurt or injured, \"badly\" means seriously: badly hurt.",
+        "note" : "With hurt or injured, \"badly\" means seriously: badly hurt. \"Sing badly\" = not sing well.",
         "pos" : "adverb",
-        "translation" : "seriously, very much (of harm)"
+        "translation" : "seriously, very much (of harm); (do something badly) not well"
       },
       {
         "forms" : [
@@ -36605,6 +36605,95 @@
         "note" : "\"Let's weigh it first\" = let's see how heavy it is; the machine is a scale.",
         "pos" : "verb",
         "translation" : "to measure how heavy something is"
+      },
+      {
+        "forms" : [
+          "193"
+        ],
+        "note" : "Said \"a hundred and ninety-three\"; American English often drops the \"and\".",
+        "pos" : "number",
+        "translation" : "193"
+      },
+      {
+        "forms" : [
+          "carols"
+        ],
+        "note" : "One is a carol; \"to go carol singing\" = to go out and sing them with others.",
+        "pos" : "noun",
+        "translation" : "songs people sing at Christmas"
+      },
+      {
+        "forms" : [
+          "choir",
+          "choirs"
+        ],
+        "note" : "Said like \"quire\": the \"ch\" sounds like a k. \"Choir practice\" = the evening when the group learns its songs.",
+        "pos" : "noun",
+        "translation" : "a group of people who sing together"
+      },
+      {
+        "forms" : [
+          "cortisol"
+        ],
+        "note" : "The body makes it all day long; the level goes up under stress.",
+        "pos" : "noun",
+        "translation" : "a hormone your body makes, more of it under stress"
+      },
+      {
+        "forms" : [
+          "funnily"
+        ],
+        "note" : "\"Funnily enough\" comes before a fact you didn't expect: \"funnily enough, less tired\".",
+        "pos" : "adverb",
+        "translation" : "strangely; (funnily enough) it's strange, but true"
+      },
+      {
+        "forms" : [
+          "hormone"
+        ],
+        "note" : "It travels in the blood; a \"stress hormone\" is one the body makes more of under stress.",
+        "pos" : "noun",
+        "translation" : "a substance your body makes to send messages"
+      },
+      {
+        "forms" : [
+          "likes"
+        ],
+        "note" : "The he/she/it form of like: \"anyone who likes to sing\" = everybody who enjoys singing.",
+        "pos" : "verb",
+        "translation" : "enjoys"
+      },
+      {
+        "forms" : [
+          "saliva"
+        ],
+        "note" : "The everyday word is \"spit\"; doctors and researchers say saliva.",
+        "pos" : "noun",
+        "translation" : "the liquid in your mouth"
+      },
+      {
+        "forms" : [
+          "sang"
+        ],
+        "note" : "Past tense of sing: sing, sang, sung.",
+        "pos" : "verb",
+        "translation" : "made music with the voice"
+      },
+      {
+        "forms" : [
+          "voice"
+        ],
+        "note" : "\"A good voice\" = a voice that sounds nice when you sing.",
+        "pos" : "noun",
+        "translation" : "the sound you make when you speak or sing"
+      },
+      {
+        "forms" : [
+          "wales"
+        ],
+        "note" : "Its people are Welsh, and it has its own language, Welsh.",
+        "pos" : "noun",
+        "translation" : "a country in the west of Britain"
       }
     ],
     "french" : [
@@ -37412,9 +37501,9 @@
         "forms" : [
           "alors"
         ],
-        "note" : "Introduces a result or next step.",
+        "note" : "Introduces a result or next step. « Alors que » joins two facts that differ.",
         "pos" : "conjunction",
-        "translation" : "so, then"
+        "translation" : "so, then; (alors que) while, whereas"
       },
       {
         "forms" : [
@@ -37825,9 +37914,9 @@
           "bon"
         ],
         "gender" : "masculine",
-        "note" : "Masculine form of good.",
+        "note" : "Masculine form of good. « Bon, » at the start of a sentence is the spoken « well, ».",
         "pos" : "adjective",
-        "translation" : "good"
+        "translation" : "good; (Bon, …) well, OK"
       },
       {
         "forms" : [
@@ -39088,7 +39177,8 @@
         "forms" : [
           "fatigué",
           "fatiguée",
-          "fatiguées"
+          "fatiguées",
+          "fatigués"
         ],
         "note" : "\"Fatigué\" (masc.) / \"fatiguée\" (fem.).",
         "pos" : "adjective",
@@ -40907,9 +40997,9 @@
           "prenez",
           "prennent"
         ],
-        "note" : "Forms of prendre (to take).",
+        "note" : "Forms of prendre (to take). With a time: « ça ne prend qu'une heure » = it only takes an hour.",
         "pos" : "verb",
-        "translation" : "takes, will take, take; (prendre feu) to catch fire"
+        "translation" : "takes, will take, take; (prendre feu) to catch fire; (ça prend une heure) takes (time)"
       },
       {
         "forms" : [
@@ -45426,9 +45516,9 @@
           "portaient",
           "portait"
         ],
-        "note" : "Imperfect tense of porter.",
+        "note" : "Imperfect tense of porter. A study or a talk « porte sur » its subject: « elle portait sur 193 personnes ».",
         "pos" : "verb",
-        "translation" : "was carrying, wearing"
+        "translation" : "was carrying, wearing; (portait sur) was about"
       },
       {
         "forms" : [
@@ -48839,9 +48929,9 @@
           "chants"
         ],
         "gender" : "masculine",
-        "note" : "\"Le chant des baleines\" = whale song.",
+        "note" : "\"Le chant des baleines\" = whale song. « Les chants de Noël » = Christmas carols.",
         "pos" : "noun",
-        "translation" : "song, singing"
+        "translation" : "song, singing; (chants de Noël) carols"
       },
       {
         "forms" : [
@@ -48855,9 +48945,9 @@
         "forms" : [
           "chante"
         ],
-        "note" : "Chanter, il/elle form.",
+        "note" : "Chanter, il/elle form. « Chante avec des amis » = sing with friends (to one friend).",
         "pos" : "verb",
-        "translation" : "sings"
+        "translation" : "sings; (imperative) sing!"
       },
       {
         "forms" : [
@@ -53049,9 +53139,9 @@
         "forms" : [
           "tient"
         ],
-        "note" : "Tenir, il/elle form.",
+        "note" : "Tenir, il/elle form. « Une chorale, ça tient compagnie » = a choir keeps you company.",
         "pos" : "verb",
-        "translation" : "holds; keeps (a diary)"
+        "translation" : "holds; keeps (a diary); (tenir compagnie) keeps (someone) company"
       },
       {
         "forms" : [
@@ -55180,9 +55270,9 @@
         "forms" : [
           "grave"
         ],
-        "note" : "Important, weighty.",
+        "note" : "Important, weighty. « Ce n'est pas grave » = never mind, it doesn't matter.",
         "pos" : "adjective",
-        "translation" : "serious"
+        "translation" : "serious; (ce n'est pas grave) it doesn't matter"
       },
       {
         "forms" : [
@@ -55535,9 +55625,9 @@
         "forms" : [
           "l'avaient"
         ],
-        "note" : "\"L'\" + \"avaient.\"",
+        "note" : "\"L'\" + \"avaient.\" In « malades ou l'avaient été », l' stands for malades: ill, or had been.",
         "pos" : "verb",
-        "translation" : "had it/him/her"
+        "translation" : "had it/him/her; (l'avaient été) had been so"
       },
       {
         "forms" : [
@@ -60773,9 +60863,9 @@
           "moyenne"
         ],
         "gender" : "feminine",
-        "note" : "Noun.",
+        "note" : "Noun. « En moyenne » = on average.",
         "pos" : "noun",
-        "translation" : "average"
+        "translation" : "average; (en moyenne) on average"
       },
       {
         "forms" : [
@@ -68128,9 +68218,9 @@
         "forms" : [
           "n'empêche"
         ],
-        "note" : "Ne + empêche (empêcher, to prevent); « cela n'empêche pas la tarte de… » = that does not stop the tart from…",
+        "note" : "Ne + empêche (empêcher, to prevent); « cela n'empêche pas la tarte de… » = that does not stop the tart from… At the start of a sentence, in speech, « n'empêche » = still, all the same.",
         "pos" : "verb",
-        "translation" : "does not prevent"
+        "translation" : "does not prevent; (N'empêche, …) still, all the same"
       },
       {
         "forms" : [
@@ -72050,9 +72140,9 @@
         "forms" : [
           "refait"
         ],
-        "note" : "« S'est refait une santé » = got healthy again, bounced back.",
+        "note" : "« S'est refait une santé » = got healthy again, bounced back. « Ils ont refait les deux tests » = they did both tests again.",
         "pos" : "verb",
-        "translation" : "remade; « se refaire une santé » = to recover"
+        "translation" : "remade; « se refaire une santé » = to recover; done again"
       },
       {
         "forms" : [
@@ -72711,7 +72801,8 @@
       },
       {
         "forms" : [
-          "joli"
+          "joli",
+          "jolie"
         ],
         "note" : "Masculine; feminine jolie. Goes before the noun: « un joli jardin ».",
         "pos" : "adjective",
@@ -75955,9 +76046,9 @@
           "entends",
           "n'entend"
         ],
-        "note" : "Entendre (to hear), present, je/tu form: the -ds is silent.",
+        "note" : "Entendre (to hear), present, je/tu form: the -ds is silent. « Si tu entends parler de chants de Noël » = if you hear about carols.",
         "pos" : "verb",
-        "translation" : "hear"
+        "translation" : "hear; (entendre parler de) hear about"
       },
       {
         "forms" : [
@@ -85850,6 +85941,152 @@
         "note" : "Futur of souhaiter: « la carte leur souhaitera une bonne année » = the card will wish them a happy New Year.",
         "pos" : "verb",
         "translation" : "will wish"
+      },
+      {
+        "forms" : [
+          "193"
+        ],
+        "note" : "Said « cent quatre-vingt-treize ».",
+        "pos" : "number",
+        "translation" : "193"
+      },
+      {
+        "forms" : [
+          "bizarrement"
+        ],
+        "note" : "From bizarre: « bizarrement, moins fatiguées » = oddly enough, less tired.",
+        "pos" : "adverb",
+        "translation" : "strangely, oddly enough"
+      },
+      {
+        "forms" : [
+          "chantes"
+        ],
+        "note" : "The tu form of chanter: « quand tu chantes » = when you sing.",
+        "pos" : "verb",
+        "translation" : "(you) sing"
+      },
+      {
+        "forms" : [
+          "chanteurs"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of le chanteur; a woman is une chanteuse.",
+        "pos" : "noun",
+        "translation" : "singers"
+      },
+      {
+        "forms" : [
+          "chanté"
+        ],
+        "note" : "Past participle of chanter: « ils ont chanté ensemble » = they sang together.",
+        "pos" : "verb",
+        "translation" : "sung; (ont chanté) sang"
+      },
+      {
+        "forms" : [
+          "chorale",
+          "chorales"
+        ],
+        "gender" : "feminine",
+        "note" : "Une chorale is a group that sings together, often for fun; un chœur is the more formal word.",
+        "pos" : "noun",
+        "translation" : "choir"
+      },
+      {
+        "forms" : [
+          "compagnie"
+        ],
+        "gender" : "feminine",
+        "note" : "« Une chorale, ça tient compagnie » = in a choir you're not alone.",
+        "pos" : "noun",
+        "translation" : "company; (tenir compagnie) to keep someone company"
+      },
+      {
+        "forms" : [
+          "cortisol"
+        ],
+        "gender" : "masculine",
+        "note" : "Le cortisol: the body makes more of it under stress.",
+        "pos" : "noun",
+        "translation" : "cortisol, a stress hormone"
+      },
+      {
+        "forms" : [
+          "d'hormone"
+        ],
+        "note" : "De + hormone: after moins, French uses de with no article: « moins d'hormone ».",
+        "pos" : "other",
+        "translation" : "(of) hormone"
+      },
+      {
+        "forms" : [
+          "galles"
+        ],
+        "note" : "Le pays de Galles, word for word « the country of Wales »: « au pays de Galles » = in Wales.",
+        "pos" : "other",
+        "translation" : "(le pays de Galles) Wales"
+      },
+      {
+        "forms" : [
+          "hormone"
+        ],
+        "gender" : "feminine",
+        "note" : "Une hormone: a messenger the body makes; the h is silent: l'hormone.",
+        "pos" : "noun",
+        "translation" : "hormone"
+      },
+      {
+        "forms" : [
+          "répétition"
+        ],
+        "gender" : "feminine",
+        "note" : "For a choir or a play, la répétition is the rehearsal: « avant la répétition » = before choir practice.",
+        "pos" : "noun",
+        "translation" : "rehearsal, practice; repetition"
+      },
+      {
+        "forms" : [
+          "s'occupent"
+        ],
+        "note" : "S'occuper de, ils/elles form: « d'autres s'occupent d'un malade » = others look after a sick person.",
+        "pos" : "verb",
+        "translation" : "look after, take care of"
+      },
+      {
+        "forms" : [
+          "salive"
+        ],
+        "gender" : "feminine",
+        "note" : "La salive: the liquid in your mouth; no article after un peu de: « un peu de salive ».",
+        "pos" : "noun",
+        "translation" : "saliva"
+      },
+      {
+        "forms" : [
+          "souffler",
+          "souffles"
+        ],
+        "note" : "Souffler is to let air out through the mouth; you also do it to a candle: souffler une bougie.",
+        "pos" : "verb",
+        "translation" : "to breathe out, to blow; tu souffles = you breathe out"
+      },
+      {
+        "forms" : [
+          "stress"
+        ],
+        "gender" : "masculine",
+        "note" : "Le stress, said with the final s: « une hormone du stress » = a stress hormone.",
+        "pos" : "noun",
+        "translation" : "stress"
+      },
+      {
+        "forms" : [
+          "t'intimide"
+        ],
+        "note" : "Te + intimide (intimider): « ta voix t'intimide » = you're shy about your voice.",
+        "pos" : "verb",
+        "translation" : "makes you shy"
       }
     ],
     "german" : [
@@ -86960,9 +87197,9 @@
         "forms" : [
           "einmal"
         ],
-        "note" : "Mehr als einmal = more than once; „einmal“ can also mean one day (in the future); nicht einmal = not even.",
+        "note" : "Mehr als einmal = more than once; „einmal“ can also mean one day (in the future); nicht einmal = not even. „Noch einmal“ = once more, again.",
         "pos" : "adverb",
-        "translation" : "once; one day; (nicht einmal) not even"
+        "translation" : "once; one day; (nicht einmal) not even; (noch einmal) once more"
       },
       {
         "forms" : [
@@ -89171,9 +89408,9 @@
           "nicht",
           "nichts"
         ],
-        "note" : "\"Nicht\" negates a verb or sentence, \"nichts\" means \"nothing.\"",
+        "note" : "\"Nicht\" negates a verb or sentence, \"nichts\" means \"nothing.\" „Das macht nichts“ = never mind, it doesn't matter.",
         "pos" : "other",
-        "translation" : "not / nothing"
+        "translation" : "not / nothing; (das macht nichts) it doesn't matter"
       },
       {
         "forms" : [
@@ -89197,9 +89434,9 @@
         "forms" : [
           "noch"
         ],
-        "note" : "As in \"noch immer\" (still); before a comparative it means even: „noch früher“ = even earlier.",
+        "note" : "As in \"noch immer\" (still); before a comparative it means even: „noch früher“ = even earlier. „Noch einmal“ = once more.",
         "pos" : "adverb",
-        "translation" : "still, yet; even (+ comparative)"
+        "translation" : "still, yet; even (+ comparative); (noch einmal) once more, again"
       },
       {
         "forms" : [
@@ -89593,9 +89830,9 @@
           "ruhige",
           "ruhiger"
         ],
-        "note" : "Case-inflected forms of ruhig.",
+        "note" : "Case-inflected forms of ruhig. „Ruhiger“ is also the comparative: calmer than before.",
         "pos" : "adjective",
-        "translation" : "quiet, calm"
+        "translation" : "quiet, calm; calmer"
       },
       {
         "forms" : [
@@ -91199,9 +91436,9 @@
         "forms" : [
           "während"
         ],
-        "note" : "Introduces a time clause or period.",
+        "note" : "Introduces a time clause or period. „Während andere …“ can also set two facts against each other, like „whereas“.",
         "pos" : "conjunction",
-        "translation" : "during, while"
+        "translation" : "during, while; (for a contrast) whereas"
       },
       {
         "forms" : [
@@ -94062,9 +94299,9 @@
         "forms" : [
           "ob"
         ],
-        "note" : "Introduces an indirect question.",
+        "note" : "Introduces an indirect question. „Ob gut oder schlecht“ = whether good or bad, it doesn't matter which.",
         "pos" : "conjunction",
-        "translation" : "whether, if"
+        "translation" : "whether, if; (ob gut oder schlecht) whether … or"
       },
       {
         "forms" : [
@@ -94464,9 +94701,9 @@
         "forms" : [
           "schnitt"
         ],
-        "note" : "Past tense of schneiden.",
+        "note" : "Past tense of schneiden. As a noun, „im Schnitt“ = on average.",
         "pos" : "verb",
-        "translation" : "cut"
+        "translation" : "cut; (im Schnitt) on average"
       },
       {
         "forms" : [
@@ -97491,10 +97728,18 @@
       {
         "forms" : [
           "atmen",
+          "atmest",
           "atmet"
         ],
-        "note" : "Infinitive.",
+        "note" : "Infinitive. Separable: … aus = ausatmen, to breathe out; „du atmest langsam aus“ = you breathe out slowly.",
         "pos" : "verb",
+        "separable" : [
+          {
+            "particle" : "aus",
+            "translation" : "to breathe out",
+            "verb" : "ausatmen"
+          }
+        ],
         "translation" : "to breathe"
       },
       {
@@ -98357,9 +98602,9 @@
         "forms" : [
           "ehrlich"
         ],
-        "note" : "Truthful.",
+        "note" : "Truthful. „Ehrlich gesagt“ = to be honest.",
         "pos" : "adjective",
-        "translation" : "honest"
+        "translation" : "honest; (ehrlich gesagt) to be honest"
       },
       {
         "forms" : [
@@ -99439,9 +99684,9 @@
           "gutem",
           "guten"
         ],
-        "note" : "Gutem and guten are declined dative/accusative forms.",
+        "note" : "Gutem and guten are declined dative/accusative forms. As an adverb it means well; before an amount, „gut eine Stunde“ = a little more than an hour.",
         "pos" : "adjective",
-        "translation" : "good"
+        "translation" : "good; well; (gut eine Stunde) just over (an hour)"
       },
       {
         "forms" : [
@@ -101513,6 +101758,7 @@
       {
         "forms" : [
           "gesungen",
+          "sing",
           "singen",
           "singt"
         ],
@@ -105577,9 +105823,9 @@
           "näherte"
         ],
         "gender" : "feminine",
-        "note" : "Comparative and verb forms.",
+        "note" : "Comparative and verb forms. „In deiner Nähe“ = near you.",
         "pos" : "noun",
-        "translation" : "proximity; nearer; approached"
+        "translation" : "proximity; nearer; approached; (in der Nähe) nearby"
       },
       {
         "forms" : [
@@ -105925,9 +106171,9 @@
         "forms" : [
           "schlecht"
         ],
-        "note" : "Opposite of good.",
+        "note" : "Opposite of good. Also an adverb: „schlecht singen“ = to sing badly.",
         "pos" : "adjective",
-        "translation" : "bad"
+        "translation" : "bad; badly"
       },
       {
         "forms" : [
@@ -108030,9 +108276,9 @@
         "forms" : [
           "egal"
         ],
-        "note" : "\"Egal ob\" = no matter whether.",
+        "note" : "\"Egal ob\" = no matter whether. „Egal, wie schüchtern du bist“ = no matter how shy you are.",
         "pos" : "adjective",
-        "translation" : "no matter, equal"
+        "translation" : "no matter, equal; (egal, wie …) no matter how"
       },
       {
         "forms" : [
@@ -124910,9 +125156,9 @@
         "forms" : [
           "abgegeben"
         ],
-        "note" : "Partizip II of abgeben (to give up, hand over), with haben: „die Führung kurz abgegeben“ = briefly gave up the lead.",
+        "note" : "Partizip II of abgeben (to give up, hand over), with haben: „die Führung kurz abgegeben“ = briefly gave up the lead. „Ein bisschen Speichel abgegeben“ = gave a little saliva for the test.",
         "pos" : "verb",
-        "translation" : "given up, handed over"
+        "translation" : "given up, handed over; (Speichel abgegeben) given (a sample)"
       },
       {
         "forms" : [
@@ -138250,6 +138496,155 @@
         "note" : "Partizip II of zubinden (to tie up, to close with string): „mit Schnur zugebunden“.",
         "pos" : "verb",
         "translation" : "tied up"
+      },
+      {
+        "forms" : [
+          "193"
+        ],
+        "note" : "Said „hundertdreiundneunzig“: the three comes before the ninety.",
+        "pos" : "number",
+        "translation" : "193"
+      },
+      {
+        "forms" : [
+          "chor",
+          "chören"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Chor, plural die Chöre; „aus fünf Chören“ is the dative plural. The „Ch“ is said like k.",
+        "pos" : "noun",
+        "translation" : "choir, choirs"
+      },
+      {
+        "forms" : [
+          "chorprobe"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Chorprobe: der Chor + die Probe (rehearsal).",
+        "pos" : "noun",
+        "translation" : "choir practice"
+      },
+      {
+        "forms" : [
+          "cortisol"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Cortisol: the body makes more of it under stress.",
+        "pos" : "noun",
+        "translation" : "cortisol, a stress hormone"
+      },
+      {
+        "forms" : [
+          "gepflegt"
+        ],
+        "note" : "Partizip II of pflegen: „jemanden gepflegt“ = looked after someone who was ill.",
+        "pos" : "verb",
+        "translation" : "cared for, looked after"
+      },
+      {
+        "forms" : [
+          "gesellschaft"
+        ],
+        "gender" : "feminine",
+        "note" : "„Im Chor hast du Gesellschaft“ = in a choir you're not alone; die Gesellschaft also means society.",
+        "pos" : "noun",
+        "translation" : "company, being with others; society"
+      },
+      {
+        "forms" : [
+          "gutgetan"
+        ],
+        "note" : "Partizip II of guttun: „ein ruhiger Abend hätte gutgetan“ = a quiet evening would have done them good.",
+        "pos" : "verb",
+        "translation" : "done good, been good (for someone)"
+      },
+      {
+        "forms" : [
+          "jemanden"
+        ],
+        "note" : "The accusative of jemand: „andere haben jemanden gepflegt“ = others looked after someone.",
+        "pos" : "pronoun",
+        "translation" : "someone (accusative)"
+      },
+      {
+        "forms" : [
+          "komischerweise"
+        ],
+        "note" : "Komisch (funny, odd) + -erweise: said before a fact you didn't expect.",
+        "pos" : "adverb",
+        "translation" : "strangely, funnily enough"
+      },
+      {
+        "forms" : [
+          "röhrchen"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Röhrchen: das Rohr (pipe) with -chen, which makes it small and always neuter.",
+        "pos" : "noun",
+        "translation" : "small tube"
+      },
+      {
+        "forms" : [
+          "speichel"
+        ],
+        "gender" : "masculine",
+        "note" : "Der Speichel; the everyday word is die Spucke (spit).",
+        "pos" : "noun",
+        "translation" : "saliva"
+      },
+      {
+        "forms" : [
+          "stimme"
+        ],
+        "gender" : "feminine",
+        "note" : "Die Stimme: „eine gute Stimme“ = a voice that sounds nice when you sing; it also means a vote.",
+        "pos" : "noun",
+        "translation" : "voice"
+      },
+      {
+        "forms" : [
+          "stresshormon"
+        ],
+        "gender" : "neuter",
+        "note" : "Das Stresshormon: der Stress + das Hormon.",
+        "pos" : "noun",
+        "translation" : "stress hormone"
+      },
+      {
+        "forms" : [
+          "südwales"
+        ],
+        "gender" : "neuter",
+        "note" : "No article: „aus Südwales“ = from South Wales.",
+        "pos" : "noun",
+        "translation" : "South Wales"
+      },
+      {
+        "forms" : [
+          "vergleichsgruppe"
+        ],
+        "gender" : "feminine",
+        "note" : "Der Vergleich (comparison) + die Gruppe: people who don't do the thing, so you can see the difference.",
+        "pos" : "noun",
+        "translation" : "comparison group"
+      },
+      {
+        "forms" : [
+          "wales"
+        ],
+        "gender" : "neuter",
+        "note" : "No article: „aus Wales“ = from Wales; the people are die Waliser.",
+        "pos" : "noun",
+        "translation" : "Wales"
+      },
+      {
+        "forms" : [
+          "weihnachtslieder"
+        ],
+        "gender" : "neuter",
+        "note" : "Plural of das Weihnachtslied: Weihnachten + das Lied (song).",
+        "pos" : "noun",
+        "translation" : "Christmas carols"
       }
     ],
     "italian" : [
@@ -139953,6 +140348,7 @@
         "forms" : [
           "calma",
           "calme",
+          "calmi",
           "calmo"
         ],
         "note" : "Calmo/calma, also calma as a noun for calmness.",
@@ -140073,9 +140469,9 @@
           "canti",
           "canto"
         ],
-        "note" : "From cantare; canto can also mean \"song\" as a noun.",
+        "note" : "From cantare; canto can also mean \"song\" as a noun. «I canti di Natale» = Christmas carols.",
         "pos" : "verb",
-        "translation" : "to sing / song"
+        "translation" : "to sing / song; (i canti di Natale) carols"
       },
       {
         "forms" : [
@@ -142549,9 +142945,9 @@
           "fa",
           "fate"
         ],
-        "note" : "From fare; also used for \"ago,\" as in \"cinquant'anni fa.\"",
+        "note" : "From fare; also used for \"ago,\" as in \"cinquant'anni fa.\" «Non fa niente» = never mind; «ti fa buttare fuori l'aria» = it makes you breathe out.",
         "pos" : "verb",
-        "translation" : "does / makes / ago; (fa caldo) it is warm"
+        "translation" : "does / makes / ago; (fa caldo) it is warm; (non fa niente) it doesn't matter; (ti fa + verb) makes you"
       },
       {
         "forms" : [
@@ -148983,6 +149379,7 @@
         "forms" : [
           "stanca",
           "stanche",
+          "stanchi",
           "stanchissime",
           "stanco"
         ],
@@ -149360,9 +149757,9 @@
           "tanti",
           "tanto"
         ],
-        "note" : "Tanto/tanta/tanti/tante.",
+        "note" : "Tanto/tanta/tanti/tante. At the start of a sentence, in speech, «tanto» = after all, anyway.",
         "pos" : "adjective",
-        "translation" : "so much / so many"
+        "translation" : "so much / so many; (Tanto …) after all, anyway"
       },
       {
         "forms" : [
@@ -150277,9 +150674,9 @@
           "veri",
           "vero"
         ],
-        "note" : "Vero/vera.",
+        "note" : "Vero/vera. «A dire il vero» = to tell the truth.",
         "pos" : "adjective",
-        "translation" : "true / real"
+        "translation" : "true / real; (a dire il vero) to tell the truth"
       },
       {
         "forms" : [
@@ -150565,9 +150962,9 @@
           "zone"
         ],
         "gender" : "feminine",
-        "note" : "Zona, plural zone.",
+        "note" : "Zona, plural zone. «In zona» = around here, nearby.",
         "pos" : "noun",
-        "translation" : "area(s)"
+        "translation" : "area(s); (in zona) nearby"
       },
       {
         "forms" : [
@@ -153477,9 +153874,9 @@
           "prendete",
           "prendono"
         ],
-        "note" : "From \"prendere.\"",
+        "note" : "From \"prendere.\" «Si prendono cura di un malato» = they look after a sick person.",
         "pos" : "verb",
-        "translation" : "take"
+        "translation" : "take; (si prendono cura di) look after"
       },
       {
         "forms" : [
@@ -156854,6 +157251,7 @@
       {
         "forms" : [
           "malata",
+          "malate",
           "malati"
         ],
         "note" : "As in 'la schiena malata,' a bad back.",
@@ -158920,9 +159318,9 @@
           "buttavano",
           "butti"
         ],
-        "note" : "«Buttare via» = to throw away.",
+        "note" : "«Buttare via» = to throw away. «Butti fuori l'aria lentamente» = you breathe out slowly.",
         "pos" : "verb",
-        "translation" : "throws away; butti = you throw away; buttato = thrown away; buttavano = threw away"
+        "translation" : "throws away; butti = you throw away; buttato = thrown away; buttavano = threw away; (butti fuori l'aria) you breathe out"
       },
       {
         "forms" : [
@@ -170610,9 +171008,9 @@
           "merito"
         ],
         "gender" : "masculine",
-        "note" : "A pari merito = level, tied on points.",
+        "note" : "A pari merito = level, tied on points. «Non era merito del canto» = it wasn't thanks to the singing.",
         "pos" : "noun",
-        "translation" : "merit"
+        "translation" : "merit; (merito di) thanks to"
       },
       {
         "forms" : [
@@ -176381,9 +176779,9 @@
           "salire",
           "saliva"
         ],
-        "note" : "Salire takes essere and is the everyday verb for getting on any vehicle: salire sul treno = to get on the train; l'acqua saliva = the water was rising (la saliva, the noun, is spit).",
+        "note" : "Salire takes essere and is the everyday verb for getting on any vehicle: salire sul treno = to get on the train; l'acqua saliva = the water was rising (la saliva, the noun, is spit). «Un po' di saliva» = a little saliva.",
         "pos" : "verb",
-        "translation" : "to get on (a train, a bus); to go up, rise; (saliva) was rising"
+        "translation" : "to get on (a train, a bus); to go up, rise; (saliva) was rising; (la saliva) saliva, spit"
       },
       {
         "forms" : [
@@ -182336,6 +182734,143 @@
         "note" : "«Devo spedire questo pacco» = I have to send this parcel.",
         "pos" : "verb",
         "translation" : "to send (by post)"
+      },
+      {
+        "forms" : [
+          "193"
+        ],
+        "note" : "Said \"centonovantatré\", in one word.",
+        "pos" : "number",
+        "translation" : "193"
+      },
+      {
+        "forms" : [
+          "ami"
+        ],
+        "note" : "Subjunctive of amare: «chiunque ami cantare» = anyone who loves singing; tu ami = you love.",
+        "pos" : "verb",
+        "translation" : "loves (subjunctive); (you) love"
+      },
+      {
+        "forms" : [
+          "buttare"
+        ],
+        "note" : "«Ti fa buttare fuori l'aria» = it makes you breathe out; buttare via = to throw away.",
+        "pos" : "verb",
+        "translation" : "to throw; (buttare fuori l'aria) to breathe out"
+      },
+      {
+        "forms" : [
+          "cantato"
+        ],
+        "note" : "Past participle of cantare: «hanno cantato insieme» = they sang together.",
+        "pos" : "verb",
+        "translation" : "sung; (hanno cantato) sang"
+      },
+      {
+        "forms" : [
+          "cori",
+          "coro"
+        ],
+        "gender" : "masculine",
+        "note" : "Il coro, plural i cori: a group that sings together.",
+        "pos" : "noun",
+        "translation" : "choir, choirs"
+      },
+      {
+        "forms" : [
+          "cortisolo"
+        ],
+        "gender" : "masculine",
+        "note" : "Il cortisolo: the body makes more of it under stress.",
+        "pos" : "noun",
+        "translation" : "cortisol, a stress hormone"
+      },
+      {
+        "forms" : [
+          "galles"
+        ],
+        "gender" : "masculine",
+        "note" : "With the article: «il Galles», «dal Galles» = from Wales; the people are i gallesi.",
+        "pos" : "noun",
+        "translation" : "Wales"
+      },
+      {
+        "forms" : [
+          "ormone"
+        ],
+        "gender" : "masculine",
+        "note" : "L'ormone is masculine: «un ormone dello stress» = a stress hormone.",
+        "pos" : "noun",
+        "translation" : "hormone"
+      },
+      {
+        "forms" : [
+          "prendevano"
+        ],
+        "note" : "Imperfect of prendere: «si prendevano cura di un malato» = they looked after a sick person.",
+        "pos" : "verb",
+        "translation" : "took; (si prendevano cura di) looked after"
+      },
+      {
+        "forms" : [
+          "prove"
+        ],
+        "gender" : "feminine",
+        "note" : "Plural of la prova; for a choir or a play, le prove are the rehearsals: «prima delle prove» = before practice.",
+        "pos" : "noun",
+        "translation" : "rehearsals, practice; tests, proofs"
+      },
+      {
+        "forms" : [
+          "provetta"
+        ],
+        "gender" : "feminine",
+        "note" : "La provetta: the little tube used in a lab.",
+        "pos" : "noun",
+        "translation" : "test tube, small tube"
+      },
+      {
+        "forms" : [
+          "rifatto"
+        ],
+        "note" : "Past participle of rifare (ri- + fare): «hanno rifatto i due test» = they did both tests again.",
+        "pos" : "verb",
+        "translation" : "done again"
+      },
+      {
+        "forms" : [
+          "stranamente"
+        ],
+        "note" : "From strano (strange): said before a fact you didn't expect.",
+        "pos" : "adverb",
+        "translation" : "strangely, oddly enough"
+      },
+      {
+        "forms" : [
+          "stress"
+        ],
+        "gender" : "masculine",
+        "note" : "Lo stress, with lo because of the s + consonant: «dello stress» = of stress.",
+        "pos" : "noun",
+        "translation" : "stress"
+      },
+      {
+        "forms" : [
+          "terapia"
+        ],
+        "gender" : "feminine",
+        "note" : "La terapia: medical treatment; «cantare non è una terapia» = singing isn't a treatment.",
+        "pos" : "noun",
+        "translation" : "treatment, therapy"
+      },
+      {
+        "forms" : [
+          "vergogni"
+        ],
+        "note" : "Vergognarsi, tu form: «ti vergogni della tua voce» = you're shy about your voice.",
+        "pos" : "verb",
+        "translation" : "(you) feel shy, feel embarrassed"
       }
     ],
     "spanish" : [
@@ -182689,9 +183224,9 @@
         "forms" : [
           "aun"
         ],
-        "note" : "Not to be confused with \"aún\" (still).",
+        "note" : "Not to be confused with \"aún\" (still). «Aun así» = even so.",
         "pos" : "adverb",
-        "translation" : "even"
+        "translation" : "even; (aun así) even so, still"
       },
       {
         "forms" : [
@@ -183512,9 +184047,9 @@
           "daría",
           "dé"
         ],
-        "note" : "Forms of dar across tenses.",
+        "note" : "Forms of dar across tenses. «Aunque te dé vergüenza» = even if it makes you shy.",
         "pos" : "verb",
-        "translation" : "to give; daba, daban = gave; daría = would give; (darse la vuelta) to turn round, turn your back"
+        "translation" : "to give; daba, daban = gave; daría = would give; (darse la vuelta) to turn round, turn your back; (dar vergüenza) to make someone shy; dé = gives (subjunctive)"
       },
       {
         "forms" : [
@@ -184506,9 +185041,9 @@
           "hacía",
           "hiciera"
         ],
-        "note" : "Forms of hacer across tenses (hace, hacía, hiciera); \"hace una semana\" = a week ago, \"hace falta\" = it is needed, \"hace frío\" = it's cold (weather). \"Hacia\" without an accent is another word: toward, or around a date (hacia el año 300).",
+        "note" : "Forms of hacer across tenses (hace, hacía, hiciera); \"hace una semana\" = a week ago, \"hace falta\" = it is needed, \"hace frío\" = it's cold (weather). \"Hacia\" without an accent is another word: toward, or around a date (hacia el año 300). «Te hace soltar el aire» = it makes you breathe out; «un coro hace compañía» = it keeps you company.",
         "pos" : "verb",
-        "translation" : "to do, make; hacía = did, made; (hace + time) ago; (hace frío) it's cold; (hacia) toward, around"
+        "translation" : "to do, make; hacía = did, made; (hace + time) ago; (hace frío) it's cold; (hacia) toward, around; (te hace + verb) makes you; (hacer compañía) to keep company"
       },
       {
         "forms" : [
@@ -185116,9 +185651,9 @@
           "media",
           "medio"
         ],
-        "note" : "\"Media\" (fem.) / \"medio\" (masc.) — as in \"media vuelta\" (U-turn).",
+        "note" : "\"Media\" (fem.) / \"medio\" (masc.) — as in \"media vuelta\" (U-turn). «De media» = on average.",
         "pos" : "adjective",
-        "translation" : "half"
+        "translation" : "half; (de media) on average"
       },
       {
         "forms" : [
@@ -185197,9 +185732,9 @@
         "forms" : [
           "mientras"
         ],
-        "note" : "Introduces a simultaneous action.",
+        "note" : "Introduces a simultaneous action. «Mientras que» joins two facts that differ.",
         "pos" : "conjunction",
-        "translation" : "while"
+        "translation" : "while; (mientras que) whereas"
       },
       {
         "forms" : [
@@ -185849,9 +186384,9 @@
           "por",
           "porque"
         ],
-        "note" : "\"Por\" is a preposition; \"porque\" means \"because.\"",
+        "note" : "\"Por\" is a preposition; \"porque\" means \"because.\" «Por mucha vergüenza que te dé» = however shy it makes you.",
         "pos" : "preposition",
-        "translation" : "by, through / because"
+        "translation" : "by, through / because; (por mucha vergüenza que) however much"
       },
       {
         "forms" : [
@@ -187067,9 +187602,9 @@
           "verdad",
           "verdadero"
         ],
-        "note" : "\"Verdad\" (fem.) is the noun, \"verdadero\" (masc.) the adjective.",
+        "note" : "\"Verdad\" (fem.) is the noun, \"verdadero\" (masc.) the adjective. «La verdad es que …» = to be honest, …",
         "pos" : "noun",
-        "translation" : "truth / true"
+        "translation" : "truth / true; (la verdad es que) to be honest"
       },
       {
         "forms" : [
@@ -188605,9 +189140,9 @@
           "ensayos"
         ],
         "gender" : "masculine",
-        "note" : "A piece of writing.",
+        "note" : "A piece of writing. For a choir or a play, el ensayo is the rehearsal: «antes del ensayo» = before choir practice.",
         "pos" : "noun",
-        "translation" : "essay"
+        "translation" : "essay; (del coro) rehearsal, practice"
       },
       {
         "forms" : [
@@ -188624,9 +189159,9 @@
           "enteras",
           "enteros"
         ],
-        "note" : "Feminine of entero.",
+        "note" : "Feminine of entero. From enterarse de: «si te enteras de que cantan» = if you hear that they're singing.",
         "pos" : "adjective",
-        "translation" : "entire, whole"
+        "translation" : "entire, whole; (te enteras de) you find out about"
       },
       {
         "forms" : [
@@ -189969,9 +190504,9 @@
           "pruebas"
         ],
         "gender" : "feminine",
-        "note" : "As in \"poner a prueba\" (to put to the test). Also a form of probar (to taste, to try): \"no prueba ni pan\" = doesn't even taste bread.",
+        "note" : "As in \"poner a prueba\" (to put to the test). Also a form of probar (to taste, to try): \"no prueba ni pan\" = doesn't even taste bread. «Repitieron las dos pruebas» = they did both tests again.",
         "pos" : "noun",
-        "translation" : "test, proof; (probar) tastes, tries; taste!, try! (to tú)"
+        "translation" : "test, proof; (probar) tastes, tries; taste!, try! (to tú); (las pruebas) the tests"
       },
       {
         "forms" : [
@@ -191801,9 +192336,9 @@
           "vergüenza"
         ],
         "gender" : "feminine",
-        "note" : "\"Sentir vergüenza\" = to feel ashamed. The two dots on the ü make it pronounced.",
+        "note" : "\"Sentir vergüenza\" = to feel ashamed. The two dots on the ü make it pronounced. «Tienes vergüenza» = you feel shy.",
         "pos" : "noun",
-        "translation" : "shame, embarrassment"
+        "translation" : "shame, embarrassment; (tener vergüenza) to feel shy"
       },
       {
         "forms" : [
@@ -199598,9 +200133,9 @@
           "pasará",
           "pasillos"
         ],
-        "note" : "Pasa is also the tú imperative: « pasa la mañana en el monte Royal » = spend the morning on Mount Royal; pasillos (noun, masculine plural) = walkways.",
+        "note" : "Pasa is also the tú imperative: « pasa la mañana en el monte Royal » = spend the morning on Mount Royal; pasillos (noun, masculine plural) = walkways. «No pasa nada» = never mind, it's OK.",
         "pos" : "verb",
-        "translation" : "happens, passes; (pasa de) goes beyond; (pasa la mañana) spend the morning; hallways, corridors, walkways"
+        "translation" : "happens, passes; (pasa de) goes beyond; (pasa la mañana) spend the morning; hallways, corridors, walkways; (no pasa nada) it doesn't matter"
       },
       {
         "forms" : [
@@ -200641,9 +201176,9 @@
           "total",
           "totalmente"
         ],
-        "note" : "Adverb form included.",
+        "note" : "Adverb form included. «Total,» at the start of a sentence, in speech = after all, anyway.",
         "pos" : "adjective",
-        "translation" : "total; totally"
+        "translation" : "total; totally; (Total, …) after all, anyway"
       },
       {
         "forms" : [
@@ -202677,6 +203212,7 @@
       {
         "forms" : [
           "enferma",
+          "enfermas",
           "enfermo",
           "enfermos"
         ],
@@ -210202,7 +210738,9 @@
       },
       {
         "forms" : [
-          "contento"
+          "contentas",
+          "contento",
+          "contentos"
         ],
         "note" : "Goes with estar: \"no está contento\" = he is not happy; the feminine is contenta.",
         "pos" : "adjective",
@@ -227622,6 +228160,151 @@
         "note" : "From recomendar: «el último día recomendado» = the last recommended day.",
         "pos" : "adjective",
         "translation" : "recommended"
+      },
+      {
+        "forms" : [
+          "193"
+        ],
+        "note" : "Said «ciento noventa y tres»; before personas it doesn't change.",
+        "pos" : "number",
+        "translation" : "193"
+      },
+      {
+        "forms" : [
+          "cantaron"
+        ],
+        "note" : "Pretérito of cantar, ellos form: «cantaron juntos» = they sang together.",
+        "pos" : "verb",
+        "translation" : "sang"
+      },
+      {
+        "forms" : [
+          "cantas"
+        ],
+        "note" : "The tú form of cantar: «cuando cantas» = when you sing.",
+        "pos" : "verb",
+        "translation" : "(you) sing"
+      },
+      {
+        "forms" : [
+          "compañía"
+        ],
+        "gender" : "feminine",
+        "note" : "«Un coro hace compañía» = in a choir you're not alone.",
+        "pos" : "noun",
+        "translation" : "company; (hacer compañía) to keep someone company"
+      },
+      {
+        "forms" : [
+          "coro",
+          "coros"
+        ],
+        "gender" : "masculine",
+        "note" : "El coro: a group that sings together; «en un coro» = in a choir.",
+        "pos" : "noun",
+        "translation" : "choir, choirs"
+      },
+      {
+        "forms" : [
+          "cortisol"
+        ],
+        "gender" : "masculine",
+        "note" : "El cortisol: the body makes more of it under stress.",
+        "pos" : "noun",
+        "translation" : "cortisol, a stress hormone"
+      },
+      {
+        "forms" : [
+          "cuidan"
+        ],
+        "note" : "Present of cuidar, with a before a person: «cuidan a una persona enferma» = they look after a sick person.",
+        "pos" : "verb",
+        "translation" : "(they) look after, take care of"
+      },
+      {
+        "forms" : [
+          "curiosamente"
+        ],
+        "note" : "From curioso: said before a fact you didn't expect.",
+        "pos" : "adverb",
+        "translation" : "strangely, funnily enough"
+      },
+      {
+        "forms" : [
+          "disfrute"
+        ],
+        "note" : "Subjunctive of disfrutar: «cualquiera que disfrute cantando» = anyone who enjoys singing.",
+        "pos" : "verb",
+        "translation" : "enjoys (subjunctive)"
+      },
+      {
+        "forms" : [
+          "estrés"
+        ],
+        "gender" : "masculine",
+        "note" : "El estrés, with the stress on the last syllable: «la hormona del estrés» = the stress hormone.",
+        "pos" : "noun",
+        "translation" : "stress"
+      },
+      {
+        "forms" : [
+          "gales"
+        ],
+        "gender" : "masculine",
+        "note" : "No article: «el sur de Gales» = South Wales; the people are los galeses.",
+        "pos" : "noun",
+        "translation" : "Wales"
+      },
+      {
+        "forms" : [
+          "hormona"
+        ],
+        "gender" : "feminine",
+        "note" : "La hormona: a messenger the body makes; the h is silent.",
+        "pos" : "noun",
+        "translation" : "hormone"
+      },
+      {
+        "forms" : [
+          "repitieron"
+        ],
+        "note" : "Pretérito of repetir, ellos form (e→i): «repitieron las dos pruebas» = they did both tests again.",
+        "pos" : "verb",
+        "translation" : "repeated, did again"
+      },
+      {
+        "forms" : [
+          "saliva"
+        ],
+        "gender" : "feminine",
+        "note" : "La saliva: the liquid in your mouth.",
+        "pos" : "noun",
+        "translation" : "saliva"
+      },
+      {
+        "forms" : [
+          "sueltas"
+        ],
+        "note" : "The tú form of soltar (o→ue): «sueltas el aire despacio» = you breathe out slowly.",
+        "pos" : "verb",
+        "translation" : "(you) let go; (sueltas el aire) you breathe out"
+      },
+      {
+        "forms" : [
+          "villancicos"
+        ],
+        "gender" : "masculine",
+        "note" : "Plural of el villancico: «cantar villancicos» = to sing carols.",
+        "pos" : "noun",
+        "translation" : "Christmas carols"
+      },
+      {
+        "forms" : [
+          "bonita"
+        ],
+        "note" : "Feminine of bonito: «una voz bonita» = a nice voice, one that is lovely to listen to.",
+        "pos" : "adjective",
+        "translation" : "pretty, nice"
       }
     ]
   },
@@ -229138,6 +229821,107 @@
           "es" : "¿Cuánto tiempo están las hojas en el agua?",
           "fr" : "Combien de temps les feuilles restent-elles dans l'eau ?",
           "it" : "Quanto tempo restano le foglie nell'acqua?"
+        }
+      }
+    ],
+    "one-hour-of-singing" : [
+      {
+        "answers" : [
+          {
+            "de" : "Aus Italien",
+            "en" : "From Italy",
+            "es" : "De Italia",
+            "fr" : "D'Italie",
+            "it" : "Dall'Italia"
+          },
+          {
+            "de" : "Aus Kanada",
+            "en" : "From Canada",
+            "es" : "De Canadá",
+            "fr" : "Du Canada",
+            "it" : "Dal Canada"
+          },
+          {
+            "de" : "Aus Wales",
+            "en" : "From Wales",
+            "es" : "De Gales",
+            "fr" : "Du pays de Galles",
+            "it" : "Dal Galles"
+          }
+        ],
+        "correct" : 2,
+        "q" : {
+          "de" : "Woher kommen die schönen Nachrichten?",
+          "en" : "Where does the nice news come from?",
+          "es" : "¿De dónde vienen las buenas noticias?",
+          "fr" : "D'où vient la bonne nouvelle ?",
+          "it" : "Da dove arrivano le belle notizie?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Ein bisschen Speichel",
+            "en" : "A little saliva",
+            "es" : "Un poco de saliva",
+            "fr" : "Un peu de salive",
+            "it" : "Un po' di saliva"
+          },
+          {
+            "de" : "Ein bisschen Geld",
+            "en" : "A little money",
+            "es" : "Un poco de dinero",
+            "fr" : "Un peu d'argent",
+            "it" : "Un po' di soldi"
+          },
+          {
+            "de" : "Ein bisschen Blut",
+            "en" : "A little blood",
+            "es" : "Un poco de sangre",
+            "fr" : "Un peu de sang",
+            "it" : "Un po' di sangue"
+          }
+        ],
+        "correct" : 0,
+        "q" : {
+          "de" : "Was geben sie vor dem Singen ab?",
+          "en" : "What do they give before they sing?",
+          "es" : "¿Qué dan antes de cantar?",
+          "fr" : "Qu'est-ce qu'ils donnent avant de chanter ?",
+          "it" : "Che cosa danno prima di cantare?"
+        }
+      },
+      {
+        "answers" : [
+          {
+            "de" : "Hungrig",
+            "en" : "Hungry",
+            "es" : "Hambrientos",
+            "fr" : "Affamés",
+            "it" : "Affamati"
+          },
+          {
+            "de" : "Besser",
+            "en" : "Better",
+            "es" : "Mejor",
+            "fr" : "Mieux",
+            "it" : "Meglio"
+          },
+          {
+            "de" : "Wütend",
+            "en" : "Angry",
+            "es" : "Enfadados",
+            "fr" : "En colère",
+            "it" : "Arrabbiati"
+          }
+        ],
+        "correct" : 1,
+        "q" : {
+          "de" : "Wie fühlen sich viele danach?",
+          "en" : "How do many of them feel afterwards?",
+          "es" : "¿Cómo se sienten muchos después?",
+          "fr" : "Comment se sentent beaucoup d'entre eux après ?",
+          "it" : "Come si sentono molti di loro dopo?"
         }
       }
     ],
@@ -304059,6 +304843,596 @@
       "summary" : "Allo sportello della posta di Lipsia, Otto ha un pacco per un'amica a Monaco di Baviera e una sola domanda: arriverà entro Natale?",
       "title" : "Spedire entro lunedì",
       "translationGroup" : "post-by-monday"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-23",
+      "id" : "one-hour-of-singing",
+      "language" : "english",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "\"There's\" brings in something new; \"it's\" then says more about it: there's nice news, it's about people in five choirs. \"News\" looks plural but takes a singular verb.",
+              "example" : "It's 2016, and there's nice news from Wales.",
+              "title" : "There's and it's: starting a story"
+            },
+            {
+              "body" : "Short adjectives add -er, and -y becomes -ier: happy → happier. For the opposite, put \"less\" in front: tired → less tired.",
+              "example" : "They are happier, and they are also less tired!",
+              "title" : "Happier, less tired: comparing"
+            },
+            {
+              "body" : "\"You\" can mean people in general, not only the reader: when you sing = when anybody sings. After \"when\", both verbs stay in the present.",
+              "example" : "When you sing, you breathe out slowly.",
+              "title" : "When you sing: you for everyone"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "It's 2016, and there's nice news from Wales. It's about people in five choirs. Some of them are ill, and some look after an ill person.",
+            "One evening, they all give a little saliva in a tube. Then they sing together for about one hour. After that, they give saliva again.",
+            "Now many of them feel better. They are happier, and they are also less tired!",
+            "When you sing, you breathe out slowly. And in a choir, you are not alone. So sing with friends this winter. Maybe you are shy at first, but that's OK. You don't need a good voice, just one hour."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the past simple. Many common verbs have their own form: give → gave, sing → sang, feel → felt, say → said.",
+              "example" : "Then they sang together for about an hour.",
+              "title" : "Past simple: gave, sang, felt"
+            },
+            {
+              "body" : "\"Look after\" someone means to take care of them. It has nothing to do with looking: she looks after her mother = she cares for her.",
+              "example" : "Some of them were ill, and others looked after someone ill.",
+              "title" : "Look after: one verb, two words"
+            },
+            {
+              "body" : "\"Even\" goes in front of the thing you didn't expect. After an hour of singing you'd think they were more tired, but they were even less tired.",
+              "example" : "Many of them felt better: happier, calmer and even less tired.",
+              "title" : "Even for a surprise"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "In 2016, there was nice news from South Wales, about people in five choirs. Some of them were ill, and others looked after someone ill.",
+            "One evening, they gave a little saliva and said how they felt. Then they sang together for about an hour. After that, they did both again.",
+            "Many of them felt better: happier, calmer and even less tired. They also had less of a stress hormone in their saliva.",
+            "It was a small study. But singing makes you breathe out slowly, and in a choir you're not alone.",
+            "So sing with friends this winter. Maybe you're shy at first, but that's fine. You don't need a good voice, just an hour."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"They'd\" is short for \"they had\". Had + participle shows what came earlier: first they looked after the person, later they lost them.",
+              "example" : "Some were ill or had been, while others looked after someone, or had lost the person they'd looked after.",
+              "title" : "They'd looked after: the past before the past"
+            },
+            {
+              "body" : "In speech, \"though\" often comes after the point it limits and means \"but\": the study was small, though = but the study was small.",
+              "example" : "The study was small, though, with no comparison group, so maybe it wasn't the singing.",
+              "title" : "Though in the middle: but"
+            },
+            {
+              "body" : "\"Make\" takes a person and the bare verb, with no \"to\": it makes you breathe out, not it makes you to breathe out.",
+              "example" : "Still, it makes you breathe out slowly, and in a choir you're not alone.",
+              "title" : "Make someone do something"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "In April 2016, a small study from South Wales brought nice news about singing.",
+            "It was about 193 people from five choirs. Some were ill or had been, while others looked after someone, or had lost the person they'd looked after.",
+            "One evening, they gave a little saliva and said how they felt. Then they sang together for about an hour, and did both again. On average, they were happier, calmer and even less tired, with less cortisol, a stress hormone, in their saliva.",
+            "The study was small, though, with no comparison group, so maybe it wasn't the singing. And singing isn't a treatment. Still, it makes you breathe out slowly, and in a choir you're not alone.",
+            "If there are carols nearby, go along, even if you're shy at first. You don't need a good voice, just an hour."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Might + have + participle talks about something that was possible in the past, but that nobody knows for sure: a quiet evening might have done the same.",
+              "example" : "To be fair, the study was small and had no comparison group, so a quiet evening off might have done the same.",
+              "title" : "Might have done: a past possibility"
+            },
+            {
+              "body" : "\"However shy you are\" means \"it doesn't matter how shy you are\". The adjective comes straight after \"however\", before the subject and verb.",
+              "example" : "So if you hear of carols nearby, go along, however shy you are about your voice.",
+              "title" : "However + adjective: no matter how"
+            },
+            {
+              "body" : "\"Used to\" is for something that was true for a while in the past and has ended: they used to look after someone = they did it for a time, and now they don't.",
+              "example" : "Some were ill or had been ill, while others looked after someone, or had lost the person they used to look after.",
+              "title" : "Used to + verb: true before, not now"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "In April 2016, a small study from South Wales brought some lovely news for anyone who likes to sing, well or badly.",
+            "It was about 193 people from five choirs. Some were ill or had been ill, while others looked after someone, or had lost the person they used to look after.",
+            "One evening, before choir practice, they gave a little saliva and said how they felt. After singing together for just over an hour, they did both again. On average, they were happier, calmer and, funnily enough, less tired, with less cortisol, a stress hormone, in their saliva.",
+            "To be fair, the study was small and had no comparison group, so a quiet evening off might have done the same. And singing isn't a treatment. Still, it makes you breathe out slowly, and a choir keeps you company.",
+            "So if you hear of carols nearby, go along, however shy you are about your voice. It only takes an hour."
+          ]
+        }
+      ],
+      "summary" : "In 2016, a small study from South Wales told how 193 singers felt before and after choir practice, and it's a nice reason to join in.",
+      "title" : "One Hour of Singing",
+      "translationGroup" : "one-hour-of-singing"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-23",
+      "id" : "one-hour-of-singing-fr",
+      "language" : "french",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "A year follows en: en 2016 = in 2016. French can tell a past story in the present, so it feels close: une nouvelle arrive = news comes in.",
+              "example" : "En 2016, une bonne nouvelle arrive du pays de Galles.",
+              "title" : "En + a year, then the present"
+            },
+            {
+              "body" : "French compares with plus (more) and moins (less) in front of the adjective: plus heureux = happier, moins fatigués = less tired. The adjective still agrees.",
+              "example" : "Ils sont plus heureux, et ils sont aussi moins fatigués !",
+              "title" : "Plus and moins: more and less"
+            },
+            {
+              "body" : "To need is avoir besoin de. In front of a vowel, de becomes d': besoin d'une heure = need an hour.",
+              "example" : "Tu n'as pas besoin d'une belle voix, juste d'une heure.",
+              "title" : "Avoir besoin de: to need"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "En 2016, une bonne nouvelle arrive du pays de Galles. Elle parle de cinq chorales. Certains chanteurs sont malades, et d'autres s'occupent d'un malade.",
+            "Un soir, ils donnent tous un peu de salive dans un tube. Puis ils chantent ensemble pendant une heure environ. Après, ils donnent encore de la salive.",
+            "Maintenant, beaucoup se sentent mieux. Ils sont plus heureux, et ils sont aussi moins fatigués !",
+            "Quand tu chantes, tu souffles lentement. Et dans une chorale, tu n'es pas seul. Alors chante avec des amis cet hiver. Au début, tu es peut-être timide, mais ce n'est pas grave. Tu n'as pas besoin d'une belle voix, juste d'une heure."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Events take the passé composé: most verbs use avoir (ils ont chanté), a few like arriver use être, and then the participle agrees: une nouvelle est arrivée.",
+              "example" : "Ensuite, ils ont chanté ensemble pendant une heure environ.",
+              "title" : "Passé composé: ont chanté, est arrivée"
+            },
+            {
+              "body" : "S'occuper de quelqu'un means to look after someone. It is reflexive, so the pronoun changes with the person: je m'occupe, ils s'occupent.",
+              "example" : "Certains étaient malades, et d'autres s'occupaient d'un malade.",
+              "title" : "S'occuper de: to look after"
+            },
+            {
+              "body" : "Même in front of a word means « even »: you wouldn't expect it. After an hour of singing, they were even less tired.",
+              "example" : "Beaucoup se sentaient mieux : plus heureux, plus calmes et même moins fatigués.",
+              "title" : "Même for a surprise"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 2016, une bonne nouvelle est arrivée du sud du pays de Galles. Elle parlait des chanteurs de cinq chorales. Certains étaient malades, et d'autres s'occupaient d'un malade.",
+            "Un soir, ils ont donné un peu de salive et ils ont dit comment ils se sentaient. Ensuite, ils ont chanté ensemble pendant une heure environ. Après, ils ont refait les deux tests.",
+            "Beaucoup se sentaient mieux : plus heureux, plus calmes et même moins fatigués. Ils avaient aussi moins d'hormone du stress dans la salive.",
+            "C'était une petite étude. Mais quand tu chantes, tu souffles lentement, et dans une chorale, tu n'es pas seul.",
+            "Alors chante avec des amis cet hiver. Tu es peut-être timide au début, mais ce n'est pas grave. Tu n'as pas besoin d'une belle voix, juste d'une heure."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Le (l') can stand for an adjective you just used: malades ou l'avaient été = ill or had been (ill). Avaient été is the plus-que-parfait, the past before the past.",
+              "example" : "Certaines étaient malades ou l'avaient été, alors que d'autres s'occupaient de quelqu'un, ou avaient perdu la personne dont elles s'occupaient.",
+              "title" : "L'avaient été: le for a whole idea"
+            },
+            {
+              "body" : "Faire followed by an infinitive means to make someone do something: ça te fait souffler = it makes you breathe out. The pronoun goes before faire.",
+              "example" : "N'empêche, ça te fait souffler lentement, et dans une chorale, tu n'es pas seul.",
+              "title" : "Faire + infinitive: to make someone do"
+            },
+            {
+              "body" : "The tu imperative of aller is va, but before y it takes an -s that you hear: vas-y. Y stands for the place: go there.",
+              "example" : "S'il y a des chants de Noël près de chez toi, vas-y, même si tu es timide.",
+              "title" : "Vas-y: go along"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En avril 2016, une petite étude du sud du pays de Galles a apporté une bonne nouvelle sur le chant.",
+            "Elle portait sur 193 personnes de cinq chorales. Certaines étaient malades ou l'avaient été, alors que d'autres s'occupaient de quelqu'un, ou avaient perdu la personne dont elles s'occupaient.",
+            "Un soir, elles ont donné un peu de salive et dit comment elles se sentaient. Ensuite, elles ont chanté ensemble environ une heure et refait les deux tests. En moyenne, elles étaient plus heureuses, plus calmes et même moins fatiguées, avec moins de cortisol, une hormone du stress, dans la salive.",
+            "Mais l'étude était petite, sans groupe de comparaison, donc ce n'était peut-être pas le chant. Et ce n'est pas un traitement. N'empêche, ça te fait souffler lentement, et dans une chorale, tu n'es pas seul.",
+            "S'il y a des chants de Noël près de chez toi, vas-y, même si tu es timide. Tu n'as pas besoin d'une belle voix, juste d'une heure."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "To say « after doing » something, French uses après + avoir or être + the past participle: après avoir chanté. The subject must be the same in both halves.",
+              "example" : "Après avoir chanté ensemble un peu plus d'une heure, elles ont refait les deux tests.",
+              "title" : "Après avoir + participle: after doing"
+            },
+            {
+              "body" : "The conditionnel passé (aurait + participle) talks about something that didn't happen but was possible; with peut-être: a quiet evening might have had the same effect.",
+              "example" : "Bon, l'étude était petite et n'avait pas de groupe de comparaison, alors une soirée tranquille aurait peut-être eu le même effet.",
+              "title" : "Aurait eu: what might have happened"
+            },
+            {
+              "body" : "Ne … que is not a negative: it means « only ». Que stands right before the thing it limits: ça ne prend qu'une heure = it only takes an hour.",
+              "example" : "Ça ne prend qu'une heure.",
+              "title" : "Ne … que: only"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En avril 2016, une petite étude du sud du pays de Galles a apporté une jolie nouvelle à tous ceux qui aiment chanter, bien ou mal.",
+            "Elle portait sur 193 personnes de cinq chorales. Certaines étaient malades ou l'avaient été, tandis que d'autres s'occupaient de quelqu'un, ou avaient perdu la personne dont elles s'occupaient.",
+            "Un soir, avant la répétition, elles ont donné un peu de salive et ont dit comment elles se sentaient. Après avoir chanté ensemble un peu plus d'une heure, elles ont refait les deux tests. En moyenne, elles étaient plus heureuses, plus calmes et, bizarrement, moins fatiguées, avec moins de cortisol, une hormone du stress, dans la salive.",
+            "Bon, l'étude était petite et n'avait pas de groupe de comparaison, alors une soirée tranquille aurait peut-être eu le même effet. Et chanter, ce n'est pas un traitement. En tout cas, ça te fait souffler lentement, et une chorale, ça tient compagnie.",
+            "Alors si tu entends parler de chants de Noël près de chez toi, vas-y, même si ta voix t'intimide un peu. Ça ne prend qu'une heure."
+          ]
+        }
+      ],
+      "summary" : "En 2016, une petite étude du sud du pays de Galles a raconté comment se sentaient 193 chanteurs avant et après la chorale, et ça donne envie de s'y mettre.",
+      "title" : "Une heure de chant",
+      "translationGroup" : "one-hour-of-singing"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-23",
+      "id" : "one-hour-of-singing-de",
+      "language" : "german",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "„Es gibt“ means there is or there are, always with the same verb form. „Es geht um“ says what something is about: es geht um Leute = it's about people.",
+              "example" : "Es ist 2016, und es gibt schöne Nachrichten aus Wales.",
+              "title" : "Es gibt and es geht um"
+            },
+            {
+              "body" : "German adds -er to compare: glücklich → glücklicher. For less, put „weniger“ in front of the adjective, which doesn't change: weniger müde = less tired.",
+              "example" : "Sie sind glücklicher, und sie sind auch weniger müde!",
+              "title" : "Glücklicher, weniger müde: comparing"
+            },
+            {
+              "body" : "A verb with a capital letter becomes a noun: singen → das Singen. „Beim Singen“ means while singing, when you sing. The verb „atmest“ still comes second.",
+              "example" : "Beim Singen atmest du langsam aus.",
+              "title" : "Beim + verb as a noun"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Es ist 2016, und es gibt schöne Nachrichten aus Wales. Es geht um Leute aus fünf Chören. Einige sind krank, und andere pflegen einen kranken Menschen.",
+            "An einem Abend geben alle ein bisschen Speichel in ein Röhrchen. Dann singen sie zusammen ungefähr eine Stunde lang. Danach geben sie noch einmal Speichel.",
+            "Jetzt fühlen sich viele besser. Sie sind glücklicher, und sie sind auch weniger müde!",
+            "Beim Singen atmest du langsam aus. Und im Chor bist du nicht allein. Also sing in diesem Winter mit Freunden. Vielleicht bist du am Anfang schüchtern, aber das macht nichts. Du brauchst keine gute Stimme, nur eine Stunde."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German tells events in the Perfekt: „haben“ comes second and the participle closes the sentence. Singen changes its vowel: gesungen.",
+              "example" : "Dann haben sie ungefähr eine Stunde zusammen gesungen.",
+              "title" : "Perfekt: the participle goes last"
+            },
+            {
+              "body" : "To feel is „sich fühlen“, and the pronoun follows the subject: ich fühle mich, sie fühlen sich. In the Perfekt, „sich“ stands right after „haben“.",
+              "example" : "Viele haben sich besser gefühlt: glücklicher, ruhiger und sogar weniger müde.",
+              "title" : "Sich fühlen: a reflexive verb"
+            },
+            {
+              "body" : "For an evening in a story that you don't date, German uses the genitive: eines Abends, eines Tages. The verb comes straight after it.",
+              "example" : "Eines Abends haben sie ein bisschen Speichel abgegeben und gesagt, wie sie sich fühlen.",
+              "title" : "Eines Abends: one evening"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "2016 hat es schöne Nachrichten aus Südwales gegeben, über Leute aus fünf Chören. Einige waren krank, und andere haben einen kranken Menschen gepflegt.",
+            "Eines Abends haben sie ein bisschen Speichel abgegeben und gesagt, wie sie sich fühlen. Dann haben sie ungefähr eine Stunde zusammen gesungen. Danach haben sie beides noch einmal gemacht.",
+            "Viele haben sich besser gefühlt: glücklicher, ruhiger und sogar weniger müde. In ihrem Speichel war auch weniger von einem Stresshormon.",
+            "Es war eine kleine Studie. Aber beim Singen atmest du langsam aus, und im Chor bist du nicht allein.",
+            "Also sing in diesem Winter mit Freunden. Vielleicht bist du am Anfang schüchtern, aber das macht nichts. Du brauchst keine gute Stimme, nur eine Stunde."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Spoken German can put the participle at the front to introduce who did it; the verb „haben“ stays second and the people come after it: mitgemacht haben 193 Leute.",
+              "example" : "Mitgemacht haben 193 Leute aus fünf Chören.",
+              "title" : "Participle first: Mitgemacht haben …"
+            },
+            {
+              "body" : "The passive says what is done, not by whom: Lieder werden gesungen = songs are being sung. After „wenn“, „werden“ goes to the end.",
+              "example" : "Wenn in deiner Nähe Weihnachtslieder gesungen werden, geh hin, auch wenn du schüchtern bist.",
+              "title" : "Werden + participle: the passive"
+            },
+            {
+              "body" : "„Dabei“ points back to an activity just named, here singing: du atmest dabei langsam aus = you breathe out slowly while you do it.",
+              "example" : "Trotzdem atmest du dabei langsam aus, und im Chor bist du nicht allein.",
+              "title" : "Dabei: while doing it"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Im April 2016 hat eine kleine Studie aus Südwales schöne Nachrichten über das Singen gebracht.",
+            "Mitgemacht haben 193 Leute aus fünf Chören. Einige waren krank oder waren es früher, während andere jemanden gepflegt haben oder diesen Menschen schon verloren hatten.",
+            "Eines Abends haben sie ein bisschen Speichel abgegeben und gesagt, wie sie sich fühlen. Dann haben sie ungefähr eine Stunde zusammen gesungen und beides wiederholt. Im Schnitt waren sie glücklicher, ruhiger und sogar weniger müde, und in ihrem Speichel war weniger Cortisol, ein Stresshormon.",
+            "Die Studie war aber klein, ohne Vergleichsgruppe, also war es vielleicht gar nicht das Singen. Eine Behandlung ist es auch nicht. Trotzdem atmest du dabei langsam aus, und im Chor bist du nicht allein.",
+            "Wenn in deiner Nähe Weihnachtslieder gesungen werden, geh hin, auch wenn du schüchtern bist. Du brauchst keine gute Stimme, nur eine Stunde."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "After „nachdem“, German uses „hatte“ + participle for what came first and the Perfekt for what came next: nachdem sie gesungen hatten, haben sie beides wiederholt.",
+              "example" : "Nachdem sie gut eine Stunde zusammen gesungen hatten, haben sie beides wiederholt.",
+              "title" : "Nachdem + Plusquamperfekt: the earlier step"
+            },
+            {
+              "body" : "Konjunktiv II of the past: „hätte“ + participle talks about something that didn't happen but was possible: ein ruhiger Abend hätte gutgetan.",
+              "example" : "Ehrlich gesagt war die Studie klein und hatte keine Vergleichsgruppe, also hätte ein ruhiger Abend vielleicht genauso gutgetan.",
+              "title" : "Hätte + participle: what might have been"
+            },
+            {
+              "body" : "The little word „ja“ inside a sentence doesn't mean yes. It makes the point friendly and obvious: es dauert ja nur eine Stunde = it only takes an hour, after all.",
+              "example" : "Es dauert ja nur eine Stunde.",
+              "title" : "Ja in the middle: as you know"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Im April 2016 hat eine kleine Studie aus Südwales schöne Nachrichten für alle gebracht, die gern singen, ob gut oder schlecht.",
+            "Mitgemacht haben 193 Leute aus fünf Chören. Einige waren krank oder waren es früher, während andere jemanden gepflegt haben oder diesen Menschen schon verloren hatten.",
+            "Eines Abends, vor der Chorprobe, haben sie ein bisschen Speichel abgegeben und gesagt, wie sie sich fühlen. Nachdem sie gut eine Stunde zusammen gesungen hatten, haben sie beides wiederholt. Im Schnitt waren sie glücklicher, ruhiger und komischerweise weniger müde, und in ihrem Speichel war weniger Cortisol, ein Stresshormon.",
+            "Ehrlich gesagt war die Studie klein und hatte keine Vergleichsgruppe, also hätte ein ruhiger Abend vielleicht genauso gutgetan. Und eine Behandlung ist Singen auch nicht. Trotzdem atmest du dabei langsam aus, und im Chor hast du Gesellschaft.",
+            "Wenn du also hörst, dass in der Nähe Weihnachtslieder gesungen werden, geh hin, egal, wie schüchtern du bist. Es dauert ja nur eine Stunde."
+          ]
+        }
+      ],
+      "summary" : "2016 hat eine kleine Studie aus Südwales erzählt, wie es 193 Sängern vor und nach der Chorprobe ging, und da bekommt man glatt Lust mitzusingen.",
+      "title" : "Eine Stunde Singen",
+      "translationGroup" : "one-hour-of-singing"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-23",
+      "id" : "one-hour-of-singing-es",
+      "language" : "spanish",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Spanish tells the year with «estamos en»: estamos en 2016 = it's 2016. The rest of the story then stays in the present.",
+              "example" : "Estamos en 2016, y hay buenas noticias de Gales.",
+              "title" : "Estamos en + a year"
+            },
+            {
+              "body" : "Feelings and states that change take «estar», not «ser»: están contentos, están cansados. The adjective agrees with the people.",
+              "example" : "¡Están más contentos, y también están menos cansados!",
+              "title" : "Estar for how you feel"
+            },
+            {
+              "body" : "Spanish says «to have» for many feelings: tener vergüenza (to feel shy), tener miedo (to be afraid), tener frío (to be cold).",
+              "example" : "Quizás al principio tienes vergüenza, pero no pasa nada.",
+              "title" : "Tener vergüenza: to feel shy"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Estamos en 2016, y hay buenas noticias de Gales. Hablan de la gente de cinco coros. Algunos están enfermos, y otros cuidan a una persona enferma.",
+            "Una tarde, todos dan un poco de saliva en un tubo pequeño. Luego cantan juntos durante una hora, más o menos. Después, todos dan saliva otra vez.",
+            "Ahora muchos de ellos se sienten mejor. ¡Están más contentos, y también están menos cansados!",
+            "Cuando cantas, sueltas el aire despacio. Y en un coro no estás solo. Así que canta con amigos este invierno. Quizás al principio tienes vergüenza, pero no pasa nada. No necesitas una voz bonita, solo una hora."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Finished events take the pretérito indefinido: cantar → cantaron. Dar and decir are irregular: dieron, dijeron.",
+              "example" : "Luego cantaron juntos durante una hora, más o menos.",
+              "title" : "Pretérito for events: dieron, cantaron"
+            },
+            {
+              "body" : "How people were or felt is background, so it takes the imperfect: estaban enfermos, cuidaban, se sentían. The events around it take the pretérito.",
+              "example" : "Algunos estaban enfermos, y otros cuidaban a una persona enferma.",
+              "title" : "Imperfect for the background"
+            },
+            {
+              "body" : "«Hasta» can mean «even»: hasta menos cansados = even less tired, which you wouldn't expect after singing for an hour.",
+              "example" : "Muchos se sentían mejor: más contentos, más tranquilos y hasta menos cansados.",
+              "title" : "Hasta for a surprise"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "En 2016 llegaron buenas noticias del sur de Gales, sobre la gente de cinco coros. Algunos estaban enfermos, y otros cuidaban a una persona enferma.",
+            "Una tarde dieron un poco de saliva y dijeron cómo se sentían. Luego cantaron juntos durante una hora, más o menos. Después repitieron las dos pruebas.",
+            "Muchos se sentían mejor: más contentos, más tranquilos y hasta menos cansados. También tenían menos hormona del estrés en la saliva.",
+            "Era un estudio pequeño. Pero cuando cantas, sueltas el aire despacio, y en un coro no estás solo.",
+            "Así que canta con amigos este invierno. Quizás al principio tienes vergüenza, pero no pasa nada. No necesitas una voz bonita, solo una hora."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "«Lo» can stand for an adjective you just used: enfermas o lo habían estado = ill or had been (ill). «Habían estado» is the past before the past.",
+              "example" : "Algunas estaban enfermas o lo habían estado, mientras que otras cuidaban a alguien, o habían perdido a la persona que cuidaban.",
+              "title" : "Lo habían estado: lo for a whole idea"
+            },
+            {
+              "body" : "«Hacer» followed by an infinitive means to make someone do something: te hace soltar el aire = it makes you breathe out.",
+              "example" : "Aun así, te hace soltar el aire despacio, y en un coro no estás solo.",
+              "title" : "Hacer + infinitive: to make someone do"
+            },
+            {
+              "body" : "When «aunque» means «even if», the verb goes into the subjunctive: aunque te dé vergüenza. The accent on dé tells it apart from the preposition de.",
+              "example" : "Si cantan villancicos cerca de tu casa, ve, aunque al principio te dé vergüenza.",
+              "title" : "Aunque + subjunctive: te dé"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "En abril de 2016, un pequeño estudio del sur de Gales trajo buenas noticias sobre cantar en grupo.",
+            "Participaron 193 personas de cinco coros. Algunas estaban enfermas o lo habían estado, mientras que otras cuidaban a alguien, o habían perdido a la persona que cuidaban.",
+            "Una tarde dieron un poco de saliva y dijeron cómo se sentían. Luego cantaron juntas durante una hora, más o menos, y repitieron las dos pruebas. De media, estaban más contentas, más tranquilas y hasta menos cansadas, con menos cortisol, una hormona del estrés, en la saliva.",
+            "Eso sí, el estudio era pequeño y no tenía grupo de comparación, así que a lo mejor no fue por cantar. Y cantar no es un tratamiento. Aun así, te hace soltar el aire despacio, y en un coro no estás solo.",
+            "Si cantan villancicos cerca de tu casa, ve, aunque al principio te dé vergüenza. No necesitas una voz bonita, solo una hora."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "«Cualquiera que» doesn't point to one known person, so the verb goes into the subjunctive: cualquiera que disfrute = anyone who enjoys.",
+              "example" : "En abril de 2016, un pequeño estudio del sur de Gales trajo buenas noticias para cualquiera que disfrute cantando, bien o mal.",
+              "title" : "Cualquiera que + subjunctive: disfrute"
+            },
+            {
+              "body" : "The conditional perfect («habría» + participle) talks about something that didn't happen but was possible; with «a lo mejor»: a quiet evening might have done the same.",
+              "example" : "La verdad es que el estudio era pequeño y no tenía grupo de comparación, así que a lo mejor una tarde tranquila habría hecho lo mismo.",
+              "title" : "Habría hecho: what might have happened"
+            },
+            {
+              "body" : "«Por mucho/mucha» + noun + «que» + subjunctive means however much: por mucha vergüenza que te dé = however shy it makes you.",
+              "example" : "Así que, si te enteras de que cantan villancicos por tu zona, ve, por mucha vergüenza que te dé tu voz.",
+              "title" : "Por mucha … que: however much"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "En abril de 2016, un pequeño estudio del sur de Gales trajo buenas noticias para cualquiera que disfrute cantando, bien o mal.",
+            "Participaron 193 personas de cinco coros. Algunas estaban enfermas o lo habían estado, mientras que otras cuidaban a alguien, o habían perdido a la persona a la que cuidaban.",
+            "Una tarde, antes del ensayo, dieron un poco de saliva y dijeron cómo se sentían. Después de cantar juntas algo más de una hora, repitieron las dos pruebas. De media, estaban más contentas, más tranquilas y, curiosamente, menos cansadas, con menos cortisol, una hormona del estrés, en la saliva.",
+            "La verdad es que el estudio era pequeño y no tenía grupo de comparación, así que a lo mejor una tarde tranquila habría hecho lo mismo. Y cantar no es un tratamiento. Aun así, te hace soltar el aire despacio, y un coro hace compañía.",
+            "Así que, si te enteras de que cantan villancicos por tu zona, ve, por mucha vergüenza que te dé tu voz. Total, es solo una hora."
+          ]
+        }
+      ],
+      "summary" : "En 2016, un pequeño estudio del sur de Gales contó cómo se sentían 193 cantantes antes y después del ensayo, y dan ganas de apuntarse.",
+      "title" : "Una hora cantando",
+      "translationGroup" : "one-hour-of-singing"
+    },
+    {
+      "category" : "health",
+      "dateAdded" : "2026-12-23",
+      "id" : "one-hour-of-singing-it",
+      "language" : "italian",
+      "levels" : [
+        {
+          "grammar" : [
+            {
+              "body" : "Italian tells the year with \"siamo nel\": siamo nel 2016 = it's 2016. The rest of the story then stays in the present.",
+              "example" : "Siamo nel 2016, e ci sono belle notizie dal Galles.",
+              "title" : "Siamo nel + a year"
+            },
+            {
+              "body" : "Italian compares with più (more) and meno (less) in front of the adjective, which still agrees: più felici = happier, meno stanchi = less tired.",
+              "example" : "Sono più felici, e sono anche meno stanchi!",
+              "title" : "Più and meno: more and less"
+            },
+            {
+              "body" : "\"Serve\" means something is needed and \"basta\" means it is enough. The thing itself is the subject: non serve una bella voce = you don't need a good voice.",
+              "example" : "Non serve una bella voce, basta un'ora.",
+              "title" : "Serve and basta: you need, it's enough"
+            }
+          ],
+          "level" : "A1",
+          "paragraphs" : [
+            "Siamo nel 2016, e ci sono belle notizie dal Galles. Parlano della gente di cinque cori. Alcuni sono malati, e altri si prendono cura di un malato.",
+            "Una sera, tutti danno un po' di saliva in una piccola provetta. Poi cantano insieme per circa un'ora. Dopo danno di nuovo un po' di saliva.",
+            "Adesso molti di loro si sentono meglio. Sono più felici, e sono anche meno stanchi!",
+            "Quando canti, butti fuori l'aria lentamente. E in un coro non sei solo. Allora canta anche tu con gli amici quest'inverno. Forse all'inizio sei timido, ma non fa niente. Non serve una bella voce, basta un'ora."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "Events take the passato prossimo. Some participles are irregular: dire → detto, rifare → rifatto. Regular -are verbs end in -ato: cantare → cantato.",
+              "example" : "Una sera hanno dato un po' di saliva e hanno detto come si sentivano.",
+              "title" : "Passato prossimo: hanno dato, hanno detto"
+            },
+            {
+              "body" : "\"Prendersi cura di\" someone means to look after them. It is reflexive: mi prendo cura, si prendono cura.",
+              "example" : "Alcuni erano malati, e altri si prendevano cura di un malato.",
+              "title" : "Prendersi cura di: to look after"
+            },
+            {
+              "body" : "\"Perfino\" (or \"persino\") means \"even\": perfino meno stanchi = even less tired, which you wouldn't expect after singing for an hour.",
+              "example" : "Molti si sentivano meglio: più felici, più calmi e perfino meno stanchi.",
+              "title" : "Perfino for a surprise"
+            }
+          ],
+          "level" : "A2",
+          "paragraphs" : [
+            "Nel 2016 sono arrivate belle notizie dal Galles del Sud, sulla gente di cinque cori. Alcuni erano malati, e altri si prendevano cura di un malato.",
+            "Una sera hanno dato un po' di saliva e hanno detto come si sentivano. Poi hanno cantato insieme per circa un'ora. Dopo hanno rifatto i due test.",
+            "Molti si sentivano meglio: più felici, più calmi e perfino meno stanchi. Nella saliva avevano anche meno ormone dello stress.",
+            "Era uno studio piccolo. Ma quando canti, butti fuori l'aria lentamente, e in un coro non sei solo.",
+            "Allora canta con gli amici quest'inverno. Forse all'inizio sei timido, ma non fa niente. Non serve una bella voce, basta un'ora."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Lo\" can stand for an adjective you just used: malate o lo erano state = ill or had been (ill). \"Erano state\" is the past before the past.",
+              "example" : "Alcune erano malate o lo erano state, mentre altre si prendevano cura di qualcuno, o avevano perso la persona di cui si prendevano cura.",
+              "title" : "Lo erano state: lo for a whole idea"
+            },
+            {
+              "body" : "\"Fare\" followed by an infinitive means to make someone do something: ti fa buttare fuori l'aria = it makes you breathe out.",
+              "example" : "Comunque ti fa buttare fuori l'aria lentamente, e in un coro non sei solo.",
+              "title" : "Fare + infinitive: to make someone do"
+            },
+            {
+              "body" : "The tu imperative of andare is va'. With ci (there) it becomes one word and the c doubles: va' + ci → vacci.",
+              "example" : "Se ci sono canti di Natale vicino a te, vacci, anche se all'inizio ti vergogni.",
+              "title" : "Vacci: go along"
+            }
+          ],
+          "level" : "B1",
+          "paragraphs" : [
+            "Nell'aprile del 2016 un piccolo studio del Galles del Sud ha portato belle notizie sul canto.",
+            "Hanno partecipato 193 persone di cinque cori. Alcune erano malate o lo erano state, mentre altre si prendevano cura di qualcuno, o avevano perso la persona di cui si prendevano cura.",
+            "Una sera hanno dato un po' di saliva e hanno detto come si sentivano. Poi hanno cantato insieme per circa un'ora e hanno rifatto i due test. In media erano più felici, più calme e perfino meno stanche, con meno cortisolo, un ormone dello stress, nella saliva.",
+            "Lo studio però era piccolo, senza un gruppo di confronto, quindi forse non era merito del canto. E cantare non è una terapia. Comunque ti fa buttare fuori l'aria lentamente, e in un coro non sei solo.",
+            "Se ci sono canti di Natale vicino a te, vacci, anche se all'inizio ti vergogni. Non serve una bella voce, basta un'ora."
+          ]
+        },
+        {
+          "grammar" : [
+            {
+              "body" : "\"Chiunque\" (anyone who) doesn't point to one known person, so the verb goes into the subjunctive: chiunque ami cantare = anyone who loves singing.",
+              "example" : "Nell'aprile del 2016 un piccolo studio del Galles del Sud ha portato belle notizie per chiunque ami cantare, bene o male.",
+              "title" : "Chiunque + subjunctive: ami"
+            },
+            {
+              "body" : "To say \"after doing\" something, Italian uses dopo + avere or essere + the past participle; avere usually drops its -e: dopo aver cantato.",
+              "example" : "Dopo aver cantato insieme per poco più di un'ora, hanno rifatto i due test.",
+              "title" : "Dopo aver + participle: after doing"
+            },
+            {
+              "body" : "The past conditional (avrebbe + participle) talks about something that didn't happen but was possible; with \"forse\": a quiet evening might have had the same effect.",
+              "example" : "A dire il vero, lo studio era piccolo e non aveva un gruppo di confronto, quindi forse una serata tranquilla avrebbe fatto lo stesso effetto.",
+              "title" : "Avrebbe fatto: what might have happened"
+            }
+          ],
+          "level" : "B2",
+          "paragraphs" : [
+            "Nell'aprile del 2016 un piccolo studio del Galles del Sud ha portato belle notizie per chiunque ami cantare, bene o male.",
+            "Hanno partecipato 193 persone di cinque cori. Alcune erano malate o lo erano state, mentre altre si prendevano cura di qualcuno, o avevano perso la persona di cui si prendevano cura.",
+            "Una sera, prima delle prove, hanno dato un po' di saliva e hanno detto come si sentivano. Dopo aver cantato insieme per poco più di un'ora, hanno rifatto i due test. In media erano più felici, più calme e, stranamente, meno stanche, con meno cortisolo, un ormone dello stress, nella saliva.",
+            "A dire il vero, lo studio era piccolo e non aveva un gruppo di confronto, quindi forse una serata tranquilla avrebbe fatto lo stesso effetto. E cantare non è una terapia. Comunque ti fa buttare fuori l'aria lentamente, e un coro fa compagnia.",
+            "Quindi, se senti che ci sono canti di Natale in zona, vacci, anche se ti vergogni un po' della tua voce. Tanto basta un'ora."
+          ]
+        }
+      ],
+      "summary" : "Nel 2016 un piccolo studio del Galles del Sud ha raccontato come stavano 193 coristi prima e dopo le prove, e viene proprio voglia di cantare.",
+      "title" : "Un'ora di canto",
+      "translationGroup" : "one-hour-of-singing"
     }
   ]
 }
