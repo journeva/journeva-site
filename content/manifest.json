@@ -1,10 +1,58 @@
 {
   "bundleURL" : "content.json",
-  "contentVersion" : 61,
-  "generatedAt" : "2026-12-23",
+  "contentVersion" : 62,
+  "generatedAt" : "2026-12-27",
   "imageBaseURL" : "images/",
   "minAppVersion" : "1.2",
   "newest" : [
+    {
+      "category" : "conversations",
+      "dateAdded" : "2026-12-27",
+      "titles" : {
+        "english" : "Only with the Receipt",
+        "french" : "Seulement avec le ticket de caisse",
+        "german" : "Nur mit Kassenbon",
+        "italian" : "Solo con lo scontrino",
+        "spanish" : "Solo con el tique"
+      },
+      "translationGroup" : "only-with-the-receipt"
+    },
+    {
+      "category" : "travel",
+      "dateAdded" : "2026-12-27",
+      "titles" : {
+        "english" : "Oberndorf: The Song on Christmas Eve",
+        "french" : "Oberndorf : la chanson de la veille de Noël",
+        "german" : "Oberndorf: Das Lied an Heiligabend",
+        "italian" : "Oberndorf: la canzone della vigilia di Natale",
+        "spanish" : "Oberndorf: La canción de Nochebuena"
+      },
+      "translationGroup" : "oberndorf"
+    },
+    {
+      "category" : "recipes",
+      "dateAdded" : "2026-12-27",
+      "titles" : {
+        "english" : "The Cake Named for a Dancer",
+        "french" : "Le gâteau de la danseuse",
+        "german" : "Die Torte der Tänzerin",
+        "italian" : "La torta della ballerina",
+        "spanish" : "La tarta de la bailarina"
+      },
+      "translationGroup" : "pavlova"
+    },
+    {
+      "category" : "bookQuotes",
+      "dateAdded" : "2026-12-27",
+      "titles" : {
+        "english" : "All the Year",
+        "french" : "Toute l'année",
+        "german" : "Das ganze Jahr",
+        "italian" : "Tutto l'anno",
+        "spanish" : "Todo el año"
+      },
+      "translationGroup" : "keep-it-all-the-year"
+    },
     {
       "category" : "health",
       "dateAdded" : "2026-12-23",
@@ -28,20 +76,8 @@
         "spanish" : "Enviar hasta el lunes"
       },
       "translationGroup" : "post-by-monday"
-    },
-    {
-      "category" : "travel",
-      "dateAdded" : "2026-12-18",
-      "titles" : {
-        "english" : "Montréal: The Cross on the Mountain",
-        "french" : "Montréal : la croix sur la montagne",
-        "german" : "Montreal: Das Kreuz auf dem Berg",
-        "italian" : "Montréal: la croce sulla montagna",
-        "spanish" : "Montreal: la cruz en la montaña"
-      },
-      "translationGroup" : "montreal"
     }
   ],
   "schemaVersion" : 1,
-  "sha256" : "df372f58fea22964de78e98aa3d04415f198842cd4e96b9d22722144c6069481"
+  "sha256" : "204bf90a2e324c7bd13cd7e1f24ce5ad87dea3cfd601be420c685cef97c7224a"
 }
